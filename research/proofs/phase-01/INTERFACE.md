@@ -230,3 +230,10 @@ is no identification with a PR1 neutral word-net vacuum,
 a chosen extension or a marked inclusion. A claim about those
 states requires extra input specifying their local actions,
 sector projections, metric response and trace law.
+
+- [P1-MOVE](move.md) gives a cap formula using disjoint **source**
+  discs whose target images may overlap. It extends P1-GRID to
+  interval-by-interval words at fixed grid and proves smooth
+  coalescence for independently displaced disjoint cycles. It
+  imports P1-GRID, P1-BLOCK, P1-FRAME, P1-SHAPE, P3-TRIPLE and
+  P3-NET, with continuous smooth closed amplitudes.

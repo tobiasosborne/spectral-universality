@@ -1649,3 +1649,12 @@ scope = "Specified neutral category and transporters, full finite field spaces, 
 uses = ["P4-CHANNEL", "P4-SECTORS"]
 inputs = ["P4-mixed", "P4-localized"]
 file = "proofs/phase-04/marked-extension.md"
+
+[P1-MOVE]
+label = "Disjoint collisions"
+question = "Can cycles on disjoint sheets move to different nearby grid points?"
+status = "proposed"
+scope = "A source-local Weyl conversion for arbitrary finite grids under P1-GRID, and convergence for disjoint collisions on continuous smooth metric families. The target discs need not remain disjoint."
+uses = ["P1-GRID","P1-BLOCK","P1-FRAME","P1-SHAPE","P3-TRIPLE","P3-NET"]
+inputs = ["replica","P1-exterior","P4-frame"]
+file = "proofs/phase-01/move.md"

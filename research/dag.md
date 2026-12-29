@@ -503,6 +503,13 @@ flowchart LR
   P2-I["P2-I · First orientation signal<br/>proposed"]
   P3-TRIPLE --> P2-I
   P3-BOSON --> P2-I
+  P1-MOVE["P1-MOVE · Disjoint collisions<br/>proposed"]
+  P1-GRID --> P1-MOVE
+  P1-BLOCK --> P1-MOVE
+  P1-FRAME --> P1-MOVE
+  P1-SHAPE --> P1-MOVE
+  P3-TRIPLE --> P1-MOVE
+  P3-NET --> P1-MOVE
   P7-RARE["P7-RARE · Exponential parity signal<br/>proposed"]
   P7-X1 --> P7-RARE
   P7-PAR --> P7-RARE
@@ -1929,6 +1936,14 @@ Under the displayed bosonic formula, products of distinct multisets up to total 
 Among all ordered finite words the first possible nonreal contraction is at five copies. Among unmarked oriented closed source scalars it is at six, with an explicit elliptic three-point cover and a two-boson probe.
 
 [P3-TRIPLE](#p3-triple) · [P3-BOSON](#p3-boson) · [replica](glossary.md#replica) · [P4-frame](glossary.md#p4-frame) · [P3-RR](glossary.md#p3-rr) · [P2-LMF](glossary.md#p2-lmf) · [P2-Nar](glossary.md#p2-nar)
+
+## P1-MOVE
+
+**Proposed** · [Can cycles on disjoint sheets move to different nearby grid points?](proofs/phase-01/move.md)
+
+A source-local Weyl conversion for arbitrary finite grids under P1-GRID, and convergence for disjoint collisions on continuous smooth metric families. The target discs need not remain disjoint.
+
+[P1-GRID](#p1-grid) · [P1-BLOCK](#p1-block) · [P1-FRAME](#p1-frame) · [P1-SHAPE](#p1-shape) · [P3-TRIPLE](#p3-triple) · [P3-NET](#p3-net) · [replica](glossary.md#replica) · [P1-exterior](glossary.md#p1-exterior) · [P4-frame](glossary.md#p4-frame)
 
 ## P7-RARE
 
