@@ -225,6 +225,14 @@ flowchart LR
   P4-SEW --> P4-SPIN
   P4-CIRCLE --> P4-SPIN
   P4-FIELD --> P4-SPIN
+  P7-X1["P7-X1 · XXZ physical transfer<br/>proposed"]
+  P7-STAT --> P7-X1
+  P7-REM --> P7-X1
+  P7-SAD --> P7-X1
+  P7-TRUNC --> P7-X1
+  P7-EDGE --> P7-X1
+  P7-X --> P7-X1
+  P7-PAR --> P7-X1
 ```
 
 ## A1
@@ -946,3 +954,11 @@ From the static germ (4.40), an explicit absolutely convergent coefficient at or
 One ordered arc triple, complex calibrated limits at cycles of lengths 1, 2 and 4, scalar Weyl and Cauchy tests. Uses the simultaneous seam argument and derives heat tests without a prior Hilbert or reflection-positivity input.
 
 [P1-CAL](#p1-cal) · [P1-RP](#p1-rp) · [P3-COLLAR](#p3-collar) · [P4-CLOSED](#p4-closed) · [P4-SEW](#p4-sew) · [P4-CIRCLE](#p4-circle) · [P4-FIELD](#p4-field) · [replica](glossary.md#replica) · [P3-relative](glossary.md#p3-relative) · [P4-frame](glossary.md#p4-frame) · [P4-collared](glossary.md#p4-collared) · [P4-representation](glossary.md#p4-representation)
+
+## P7-X1
+
+**Proposed** · [Can free inhomogeneous counts predict the pure-wall XXZ charged moments and their parity mismatch?](proofs/phase-07/xxz.md)
+
+The mixed germ is supplied by the spin calculation. All integer charged limits are a root product of ordinary free counts. At filling one their first parity discrepancy is a differential functional of the free counting law, negative if the largest occupation is below one half.
+
+[P7-STAT](#p7-stat) · [P7-REM](#p7-rem) · [P7-SAD](#p7-sad) · [P7-TRUNC](#p7-trunc) · [P7-EDGE](#p7-edge) · [P7-X](#p7-x) · [P7-PAR](#p7-par) · [P7-front](glossary.md#p7-front) · [P7-wall](glossary.md#p7-wall) · [P7-KRS](glossary.md#p7-krs) · [P5-weight](glossary.md#p5-weight) · [charge](glossary.md#charge) · [BC](glossary.md#bc)

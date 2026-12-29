@@ -59,7 +59,11 @@ difference at $\|K\|<1/2$, although the limiting equality holds.
 [P7-FR](freezing.md) supplies the finite auxiliary calculation and
 pole control for the mixed static input, following Krajnik. [P7-STAT](static.md)
 derives the exact static input of P7-SAD for all Bernoulli fillings.
-The next step packages X1 as a prediction from a distinct free front.
+[P7-X1](xxz.md) combines the inputs and predicts all charged
+limits and the finite-time parity coefficient directly from ordinary
+counts at a different, freely evolving, inhomogeneous front. This is
+the proposed physical answer to X1 and the starting point for auxiliary
+confluence and normalized analytic transfer.
 For VI the local version of transfer will require positivity with arbitrary
 spectators and support-preserving adjoints. A trace prediction alone
 requires only a positive realization of the measured state.
