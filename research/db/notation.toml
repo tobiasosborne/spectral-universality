@@ -322,3 +322,7 @@ type = 'Finite complex overlap for the marked square lift, divided by $W_4^{ad}$
 [P2-residues]
 symbol = '\nu=(\nu_d)_{d\ge1}'
 type = 'Compatible residues in the profinite integers, labelling the character of rational twists at every width'
+
+[P7-ports]
+symbol = 'V_{\partial}'
+type = 'Completed projective tensor product of input duals and output spaces at the ordered boundary, with its scalar line'

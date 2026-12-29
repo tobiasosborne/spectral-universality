@@ -222,3 +222,8 @@ statement = '''Take fixed-word limits $R(d,a,b)$ of the normalized rows, initial
 term = "Unitary fiber functor"
 symbols = ["P6-category"]
 statement = '''A faithful complex-linear star functor from $\mathcal C$ to finite-dimensional Hilbert spaces, with unitary tensor and unit isomorphisms satisfying the associativity and unit diagrams. No braiding is required.'''
+
+[P7-marked]
+term = "Marked analytic probe"
+symbols = ["P7-ports", "P5-tau"]
+statement = '''A physical tensor on a maximal real-analytic totally real slice with projective-norm continuation in fixed charts along marked paths, allowing scalar denominators. Keep all port types, scalar frames, normalization, labels, adjoints, and prescribed end models. Use simultaneous unitary changes per type on the whole collection.'''

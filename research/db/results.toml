@@ -1091,3 +1091,12 @@ scope = "Every unitary fusion category. A pair limit with coherent spectator tra
 uses = ["P6-CUT", "P6-PATH", "P6-SPIN", "P6-GAP"]
 inputs = ["P6-paths", "P6-functor", "P6-EJ"]
 file = "proofs/phase-06/fiber.md"
+
+[P7-CALC]
+label = "Marked protocol functor"
+question = "Which marked sewing and scaling protocols act functorially on normalized analytic data?"
+status = "proposed"
+scope = "Faithful symmetric monoidal evaluation modulo separating mixed tests. Projective norm and calibrated limit domains. Conditional prediction from compatible closed and local data under the III, IV, V and VI hypotheses."
+uses = ["P3-LIFT", "P3-COLLAR", "P4-SEW", "P4-CIRCLE", "P4-FIELD", "P5-DIV", "P6-COLLAR"]
+inputs = ["P7-marked", "P4-frame", "P4-collared", "replica"]
+file = "proofs/phase-07/calculus.md"

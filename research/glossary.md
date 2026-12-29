@@ -88,6 +88,7 @@ and [sources](db/sources.toml). See [claims and dependencies](dag.md).
 | `P2-cyclic` | $U_d$ | Cyclic right shift of the $d$ paired indices in a row |
 | `P2-overlaps` | $R_N(d,a,b)$ | Finite complex overlap for the marked square lift, divided by $W_4^{ad}$ |
 | `P2-residues` | $\nu=(\nu_d)_{d\ge1}$ | Compatible residues in the profinite integers, labelling the character of rational twists at every width |
+| `P7-ports` | $V_{\partial}$ | Completed projective tensor product of input duals and output spaces at the ordered boundary, with its scalar line |
 
 ## edge
 
@@ -358,6 +359,12 @@ Take fixed-word limits $R(d,a,b)$ of the normalized rows, initially at an unboun
 **Unitary fiber functor** · $\mathcal C$
 
 A faithful complex-linear star functor from $\mathcal C$ to finite-dimensional Hilbert spaces, with unitary tensor and unit isomorphisms satisfying the associativity and unit diagrams. No braiding is required.
+
+## P7-marked
+
+**Marked analytic probe** · $V_{\partial}$, $\mathcal T$
+
+A physical tensor on a maximal real-analytic totally real slice with projective-norm continuation in fixed charts along marked paths, allowing scalar denominators. Keep all port types, scalar frames, normalization, labels, adjoints, and prescribed end models. Use simultaneous unitary changes per type on the whole collection.
 
 ## ER
 

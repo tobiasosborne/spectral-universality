@@ -79,6 +79,10 @@ pure-wall charged limits and the subleading coefficient. Alternatively
 the free endpoint and its exponentially normalized linear hierarchy
 recover the crossover.
 
+[P7-CALC](calculus.md) defines the marked protocol functor, shared
+gauges, limit certificates and obstructions, using P3-LIFT, P3-COLLAR,
+P4-SEW, P4-CIRCLE, P4-FIELD, P5-DIV and P6-COLLAR conditionally.
+
 Other IDs are reservations until registered. Work fixes the probe before removing
 the regulator unless a simultaneous limit is stated. The split between
 observable and analytic data, and any independently needed input for a new

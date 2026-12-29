@@ -321,6 +321,14 @@ flowchart LR
   P4-FIELD --> P4-OPE
   P4-CIRCLE --> P4-OPE
   P4-SEW --> P4-OPE
+  P7-CALC["P7-CALC · Marked protocol functor<br/>proposed"]
+  P3-LIFT --> P7-CALC
+  P3-COLLAR --> P7-CALC
+  P4-SEW --> P7-CALC
+  P4-CIRCLE --> P7-CALC
+  P4-FIELD --> P7-CALC
+  P5-DIV --> P7-CALC
+  P6-COLLAR --> P7-CALC
   P7-X1["P7-X1 · XXZ physical transfer<br/>proposed"]
   P7-STAT --> P7-X1
   P7-REM --> P7-X1
@@ -1285,6 +1293,14 @@ One ordered arc triple, complex calibrated limits at cycles of lengths 1, 2 and 
 Finite-energy fields, oriented charts, any genus and separated sewings. Full three-point coefficients up to coherent graded basis, absolute annular tails and crossing. No bounded point field assertion.
 
 [P4-FIELD](#p4-field) · [P4-CIRCLE](#p4-circle) · [P4-SEW](#p4-sew) · [P4-insertion](glossary.md#p4-insertion) · [P4-expansion](glossary.md#p4-expansion)
+
+## P7-CALC
+
+**Proposed** · [Which marked sewing and scaling protocols act functorially on normalized analytic data?](proofs/phase-07/calculus.md)
+
+Faithful symmetric monoidal evaluation modulo separating mixed tests. Projective norm and calibrated limit domains. Conditional prediction from compatible closed and local data under the III, IV, V and VI hypotheses.
+
+[P3-LIFT](#p3-lift) · [P3-COLLAR](#p3-collar) · [P4-SEW](#p4-sew) · [P4-CIRCLE](#p4-circle) · [P4-FIELD](#p4-field) · [P5-DIV](#p5-div) · [P6-COLLAR](#p6-collar) · [P7-marked](glossary.md#p7-marked) · [P4-frame](glossary.md#p4-frame) · [P4-collared](glossary.md#p4-collared) · [replica](glossary.md#replica)
 
 ## P7-X1
 
