@@ -1,0 +1,81 @@
+Phase VI stopped 29 December 2026 by owner directive
+All arguments proposed or unfinished and unreviewed. No independent review.
+
+The last mathematical commit was 50e152535153e4c36fac7756c6d9d272300a4312.
+It saved P6-ORIENT (orientation.md), the right-adjoint product, physical
+coefficients (50a) and the two directions of the chiral existence
+comparison. The structural checks and 15 tests passed at that commit.
+INTERFACE.md is the detailed handoff with dependencies and peer contracts.
+No outstanding .pending file or external scratch path was in use at stop.
+
+The registered routes are separate. P6-ARC and P6-SEP concern raw
+tensor states. P6-CONE, P6-NET and P6-EXT concern a marked vacuum net.
+P6-COLLAR depends conditionally on P4-SEW and P4-CIRCLE with added
+marked data. P1-RP supplies neutral Gram positivity only under its own
+compatibility assumptions. The chiral branch P6-SCALAR, P6-CHIRAL,
+P6-INDEX, P6-MARK, P6-QTEST, P6-ORIENT requires a successful common
+branch. P6-GAPPED concerns a fixed unscaled gap on closed heights.
+P6-JOINTGAP concerns all punctures and gives an upper bound only.
+Neither PR0 nor UR0 is resolved. L94 takes the supplied net and dynamics
+as input. The comparison with PR1 is to its conditional tests, not an
+assumption that a fixed interaction passes. The full modular circle,
+the PR1 word vacuum and the height inclusion have separate types.
+
+Unfinished scratch leads below are not registered or proved.
+
+- At stop IV had announced P4-WINDOW (38b8455, phase-04/energy.md),
+  the bound on finite-energy windows of order (1+M)^delta. I had
+  not checked this result. IV owned weak spacelike commutation and
+  the common field domain. I had considered sufficient conditions for
+  strong commutation using essentially self-adjoint symmetric smears,
+  rapid decay between energy shells and a common quasi-analytic or
+  linear-energy bound. A natural first threshold was linear or
+  M log M for a generating subsystem. Superlinear growth alone poses
+  a domain problem. Local stress bounds and commutator estimates were
+  possible alternatives. No promotion or implication for general
+  unmarked surfaces had been obtained.
+- A finite-data version of P6-ARC could minimize polynomial squared
+  observation errors on symmetric tensor powers, representing products
+  by disjoint copies and compressing to the symmetric subspace. The
+  coherent-state law from P6-DF suggested a fixed-degree error controlled
+  by its trace-norm bound times the coefficient sum. Not written up.
+- For a target probability list p, a diagonal three-party vector
+  sum_i sqrt(q_i)|iii> with q proportional to p^(1/4) suggested a way
+  to reproduce all normalized rectangular moments at once. Its cycle
+  formula would be sum_i q_i^(4m), with finite cutoffs when needed.
+  Independent extra AB pairs could tune the four-copy scale by their
+  fourth power sum. Repeated orthogonal records in every arc eliminate
+  off-diagonal matrix elements of local terms missing a whole arc,
+  raising an obstruction to ground uniqueness even under arc unitaries.
+  Possible qubit encoding with zeros between bits in a degenerate
+  nearest-neighbour hard-core constraint. This was not a fixed unique
+  Hamiltonian argument or a construction of skew and all-genus data.
+  I reported P1-GROUND, P1-SLOTS and P1-MOVE on a different construction.
+- A modular spectral counterexample considered was |j-744+N|^2 at
+  c=24 with N above the possible dimension of a compact current
+  algebra of rank at most 24, for instance N=1200. The proposed checks
+  were positivity of Virasoro primary counts via the E8-cubed character
+  and the Euler product, then a weight-one Lie rank obstruction. The
+  passage from full spectra to a chiral VOA would require its own exact
+  assumptions, as would the current-algebra argument. References only
+  considered include math/0201318 and 2507.20735. No result imported.
+- For direct PR0 tests the initial idea was a finite-dimensional compact
+  set of common Hermitian word coefficients and bounded positive scales,
+  with rates for the ordered local-preparation limit and the wave modes,
+  an unbounded-size quantifier fixed before the choice of coefficients,
+  and uniform closed constraints across increasing finite size lists.
+  Spectral projections at exact cutoffs and local fractional powers at
+  zero need careful endpoint handling. A separate ground-data idea used
+  linear inequalities on all local reduced-energy differences and convex
+  separation to exclude a common interaction. No sufficiency for every
+  category, profile construction or comparison with the four full
+  estimates has been completed.
+- The inverse-length estimate of P6-JOINTGAP used a five-block entropy
+  bound plus macroscopic block clustering. Removing those assumptions,
+  controlling loss of Schmidt mass at growing entropy, and finding any
+  appropriate positive lower bound at critical scale were unresolved.
+  A quantitative version of the five-block splitting would need further
+  estimates. The exact proof uses faithful regularization before applying
+  the equality theorem, with compactness only after the entropy bound.
+
+No drafts were removed and no changes were made to another phase.
