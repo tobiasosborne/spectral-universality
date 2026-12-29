@@ -157,3 +157,8 @@ statement = '''Assign Hilbert tensor products to ordered boundary lists and trac
 term = "Unlabelled pole data"
 symbols = ["P5-poles"]
 statement = '''Record each finite pole site once in the fixed complex coordinate. Residues, higher Laurent coefficients, Stokes sectors and parameters are not included. Pole orders and principal parts must follow from a stated equation or be independently supplied.'''
+
+[P5-painleveData]
+term = "Painlevé pole and Hamiltonian convention"
+symbols = ["P5-poles", "P5-hamiltonians", "P5-tau"]
+statement = '''Use the scalar equations (I), (II), (IV) of P5-STEIN, with $+z$ in I and $+\alpha$ in II. The scalar log derivative is $H=-W$ for the corresponding first integral in (1) of that source. Thus $-H'$ is $y$, $q^2$ or $w^2+2zw$ respectively. Normalize the resulting entire scalar to one at a specified regular basepoint.'''

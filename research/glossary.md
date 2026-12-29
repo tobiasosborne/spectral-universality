@@ -65,6 +65,7 @@ and [sources](db/sources.toml). See [claims and dependencies](dag.md).
 | `P4-basis` | $K_{\rm bas}$ | Product of unitary basis groups, one group per specified colour, with the dual action on negative ports |
 | `P4-space` | $\mathcal H_b$ | Reconstructed separable Hilbert space of a connected boundary type $b$ with its chosen positive cylinder lengths |
 | `P5-poles` | $\mathcal P$ | Locally finite set of distinct complex pole sites in a fixed deformation coordinate |
+| `P5-hamiltonians` | $H_{\rm I},H_{\rm II},H_{\rm IV}$ | Scalar logarithmic derivatives in the indicated Painlevé coordinates, distinguished from the cylinder Hamiltonian |
 
 ## edge
 
@@ -257,6 +258,12 @@ Assign Hilbert tensor products to ordered boundary lists and trace-class maps to
 **Unlabelled pole data** · $\mathcal P$
 
 Record each finite pole site once in the fixed complex coordinate. Residues, higher Laurent coefficients, Stokes sectors and parameters are not included. Pole orders and principal parts must follow from a stated equation or be independently supplied.
+
+## P5-painleveData
+
+**Painlevé pole and Hamiltonian convention** · $\mathcal P$, $H_{\rm I},H_{\rm II},H_{\rm IV}$, $\mathcal T$
+
+Use the scalar equations (I), (II), (IV) of P5-STEIN, with $+z$ in I and $+\alpha$ in II. The scalar log derivative is $H=-W$ for the corresponding first integral in (1) of that source. Thus $-H'$ is $y$, $q^2$ or $w^2+2zw$ respectively. Normalize the resulting entire scalar to one at a specified regular basepoint.
 
 ## ER
 

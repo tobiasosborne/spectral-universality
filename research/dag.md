@@ -25,6 +25,7 @@ flowchart LR
   P5-GL["P5-GL · Moving endpoint inverse<br/>proposed"]
   P4-HEAT["P4-HEAT · Integral heat spectrum<br/>proposed"]
   P4-ORBIT["P4-ORBIT · Tensor realization<br/>proposed"]
+  P5-POLAR["P5-POLAR · Polar interpolation<br/>proposed"]
   P2-R["P2-R · Sparse positive moments<br/>proposed"]
   R1 --> P2-R
   P8-RAW["P8-RAW · Shot and size costs<br/>proposed"]
@@ -70,6 +71,9 @@ flowchart LR
   P8-COUNT --> P8-LOW
   P4-PROJECT["P4-PROJECT · Energy contractions<br/>proposed"]
   P4-HEAT --> P4-PROJECT
+  P5-PII["P5-PII · Painlevé pole inverse<br/>proposed"]
+  P5-POLAR --> P5-PII
+  P5-DIV --> P5-PII
   P2-A["P2-A · Rational twist kernel<br/>proposed"]
   P2-R --> P2-A
   S2["S2 · Finite precision<br/>open"]
@@ -516,6 +520,14 @@ Matching asymptotic replica order and noise threshold, including the first logar
 Arbitrary typed collared scalar data. Recover all projected matchings by finite positive-length filters or independent long-neck limits. Absolute tails retain the exposed collar lengths.
 
 [P4-HEAT](#p4-heat) · [P4-collared](glossary.md#p4-collared) · [P4-cycles](glossary.md#p4-cycles)
+
+## P5-PII
+
+**Proposed** · [Do unlabelled pole locations recover Painlevé I and II with unknown parameter?](proofs/phase-05/painleve-i-ii.md)
+
+Full complex pole sets, including rational and empty cases. Explicit meromorphic inverse, simultaneous sign gauge in II, pole coefficients, Hamiltonian-normalized scalars and marked connection ratios.
+
+[P5-POLAR](#p5-polar) · [P5-DIV](#p5-div) · [P5-polarData](glossary.md#p5-polardata) · [P5-painleveData](glossary.md#p5-painlevedata) · [P5-STEIN](glossary.md#p5-stein) · [P5-HZ](glossary.md#p5-hz)
 
 ## P2-A
 

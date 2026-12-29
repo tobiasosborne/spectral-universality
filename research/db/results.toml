@@ -614,3 +614,12 @@ scope = "Power-law uniform bias and divisor hypotheses, rectangular signs or adv
 uses = ["P8-LOW","P8-RAW","R1"]
 inputs = ["P8-readout","P8-box","operator","rectangle"]
 file = "proofs/phase-08/cost.md"
+
+[P5-PII]
+label = "Painlevé pole inverse"
+question = "Do unlabelled pole locations recover Painlevé I and II with unknown parameter?"
+status = "proposed"
+scope = "Full complex pole sets, including rational and empty cases. Explicit meromorphic inverse, simultaneous sign gauge in II, pole coefficients, Hamiltonian-normalized scalars and marked connection ratios."
+uses = ["P5-POLAR", "P5-DIV"]
+inputs = ["P5-polarData", "P5-painleveData", "P5-STEIN", "P5-HZ"]
+file = "proofs/phase-05/painleve-i-ii.md"

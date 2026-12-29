@@ -230,3 +230,7 @@ type = 'Reconstructed separable Hilbert space of a connected boundary type $b$ w
 [P5-poles]
 symbol = '\mathcal P'
 type = 'Locally finite set of distinct complex pole sites in a fixed deformation coordinate'
+
+[P5-hamiltonians]
+symbol = 'H_{\rm I},H_{\rm II},H_{\rm IV}'
+type = 'Scalar logarithmic derivatives in the indicated Painlevé coordinates, distinguished from the cylinder Hamiltonian'
