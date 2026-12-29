@@ -364,6 +364,14 @@ flowchart LR
   P3-TRIPLE --> P1-GRID
   P1-LIFT --> P1-GRID
   P1-THERM --> P1-GRID
+  P1-TEST["P1-TEST · Low-degree exclusion<br/>proposed"]
+  P1-CAL --> P1-TEST
+  P1-LOCAL --> P1-TEST
+  P1-SEW --> P1-TEST
+  P1-FRAME --> P1-TEST
+  P1-THERM --> P1-TEST
+  P2-K --> P1-TEST
+  P2-H --> P1-TEST
   P7-X1["P7-X1 · XXZ physical transfer<br/>proposed"]
   P7-STAT --> P7-X1
   P7-REM --> P7-X1
@@ -1462,6 +1470,14 @@ Under the explicit momentum-winding formula, complex linear independence on any 
 Construction from ordinary bosonic boundary sewing. Growing grid on qubit rings, prescribed countable and almost every literal cut, or increasing local dimensions. No claim for a fixed interaction or an effective grid size.
 
 [P1-BLOCK](#p1-block) · [P1-FRAME](#p1-frame) · [P1-HOLES](#p1-holes) · [P1-SHAPE](#p1-shape) · [P3-TRIPLE](#p3-triple) · [P1-LIFT](#p1-lift) · [P1-THERM](#p1-therm) · [replica](glossary.md#replica) · [circle](glossary.md#circle) · [P1-exterior](glossary.md#p1-exterior) · [P4-frame](glossary.md#p4-frame) · [P1-BR2](glossary.md#p1-br2)
+
+## P1-TEST
+
+**Proposed** · [Which local estimates rule out the unique-vacuum false thermal table?](proofs/phase-01/witness.md)
+
+A balanced contraction of degree at most four, a local norm bound, an independent sphere failure and a separate ultraviolet mismatch in the size-dependent growing-range P2-H example.
+
+[P1-CAL](#p1-cal) · [P1-LOCAL](#p1-local) · [P1-SEW](#p1-sew) · [P1-FRAME](#p1-frame) · [P1-THERM](#p1-therm) · [P2-K](#p2-k) · [P2-H](#p2-h) · [replica](glossary.md#replica) · [rectangle](glossary.md#rectangle) · [P1-cycle](glossary.md#p1-cycle) · [P4-frame](glossary.md#p4-frame)
 
 ## P7-X1
 

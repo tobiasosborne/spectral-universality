@@ -170,3 +170,17 @@ No local observable, defect or extra boundary space is inferred.
   $k_w$ the longest cycle. The construction permits any preassigned
   countable set and almost every literal fixed cut, and arbitrary
   limiting cuts by rounding. It leaves local dynamics open.
+
+## Exclusion and uniformity
+
+- [P1-TEST](witness.md) addresses [P2-H](../phase-02/parents.md)
+  and P2-K directly. Already at degree four, anchoring the scales on
+  inverse pairs forces the product norm and residual bound (2) in
+  that lemma to diverge. P1-SEW excludes this through its bounded
+  weak tests at fixed auxiliary stage or its full quantitative
+  moving-stage test. A sphere witness alone fails too. The optional
+  ultraviolet exponents fail on two inverse pairs. This is a
+  size-dependent growing-range example only.
+- [P2-T](../phase-02/rows.md) (2) permits the sharper finite bound
+  one on every skew ratio in P1-THERM (3), independently of any
+  continuum input.

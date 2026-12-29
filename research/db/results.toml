@@ -1253,3 +1253,12 @@ scope = '''For each genus and finite number of ordered points, simultaneous dens
 uses = ["P3-TRIPLE"]
 inputs = ["P3-RR","P3-Bertini","P3-DM","SV"]
 file = "proofs/phase-03/joint.md"
+
+[P1-TEST]
+label = "Low-degree exclusion"
+question = "Which local estimates rule out the unique-vacuum false thermal table?"
+status = "proposed"
+scope = "A balanced contraction of degree at most four, a local norm bound, an independent sphere failure and a separate ultraviolet mismatch in the size-dependent growing-range P2-H example."
+uses = ["P1-CAL","P1-LOCAL","P1-SEW","P1-FRAME","P1-THERM","P2-K","P2-H"]
+inputs = ["replica","rectangle","P1-cycle","P4-frame"]
+file = "proofs/phase-01/witness.md"
