@@ -433,3 +433,9 @@ Preprint. Exact rational identity for finite-order mixed bra and ket products of
 [Lombardi, Perrucci and Roy, An elementary recursive bound for effective Positivstellensatz and Hilbert 17-th problem](https://arxiv.org/pdf/1404.2338#page=55) · §5.1, Definition 5.1.2 and Theorem 5.1.3, proof pp. 58–59
 
 Over an ordered field with real closure, the signature of the univariate Hermite form for monic P and multiplier Q sums the signs of Q on distinct real roots of P.
+
+## P2-Gra
+
+[Ginsparg, Virasoro inner products and the bosonic oscillator spectrum](https://arxiv.org/pdf/hep-th/9108028#page=26) · §4.2 equations (4.4a)–(4.4b), and §8 near (8.9), PDF pp. 57–58
+
+Level-two Gram matrix and chiral Fock grade counts. The explicit unitary example uses these conventions and checks the commutators directly.

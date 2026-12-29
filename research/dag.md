@@ -73,6 +73,8 @@ flowchart LR
   P2-F["P2-F · Finite replica obstruction<br/>proposed"]
   P2-J --> P2-F
   P2-C --> P2-F
+  P2-N["P2-N · Null relations and gaps<br/>proposed"]
+  P2-V --> P2-N
   P3-TNET["P3-TNET · Torus degree<br/>proposed"]
   P3-TORUS --> P3-TNET
   P3-HECKE["P3-HECKE · Torus transfer<br/>proposed"]
@@ -454,6 +456,14 @@ Reconstruction up to equivalence in the specified bosonic class. Establish the a
 For D compact bosons the generic local smooth real query count is D squared. Fewer smooth answers fail even adaptively. Across unbounded D, a fixed finite set of calibrated closed-surface data fails. No assumption about finite-size corrections.
 
 [P2-J](#p2-j) · [P2-C](#p2-c) · [P2-trace](glossary.md#p2-trace) · [P2-sample](glossary.md#p2-sample) · [P2-Nar](glossary.md#p2-nar) · [replica](glossary.md#replica)
+
+## P2-N
+
+**Proposed** · [Do separated dimensions make primary multiplicities robust?](proofs/phase-02/null-walls.md)
+
+Finite sufficient certificate with rank and assignment tests. A unitary Virasoro-pair example at charge one has a uniform spectral gap but a discontinuous primary count. No modular realization of the example asserted.
+
+[P2-V](#p2-v) · [P2-trace](glossary.md#p2-trace) · [P2-modes](glossary.md#p2-modes) · [P2-Gra](glossary.md#p2-gra)
 
 ## P3-TNET
 

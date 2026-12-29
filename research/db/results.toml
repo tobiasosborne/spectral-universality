@@ -470,3 +470,12 @@ scope = "Full-line bounded realization exactly for bounded densities. Positivity
 uses = ["P5-AENT"]
 inputs = ["P5-weight"]
 file = "proofs/phase-05/airy-positive.md"
+
+[P2-N]
+label = "Null relations and gaps"
+question = "Do separated dimensions make primary multiplicities robust?"
+status = "proposed"
+scope = '''Finite sufficient certificate with rank and assignment tests. A unitary Virasoro-pair example at charge one has a uniform spectral gap but a discontinuous primary count. No modular realization of the example asserted.'''
+uses = ["P2-V"]
+inputs = ["P2-trace", "P2-modes", "P2-Gra"]
+file = "proofs/phase-02/null-walls.md"
