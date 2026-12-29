@@ -286,3 +286,23 @@ type = 'Linear connected unramified degree-$m$ cover sum before replica normaliz
 [P3-gauged]
 symbol = '\mathcal A_G'
 type = 'Euler-normalized permutation-group cover sum on a connected base'
+
+[P6-category]
+symbol = '\mathcal C'
+type = 'Unitary fusion category with standard spherical trace and a fixed set of simple representatives'
+
+[P6-dim]
+symbol = 'd_a'
+type = 'Positive spherical dimension of the simple object $a$'
+
+[P6-global]
+symbol = '\mathcal D'
+type = 'Global dimension of the fusion category, the sum of squared simple dimensions'
+
+[P6-right]
+symbol = 'P(X)_{ab}'
+type = 'Path Hilbert space for an interval word $X$ with initial and final heights $a,b$'
+
+[P6-left]
+symbol = 'Q(x)_{ab}'
+type = 'Multiplicity space for the left action of a spectator object $x$'

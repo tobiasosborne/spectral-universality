@@ -202,3 +202,8 @@ statement = '''Take a finite labelled family $X=(T_v)_v$ with fixed finite posit
 term = "Unramified transfer conventions"
 symbols = ["P3-connected","P3-gauged","P4-scalar"]
 statement = '''On a connected genus-$g$ surface $X$, sum a scalar of the lifted surface over connected degree-$m$ projections with reciprocal deck order to get $\mathcal T_m$. For $G\le S_m$ sum over all homomorphisms $\pi_1(X)\to G$ with weight $|G|^{-g}$ to get $\mathcal A_G$, multiplying the scalar over components. The replica versions divide each sum by the $m$th power of the base scalar when nonzero.'''
+
+[P6-paths]
+term = "Regular fusion paths"
+symbols = ["P6-category", "P6-dim", "P6-global", "P6-right", "P6-left"]
+statement = '''Use $P(X)_{ab}=\operatorname{Hom}(b,a X)$ and $Q(x)_{ab}=\operatorname{Hom}(b,x a)$, inner product $f^*g$ as a scalar for simple domain. Multiply matrices by summing Hilbert tensor products over matching heights. A spin stores both heights and an orthonormal edge index. On a closed word $X$, the neutral vector $f:1\to X$ has component $(d_a/\sqrt{\mathcal D})(1_a\otimes f)$ at the initial height $a$.'''

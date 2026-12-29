@@ -79,6 +79,11 @@ and [sources](db/sources.toml). See [claims and dependencies](dag.md).
 | `P8-orbitMetric` | $\operatorname{dist}_K$ | Minimum Euclidean distance after a single simultaneous graded unitary change of bases on two finite tensor families with the same labelled ports |
 | `P3-connected` | $\mathcal T_m$ | Linear connected unramified degree-$m$ cover sum before replica normalization |
 | `P3-gauged` | $\mathcal A_G$ | Euler-normalized permutation-group cover sum on a connected base |
+| `P6-category` | $\mathcal C$ | Unitary fusion category with standard spherical trace and a fixed set of simple representatives |
+| `P6-dim` | $d_a$ | Positive spherical dimension of the simple object $a$ |
+| `P6-global` | $\mathcal D$ | Global dimension of the fusion category, the sum of squared simple dimensions |
+| `P6-right` | $P(X)_{ab}$ | Path Hilbert space for an interval word $X$ with initial and final heights $a,b$ |
+| `P6-left` | $Q(x)_{ab}$ | Multiplicity space for the left action of a spectator object $x$ |
 
 ## edge
 
@@ -325,6 +330,12 @@ Take a finite labelled family $X=(T_v)_v$ with fixed finite positive integer col
 **Unramified transfer conventions** · $\mathcal T_m$, $\mathcal A_G$, $\mathcal Z$
 
 On a connected genus-$g$ surface $X$, sum a scalar of the lifted surface over connected degree-$m$ projections with reciprocal deck order to get $\mathcal T_m$. For $G\le S_m$ sum over all homomorphisms $\pi_1(X)\to G$ with weight $|G|^{-g}$ to get $\mathcal A_G$, multiplying the scalar over components. The replica versions divide each sum by the $m$th power of the base scalar when nonzero.
+
+## P6-paths
+
+**Regular fusion paths** · $\mathcal C$, $d_a$, $\mathcal D$, $P(X)_{ab}$, $Q(x)_{ab}$
+
+Use $P(X)_{ab}=\operatorname{Hom}(b,a X)$ and $Q(x)_{ab}=\operatorname{Hom}(b,x a)$, inner product $f^*g$ as a scalar for simple domain. Multiply matrices by summing Hilbert tensor products over matching heights. A spin stores both heights and an orthonormal edge index. On a closed word $X$, the neutral vector $f:1\to X$ has component $(d_a/\sqrt{\mathcal D})(1_a\otimes f)$ at the initial height $a$.
 
 ## ER
 
@@ -643,3 +654,15 @@ The higher-genus permutation orbifold expression as a sum over homomorphisms wei
 [Bantay, The orbifold transform and its applications](https://arxiv.org/pdf/0705.2323#page=5) · §§3–4, equations (22) and (27), Appendix A
 
 Successive transforms by permutation groups, wreath products and the formal exponential sum. No discrete torsion in these formulas.
+
+## P6-ANN
+
+[cft-anyons, The lattice annulus of a central puncture](https://github.com/tobiasosborne/cft-anyons/blob/6765e25b8c30acb3d1fc5a60ea1613c561e79c64/research/annulus-lattice.md#L9-L24) · Revision 6765e25, §1, (S), (T), (P)
+
+Pinned spherical trace and bending conventions. No annular theorem or dynamical assumption imported.
+
+## P6-L3
+
+[cft-anyons, Seam paths split into punctures](https://github.com/tobiasosborne/cft-anyons/blob/6765e25b8c30acb3d1fc5a60ea1613c561e79c64/research/tube-paths.md#L9-L37) · Revision 6765e25, §§1–2, path norm and embedding
+
+Pinned orientation and normalizations for regular closed paths. The unit-puncture embedding used here is reproved in P6-PATH.

@@ -167,3 +167,13 @@ Equations (14) supply independent signed grades on each intervening leg.
   in the scalar normalization there, with both restrictions. Moving
   between frames or transferring a probe must preserve the mixed
   spectators as well as adjoints and the two real branches.
+
+## Arbitrary unitary fusion input
+
+[P6-PATH](paths.md) fixes the regular path spin at a site. Each spin
+carries both endpoint heights and a multiplicity index. The adjacent
+labels must agree before and after the bra permutation. Formula (19)
+is the exact spin density of any arc in the neutral embedding (17).
+Its scaled version intertwines the full left action (23). These are
+finite identities. The pinned annulus and closed-path texts supply
+conventions only.

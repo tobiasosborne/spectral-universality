@@ -947,3 +947,12 @@ scope = '''Connected flag weights, Euler-normalized finite permutation sums, exp
 uses = ["P3-LIFT","P3-NET","P3-HECKE"]
 inputs = ["P3-sums","P4-frame","P3-BNT","P3-ORB"]
 file = "proofs/phase-03/transfer.md"
+
+[P6-PATH]
+label = "Fusion path cut"
+question = "What spin marginal and boundary constraints represent a neutral fusion path?"
+status = "proposed"
+scope = "Arbitrary unitary fusion category, finite words, neutral vector. Arc density including endpoint weights, recoupling of spectators and the legal spin replica rule."
+uses = []
+inputs = ["P6-paths", "replica", "P6-ANN", "P6-L3"]
+file = "proofs/phase-06/paths.md"

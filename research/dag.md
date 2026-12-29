@@ -523,6 +523,14 @@ Any complex rank. Residue exponents with actual shifts, right monodromy and inva
 
 [P5-regularData](glossary.md#p5-regulardata) · [P5-DM](glossary.md#p5-dm)
 
+## P6-PATH
+
+**Proposed** · [What spin marginal and boundary constraints represent a neutral fusion path?](proofs/phase-06/paths.md)
+
+Arbitrary unitary fusion category, finite words, neutral vector. Arc density including endpoint weights, recoupling of spectators and the legal spin replica rule.
+
+[P6-paths](glossary.md#p6-paths) · [replica](glossary.md#replica) · [P6-ANN](glossary.md#p6-ann) · [P6-L3](glossary.md#p6-l3)
+
 ## P2-R
 
 **Proposed** · [What do arbitrary unbounded subsets of the rectangular orders determine?](proofs/phase-02/rectangles.md)

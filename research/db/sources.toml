@@ -316,3 +316,15 @@ title = "Bantay, The orbifold transform and its applications"
 url = "https://arxiv.org/pdf/0705.2323#page=5"
 locator = "§§3–4, equations (22) and (27), Appendix A"
 scope = '''Successive transforms by permutation groups, wreath products and the formal exponential sum. No discrete torsion in these formulas.'''
+
+[P6-ANN]
+title = "cft-anyons, The lattice annulus of a central puncture"
+url = "https://github.com/tobiasosborne/cft-anyons/blob/6765e25b8c30acb3d1fc5a60ea1613c561e79c64/research/annulus-lattice.md#L9-L24"
+locator = "Revision 6765e25, §1, (S), (T), (P)"
+scope = "Pinned spherical trace and bending conventions. No annular theorem or dynamical assumption imported."
+
+[P6-L3]
+title = "cft-anyons, Seam paths split into punctures"
+url = "https://github.com/tobiasosborne/cft-anyons/blob/6765e25b8c30acb3d1fc5a60ea1613c561e79c64/research/tube-paths.md#L9-L37"
+locator = "Revision 6765e25, §§1–2, path norm and embedding"
+scope = "Pinned orientation and normalizations for regular closed paths. The unit-puncture embedding used here is reproved in P6-PATH."
