@@ -57,9 +57,17 @@ Only linked results are offered as proposed arguments. The other IDs are reserve
 * **[P2-V](virasoro.md)** · For IV and VI, test existence and recover the
   full graded unitary Virasoro pair by splitting off primaries and
   computing null relations at each grade. No field products are supplied.
-* **P2-Q** · For VIII, bounds for spin separation, thermal tails and
-  precision at fixed cutoff. Use an earlier heat bound, spectral gaps and
-  a specified additive or relative tolerance on calibrated ratios.
+* **[P2-N](null-walls.md)** · For VIII, primary counts additionally need
+  rank and descendant-assignment certificates. A uniform dimension gap
+  does not prevent a rank jump.
+* **[P2-A](angles.md)** and **[P2-Q](precision.md)** · For I and VIII,
+  one odd prime twist $1/d$ with $d>2\lfloor E\rfloor$ plus its
+  same-index zero-twist reference suffices at each of $r$ heights
+  $T,\ldots,T+r-1$ for $r$ isolated levels. Use $a=dy$, $b=0,1$,
+  $m=d^2y$. Equations (2)–(4) give tolerances, including the thermal
+  tail. A positive measured lower bound $M_m^-$ gives
+  $B(1)\le(M_m^-)^{-1/(m-1)}$. Neither $Z_\square$ nor $c$ is needed
+  for this spin step.
 * Further modules will distinguish finite data, lost phases, symmetry
   labels and vacuum conventions, and compare positive moments with
   determinant inversion.

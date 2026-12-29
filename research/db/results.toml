@@ -551,3 +551,12 @@ scope = "Matching asymptotic replica order and noise threshold, including the fi
 uses = ["P8-COUNT"]
 inputs = ["P8-box","P8-AOSS"]
 file = "proofs/phase-08/lower.md"
+
+[P2-Q]
+label = "Two twists per height"
+question = "Can low signed multiplicities be certified without an absolute calibration?"
+status = "proposed"
+scope = '''Two torus words per height and a finite list of separated total levels with enclosures. Explicit additive error, thermal tail, angular separation and copy bounds. No growing-order lattice estimate.'''
+uses = ["P2-A", "P2-R", "P3-TORUS"]
+inputs = ["P2-trace", "P2-sample", "P3-periods"]
+file = "proofs/phase-02/precision.md"

@@ -109,6 +109,10 @@ flowchart LR
   P4-HEAT --> P4-SEW
   P4-PROJECT --> P4-SEW
   P4-ORBIT --> P4-SEW
+  P2-Q["P2-Q · Two twists per height<br/>proposed"]
+  P2-A --> P2-Q
+  P2-R --> P2-Q
+  P3-TORUS --> P2-Q
   P1-SEW["P1-SEW · Microscopic sewing<br/>proposed"]
   P1-LOCAL --> P1-SEW
   P1-RADIAL --> P1-SEW
@@ -599,6 +603,14 @@ Countable polynomial and positive-collar observations at a fixed signed spectrum
 Independent construction for any set of bosonic boundary types, all ordered gluings and adjoints, finite positive heat loops or zero spaces, and arbitrary positive collars. No local net output at this step.
 
 [P4-HEAT](#p4-heat) · [P4-PROJECT](#p4-project) · [P4-ORBIT](#p4-orbit) · [P4-collared](glossary.md#p4-collared) · [P4-representation](glossary.md#p4-representation)
+
+## P2-Q
+
+**Proposed** · [Can low signed multiplicities be certified without an absolute calibration?](proofs/phase-02/precision.md)
+
+Two torus words per height and a finite list of separated total levels with enclosures. Explicit additive error, thermal tail, angular separation and copy bounds. No growing-order lattice estimate.
+
+[P2-A](#p2-a) · [P2-R](#p2-r) · [P3-TORUS](#p3-torus) · [P2-trace](glossary.md#p2-trace) · [P2-sample](glossary.md#p2-sample) · [P3-periods](glossary.md#p3-periods)
 
 ## P1-SEW
 
