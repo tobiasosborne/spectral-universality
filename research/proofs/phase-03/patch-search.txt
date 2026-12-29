@@ -1,0 +1,76 @@
+UNFINISHED, UNREVIEWED SCRATCH. Historical exploration of patch boundaries.
+No result or diagnostic status. Implementation retained in replica.py.
+from collections import defaultdict, Counter
+import itertools
+def normalize(shape):
+  x0=min(x for x,y in shape)
+  y0=min(y for x,y in shape)
+  return frozenset((x-x0,y-y0) for x,y in shape)
+def extend(shapes):
+  out=set()
+  for S in shapes:
+    for x,y in S:
+      for p in [(x+1,y),(x-1,y),(x,y+1),(x,y-1)]:
+        if p in S: continue
+        a,b=p
+        if sum((c,d) in S for c,d in [(a+1,b),(a-1,b),(a,b+1),(a,b-1)])!=1: continue
+        out.add(normalize(S|{p}))
+  return out
+def boundary(S):
+  E=set()
+  deg=Counter()
+  for x,y in S:
+    pts=[(x,y),(x+1,y),(x+1,y+1),(x,y+1)]
+    for p,q in zip(pts,pts[1:]+pts[:1]):
+      deg[p]+=1
+      if (q,p) in E: E.remove((q,p))
+      else: E.add((p,q))
+  if len(E)!=len(set(p for p,q in E)):return
+  nxt=dict(E)
+  p=min(nxt)
+  v=[p]
+  while nxt[v[-1]]!=p:
+      v.append(nxt[v[-1]])
+  if len(E)!=len(v):return
+  stubs=[j for j,p in enumerate(v) for _ in range(deg[p]-1)]
+  gaps=[(t-s)%len(v) for s,t in zip(stubs,stubs[1:]+stubs[:1])]
+  return v,stubs,gaps
+def pairs(A):
+  if not A:yield [];return
+  for k in range(1,len(A),2):
+    if (stubs[A[0]]-stubs[A[k]])%2!=1:continue
+    for p in pairs(A[1:k]):
+      for q in pairs(A[k+1:]):
+        yield [(A[0],A[k])]+p+q
+S={frozenset({(0,0)})}
+for N in range(2,10):
+ S=extend(S)
+ if N<4:continue
+ print(N,len(S))
+ for shape in S:
+  res=boundary(shape)
+  if not res: continue
+  v,stubs,gaps=res
+  n=len(stubs)
+  if n!=2*N-2:continue
+  for i,j in itertools.combinations(range(n),2):
+    if (stubs[i]-stubs[j])%2!=1:continue
+    for matching in pairs([a for a in range(n) if a not in (i,j)]):
+      mate={i:i,j:j}
+      for a,b in matching:mate[a]=b;mate[b]=a
+      lens=[];seen=set();orbs=[]
+      for a in range(n):
+        if a in seen:continue
+        L=0;seq=[]
+        while a not in seen:
+          seen.add(a);seq.append(a)
+          L+=gaps[a]
+          b=(a+1)%n
+          a=mate[b]
+          L+=(1+(a==b))
+        lens.append(L);orbs.append(seq)
+      if sorted(lens)==[2]+[4]*(N-4)+[8,8]:
+        print(shape,v,stubs)
+        print("leaves",v[stubs[i]],v[stubs[j]], "chords",[(v[stubs[a]],v[stubs[b]]) for a,b in matching])
+        print(lens,orbs)
+        raise SystemExit

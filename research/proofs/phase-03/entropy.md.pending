@@ -1,0 +1,132 @@
+UNFINISHED AND UNREVIEWED. Unregistered working draft preserved on stop. No dependency may use this draft.
+
+# P3-ENTROPY · Is the logarithmic accuracy order necessary?
+
+**Inputs.** Fix genus $g$ and $k$ distinct ordered marks with positive
+complex moduli dimension $m$. Thus $m=3g-3+k$ except $m=1$ for the
+unmarked torus. Require any marked points to be vertices. Let
+$n_{\min}(X,P;r)$ be as in [P3-COST](cost.md), allowing all passports.
+For upper bounds one may instead prescribe the junctions and restrict
+lengths to $1,2,4$. Use [P3-TRIPLE](triples.md), [P3-NET](net.md),
+[P3-LOG](log.md) and [P3-TMET](../../glossary.md#p3-tmet) for the
+finite-type metric and local moduli charts. Use natural logarithms and
+ordinary Lebesgue measure class in these charts.
+
+**Output.** For almost every pointed moduli class,
+$$
+\liminf_{r\downarrow0}\frac{n_{\min}(X,P;r)}{\log(1/r)}
+          \ \ge\ \frac{m}{3\log 2}.                                    \tag{1}
+$$
+Together with P3-LOG the order is logarithmic for almost every target
+and for the worst target of any compact set with interior. This differs
+from an estimate for every target. For every sequence $\epsilon_n>0$
+a dense countable intersection of open sets admits approximations of
+error $<\epsilon_n$ at infinitely many degrees $n$, even with the three
+restricted lengths.
+
+**⟨1⟩1.** There are at most
+$$
+2^{4g+2}(4g)!\, n(2n+1)(n+2)^k\,2^{6n}                                \tag{2}
+$$
+unmarked oriented source classes with the ordered point labels,
+at degree $n$.
+
+> **⟨2⟩1.** The dessin is a connected bipartite graph with cyclic
+> orders, $n$ edges and disc faces, allowing multiple edges and repeated
+> sides. Choose a spanning tree of $t$ edges, $1\le t\le n$, and
+> contract it to one vertex. Delete $u=n-t-2g$ further edges dual to
+> a spanning tree of the faces. The remaining graph has one vertex,
+> one face and $2g$ edges.
+>
+> **Proof.** Use the inverse image of $[0,1]$ in P3-TRIPLE, filling
+> each complement about a point over infinity. A tree has a disc
+> neighbourhood, so contraction preserves cellularity and the ambient
+> genus. The dual graph is connected by joining face interiors off
+> the vertex. Deleting the edges dual to its tree merges discs across
+> sides into one polygonal disc. Euler characteristic gives the count.
+>
+> **⟨2⟩2.** There are at most $(4g)!\,2^{4g+1+4u}$ choices to
+> reconstruct the one-vertex graph before undoing the contraction.
+>
+> **Proof.** Pair $4g$ cyclically ordered half-edges of a single
+> vertex. This overcounts the one-face cores and costs at most $(4g)!$.
+> Reinsert the deleted edges as nonintersecting chords in the open
+> face, separating coincident ends at the vertex into their order
+> along a small circle. Distribute their $2u$ endpoints over the
+> $4g$ corner occurrences, or one gap if $g=0$. Weak compositions
+> cost at most $2^{2u+4g+1}$. A noncrossing matching of these ordered
+> endpoints has at most $4^u$ choices by parentheses. The polygonal
+> disc description also works when vertex and side occurrences repeat.
+>
+> **⟨2⟩3.** Replacing the vertex by a rooted plane tree and distributing
+> the other half-edges costs at most
+> $4^t(2n+1)2^{2n}$.
+>
+> **Proof.** Contour parentheses encode the plane tree in $2t$ symbols.
+> The remaining $2(n-t)$ half-edges occur in their existing cyclic
+> order. Choose a start and distribute the list into the $2t$ corners
+> around the tree, using at most $2n+1$ starts and $2^{2n}$ weak
+> compositions. The resulting rotations and edge pairings determine
+> the cellular embedding by thickening and capping.
+>
+> **⟨2⟩QED.** Sum over at most $n$ choices of $t$. There are at most
+> two colourings by connectedness and at most $(n+2)^k$ choices of
+> marked vertices including face centres by P3-TRIPLE ⟨1⟩3.
+> Use $4u+2t+2n\le6n$. Every cover has an encoding of this form.
+> Forgetting the map can only reduce the count.
+
+**⟨1⟩2.** On any compact subchart, the measure of the part of a
+Teichmüller ball of radius $r$ in moduli is $O(r^{2m})$ for small $r$,
+uniformly over centres.
+
+**Proof.** In a local lift to Teichmüller space use bounded Bers
+coordinates. By the Kobayashi description, each coordinate after scaling
+into the unit disc contracts distance into its Poincaré distance,
+so a small Teichmüller ball lies in a Euclidean ball of radius $O(r)$.
+Use a smaller chart with compact closure in a larger one. In the
+orbifold quotient the only further identifications locally come from
+the finite stabilizer. A ball meeting the subchart is contained in a
+ball of twice its radius centred in the subchart. The proper
+discontinuity and the positive buffer to the larger chart give a
+uniform finite multiplicity bound after a finite chart subdivision.
+For the unmarked torus the same argument applies after naming an
+origin. Equivalently use the upper-half-plane formula in P3-TNET.
+
+**⟨1⟩3.** Almost every target has the lower bound (1).
+
+**Proof.** Let $\gamma>3\log(2)/m$. By ⟨1⟩1–2 the measure sum over
+all degrees $n$ and all degree-$n$ balls of radius $e^{-\gamma n}$
+is finite on each compact subchart, since
+$6\log2-2m\gamma<0$. The tail of this sum tends to zero, so almost
+every point belongs to only finitely many of the balls. Exclude also
+the countable set of exact centres. For every remaining point,
+small enough $r$ forces large $n$ and $r\ge e^{-\gamma n}$ for any
+success at that degree. Use a countable subchart exhaustion and
+decrease $\gamma$ to the threshold. This proves (1). In fact the set
+admitting infinitely many such successes at exponent $\gamma>0$
+has Hausdorff dimension at most $6\log(2)/\gamma$ in the moduli
+metric, by summing the corresponding powers of diameters using (2).
+
+**⟨1⟩4.** Uniformity of this lower order over all individual points
+fails, even off the exact centres.
+
+**Proof.** For any $N$, take the union of open balls of radii
+$\epsilon_n$ about all allowed centres of degree $n\ge N$.
+It is dense because P3-NET supplies arbitrarily large degrees in
+every open set, even with the prescribed lengths and marked junctions.
+The moduli space is locally compact Hausdorff and hence Baire.
+Intersect over $N$ and remove the countably many exact centres,
+each nowhere dense in positive dimension. This gives the stated
+residual set. For example take $\epsilon_n=e^{-n^2}$.
+
+**⟨1⟩QED.** Steps ⟨1⟩1–3 prove the metric lower order, which combines
+with P3-LOG for the almost-everywhere and compact worst cases.
+Step ⟨1⟩4 supplies the exceptional behaviour.
+
+## Scope
+
+The counting bound is deliberately coarse. It bounds support in
+moduli before a new topological marking is chosen. It would be
+incorrect to count all homology markings as finitely many choices.
+The cost is that of approximating geometry, not of distinguishing
+physical amplitudes at finite precision.

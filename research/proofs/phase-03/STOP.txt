@@ -1,0 +1,42 @@
+Phase III stop handoff — unfinished and unreviewed
+All registered Phase III arguments remain proposed, with their imports
+and limitations identified in INTERFACE.md and the individual modules.
+No independent verdict. Last research commit 02a6a528a42f10f238a034743e09930ce2375228
+(P3-LOG). This stop checkpoint does not change the register.
+
+The only pending proof draft is entropy.md.pending, P3-ENTROPY.
+Last step before stop was writing the spanning-tree and dual-tree count,
+local-volume argument, and exceptional residual-set discussion. The draft
+was not checked, entered in the DAG or submitted for review. It names
+P3-COST, P3-TRIPLE, P3-NET, P3-LOG and P3-TMET. In particular the
+counting and local orbifold multiplicity estimates are unverified.
+The sharp numerical accuracy constant is unresolved. The compact-set
+library in P3-LOG has no explicit uniform cost at degeneration. P3-COST
+has a very large constructive bound with a different accuracy dependence.
+The physical matching, Weyl factors, and finite-size precision hypotheses
+remain inputs where stated. There is no new verification of a spin chain.
+
+Unfinished scratch ideas from the session, not claims or imports
+* For the division grids the flat cone metric pulls back, away from
+  exceptional centres, as the square of the mesh times the intermediate
+  pullback. Comparing smoothings near those centres might reduce the Weyl
+  conversion to a coarse integral and local scale terms. No such error
+  analysis or reduction was finished.
+* The collar approximation used qualitative Runge. For a possible
+  quantitative version on the double, use a generic meromorphic p regular
+  over seam images and r separating sheets there, with poles away.
+  The tentative kernel dp(w)/(p(w)-p(z)) times the product of
+  (r(z)-r(u))/(r(w)-r(u)) over other points u above p(w) was meant for
+  quadrature on two collar circles. No uniform quadrature or radius bound.
+* The neck calculation stops at the independent capped coefficient
+  in P3-NECK. Further projections onto centralizer-invariant lifted states
+  and higher-order coefficients were ideas only.
+* A possible joint improvement in short-scale and tolerance cost using
+  repeated tubes and the finite annuli was not established.
+* Scratch finite enumeration of the two-generator prefix action used in
+  P3-FLAG tested 9635 ordered factorizations through total degree 384,
+  checking all congruence divisors against prefix products. This was a
+  local sanity check, never a proof premise. The exploratory grid search
+  that produced the four-square patch is saved as patch-search.txt.
+  The retained constructors and finite checks are replica.py and
+  test_replica.py. No other unfinished workspace paths were observed.
