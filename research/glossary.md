@@ -256,3 +256,9 @@ Weak limits of transpositions, spectral cycle formula and integer atom weights f
 [Neretin, Infinite tri-symmetric group, multiplication of double cosets, and checker topological field theories](https://arxiv.org/pdf/0909.4739#page=9) · §§4.1–4.2, formula (4.1)
 
 Context for tensor products with a distinguished three-factor vector and spherical functions. No completeness or local field theory inference imported.
+
+## P2-Hell
+
+[Hellerman, a universal inequality for CFT and quantum gravity](https://arxiv.org/pdf/0902.2790#page=10) · §2.2, PDF pp. 10–11, odd derivatives at the fixed point, and equation (2.6)
+
+The scalar modular turn fixes the square and forces the first logarithmic-temperature derivative of the partition function to vanish. No primary-gap estimate is used.

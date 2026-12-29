@@ -32,8 +32,12 @@ a choice of internal symmetry.
 
 Only linked results are offered as proposed arguments. The other IDs are reserved.
 
-* **P2-R** · Exact inversion from any unbounded subsequence of rectangular
-  orders. Includes the scalar calibration obtained with a modular turn.
+* **[P2-R](rectangles.md)** · Exact inversion from any unbounded
+  subsequence of rectangular orders. The scalar modular turn gives
+  $\kappa=\sum_{\alpha}\Delta_\alpha g_\alpha e^{-2\pi\Delta_\alpha}/B(1)$
+  for $B(t)=\sum_\alpha g_\alpha e^{-2\pi t\Delta_\alpha}$.
+  The largest weight is $1/B(1)$. VIII needs separate finite bounds on
+  these sums and gaps.
 * **[P2-S](sparse.md)** · For IV and VI, recover the oriented multiset of
   $(h,\bar h)$ with finite integer multiplicities, vacuum offsets, central
   charges in cylinder normalization and the absolute torus trace. Even

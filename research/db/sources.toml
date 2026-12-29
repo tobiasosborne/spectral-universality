@@ -118,3 +118,9 @@ title = "Neretin, Infinite tri-symmetric group, multiplication of double cosets,
 url = "https://arxiv.org/pdf/0909.4739#page=9"
 locator = "§§4.1–4.2, formula (4.1)"
 scope = "Context for tensor products with a distinguished three-factor vector and spherical functions. No completeness or local field theory inference imported."
+
+[P2-Hell]
+title = "Hellerman, a universal inequality for CFT and quantum gravity"
+url = "https://arxiv.org/pdf/0902.2790#page=10"
+locator = "§2.2, PDF pp. 10–11, odd derivatives at the fixed point, and equation (2.6)"
+scope = '''The scalar modular turn fixes the square and forces the first logarithmic-temperature derivative of the partition function to vanish. No primary-gap estimate is used.'''

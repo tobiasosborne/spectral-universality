@@ -218,3 +218,12 @@ scope = "Fixed connected words with known metric conversion and common nonzero c
 uses = ["P3-TRIPLE"]
 inputs = ["replica", "P4-frame"]
 file = "proofs/phase-04/euler.md"
+
+[P2-R]
+label = "Sparse positive moments"
+question = "What do arbitrary unbounded subsets of the rectangular orders determine?"
+status = "proposed"
+scope = '''Classifies all fixed-order subsequential power-sum data of positive trace-one matrices, including mass at zero. For thermal limits recovers total dimensions and degeneracies. A scalar turn or one additional nonredundant height fixes the vacuum energy.'''
+uses = ["R1"]
+inputs = ["operator", "P2-trace", "circle", "P2-Hell"]
+file = "proofs/phase-02/rectangles.md"

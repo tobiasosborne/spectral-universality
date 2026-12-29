@@ -14,6 +14,8 @@ flowchart LR
   P2-S["P2-S · Sparse skew inversion<br/>proposed"]
   P6-ARC["P6-ARC · Pure replica table<br/>proposed"]
   P3-TRIPLE["P3-TRIPLE · Replica covers<br/>proposed"]
+  P2-R["P2-R · Sparse positive moments<br/>proposed"]
+  R1 --> P2-R
   T1["T1 · Thermal moments<br/>open"]
   R1 --> T1
   G1 --> T1
@@ -165,6 +167,14 @@ Trace-norm alignment modulo charge-preserving isometries. Counting even with one
 Exact contraction, bounded weak operator convergence and additive error (3) for fixed words on spin tensor products. No continuum identification.
 
 [replica](glossary.md#replica) · [P1-cycle](glossary.md#p1-cycle)
+
+## P2-R
+
+**Proposed** · [What do arbitrary unbounded subsets of the rectangular orders determine?](proofs/phase-02/rectangles.md)
+
+Classifies all fixed-order subsequential power-sum data of positive trace-one matrices, including mass at zero. For thermal limits recovers total dimensions and degeneracies. A scalar turn or one additional nonredundant height fixes the vacuum energy.
+
+[R1](#r1) · [operator](glossary.md#operator) · [P2-trace](glossary.md#p2-trace) · [circle](glossary.md#circle) · [P2-Hell](glossary.md#p2-hell)
 
 ## T1
 
