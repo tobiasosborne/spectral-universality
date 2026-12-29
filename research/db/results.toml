@@ -866,3 +866,12 @@ scope = '''Finite edge data with vertex gauge, inversion, simple face branching 
 uses = ["P3-TRIPLE","P3-NET","P3-SPHERE"]
 inputs = ["P3-relative"]
 file = "proofs/phase-03/graph.md"
+
+[P8-CIRCLE]
+label = "Finite circle experiment"
+question = "Which finite noisy words certify all joint circle weights and counts through an energy cutoff?"
+status = "proposed"
+scope = "Conditional oriented thermal identification with cutoff and distinct-level gaps, measured square calibration and a bias rule. Modular heat supplies improved upper rates. Primary counts need separate null-relation tests."
+uses = ["P8-SPIN","P8-COUNT","P8-SEP","P8-RAW","P8-COST","P8-LOW","P2-R","P2-N","P3-HECKE"]
+inputs = ["circle","P2-trace","P2-sample","P8-readout","P8-box"]
+file = "proofs/phase-08/circle.md"

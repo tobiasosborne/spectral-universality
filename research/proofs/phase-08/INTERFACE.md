@@ -138,3 +138,12 @@ reservations until registered. No independent review is claimed.
   2(1+\lfloor E\rfloor)^G$ also suffice. Count residues before
   decoding them to prevent high-energy aliases. Lower bounds in step
   5 specify the restricted angular menu.
+
+* [P8-CIRCLE](circle.md) packages the finite conditional experiment
+  for S2, including calibrated $c$, thermal entropy and joint
+  multiplicities. With the P2-R square turn the measured lower bound
+  on $R_*$ already controls earlier heat. Equation (5) gives the
+  modular gain in maximum order, (6) the corresponding site and
+  preparation upper bounds under P8-COST rates. This uses P3-HECKE
+  for the calibration, P8-SPIN and the counting and cost results.
+  Primary counts invoke P2-N only when its extra tests pass.

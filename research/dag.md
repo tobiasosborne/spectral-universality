@@ -236,6 +236,16 @@ flowchart LR
   P7-TRUNC --> P7-PAR
   P7-X --> P7-PAR
   P5-AENT --> P7-PAR
+  P8-CIRCLE["P8-CIRCLE · Finite circle experiment<br/>proposed"]
+  P8-SPIN --> P8-CIRCLE
+  P8-COUNT --> P8-CIRCLE
+  P8-SEP --> P8-CIRCLE
+  P8-RAW --> P8-CIRCLE
+  P8-COST --> P8-CIRCLE
+  P8-LOW --> P8-CIRCLE
+  P2-R --> P8-CIRCLE
+  P2-N --> P8-CIRCLE
+  P3-HECKE --> P8-CIRCLE
   P4-SPIN["P4-SPIN · Spin to sewing<br/>proposed"]
   P1-CAL --> P4-SPIN
   P1-RP --> P4-SPIN
@@ -1009,6 +1019,14 @@ Conditional on the sewing and signed-circle implications for a common enlarged t
 From the static germ (4.40), an explicit absolutely convergent coefficient at order $\ell^{-1}$ and $O(\ell^{-3/2})$ remainder. Strict negative sign if every limiting occupation lies below one half.
 
 [P7-PAIR](#p7-pair) · [P7-EDGE](#p7-edge) · [P7-TRUNC](#p7-trunc) · [P7-X](#p7-x) · [P5-AENT](#p5-aent) · [P7-front](glossary.md#p7-front) · [P7-KRS](glossary.md#p7-krs) · [charge](glossary.md#charge)
+
+## P8-CIRCLE
+
+**Proposed** · [Which finite noisy words certify all joint circle weights and counts through an energy cutoff?](proofs/phase-08/circle.md)
+
+Conditional oriented thermal identification with cutoff and distinct-level gaps, measured square calibration and a bias rule. Modular heat supplies improved upper rates. Primary counts need separate null-relation tests.
+
+[P8-SPIN](#p8-spin) · [P8-COUNT](#p8-count) · [P8-SEP](#p8-sep) · [P8-RAW](#p8-raw) · [P8-COST](#p8-cost) · [P8-LOW](#p8-low) · [P2-R](#p2-r) · [P2-N](#p2-n) · [P3-HECKE](#p3-hecke) · [circle](glossary.md#circle) · [P2-trace](glossary.md#p2-trace) · [P2-sample](glossary.md#p2-sample) · [P8-readout](glossary.md#p8-readout) · [P8-box](glossary.md#p8-box)
 
 ## P4-SPIN
 
