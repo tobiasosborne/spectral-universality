@@ -382,6 +382,10 @@ flowchart LR
   P1-THERM --> P1-TEST
   P2-K --> P1-TEST
   P2-H --> P1-TEST
+  P1-UNIFORM["P1-UNIFORM · Uniform lift bounds<br/>proposed"]
+  P2-T --> P1-UNIFORM
+  R1 --> P1-UNIFORM
+  P1-THERM --> P1-UNIFORM
   P7-X1["P7-X1 · XXZ physical transfer<br/>proposed"]
   P7-STAT --> P7-X1
   P7-REM --> P7-X1
@@ -1522,6 +1526,14 @@ Construction from ordinary bosonic boundary sewing. Growing grid on qubit rings,
 A balanced contraction of degree at most four, a local norm bound, an independent sphere failure and a separate ultraviolet mismatch in the size-dependent growing-range P2-H example.
 
 [P1-CAL](#p1-cal) · [P1-LOCAL](#p1-local) · [P1-SEW](#p1-sew) · [P1-FRAME](#p1-frame) · [P1-THERM](#p1-therm) · [P2-K](#p2-k) · [P2-H](#p2-h) · [replica](glossary.md#replica) · [rectangle](glossary.md#rectangle) · [P1-cycle](glossary.md#p1-cycle) · [P4-frame](glossary.md#p4-frame)
+
+## P1-UNIFORM
+
+**Proposed** · [Does convergence at fixed square words extend to growing indices?](proofs/phase-01/uniform.md)
+
+Weighted absolute convergence on all sublattices for every weight parameter above the top thermal weight. A sharp relative rectangular criterion and pure-state obstruction at the endpoint.
+
+[P2-T](#p2-t) · [R1](#r1) · [P1-THERM](#p1-therm) · [replica](glossary.md#replica) · [circle](glossary.md#circle) · [P3-periods](glossary.md#p3-periods) · [moments](glossary.md#moments)
 
 ## P7-X1
 

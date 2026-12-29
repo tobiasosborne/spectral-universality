@@ -1307,3 +1307,12 @@ scope = "Tensor interpolation of the exact Hilbert kernel for displaced simple b
 uses = ["P3-NET","P4-CIRCLE","P4-ANNULUS"]
 inputs = ["P4-representation","P4-frame","P4-radial","P3-relative"]
 file = "proofs/phase-08/interpolation.md"
+
+[P1-UNIFORM]
+label = "Uniform lift bounds"
+question = "Does convergence at fixed square words extend to growing indices?"
+status = "proposed"
+scope = "Weighted absolute convergence on all sublattices for every weight parameter above the top thermal weight. A sharp relative rectangular criterion and pure-state obstruction at the endpoint."
+uses = ["P2-T","R1","P1-THERM"]
+inputs = ["replica","circle","P3-periods","moments"]
+file = "proofs/phase-01/uniform.md"

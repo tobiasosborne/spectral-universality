@@ -184,3 +184,10 @@ No local observable, defect or extra boundary space is inferred.
 - [P2-T](../phase-02/rows.md) (2) permits the sharper finite bound
   one on every skew ratio in P1-THERM (3), independently of any
   continuum input.
+
+- **[P1-UNIFORM](uniform.md)** uses P2-T, R1 and the fixed-word
+  output of P1-THERM to obtain weighted absolute convergence over
+  all marked sublattices, counting multiplicities. One rectangular
+  bound controls the high-index tail. Relative convergence through
+  order $M_N$ requires and, for simple thermal top weight $p$,
+  is implied by $M_N|\log(\|\Omega_N\|/p)|\to0$.
