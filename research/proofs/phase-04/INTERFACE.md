@@ -226,3 +226,10 @@ fields. It uses P4-SMEAR, P4-WEAK, P4-MOBIUS and the averaging step
 of P6-NET. This route does not use P6-COLLAR. Passing (41) is separate
 from the weak exchange proof. For a larger net or a different choice
 of domains the generation and affiliation claims need separate input.
+
+[P4-SECTORS](sectors.md) transports the representation category,
+localization, arrows and exchange on a fixed oriented patch. Its
+local inputs can come from P4-GRAPH or P6-COLLAR. P4-PROJECTION gives
+a corresponding relative defect statement when the inclusion is marked.
+The endomorphism description and exhaustion of any given puncture list
+are separate hypotheses.

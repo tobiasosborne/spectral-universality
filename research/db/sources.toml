@@ -424,3 +424,9 @@ title = "cft-anyons, Reconstructing a fusion category from a critical chain"
 url = "https://github.com/tobiasosborne/cft-anyons/blob/6765e25b8c30acb3d1fc5a60ea1613c561e79c64/research/reconstruction/principle.md#L13-L71"
 locator = "Revision 6765e25, §§1–2 and §6"
 scope = "Pinned definitions of the joint puncture tests, common subtraction, frequency convention and regular-height inclusion. PR1 is conditional, PR0 asks for existence for every nontrivial category."
+
+[P4-KLM]
+title = "Kawahigashi, Longo and Müger, Multi-interval subfactors and modularity of representations in CFT"
+url = "https://arxiv.org/pdf/math/9903104v2#page=24"
+locator = "Theorem 33, Corollaries 37 and 39, PDF pp. 24–27"
+scope = '''Complete rationality with modular PCT in the line setting gives the index sum, braiding conclusion and sector decomposition of that paper. These assumptions are not consequences of positive cylinder traces alone.'''

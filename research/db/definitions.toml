@@ -267,3 +267,8 @@ statement = '''For $n\ge1$, $\delta=(-1)^{n+1}$ and $\tau_n=1$, take $P_{2n+1}(\
 term = "Geometric graph net"
 symbols = ["P4-smeared", "P4-graphAlgebra", "P4-unit", "P4-shift", "P4-momentum"]
 statement = '''On the real-time cylinder take all finite-energy state labels and smooth spacetime smears, closing from the indicated core. The graph algebras form the smallest isotonic assignment affiliating those closures. Locality requires commutation of the graph entries at spacelike separation as tested in P4-GRAPH (41).'''
+
+[P4-localized]
+term = "Oriented local charge data"
+symbols = ["P4-quasi", "P4-subnet"]
+statement = '''Use locally normal representations equivalent to the vacuum on the exterior of each selected region, or transportable localized endomorphisms under the requisite duality hypotheses. Choose the side of exchange before computing the braiding. For defects retain a represented inclusion, cut, restriction class and order of one-sided composition.'''
