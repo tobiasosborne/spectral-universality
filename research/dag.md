@@ -241,6 +241,11 @@ flowchart LR
   P1-SEW --> P1-LIFT
   P1-FRAME --> P1-LIFT
   P3-LIFT --> P1-LIFT
+  P1-SHAPE["P1-SHAPE · Collisions<br/>proposed"]
+  P1-FRAME --> P1-SHAPE
+  P1-SEW --> P1-SHAPE
+  P3-TRIPLE --> P1-SHAPE
+  R1 --> P1-SHAPE
   P7-PAIR["P7-PAIR · XXZ pair correction<br/>proposed"]
   P7-EDGE --> P7-PAIR
   P7-TRUNC --> P7-PAIR
@@ -1144,6 +1149,14 @@ For every genus at least two and total degree, explicit two-generator actions re
 P1-SEW on a common list gives P3-LIFT with explicit errors. Balancing all ordered cycle counts is necessary even against ancillary qubit bond ground states and characterizes unramified towers in this scope.
 
 [P1-SEW](#p1-sew) · [P1-FRAME](#p1-frame) · [P3-LIFT](#p3-lift) · [replica](glossary.md#replica) · [P1-cycle](glossary.md#p1-cycle) · [P1-exterior](glossary.md#p1-exterior) · [P4-frame](glossary.md#p4-frame)
+
+## P1-SHAPE
+
+**Proposed** · [How do coordinate changes, arc motion and shrinking arcs affect the overlap?](proofs/phase-01/collisions.md)
+
+Three-point chord law, sharp collision exponent at overlapping supports and finite rank obstruction on any bounded arc. The joint limit requires the specified moving error control.
+
+[P1-FRAME](#p1-frame) · [P1-SEW](#p1-sew) · [P3-TRIPLE](#p3-triple) · [R1](#r1) · [replica](glossary.md#replica) · [operator](glossary.md#operator) · [P1-exterior](glossary.md#p1-exterior) · [P4-frame](glossary.md#p4-frame) · [JI](glossary.md#ji)
 
 ## P7-PAIR
 

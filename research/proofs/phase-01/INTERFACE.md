@@ -146,3 +146,9 @@ No local observable, defect or extra boundary space is inferred.
   heat trace needs the stated flat cylinder sewing. The sign of
   the angular insertion is specified separately. The rotated square
   and moments give $c$ before any higher-genus metric conversion.
+
+- [P1-SHAPE](collisions.md) gives the full chord-distance formula
+  for any three cuts, a sharp lower bound for a nonzero collision
+  singularity and the rank bound from the shortest arc, including
+  the traced arc. Imports P1-FRAME, P1-SEW, P3-TRIPLE and R1.
+  Joint collision limits still require the moving error test.

@@ -1046,3 +1046,12 @@ scope = "Smooth conformal sewing and finite-energy geometric states. A two-sided
 uses = ["P4-CIRCLE", "P4-FIELD", "P4-OPE", "P4-MOBIUS", "P4-JET", "P4-ANNULUS"]
 inputs = ["P4-radial", "P4-expansion", "P2-modes"]
 file = "proofs/phase-04/virasoro.md"
+
+[P1-SHAPE]
+label = "Collisions"
+question = "How do coordinate changes, arc motion and shrinking arcs affect the overlap?"
+status = "proposed"
+scope = "Three-point chord law, sharp collision exponent at overlapping supports and finite rank obstruction on any bounded arc. The joint limit requires the specified moving error control."
+uses = ["P1-FRAME","P1-SEW","P3-TRIPLE","R1"]
+inputs = ["replica","operator","P1-exterior","P4-frame","JI"]
+file = "proofs/phase-01/collisions.md"
