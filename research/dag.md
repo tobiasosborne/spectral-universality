@@ -199,6 +199,10 @@ flowchart LR
   P3-COLLAR --> P1-RP
   P4-CLOSED --> P1-RP
   P4-RP --> P1-RP
+  P3-GRAPH["P3-GRAPH · Dessin transports<br/>proposed"]
+  P3-TRIPLE --> P3-GRAPH
+  P3-NET --> P3-GRAPH
+  P3-SPHERE --> P3-GRAPH
   P1-LIFT["P1-LIFT · Unramified normalization<br/>proposed"]
   P1-SEW --> P1-LIFT
   P1-FRAME --> P1-LIFT
@@ -941,6 +945,14 @@ Standard Euclidean collars in the smooth scalar Weyl class. Recover the antiunit
 Positive common cycle factors and the local smooth Weyl conversion, finite compatible closed limits and smooth Cauchy tests at lengths 1, 2, 4. Simultaneous seam approximation gives all neutral reflection tests without assuming continuum Hilbert sewing.
 
 [P1-CAL](#p1-cal) · [P3-TRIPLE](#p3-triple) · [P3-NET](#p3-net) · [P3-COLLAR](#p3-collar) · [P4-CLOSED](#p4-closed) · [P4-RP](#p4-rp) · [replica](glossary.md#replica) · [P1-exterior](glossary.md#p1-exterior) · [P4-frame](glossary.md#p4-frame) · [P4-positive](glossary.md#p4-positive) · [P4-collared](glossary.md#p4-collared)
+
+## P3-GRAPH
+
+**Proposed** · [How does one compile a division grid to explicit permutations?](proofs/phase-03/graph.md)
+
+Finite edge data with vertex gauge, inversion, simple face branching and explicit sphere slits. Includes standard-library constructors. A specified target requires its actual transports.
+
+[P3-TRIPLE](#p3-triple) · [P3-NET](#p3-net) · [P3-SPHERE](#p3-sphere) · [P3-relative](glossary.md#p3-relative)
 
 ## P1-LIFT
 

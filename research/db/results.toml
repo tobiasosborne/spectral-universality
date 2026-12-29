@@ -857,3 +857,12 @@ scope = '''Size-dependent, translation-invariant frustration-free qubit Hamilton
 uses = ["P2-K"]
 inputs = ["replica", "P2-JC", "P2-PG"]
 file = "proofs/phase-02/parents.md"
+
+[P3-GRAPH]
+label = "Dessin transports"
+question = "How does one compile a division grid to explicit permutations?"
+status = "proposed"
+scope = '''Finite edge data with vertex gauge, inversion, simple face branching and explicit sphere slits. Includes standard-library constructors. A specified target requires its actual transports.'''
+uses = ["P3-TRIPLE","P3-NET","P3-SPHERE"]
+inputs = ["P3-relative"]
+file = "proofs/phase-03/graph.md"
