@@ -258,3 +258,16 @@ reservations until registered. No independent review is claimed.
   This strengthens the fixed-word statement in the special setting.
   It does not import an effective growing-grid rate or identify a
   fixed microscopic Hamiltonian.
+
+## Finite reconstruction theorem
+
+[P8-PRODUCT](products.md) combines the circle, tile, orbit, chart,
+normalization and growing-regulator modules. At a fixed cutoff
+and fixed quantitative priors, set $L=\log(1/\epsilon)$.
+The upper bound on simultaneous copies for the signed spectrum,
+all product coefficients and all compressed Virasoro matrices is
+$O(L/(\log L)^2)$ with modular heat. In the supplied-theory
+regulator the active ring uses $O(L)$ sites. See equations
+(1)–(6) for the conditioning exponent, words, raw precision and
+preparations. No claim of optimality over local CFTs is made by
+transferring a lower bound from a more permissive oracle class.

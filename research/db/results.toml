@@ -1964,3 +1964,12 @@ scope = '''All nonnegative $2\Delta\ell$ and Bernoulli fillings. Complementary C
 uses = ["P7-STAT", "P7-SAD", "P7-EDGE", "P7-SECT"]
 inputs = ["P7-wall", "P7-KRS"]
 file = "proofs/phase-07/uniform-saddle.md"
+
+[P8-PRODUCT]
+label = "Certified scaling data"
+question = "What finite three-arc experiment certifies all joint levels, product tensors and conformal generators below a cutoff?"
+status = "proposed"
+scope = "Common graded basis, exact spin multiplicities, geometric operator products and modes with error and resource bounds. Conditional on physical readout and gap data. Explicit asymptotics in the supplied fixed-width boundary construction."
+uses = ["P8-CIRCLE","P8-TILE","P8-CHART","P8-RATIO","P8-BLOCK","P8-ORBIT","P8-DEG","P8-SEW","P8-WORD","P8-RAW","P8-WIND","P8-SEP","P8-SPIN","P1-LIFT"]
+inputs = ["P4-representation","P4-expansion","P8-orbitBall","P8-readout","P8-squareDiagram","circle"]
+file = "proofs/phase-08/products.md"
