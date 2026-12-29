@@ -722,3 +722,12 @@ scope = "Derivation of the shifted transfer, permutation symmetries, rationality
 uses = ["P7-REM"]
 inputs = ["P7-wall", "P7-KRF", "P7-KRS"]
 file = "proofs/phase-07/freezing.md"
+
+[P4-FIELD]
+label = "State insertions"
+question = "Do unpointed sewing amplitudes determine normalized geometric correlators?"
+status = "proposed"
+scope = "Any finite list of finite-energy states in disjoint chart germs on a compact surface, with a nondegenerate two-point pairing. Vacuum deletion, Weyl factors, adjoints and external sewings. No distributional or net axiom assumed."
+uses = ["P4-CIRCLE", "P4-SEW"]
+inputs = ["P4-frame", "P4-radial", "P4-insertion"]
+file = "proofs/phase-04/fields.md"

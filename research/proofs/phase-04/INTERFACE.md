@@ -124,3 +124,11 @@ for VII is $\langle Jv,w\rangle$. Simplicity remains a scalar test.
 VI owns P6-COLLAR and P6-NET, including bounded removal of collars on
 marked local contractions, grade preparation and spectator causality.
 IV supplies identification and transport after those tests.
+
+[P4-FIELD](fields.md) constructs, from P4-CIRCLE, the normalized
+geometric state insertions at every finite energy in any genus.
+Equation (9) is the map from a collared tensor to an amplitude.
+For V and VII it supplies complex polarized insertions in chosen
+holomorphic chart germs, metric factors and an adjoint, at separated
+points. It does not choose a holomorphic block decomposition or
+background gauge sources.

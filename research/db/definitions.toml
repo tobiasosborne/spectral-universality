@@ -167,3 +167,8 @@ statement = '''Use the scalar equations (I), (II), (IV) of P5-STEIN, with $+z$ i
 term = "Geometric circle and cap convention"
 symbols = ["P4-space", "hamiltonian", "P4-shift", "P4-momentum", "P4-reflection", "P4-unit"]
 statement = '''Use $e^{t+ix}$ with period $2\pi$ in $x$, a cylinder output at spatial coordinate $x-\theta$ and trace modulus $(\theta+it)/(2\pi)$. Turning an end reverses its angular parameter. Pair two inputs by $\langle Jv,w\rangle$. A smooth radial disc flat in logarithmic coordinates near its boundary fixes the unit cap vector $\Omega$. Denote the shifted energy by $D=H+c/12$.'''
+
+[P4-insertion]
+term = "Geometric state insertion"
+symbols = ["P4-correlator", "P4-unit", "P4-shift", "P4-weyl"]
+statement = '''For a finite-energy state $v$ and a holomorphic disc embedding $f$ centred at its insertion, remove a small coordinate disc of radius $r$. Contract $r^{-D}v$ at the logarithmic input collar, multiply by the norm of the chosen radial cap and remove the Weyl factor of the metric filled with that cap. Use a single filled metric for the full list as in P4-FIELD (9).'''

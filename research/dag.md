@@ -182,6 +182,9 @@ flowchart LR
   P7-EDGE --> P7-PAIR
   P7-TRUNC --> P7-PAIR
   P7-SAD --> P7-PAIR
+  P4-FIELD["P4-FIELD · State insertions<br/>proposed"]
+  P4-CIRCLE --> P4-FIELD
+  P4-SEW --> P4-FIELD
   P7-PAR["P7-PAR · Finite-time parity difference<br/>proposed"]
   P7-PAIR --> P7-PAR
   P7-EDGE --> P7-PAR
@@ -829,6 +832,14 @@ Standard Euclidean collars in the smooth scalar Weyl class. Recover the antiunit
 Pure-wall crossover from the mixed static identity. A trace-class differential correction of order $\ell^{-1}$ and an $O(\ell^{-3/2})$ trace-norm remainder, uniform on compact cut and positive crossover sets.
 
 [P7-EDGE](#p7-edge) · [P7-TRUNC](#p7-trunc) · [P7-SAD](#p7-sad) · [P7-front](glossary.md#p7-front) · [P7-KRS](glossary.md#p7-krs)
+
+## P4-FIELD
+
+**Proposed** · [Do unpointed sewing amplitudes determine normalized geometric correlators?](proofs/phase-04/fields.md)
+
+Any finite list of finite-energy states in disjoint chart germs on a compact surface, with a nondegenerate two-point pairing. Vacuum deletion, Weyl factors, adjoints and external sewings. No distributional or net axiom assumed.
+
+[P4-CIRCLE](#p4-circle) · [P4-SEW](#p4-sew) · [P4-frame](glossary.md#p4-frame) · [P4-radial](glossary.md#p4-radial) · [P4-insertion](glossary.md#p4-insertion)
 
 ## P7-PAR
 

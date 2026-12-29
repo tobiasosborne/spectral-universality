@@ -70,6 +70,7 @@ and [sources](db/sources.toml). See [claims and dependencies](dag.md).
 | `P4-momentum` | $S$ | Signed generator of spatial rotations $e^{i\theta S}$ on the geometric circle |
 | `P4-reflection` | $J$ | Antiunitary involution obtained by bending a positive-length cylinder, preserving energy and spin |
 | `P4-unit` | $\Omega$ | Unit vector in the direction of a smooth outgoing circular cap, distinct from the finite matrix $\Omega_N$ |
+| `P4-correlator` | $A_{X,h}$ | Multilinear amplitude of separated geometric insertions on an oriented smooth metric surface, with holomorphic local embeddings |
 
 ## edge
 
@@ -274,6 +275,12 @@ Use the scalar equations (I), (II), (IV) of P5-STEIN, with $+z$ in I and $+\alph
 **Geometric circle and cap convention** · $\mathcal H_b$, $H$, $D$, $S$, $J$, $\Omega$
 
 Use $e^{t+ix}$ with period $2\pi$ in $x$, a cylinder output at spatial coordinate $x-\theta$ and trace modulus $(\theta+it)/(2\pi)$. Turning an end reverses its angular parameter. Pair two inputs by $\langle Jv,w\rangle$. A smooth radial disc flat in logarithmic coordinates near its boundary fixes the unit cap vector $\Omega$. Denote the shifted energy by $D=H+c/12$.
+
+## P4-insertion
+
+**Geometric state insertion** · $A_{X,h}$, $\Omega$, $D$, $L_h(u)$
+
+For a finite-energy state $v$ and a holomorphic disc embedding $f$ centred at its insertion, remove a small coordinate disc of radius $r$. Contract $r^{-D}v$ at the logarithmic input collar, multiply by the norm of the chosen radial cap and remove the Weyl factor of the metric filled with that cap. Use a single filled metric for the full list as in P4-FIELD (9).
 
 ## ER
 

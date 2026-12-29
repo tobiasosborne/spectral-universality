@@ -250,3 +250,7 @@ type = 'Antiunitary involution obtained by bending a positive-length cylinder, p
 [P4-unit]
 symbol = '\Omega'
 type = 'Unit vector in the direction of a smooth outgoing circular cap, distinct from the finite matrix $\Omega_N$'
+
+[P4-correlator]
+symbol = 'A_{X,h}'
+type = 'Multilinear amplitude of separated geometric insertions on an oriented smooth metric surface, with holomorphic local embeddings'
