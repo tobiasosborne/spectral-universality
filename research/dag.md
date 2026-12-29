@@ -297,6 +297,11 @@ flowchart LR
   P7-EDGE --> P7-RARE
   P7-SAD --> P7-RARE
   P7-TRUNC --> P7-RARE
+  P7-FLOW["P7-FLOW · Crossover in KdV time<br/>proposed"]
+  P7-X1 --> P7-FLOW
+  P7-KDV --> P7-FLOW
+  P5-AENT --> P7-FLOW
+  P5-AIRY --> P7-FLOW
   P4-CHARGE["P4-CHARGE · Unique Weyl coefficient<br/>proposed"]
   P4-SPIN --> P4-CHARGE
   P3-TORUS --> P4-CHARGE
@@ -1158,6 +1163,14 @@ Finite-energy core of the sphere-normalized construction. Translation and specia
 Physical pure wall. With $s=d^2$ and $1\ll d\le\ell^{1/48}$, the leading term is $-4\kappa^2e^{-8d^3/3}/(8192\pi^2\ell d^{12})$ with two further relative coefficients and a uniform remainder.
 
 [P7-X1](#p7-x1) · [P7-PAR](#p7-par) · [P7-PAIR](#p7-pair) · [P7-EDGE](#p7-edge) · [P7-SAD](#p7-sad) · [P7-TRUNC](#p7-trunc) · [P7-Ai](glossary.md#p7-ai) · [P7-front](glossary.md#p7-front) · [charge](glossary.md#charge)
+
+## P7-FLOW
+
+**Proposed** · [Does a normalized KdV wave at one time determine the charged XXZ crossover?](proofs/phase-07/crossover.md)
+
+The continuum scale equation is KdV in similarity coordinates. At any calibrated nonzero coupling the wave poles recover the profile via P5-AIRY. A second construction fixes the endpoint hierarchy by exponential one-body boundary data.
+
+[P7-X1](#p7-x1) · [P7-KDV](#p7-kdv) · [P5-AENT](#p5-aent) · [P5-AIRY](#p5-airy) · [P7-wave](glossary.md#p7-wave) · [P7-front](glossary.md#p7-front) · [P5-weight](glossary.md#p5-weight) · [BE](glossary.md#be)
 
 ## P4-CHARGE
 

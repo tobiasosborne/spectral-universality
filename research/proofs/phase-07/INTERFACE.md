@@ -73,6 +73,11 @@ requires only a positive realization of the measured state.
 [P7-KDV](kdv.md) supplies a normalized nonlinear wave and composable
 linear transformations for lower-bounded Airy measures, including the
 decreasing XXZ profile outside the monotonicity hypotheses of P5-CCR.
+[P7-FLOW](crossover.md) identifies the continuum crossover scale with
+KdV time. With P5-AIRY, a single calibrated wave divisor predicts the
+pure-wall charged limits and the subleading coefficient. Alternatively
+the free endpoint and its exponentially normalized linear hierarchy
+recover the crossover.
 
 Other IDs are reservations until registered. Work fixes the probe before removing
 the regulator unless a simultaneous limit is stated. The split between
