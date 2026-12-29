@@ -434,3 +434,12 @@ scope = '''From the static mixed determinant, uniform on compact crossover and c
 uses = ["P7-REM", "P5-AENT"]
 inputs = ["P7-wall", "P7-front", "P5-weight", "P7-KRS", "KR"]
 file = "proofs/phase-07/saddle.md"
+
+[P6-EXT]
+label = "Partial realization"
+question = "Do incomplete scalar observations have a common local realization?"
+status = "proposed"
+scope = "Countable polynomial and positive-collar observations at a fixed signed spectrum. A finite polynomial hierarchy is exact with grade preparation bounds. Without bounds use an infinite branch, with no claimed decision rate."
+uses = ["P6-NET", "P6-CONE"]
+inputs = ["P6-cylinder", "P2-trace"]
+file = "proofs/phase-06/completion.md"

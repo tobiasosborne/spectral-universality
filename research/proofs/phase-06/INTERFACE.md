@@ -92,3 +92,11 @@ does not establish feasibility for every category.
   coefficients the constructed intertwiner preserves support, charge
   tags if acted on by the labels, all translated products and the given
   time scale. Conformal covariance and sector exhaustion are additional.
+
+* [P6-EXT](completion.md) supplies a simultaneous completion test for any
+  countable list of coefficients, collar values and polynomial queries.
+  Fix a preparation profile for a finite obstruction on failure. Otherwise
+  use the branch criterion in ⟨1⟩5. **VIII** · For each inverse Gram
+  block one needs the determinant floor, the bandwidth error (6) and
+  the two earlier-time heat bounds of ⟨1⟩2. There is no uniform precision
+  conclusion without such input.

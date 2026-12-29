@@ -83,6 +83,9 @@ flowchart LR
   P4-MW["P4-MW · Functorial application<br/>proposed"]
   P4-CLOSED --> P4-MW
   P4-RP --> P4-MW
+  P6-EXT["P6-EXT · Partial realization<br/>proposed"]
+  P6-NET --> P6-EXT
+  P6-CONE --> P6-EXT
 ```
 
 ## A1
@@ -476,3 +479,11 @@ From the static mixed determinant, uniform on compact crossover and cut sets, al
 Conditional on McNamara–Wang v1, calibrated values and the full reflection test. Oriented Riemannian source with static cut germs. Gives functorial equivalence and invariant spans, with separate local and marking questions.
 
 [P4-CLOSED](#p4-closed) · [P4-RP](#p4-rp) · [MW](glossary.md#mw) · [P4-frame](glossary.md#p4-frame) · [P4-positive](glossary.md#p4-positive)
+
+## P6-EXT
+
+**Proposed** · [Do incomplete scalar observations have a common local realization?](proofs/phase-06/completion.md)
+
+Countable polynomial and positive-collar observations at a fixed signed spectrum. A finite polynomial hierarchy is exact with grade preparation bounds. Without bounds use an infinite branch, with no claimed decision rate.
+
+[P6-NET](#p6-net) · [P6-CONE](#p6-cone) · [P6-cylinder](glossary.md#p6-cylinder) · [P2-trace](glossary.md#p2-trace)
