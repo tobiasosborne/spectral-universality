@@ -53,8 +53,9 @@ then gives trace-norm convergence of the XXZ spin tail and a simultaneous
 $O(\ell^{-1})$ charged error for all integer orders at filling one.
 This is a proposed route to X1 using the static reservoir identity,
 independent of the counting limit. The historical X1 row is unchanged.
-The next tests are the first non-Gaussian correction and an independent
-derivation of the mixed static input at filling one.
+[P7-PAIR](connected.md) computes the first interaction correction to
+the state. Its application to the parity discriminator and the separate
+verification of the mixed static input at filling one are next.
 For VI the local version of transfer will require positivity with arbitrary
 spectators and support-preserving adjoints. A trace prediction alone
 requires only a positive realization of the measured state.

@@ -560,3 +560,12 @@ scope = '''Two torus words per height and a finite list of separated total level
 uses = ["P2-A", "P2-R", "P3-TORUS"]
 inputs = ["P2-trace", "P2-sample", "P3-periods"]
 file = "proofs/phase-02/precision.md"
+
+[P7-PAIR]
+label = "XXZ pair correction"
+question = "What is the first interaction correction beyond the independently propagated one-pair state?"
+status = "proposed"
+scope = '''Pure-wall crossover from the mixed static identity. A trace-class differential correction of order $\ell^{-1}$ and an $O(\ell^{-3/2})$ trace-norm remainder, uniform on compact cut and positive crossover sets.'''
+uses = ["P7-EDGE", "P7-TRUNC", "P7-SAD"]
+inputs = ["P7-front", "P7-KRS"]
+file = "proofs/phase-07/connected.md"

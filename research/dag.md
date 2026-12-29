@@ -130,6 +130,10 @@ flowchart LR
   P5-TILT --> P5-AIRY
   P5-POS --> P5-AIRY
   P5-SPARSE --> P5-AIRY
+  P7-PAIR["P7-PAIR · XXZ pair correction<br/>proposed"]
+  P7-EDGE --> P7-PAIR
+  P7-TRUNC --> P7-PAIR
+  P7-SAD --> P7-PAIR
 ```
 
 ## A1
@@ -635,3 +639,11 @@ From Krajnik (4.40), spin tail convergence after carrier rotation and cell embed
 One known nonzero coupling determines any complex spectral measure with one finite exponential tilt. Includes exact value sets, sparse divisor uncertainty, a sharp error-count power for lower bounded support and real-divisor counterexamples. No interacting charged lift.
 
 [P5-AENT](#p5-aent) · [P5-GL](#p5-gl) · [P5-TILT](#p5-tilt) · [P5-POS](#p5-pos) · [P5-SPARSE](#p5-sparse) · [P5-weight](glossary.md#p5-weight) · [KR](glossary.md#kr) · [charge](glossary.md#charge)
+
+## P7-PAIR
+
+**Proposed** · [What is the first interaction correction beyond the independently propagated one-pair state?](proofs/phase-07/connected.md)
+
+Pure-wall crossover from the mixed static identity. A trace-class differential correction of order $\ell^{-1}$ and an $O(\ell^{-3/2})$ trace-norm remainder, uniform on compact cut and positive crossover sets.
+
+[P7-EDGE](#p7-edge) · [P7-TRUNC](#p7-trunc) · [P7-SAD](#p7-sad) · [P7-front](glossary.md#p7-front) · [P7-KRS](glossary.md#p7-krs)
