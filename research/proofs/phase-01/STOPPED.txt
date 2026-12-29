@@ -1,0 +1,36 @@
+Phase I — STOPPED on owner directive, 29 December 2026.
+Everything here is unreviewed. Unfinished ideas below are not claims or DAG premises.
+
+Last completed proposed result: P1-GROUND at 5a5dd8f. It combines the
+positive-radius boundary construction, all-cut slot encoding, local biased
+history Hamiltonian and independently adjustable ancillary pair powers.
+The finite library is used in a size- and position-dependent arrangement.
+This does not exhibit a fixed translation-invariant critical Hamiltonian.
+The preceding interface lists the registered results, imports, hypotheses,
+cross-phase distinctions and gaps, including the closed versus local tests.
+No P1 draft was pending on disk at the stop.
+
+Unfinished scratch preserved at the stopping point
+- The last idea concerned relabelling a translation-invariant finite-range
+  chain by j -> k j mod N with fixed k>1 and gcd(k,N)=1. This preserves
+  finite spectra but sends a physical arc to a repeated multi-interval
+  pattern in the original ordering. The physical speed, translation
+  representation and possible cyclic twisted sector must be checked.
+  No conclusion was reached about the resulting thermal ratios or their
+  interpretation. It would need a separate repeated-branch sewing argument.
+- No diagnostics were implemented for the suggested exact slot transfer
+  comparison (sparse basis enumeration at small cycle orders), clock
+  legal-string checks or the small positive sphere witnesses. These were
+  possible checks only, never evidence used in any argument.
+- The all-cut result uses two occupied-location alternatives with crossing
+  Bell pairs. An earlier unneeded alternative was to control split-payload
+  terms by heat-collar Schatten bounds on exposed legs. No trace-norm
+  proof for that alternative was completed or used.
+- Other unresolved directions were uniform bounds on growing grids,
+  continuity of ordinary boundary exteriors from low-energy sphere data,
+  verification of the open planar tests for a named interacting family,
+  and a single translation-invariant interaction. The reconstruction
+  route does not identify a chiral subnet vacuum with a full circle trace.
+
+All substantive writeups already committed are under research/proofs/phase-01
+and the phase's own shared register entries. No external scratch files.
