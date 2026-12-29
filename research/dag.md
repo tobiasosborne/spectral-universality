@@ -164,6 +164,8 @@ flowchart LR
   P3-NET --> P3-SPHERE
   P3-TRIPLE --> P3-SPHERE
   P4-EULER --> P3-SPHERE
+  P2-H["P2-H · Unique qubit parents<br/>proposed"]
+  P2-K --> P2-H
   P1-SEW["P1-SEW · Microscopic sewing<br/>proposed"]
   P1-LOCAL --> P1-SEW
   P1-RADIAL --> P1-SEW
@@ -883,6 +885,14 @@ Simultaneous smooth approximation of any finite library with fixed smaller stand
 A planar patch replacement gives a sphere of the forced degree n+g for every common mesh in range. One ratio or three fixed low-degree spheres suffice under the local factor model with known metric conversion.
 
 [P3-NET](#p3-net) · [P3-TRIPLE](#p3-triple) · [P4-EULER](#p4-euler) · [replica](glossary.md#replica) · [P4-frame](glossary.md#p4-frame)
+
+## P2-H
+
+**Proposed** · [Does uniqueness of the finite-volume vacuum rescue the rectangular inference?](proofs/phase-02/parents.md)
+
+Size-dependent, translation-invariant frustration-free qubit Hamiltonians with squared-logarithmic range have a unique ground state obeying the rectangular counterexample and an exponentially small gap. A logarithmic range suffices at fixed power accuracy.
+
+[P2-K](#p2-k) · [replica](glossary.md#replica) · [P2-JC](glossary.md#p2-jc) · [P2-PG](glossary.md#p2-pg)
 
 ## P1-SEW
 

@@ -848,3 +848,12 @@ scope = "P1-SEW on a common list gives P3-LIFT with explicit errors. Balancing a
 uses = ["P1-SEW","P1-FRAME","P3-LIFT"]
 inputs = ["replica","P1-cycle","P1-exterior","P4-frame"]
 file = "proofs/phase-01/lifts.md"
+
+[P2-H]
+label = "Unique qubit parents"
+question = "Does uniqueness of the finite-volume vacuum rescue the rectangular inference?"
+status = "proposed"
+scope = '''Size-dependent, translation-invariant frustration-free qubit Hamiltonians with squared-logarithmic range have a unique ground state obeying the rectangular counterexample and an exponentially small gap. A logarithmic range suffices at fixed power accuracy.'''
+uses = ["P2-K"]
+inputs = ["replica", "P2-JC", "P2-PG"]
+file = "proofs/phase-02/parents.md"

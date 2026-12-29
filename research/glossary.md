@@ -596,3 +596,15 @@ Homogeneous Flaschka–Newell system, its cubic exponential and right jump conve
 [Dubrovin and Mazzocco, On the Reductions and Classical Solutions of the Schlesinger Equations](https://arxiv.org/pdf/math/0610327#page=14) · §2, Levelt form (2.10), Definition 2.3, Definition 2.5 and Lemma 2.6
 
 Classical local and global connection conventions for Fuchsian systems, including resonances. Phase V spells out the filtration quotient and the global basis used in each application.
+
+## P2-JC
+
+[Jia and Capel, a generic quantum Wielandt inequality](https://arxiv.org/pdf/2301.08241#page=8) · Theorem 1 and Corollaries 1–2
+
+Context for logarithmic generic spanning length and matrix product injectivity. The two-matrix, power-of-two instance is proved directly.
+
+## P2-PG
+
+[Pérez-García, Verstraete, Wolf and Cirac, matrix product state representations](https://arxiv.org/pdf/quant-ph/0608197#page=16) · §3.2.4, condition C1, and §4.1, Theorem 10
+
+Finite periodic parent uniqueness for an injective translation-invariant matrix product representation. No uniform gap for size-dependent tensors is assumed.
