@@ -1478,3 +1478,12 @@ scope = "Positive cycle scales with a numerical Weyl convention. A nine-face ope
 uses = ["P1-LOCAL","P3-TRIPLE","P3-TORUS","P3-NET"]
 inputs = ["replica","P1-cycle","P4-frame","P3-relative"]
 file = "proofs/phase-01/refine.md"
+
+[P7-RINGS]
+label = "Polar annulus inverse"
+question = "Do two real angular traces locate hidden Painlevé I poles and identify their cubic oscillators?"
+status = "proposed"
+scope = "One quadrature, two calibrated radii. Fourier inversion, power sums, accessory coefficients and quantitative stability under separation and strip bounds. The measured annulus stays clear of poles."
+uses = ["P5-CUBIC"]
+inputs = ["P5-SHIM", "P5-MAS"]
+file = "proofs/phase-07/rings.md"

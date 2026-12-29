@@ -256,6 +256,8 @@ flowchart LR
   P5-PII --> P5-QUART
   P5-SECTOR --> P5-QUART
   P5-LEVELT --> P5-QUART
+  P7-RINGS["P7-RINGS · Polar annulus inverse<br/>proposed"]
+  P5-CUBIC --> P7-RINGS
   P6-FIBER["P6-FIBER · Fiber obstruction<br/>proposed"]
   P6-CUT --> P6-FIBER
   P6-PATH --> P6-FIBER
@@ -1427,6 +1429,14 @@ Standard Euclidean collars in the smooth scalar Weyl class. Recover the antiunit
 Exact graph over all pole sites of the solution. A fourth-power sum gives the accessory constant. The Flaschka–Newell reduction tracks the full sector normalization and local resonance line for arbitrary complex parameter.
 
 [P5-FN](#p5-fn) · [P5-PII](#p5-pii) · [P5-SECTOR](#p5-sector) · [P5-LEVELT](#p5-levelt) · [P5-polarData](glossary.md#p5-polardata) · [P5-painleveData](glossary.md#p5-painlevedata) · [P5-sectorData](glossary.md#p5-sectordata) · [P5-regularData](glossary.md#p5-regulardata) · [P5-SHIM](glossary.md#p5-shim) · [P5-BCG](glossary.md#p5-bcg)
+
+## P7-RINGS
+
+**Proposed** · [Do two real angular traces locate hidden Painlevé I poles and identify their cubic oscillators?](proofs/phase-07/rings.md)
+
+One quadrature, two calibrated radii. Fourier inversion, power sums, accessory coefficients and quantitative stability under separation and strip bounds. The measured annulus stays clear of poles.
+
+[P5-CUBIC](#p5-cubic) · [P5-SHIM](glossary.md#p5-shim) · [P5-MAS](glossary.md#p5-mas)
 
 ## P6-FIBER
 

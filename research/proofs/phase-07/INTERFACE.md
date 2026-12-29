@@ -96,6 +96,11 @@ using open ports with specified independent normalizations.
 evolutions. It gives the end-phase counterterm, complex limiting
 connection and a separate exponentially small probability term.
 
+[P7-RINGS](rings.md) recovers the interior poles and cubic oscillator
+coefficients of Painlevé I from two real angular traces. It uses
+P5-CUBIC with the explicit change of deformation sign. The wave
+application needs the scattering coordinates and both error windows.
+
 Other IDs are reservations until registered. Work fixes the probe before removing
 the regulator unless a simultaneous limit is stated. The split between
 observable and analytic data, and any independently needed input for a new
