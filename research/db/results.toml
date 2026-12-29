@@ -983,3 +983,12 @@ scope = "Exact graph over all pole sites of the solution. A fourth-power sum giv
 uses = ["P5-FN", "P5-PII", "P5-SECTOR", "P5-LEVELT"]
 inputs = ["P5-polarData", "P5-painleveData", "P5-sectorData", "P5-regularData", "P5-SHIM", "P5-BCG"]
 file = "proofs/phase-05/quartic.md"
+
+[P3-FLAG]
+label = "Marked flag freedom"
+question = "Which linear relations survive between marked tower counts?"
+status = "proposed"
+scope = '''For every genus at least two and total degree, explicit two-generator actions realize each chain of block sizes and no others. The resulting integer flag submatrix is unimodular.'''
+uses = ["P3-TRANSFER"]
+inputs = ["P3-sums"]
+file = "proofs/phase-03/flags.md"

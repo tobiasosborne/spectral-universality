@@ -220,6 +220,8 @@ flowchart LR
   P3-TRIPLE --> P3-GRAPH
   P3-NET --> P3-GRAPH
   P3-SPHERE --> P3-GRAPH
+  P3-FLAG["P3-FLAG · Marked flag freedom<br/>proposed"]
+  P3-TRANSFER --> P3-FLAG
   P1-LIFT["P1-LIFT · Unramified normalization<br/>proposed"]
   P1-SEW --> P1-LIFT
   P1-FRAME --> P1-LIFT
@@ -1064,6 +1066,14 @@ Positive common cycle factors and the local smooth Weyl conversion, finite compa
 Finite edge data with vertex gauge, inversion, simple face branching and explicit sphere slits. Includes standard-library constructors. A specified target requires its actual transports.
 
 [P3-TRIPLE](#p3-triple) · [P3-NET](#p3-net) · [P3-SPHERE](#p3-sphere) · [P3-relative](glossary.md#p3-relative)
+
+## P3-FLAG
+
+**Proposed** · [Which linear relations survive between marked tower counts?](proofs/phase-03/flags.md)
+
+For every genus at least two and total degree, explicit two-generator actions realize each chain of block sizes and no others. The resulting integer flag submatrix is unimodular.
+
+[P3-TRANSFER](#p3-transfer) · [P3-sums](glossary.md#p3-sums)
 
 ## P1-LIFT
 
