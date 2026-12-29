@@ -230,6 +230,8 @@ flowchart LR
   P5-SPARSE --> P5-AIRY
   P5-RH["P5-RH · Continuous jump inverse<br/>proposed"]
   P5-HANKEL --> P5-RH
+  P5-CROSS["P5-CROSS · Multiple real crossings<br/>proposed"]
+  P5-HANKEL --> P5-CROSS
   P8-SEP["P8-SEP · Separated degeneracies<br/>proposed"]
   P8-COUNT --> P8-SEP
   P8-WIND --> P8-SEP
@@ -1290,6 +1292,14 @@ One known nonzero coupling determines any complex spectral measure with one fini
 Rapid two-line data with exponential moment growth. Exact equivalence modulo sign, right normalization, solvability locus, both scalar log derivatives and the time equation in rank two.
 
 [P5-HANKEL](#p5-hankel) · [P5-twoLines](glossary.md#p5-twolines) · [P5-hankelData](glossary.md#p5-hankeldata) · [P5-FRED](glossary.md#p5-fred) · [P5-BOTH](glossary.md#p5-both) · [P5-CCG](glossary.md#p5-ccg)
+
+## P5-CROSS
+
+**Proposed** · [How many simultaneous occupation crossings are counted by a real Hankel zero?](proofs/phase-05/crossings.md)
+
+Real analytic additive Hankel squares with the stated decay. The determinant order equals the square of eigenspace dimension. Boundary jets alternate eigenvalue signs and give the leading coefficient. Absolute log-ratio residues count levels with strict endpoints.
+
+[P5-HANKEL](#p5-hankel) · [P5-hankelData](glossary.md#p5-hankeldata) · [P5-FRED](glossary.md#p5-fred) · [edge](glossary.md#edge)
 
 ## P8-SEP
 

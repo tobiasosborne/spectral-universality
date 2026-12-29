@@ -1325,3 +1325,12 @@ scope = "Necessary and sufficient primitive criterion on all framed subpaths at 
 uses = ["P7-CALC", "P5-SECTOR", "P5-DIV"]
 inputs = ["P7-confluent", "P7-marked"]
 file = "proofs/phase-07/confluence.md"
+
+[P5-CROSS]
+label = "Multiple real crossings"
+question = "How many simultaneous occupation crossings are counted by a real Hankel zero?"
+status = "proposed"
+scope = "Real analytic additive Hankel squares with the stated decay. The determinant order equals the square of eigenspace dimension. Boundary jets alternate eigenvalue signs and give the leading coefficient. Absolute log-ratio residues count levels with strict endpoints."
+uses = ["P5-HANKEL"]
+inputs = ["P5-hankelData", "P5-FRED", "edge"]
+file = "proofs/phase-05/crossings.md"
