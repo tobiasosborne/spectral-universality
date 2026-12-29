@@ -615,6 +615,11 @@ flowchart LR
   P3-LIFT --> P3-ACTION
   P3-PRODUCT --> P3-ACTION
   P3-JOINT --> P3-ACTION
+  P2-NINE["P2-NINE · Nine-copy orientation<br/>proposed"]
+  P2-I --> P2-NINE
+  P2-PL --> P2-NINE
+  P3-TRIPLE --> P2-NINE
+  P3-BOSON --> P2-NINE
   P1-SLOTS["P1-SLOTS · All qubit cuts<br/>proposed"]
   P1-GRID --> P1-SLOTS
   P1-MOVE --> P1-SLOTS
@@ -2240,6 +2245,14 @@ Allen–Eberly to Landau–Zener in matched real-ray frames. Three regular singu
 Exact criteria for finite, local-factor and calibrated universal probes. Galois conjugation preserves algebraic towers but, outside identity and complex conjugation, fails even continuity on a nonconstant amplitude. Explicit eight-copy strict inequality under positive central charge and modular inversion.
 
 [P3-TRIPLE](#p3-triple) · [P3-LIFT](#p3-lift) · [P3-PRODUCT](#p3-product) · [P3-JOINT](#p3-joint) · [replica](glossary.md#replica) · [P4-frame](glossary.md#p4-frame) · [SV](glossary.md#sv) · [circle](glossary.md#circle)
+
+## P2-NINE
+
+**Proposed** · [At relative lengths one, two and four, when can a calibrated unmarked source first distinguish orientation?](proofs/phase-02/nine.md)
+
+The sharp threshold is nine. Includes finite small-degree enumeration, a signed cochain certificate for the nine-sheet torus, and exact integer reproduction code. Uses a two-boson separation probe.
+
+[P2-I](#p2-i) · [P2-PL](#p2-pl) · [P3-TRIPLE](#p3-triple) · [P3-BOSON](#p3-boson) · [replica](glossary.md#replica) · [P4-frame](glossary.md#p4-frame) · [P3-relative](glossary.md#p3-relative)
 
 ## P1-SLOTS
 

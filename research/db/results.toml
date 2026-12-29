@@ -1847,3 +1847,12 @@ scope = '''Pure wall, bounded positive anisotropy and $4\Delta^2\ell\to\infty$ j
 uses = ["P7-REM", "P7-STAT", "P7-SAD", "P7-PAIR"]
 inputs = ["P7-wall", "P7-KRR", "P7-Ai", "charge"]
 file = "proofs/phase-07/rare-sectors.md"
+
+[P2-NINE]
+label = "Nine-copy orientation"
+question = "At relative lengths one, two and four, when can a calibrated unmarked source first distinguish orientation?"
+status = "proposed"
+scope = '''The sharp threshold is nine. Includes finite small-degree enumeration, a signed cochain certificate for the nine-sheet torus, and exact integer reproduction code. Uses a two-boson separation probe.'''
+uses = ["P2-I", "P2-PL", "P3-TRIPLE", "P3-BOSON"]
+inputs = ["replica", "P4-frame", "P3-relative"]
+file = "proofs/phase-02/nine.md"
