@@ -1838,3 +1838,12 @@ scope = "Any real-ray solution on the stated leading branch. An independent diff
 uses = ["P5-HIER"]
 inputs = ["P5-higher", "P5-CCG"]
 file = "proofs/phase-05/hierarchy-tail.md"
+
+[P7-SECT]
+label = "Rare quantum sectors"
+question = "Does conditioning on a rare XXZ edge charge produce a universal quantum state?"
+status = "proposed"
+scope = '''Pure wall, bounded positive anisotropy and $4\Delta^2\ell\to\infty$ jointly. Each fixed charge yields a pure derivative Slater limit with a trace-norm rate and explicit charged sector amplitudes.'''
+uses = ["P7-REM", "P7-STAT", "P7-SAD", "P7-PAIR"]
+inputs = ["P7-wall", "P7-KRR", "P7-Ai", "charge"]
+file = "proofs/phase-07/rare-sectors.md"

@@ -544,3 +544,9 @@ title = "cft-anyons, The realisation conjecture"
 url = "https://github.com/tobiasosborne/cft-anyons/blob/6765e25b8c30acb3d1fc5a60ea1613c561e79c64/research/realisation/conjecture.md#L5-L17"
 locator = "Revision 6765e25, §1"
 scope = "Problem statements only. UR0 asks for a completely rational chiral center realization for every unitary fusion input. The action and two-dimensional statements have separate targets."
+
+[P7-KRR]
+title = "Krajnik, rare particle hierarchy on the cubic scale"
+url = "https://arxiv.org/pdf/2612.05902#page=53"
+locator = "§§5.4–5.5, (5.43)–(5.58) and (5.65)–(5.68), Appendix D (D.1)–(D.5)"
+scope = "Preprint. Fixed-anisotropy counting coefficients, conditioned position densities, confluent Gram constants and matching by successive limits. The full postselected spin state is an additional probe."

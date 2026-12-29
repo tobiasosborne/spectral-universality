@@ -66,6 +66,9 @@ the proposed physical answer to X1 and the starting point for auxiliary
 confluence and normalized analytic transfer. [P7-RARE](rare.md)
 resolves the exponentially small difference, including its prefactor
 and two relative corrections, in a joint moving-cut limit.
+[P7-SECT](rare-sectors.md) identifies the conditional quantum state
+and its charged powers on the rare side, uniformly also at fixed
+positive anisotropy in a bounded interval.
 For VI the local version of transfer will require positivity with arbitrary
 spectators and support-preserving adjoints. A trace prediction alone
 requires only a positive realization of the measured state.

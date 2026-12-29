@@ -418,6 +418,11 @@ flowchart LR
   P7-TRUNC --> P7-PAR
   P7-X --> P7-PAR
   P5-AENT --> P7-PAR
+  P7-SECT["P7-SECT · Rare quantum sectors<br/>proposed"]
+  P7-REM --> P7-SECT
+  P7-STAT --> P7-SECT
+  P7-SAD --> P7-SECT
+  P7-PAIR --> P7-SECT
   P5-HIER["P5-HIER · Hierarchy inverse<br/>proposed"]
   P5-HANKEL --> P5-HIER
   P5-RH --> P5-HIER
@@ -1931,6 +1936,14 @@ Conditional T1 for every fixed order. Common microscopic cycle tests of lengths 
 From the static germ (4.40), an explicit absolutely convergent coefficient at order $\ell^{-1}$ and $O(\ell^{-3/2})$ remainder. Strict negative sign if every limiting occupation lies below one half.
 
 [P7-PAIR](#p7-pair) · [P7-EDGE](#p7-edge) · [P7-TRUNC](#p7-trunc) · [P7-X](#p7-x) · [P5-AENT](#p5-aent) · [P7-front](glossary.md#p7-front) · [P7-KRS](glossary.md#p7-krs) · [charge](glossary.md#charge)
+
+## P7-SECT
+
+**Proposed** · [Does conditioning on a rare XXZ edge charge produce a universal quantum state?](proofs/phase-07/rare-sectors.md)
+
+Pure wall, bounded positive anisotropy and $4\Delta^2\ell\to\infty$ jointly. Each fixed charge yields a pure derivative Slater limit with a trace-norm rate and explicit charged sector amplitudes.
+
+[P7-REM](#p7-rem) · [P7-STAT](#p7-stat) · [P7-SAD](#p7-sad) · [P7-PAIR](#p7-pair) · [P7-wall](glossary.md#p7-wall) · [P7-KRR](glossary.md#p7-krr) · [P7-Ai](glossary.md#p7-ai) · [charge](glossary.md#charge)
 
 ## P5-HIER
 
