@@ -53,6 +53,8 @@ flowchart LR
   P3-TRIPLE --> P3-LIFT
   P1-FRAME["P1-FRAME · Vacuum cap and Weyl law<br/>proposed"]
   P3-TRIPLE --> P1-FRAME
+  P1-CAL["P1-CAL · Spin phase calibration<br/>proposed"]
+  P3-TRIPLE --> P1-CAL
   P5-AENT["P5-AENT · Airy growth<br/>proposed"]
   P5-DIV --> P5-AENT
   P5-SPARSE["P5-SPARSE · Sparse divisor errors<br/>proposed"]
@@ -451,6 +453,14 @@ Arbitrary intermediate branching and fibre returns, marked weights, then fixed-w
 All fixed oriented covers, nonuniform branching and disconnected components. Conditional on closed smooth Weyl covariance, circle sewing and heat propagation. No singular metric law is assumed.
 
 [P3-TRIPLE](#p3-triple) · [circle](glossary.md#circle) · [P3-relative](glossary.md#p3-relative) · [P4-frame](glossary.md#p4-frame) · [P1-exterior](glossary.md#p1-exterior) · [P4-UNIF](glossary.md#p4-unif) · [JI](glossary.md#ji) · [P1-BR2](glossary.md#p1-br2)
+
+## P1-CAL
+
+**Proposed** · [Do spin witnesses force complex local phases to cancel on every closed word?](proofs/phase-01/calibrate.md)
+
+Positive two- and three-junction sphere contractions under a scalar factorization. Quantitative calibration by inverse pairs, including the restricted lengths 1, 2, 4 without length three.
+
+[P3-TRIPLE](#p3-triple) · [replica](glossary.md#replica) · [P1-exterior](glossary.md#p1-exterior) · [P4-frame](glossary.md#p4-frame)
 
 ## P5-AENT
 

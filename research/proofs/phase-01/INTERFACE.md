@@ -80,3 +80,27 @@ a finite list will use a common lower bound for the four-sheet denominator.
   operator per junction and length. An ordinary continuum boundary
   and interval sewing are extra assumptions. No verification for a
   fixed microscopic interaction is claimed.
+
+- **[P1-CAL](calibrate.md)** gives positive calibrations and bias
+  bounds from three inverse-pair sphere values per length. Even under
+  complex cycle factors, positive spin contractions force all phases
+  to cancel asymptotically on closed words. Lengths 1, 2 and 4 suffice
+  for its restricted version. It imports P3-TRIPLE and takes (1)
+  there as a hypothesis, supplied by P1-SEW in its positive case.
+
+### Input boundary for Phase IV
+
+[P4-CLOSED](../phase-04/closed.md) needs the same frame and a
+continuity test across maps. P1-SEW gives the former and consistency
+with the supplied scalar. Smooth continuity still needs a hypothesis
+or data test. [P4-EULER](../phase-04/euler.md) describes the
+unobservable Euler scale. Set the sphere to one in its equation (1)
+and take the known $K$ there to be $G_w$. An independent sphere
+normalization is needed to restore another convention.
+Closed Hilbert sewing in P1-SEW applies to the specified pieces.
+It does not derive [P4-RP](../phase-04/positivity.md) for all
+arbitrarily matched fillings from the permutation Gram test alone.
+A separate route using simultaneous conformal approximations with
+common seams is under construction in P1-RP with Phase III.
+[P4-SEW](../phase-04/sewing.md) owns the downstream implication.
+No local observable, defect or extra boundary space is inferred.

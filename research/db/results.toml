@@ -632,3 +632,12 @@ scope = "For infinite pole sets, exact inverse up to a two-member Riccati fibre 
 uses = ["P5-POLAR", "P5-DIV"]
 inputs = ["P5-polarData", "P5-painleveData", "P5-STEIN"]
 file = "proofs/phase-05/painleve-iv.md"
+
+[P1-CAL]
+label = "Spin phase calibration"
+question = "Do spin witnesses force complex local phases to cancel on every closed word?"
+status = "proposed"
+scope = "Positive two- and three-junction sphere contractions under a scalar factorization. Quantitative calibration by inverse pairs, including the restricted lengths 1, 2, 4 without length three."
+uses = ["P3-TRIPLE"]
+inputs = ["replica","P1-exterior","P4-frame"]
+file = "proofs/phase-01/calibrate.md"
