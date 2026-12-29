@@ -54,9 +54,9 @@ Only linked results are offered as proposed arguments. The other IDs are reserve
   smooth families. It is $D^2$ generically for $D$ compact bosons.
   This gives the finite-budget obstruction complementary to P2-C even
   with smooth calibrated closed surfaces in the measurement menu.
-* **P2-V** · For IV, decompose into irreducible unitary Virasoro pairs
-  by grade, including null relations. This supplies multiplicity spaces
-  only up to unitary basis change.
+* **[P2-V](virasoro.md)** · For IV and VI, test existence and recover the
+  full graded unitary Virasoro pair by splitting off primaries and
+  computing null relations at each grade. No field products are supplied.
 * **P2-Q** · For VIII, bounds for spin separation, thermal tails and
   precision at fixed cutoff. Use an earlier heat bound, spectral gaps and
   a specified additive or relative tolerance on calibrated ratios.

@@ -206,3 +206,7 @@ type = 'Cylinder eigenvalue and its finite integer multiplicity before identific
 [P4-filter]
 symbol = 'P_E'
 type = 'Cylinder insertion projecting a single oriented seam onto energy $E$ in a closed contraction'
+
+[P2-generators]
+symbol = 'L_j,\bar L_j'
+type = 'Two commuting families of Virasoro generators on the algebraic finite-energy space, indexed by all integers'

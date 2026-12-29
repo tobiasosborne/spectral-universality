@@ -59,6 +59,7 @@ and [sources](db/sources.toml). See [claims and dependencies](dag.md).
 | `P3-teich` | $d_{\rm T}$ | Teichmüller distance of oriented conformal surfaces with specified markings |
 | `P4-energy` | $E,d_E$ | Cylinder eigenvalue and its finite integer multiplicity before identification with a CFT energy |
 | `P4-filter` | $P_E$ | Cylinder insertion projecting a single oriented seam onto energy $E$ in a closed contraction |
+| `P2-generators` | $L_j,\bar L_j$ | Two commuting families of Virasoro generators on the algebraic finite-energy space, indexed by all integers |
 
 ## edge
 
@@ -221,6 +222,12 @@ Set $q(t)=\mathcal Z(\operatorname{cl} C_t)$, finite and continuous at $t>0$. In
 **Collared scalar datum** · $\mathcal Z$, $C_t$, $G_{ij}$, $E,d_E$, $P_E$
 
 Finite lists of typed input and output circles admit all like-type output-to-input gluings, relabelling, reflection, finite disjoint union and positive self-adjoint cylinders of additive length. Each leg can expose a positive collar while leaving a genuine piece. Closed values are unital, multiplicative, independent of gluing order, conjugate under reflection and continuous on positive cylinder loops. Require positive trace Gram matrices for all finite families of parallel diagrams. See P4-PROJECT for the exact operations.
+
+## P2-modes
+
+**Unitary Virasoro pair on the graded domain** · $L_j,\bar L_j$, $h,\bar h$, $g_{\alpha,s}$
+
+On the algebraic sum of the finite joint weight spaces require $[L_j,L_k]=(j-k)L_{j+k}+c_L(j^3-j)\delta_{j+k,0}I/12$ and $L_j^*=L_{-j}$ as a pairing identity there. Require the barred relations with $c_R$ and all cross commutators zero. The zero modes act by $h,\bar h$ respectively. A simultaneous primary is a joint weight vector killed by every strictly positive mode of both families.
 
 ## ER
 
@@ -401,3 +408,9 @@ Free compact bosons with constant positive metric and skew two-form. Use the tor
 [Shapiro, Functional Analysis, Princeton MAT520](https://web.math.princeton.edu/~js129/PDFs/teaching/MAT520_fall_2024/MAT520_Lecture_Notes.pdf#page=121) · §§10.2–10.4, spectral measures and bounded measurable functional calculus
 
 Spectral resolution of a bounded self-adjoint operator, including the scalar measures of vectors and strong convergence for uniformly bounded pointwise limits.
+
+## P2-Ast
+
+[Astashkevich, structure of Verma modules over Virasoro and Neveu–Schwarz algebras](https://arxiv.org/pdf/hep-th/9511032#page=2) · §§2.1–2.2, PDF pp. 2–5, basis and contravariant form
+
+The ordered negative-mode basis of the induced module and the highest-coefficient pairing. Negate both the source modes and its central generator to match the ascending-weight convention. No determinant or submodule classification imported.

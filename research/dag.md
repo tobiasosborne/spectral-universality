@@ -36,6 +36,8 @@ flowchart LR
   T0 --> B1
   P2-C["P2-C · Any unbounded orders<br/>proposed"]
   P2-S --> P2-C
+  P2-V["P2-V · Virasoro pair inversion<br/>proposed"]
+  P2-S --> P2-V
   P6-SEP["P6-SEP · Separable replica state<br/>proposed"]
   P6-ARC --> P6-SEP
   P3-TORUS["P3-TORUS · Torus words<br/>proposed"]
@@ -303,6 +305,14 @@ Use all transitive permutation triples, a common metric convention and continuit
 One explicitly chosen cyclic skew word per large allowed index, plus the four-copy reference. Requires the oriented ratio law and a scalar turn, or samples supplied in the specified basis.
 
 [P2-S](#p2-s) · [P2-trace](glossary.md#p2-trace) · [P2-sample](glossary.md#p2-sample) · [rectangle](glossary.md#rectangle) · [replica](glossary.md#replica)
+
+## P2-V
+
+**Proposed** · [Do the joint counts give all Virasoro primaries and their null relations?](proofs/phase-02/virasoro.md)
+
+An exact recursive necessary and sufficient test for the existence of a unitary graded representation of the two commuting Virasoro algebras. Gives its equivalence class at specified central charges. Local field structure needs additional input.
+
+[P2-S](#p2-s) · [P2-trace](glossary.md#p2-trace) · [P2-modes](glossary.md#p2-modes) · [P2-Ast](glossary.md#p2-ast)
 
 ## P6-SEP
 

@@ -132,3 +132,8 @@ statement = '''Set $q(t)=\mathcal Z(\operatorname{cl} C_t)$, finite and continuo
 term = "Collared scalar datum"
 symbols = ["P4-scalar", "P4-cylinder", "P4-kernel", "P4-energy", "P4-filter"]
 statement = '''Finite lists of typed input and output circles admit all like-type output-to-input gluings, relabelling, reflection, finite disjoint union and positive self-adjoint cylinders of additive length. Each leg can expose a positive collar while leaving a genuine piece. Closed values are unital, multiplicative, independent of gluing order, conjugate under reflection and continuous on positive cylinder loops. Require positive trace Gram matrices for all finite families of parallel diagrams. See P4-PROJECT for the exact operations.'''
+
+[P2-modes]
+term = "Unitary Virasoro pair on the graded domain"
+symbols = ["P2-generators", "P2-weights", "P2-joint"]
+statement = '''On the algebraic sum of the finite joint weight spaces require $[L_j,L_k]=(j-k)L_{j+k}+c_L(j^3-j)\delta_{j+k,0}I/12$ and $L_j^*=L_{-j}$ as a pairing identity there. Require the barred relations with $c_R$ and all cross commutators zero. The zero modes act by $h,\bar h$ respectively. A simultaneous primary is a joint weight vector killed by every strictly positive mode of both families.'''

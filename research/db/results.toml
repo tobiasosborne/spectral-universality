@@ -416,3 +416,12 @@ scope = "Arbitrary typed collared scalar data. Recover all projected matchings b
 uses = ["P4-HEAT"]
 inputs = ["P4-collared", "P4-cycles"]
 file = "proofs/phase-04/projectors.md"
+
+[P2-V]
+label = "Virasoro pair inversion"
+question = "Do the joint counts give all Virasoro primaries and their null relations?"
+status = "proposed"
+scope = '''An exact recursive necessary and sufficient test for the existence of a unitary graded representation of the two commuting Virasoro algebras. Gives its equivalence class at specified central charges. Local field structure needs additional input.'''
+uses = ["P2-S"]
+inputs = ["P2-trace", "P2-modes", "P2-Ast"]
+file = "proofs/phase-02/virasoro.md"

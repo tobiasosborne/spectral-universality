@@ -178,3 +178,9 @@ title = "Shapiro, Functional Analysis, Princeton MAT520"
 url = "https://web.math.princeton.edu/~js129/PDFs/teaching/MAT520_fall_2024/MAT520_Lecture_Notes.pdf#page=121"
 locator = "§§10.2–10.4, spectral measures and bounded measurable functional calculus"
 scope = "Spectral resolution of a bounded self-adjoint operator, including the scalar measures of vectors and strong convergence for uniformly bounded pointwise limits."
+
+[P2-Ast]
+title = "Astashkevich, structure of Verma modules over Virasoro and Neveu–Schwarz algebras"
+url = "https://arxiv.org/pdf/hep-th/9511032#page=2"
+locator = "§§2.1–2.2, PDF pp. 2–5, basis and contravariant form"
+scope = '''The ordered negative-mode basis of the induced module and the highest-coefficient pairing. Negate both the source modes and its central generator to match the ascending-weight convention. No determinant or submodule classification imported.'''
