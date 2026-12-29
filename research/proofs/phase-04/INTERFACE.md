@@ -67,3 +67,10 @@ and the geometric background SV and BR. A continuous scalar alone fails
 to imply reflection positivity even at the one-state torus trace. The
 next input is the full family of Gram matrices of fillings with matching
 static germs, including disconnected seams.
+
+[P4-EULER](euler.md) supplies I, III and VIII with an explicit calibration
+using only spheres of degree at most the largest cycle length, conditional
+on equation (1) there. It imports P3-TRIPLE. Even complex nonzero local
+factors need no sign choice. An independent sphere normalization is needed
+for the absolute Euler scale. The full smooth metric conversion remains
+an input.

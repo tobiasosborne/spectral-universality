@@ -29,6 +29,8 @@ flowchart LR
   P6-ARC --> P6-SEP
   P3-TORUS["P3-TORUS · Torus words<br/>proposed"]
   P3-TRIPLE --> P3-TORUS
+  P4-EULER["P4-EULER · Euler ambiguity<br/>proposed"]
+  P3-TRIPLE --> P4-EULER
   S2["S2 · Finite precision<br/>open"]
   T1 --> S2
   S1 --> S2
@@ -211,6 +213,14 @@ Positive type with diagonal normalization and disjoint multiplication. Vanishing
 All Euclidean triples, including the converse, marked periods, sublattice rotations, deck weights over both bases and unmarked source equivalence. No lattice limit.
 
 [P3-TRIPLE](#p3-triple) · [P3-periods](glossary.md#p3-periods) · [P3-relative](glossary.md#p3-relative) · [rectangle](glossary.md#rectangle)
+
+## P4-EULER
+
+**Proposed** · [Can sphere experiments remove unknown complex cycle factors?](proofs/phase-04/euler.md)
+
+Fixed connected words with known metric conversion and common nonzero cycle factors. Laurent calibration, zero-safe targets and an exact positive Euler ambiguity of the functor.
+
+[P3-TRIPLE](#p3-triple) · [replica](glossary.md#replica) · [P4-frame](glossary.md#p4-frame)
 
 ## S2
 

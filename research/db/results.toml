@@ -209,3 +209,12 @@ scope = '''All Euclidean triples, including the converse, marked periods, sublat
 uses = ["P3-TRIPLE"]
 inputs = ["P3-periods","P3-relative","rectangle"]
 file = "proofs/phase-03/torus.md"
+
+[P4-EULER]
+label = "Euler ambiguity"
+question = "Can sphere experiments remove unknown complex cycle factors?"
+status = "proposed"
+scope = "Fixed connected words with known metric conversion and common nonzero cycle factors. Laurent calibration, zero-safe targets and an exact positive Euler ambiguity of the functor."
+uses = ["P3-TRIPLE"]
+inputs = ["replica", "P4-frame"]
+file = "proofs/phase-04/euler.md"
