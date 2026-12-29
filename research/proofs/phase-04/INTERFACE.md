@@ -259,3 +259,11 @@ identified. Equations (45)–(48) require spanning charged lists,
 two-field Gram data and the complex ordered trivalent contractions
 with the neutral arrow. They determine the algebra object in the
 same orientation as PR8 §4. P4-ORBIT handles the basis-free option.
+
+**M1 extension theorem.** [P4-MARK](marked-extension.md) uses
+P4-CHANNEL on the specified generated extension class. Finite trivalent
+measurements determine adjoints, all mixed neutral words, the local
+inclusion (49), and connected time if it implements the given neutral
+action and geometry. The relative symmetry group has order at most
+$\sum_x(\dim\mathcal F(x))^2$. No abstract extension existence is
+assumed for arbitrary numerical inputs.

@@ -1640,3 +1640,12 @@ scope = "Explicit Airy matrices, contour orientation, small-norm estimates and t
 uses = ["P5-GFUN"]
 inputs = ["P5-gap", "P5-AIMATCH"]
 file = "proofs/phase-05/gap-matching.md"
+
+[P4-MARK]
+label = "Oriented extension"
+question = "Do the finite charged product tensors determine an entire generated inclusion?"
+status = "proposed"
+scope = "Specified neutral category and transporters, full finite field spaces, neutral vacuum copy and generation (49). Reconstruct all mixed moments and the vacuum inclusion. Relative gauge is finite and connected dynamics are unique when supplied compatibly."
+uses = ["P4-CHANNEL", "P4-SECTORS"]
+inputs = ["P4-mixed", "P4-localized"]
+file = "proofs/phase-04/marked-extension.md"
