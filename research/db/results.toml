@@ -1973,3 +1973,12 @@ scope = "Common graded basis, exact spin multiplicities, geometric operator prod
 uses = ["P8-CIRCLE","P8-TILE","P8-CHART","P8-RATIO","P8-BLOCK","P8-ORBIT","P8-DEG","P8-SEW","P8-WORD","P8-RAW","P8-WIND","P8-SEP","P8-SPIN","P1-LIFT"]
 inputs = ["P4-representation","P4-expansion","P8-orbitBall","P8-readout","P8-squareDiagram","circle"]
 file = "proofs/phase-08/products.md"
+
+[P1-GROUND]
+label = "Ground states and dynamics"
+question = "Can all calibrated amplitudes and the usual raw powers coexist with incorrect dynamics?"
+status = "proposed"
+scope = "Under ordinary boundary sewing, a finite library of position- and size-dependent bounded-range qubit projectors gives unique ground states with every fixed-word limit and exponentially many near-zero levels. No fixed translation-invariant interaction."
+uses = ["P1-BLOCK","P1-GRID","P1-MOVE","P1-SLOTS","P1-CLOCK","P1-PROGRAM","P1-SHAPE","P1-CAL","P1-LIFT","P1-THERM"]
+inputs = ["replica","circle","P1-exterior","P4-frame"]
+file = "proofs/phase-01/ground.md"

@@ -260,3 +260,14 @@ sector projections, metric response and trace law.
   matching a prescribed log slope times $k-1/k$ simultaneously
   at every fixed cycle length $k$, uniformly across macroscopic
   cut positions. The physical arrangement of the program varies.
+
+- **[P1-GROUND](ground.md)** imports P1-BLOCK, P1-GRID, P1-MOVE,
+  P1-SLOTS, P1-CLOCK, P1-PROGRAM, P1-SHAPE, P1-CAL, P1-LIFT and
+  P1-THERM. Under the ordinary boundary theory hypotheses, the
+  calibrated amplitudes at all macroscopic cuts occur in unique
+  ground states of bounded-range qubit Hamiltonians, from a finite
+  library with site- and size-dependent programs. Raw powers can
+  be canonical or independently chosen. Exponentially many
+  near-zero levels obstruct identification with that target's
+  dynamics. This is distinct from a single translation-invariant
+  critical Hamiltonian.

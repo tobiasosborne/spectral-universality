@@ -684,6 +684,17 @@ flowchart LR
   P4-MOBIUS --> P4-VIR
   P4-JET --> P4-VIR
   P4-ANNULUS --> P4-VIR
+  P1-GROUND["P1-GROUND · Ground states and dynamics<br/>proposed"]
+  P1-BLOCK --> P1-GROUND
+  P1-GRID --> P1-GROUND
+  P1-MOVE --> P1-GROUND
+  P1-SLOTS --> P1-GROUND
+  P1-CLOCK --> P1-GROUND
+  P1-PROGRAM --> P1-GROUND
+  P1-SHAPE --> P1-GROUND
+  P1-CAL --> P1-GROUND
+  P1-LIFT --> P1-GROUND
+  P1-THERM --> P1-GROUND
   P5-CONST["P5-CONST · Higher gap constant<br/>proposed"]
   P5-GFUN --> P5-CONST
   P5-GAPDER --> P5-CONST
@@ -2434,6 +2445,14 @@ P1-REFINE and P1-PLANE at a fixed trial suffice. The raw candidate is a downstre
 Smooth conformal sewing and finite-energy geometric states. A two-sided deformed-disc identity gives the opposite-mode brackets and the commuting pair with charges equal to the Weyl coefficient.
 
 [P4-CIRCLE](#p4-circle) · [P4-FIELD](#p4-field) · [P4-OPE](#p4-ope) · [P4-MOBIUS](#p4-mobius) · [P4-JET](#p4-jet) · [P4-ANNULUS](#p4-annulus) · [P4-radial](glossary.md#p4-radial) · [P4-expansion](glossary.md#p4-expansion) · [P2-modes](glossary.md#p2-modes)
+
+## P1-GROUND
+
+**Proposed** · [Can all calibrated amplitudes and the usual raw powers coexist with incorrect dynamics?](proofs/phase-01/ground.md)
+
+Under ordinary boundary sewing, a finite library of position- and size-dependent bounded-range qubit projectors gives unique ground states with every fixed-word limit and exponentially many near-zero levels. No fixed translation-invariant interaction.
+
+[P1-BLOCK](#p1-block) · [P1-GRID](#p1-grid) · [P1-MOVE](#p1-move) · [P1-SLOTS](#p1-slots) · [P1-CLOCK](#p1-clock) · [P1-PROGRAM](#p1-program) · [P1-SHAPE](#p1-shape) · [P1-CAL](#p1-cal) · [P1-LIFT](#p1-lift) · [P1-THERM](#p1-therm) · [replica](glossary.md#replica) · [circle](glossary.md#circle) · [P1-exterior](glossary.md#p1-exterior) · [P4-frame](glossary.md#p4-frame)
 
 ## P5-CONST
 
