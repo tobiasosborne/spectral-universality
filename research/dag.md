@@ -142,6 +142,14 @@ Oriented Belyi values at fixed words, Euler and smooth Weyl convention, consiste
 
 [replica](glossary.md#replica) · [P3-relative](glossary.md#p3-relative) · [P4-frame](glossary.md#p4-frame) · [SV](glossary.md#sv) · [BR](glossary.md#br) · [P4-UNIF](glossary.md#p4-unif)
 
+## P7-X
+
+**Proposed** · [Which extra spectral data are equivalent to the full charged lift?](proofs/phase-07/sector-lift.md)
+
+Trace-norm alignment modulo charge-preserving isometries. Counting even with one parity test is insufficient. Off-diagonal dephasing can preserve the full point process.
+
+[charge](glossary.md#charge) · [P7-product](glossary.md#p7-product) · [P7-Ai](glossary.md#p7-ai) · [KR](glossary.md#kr) · [BC](glossary.md#bc)
+
 ## T1
 
 **Open** · [Do all the thermal moment limits hold for a specified critical family?](2026-12-29/replicas.tex)

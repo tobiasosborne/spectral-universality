@@ -173,3 +173,12 @@ scope = '''One explicitly chosen cyclic skew word per large allowed index, plus 
 uses = ["P2-S"]
 inputs = ["P2-trace", "P2-sample", "rectangle", "replica"]
 file = "proofs/phase-02/indices.md"
+
+[P7-X]
+label = "Charged lift"
+question = "Which extra spectral data are equivalent to the full charged lift?"
+status = "proposed"
+scope = "Trace-norm alignment modulo charge-preserving isometries. Counting even with one parity test is insufficient. Off-diagonal dephasing can preserve the full point process."
+uses = []
+inputs = ["charge", "P7-product", "P7-Ai", "KR", "BC"]
+file = "proofs/phase-07/sector-lift.md"

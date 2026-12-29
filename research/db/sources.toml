@@ -100,3 +100,9 @@ title = "Rivière, PCMI lectures on weak immersions of surfaces"
 url = "https://people.math.ethz.ch/~riviere/pdf/books/Lectures_ParkCity.pdf#page=39"
 locator = "Lecture 1, Theorems 2.17 and 2.18"
 scope = "Compact uniformization, with a constant rescaling to fix Gaussian curvature on the sphere and in genus at least two."
+
+[P7-Ai]
+title = "NIST DLMF, Airy functions"
+url = "https://dlmf.nist.gov/9.7#E5"
+locator = "§9.5 (9.5.1), (9.5.4) and §9.7 (9.7.5)–(9.7.6)"
+scope = "Oscillatory and contour representations and positive-axis asymptotics of the Airy function and its derivative."

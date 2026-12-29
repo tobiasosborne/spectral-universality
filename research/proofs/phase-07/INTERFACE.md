@@ -43,7 +43,14 @@ arguments. This handoff supplies no premise by itself.
 | P7-CONF | Rescaled auxiliary systems with matching across sectors | Controlled confluence, normalization and a test of the claimed renormalization rule |
 | P7-WAVE | A wave scaling map and marked monodromy | Predictions at a second realization with error and domain of validity |
 
-IDs are reservations until registered. Work fixes the probe before removing
+[P7-X](sector-lift.md) is proposed. It gives the extra block-spectral
+condition, the closed-disc bound and two independent obstructions. The
+next step keeps both spin configurations in the removal expansion.
+For VI the local version of transfer will require positivity with arbitrary
+spectators and support-preserving adjoints. A trace prediction alone
+requires only a positive realization of the measured state.
+
+Other IDs are reservations until registered. Work fixes the probe before removing
 the regulator unless a simultaneous limit is stated. The split between
 observable and analytic data, and any independently needed input for a new
 realization, must remain visible. In particular a determinantal counting

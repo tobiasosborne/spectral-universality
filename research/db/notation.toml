@@ -114,3 +114,7 @@ type = 'Complex amplitude of a compact oriented closed smooth metric surface, wi
 [P4-weyl]
 symbol = 'L_h(u)'
 type = 'Real logarithmic Weyl multiplier for a smooth surface metric $h$ and a real smooth exponent $u$'
+
+[P7-state]
+symbol = 'R(K)'
+type = 'Gauge-invariant fermionic independent occupation density operator with one-particle covariance $K$'

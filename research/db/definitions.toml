@@ -62,3 +62,8 @@ statement = '''Specify the line, frames, scalar transition ratios, analytic cont
 term = "Sphere-normalized closed amplitude"
 symbols = ["P4-scalar", "P4-weyl", "torus"]
 statement = '''Use unit round sphere value one, flat unit-area torus and curvature $-1$ in genus at least two. Remove the Euler factor $Z(S^2,h_0)^{1-g}$ at genus $g$ with $h_0$ unit round and $Z(S^2,h_0)>0$. For closed smooth metrics impose $\mathcal Z(e^{2u}h)=e^{L_h(u)}\mathcal Z(h)$ with $L_h(u)=(c/24\pi)\int(|du|_h^2+R_h u)\,dA_h$, scalar curvature $R_h$ and $c_L=c_R=c$. No area term or gravitational anomaly.'''
+
+[P7-product]
+term = "Independent occupation state"
+symbols = ["P7-state", "charged"]
+statement = '''For a positive trace-class contraction $K$ take the density operator diagonal in its exterior occupation basis with independent Bernoulli probabilities given by the eigenvalues of $K$. Use total particle number as charge, including the empty occupation of charge zero.'''

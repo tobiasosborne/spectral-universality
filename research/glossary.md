@@ -36,6 +36,7 @@ and [sources](db/sources.toml). See [claims and dependencies](dag.md).
 | `P5-tau` | $\mathcal T$ | Nonzero meromorphic tau section in given local frames, or its scalar in a specified global frame |
 | `P4-scalar` | $\mathcal Z$ | Complex amplitude of a compact oriented closed smooth metric surface, with one on the empty surface |
 | `P4-weyl` | $L_h(u)$ | Real logarithmic Weyl multiplier for a smooth surface metric $h$ and a real smooth exponent $u$ |
+| `P7-state` | $R(K)$ | Gauge-invariant fermionic independent occupation density operator with one-particle covariance $K$ |
 
 ## edge
 
@@ -114,6 +115,12 @@ Specify the line, frames, scalar transition ratios, analytic continuation paths 
 **Sphere-normalized closed amplitude** · $\mathcal Z$, $L_h(u)$, $Z(\tau)$
 
 Use unit round sphere value one, flat unit-area torus and curvature $-1$ in genus at least two. Remove the Euler factor $Z(S^2,h_0)^{1-g}$ at genus $g$ with $h_0$ unit round and $Z(S^2,h_0)>0$. For closed smooth metrics impose $\mathcal Z(e^{2u}h)=e^{L_h(u)}\mathcal Z(h)$ with $L_h(u)=(c/24\pi)\int(|du|_h^2+R_h u)\,dA_h$, scalar curvature $R_h$ and $c_L=c_R=c$. No area term or gravitational anomaly.
+
+## P7-product
+
+**Independent occupation state** · $R(K)$, $Z_n(\zeta)$
+
+For a positive trace-class contraction $K$ take the density operator diagonal in its exterior occupation basis with independent Bernoulli probabilities given by the eigenvalues of $K$. Use total particle number as charge, including the empty occupation of charge zero.
 
 ## ER
 
@@ -216,3 +223,9 @@ Trace ideals, eigenvalue and exterior power formulas, log series, finite-rank ap
 [Rivière, PCMI lectures on weak immersions of surfaces](https://people.math.ethz.ch/~riviere/pdf/books/Lectures_ParkCity.pdf#page=39) · Lecture 1, Theorems 2.17 and 2.18
 
 Compact uniformization, with a constant rescaling to fix Gaussian curvature on the sphere and in genus at least two.
+
+## P7-Ai
+
+[NIST DLMF, Airy functions](https://dlmf.nist.gov/9.7#E5) · §9.5 (9.5.1), (9.5.4) and §9.7 (9.7.5)–(9.7.6)
+
+Oscillatory and contour representations and positive-axis asymptotics of the Airy function and its derivative.
