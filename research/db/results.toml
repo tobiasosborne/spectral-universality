@@ -605,3 +605,12 @@ scope = '''Exact sparse-sample invariants are global reflection, folded counts a
 uses = ["P2-S", "P2-F"]
 inputs = ["P2-trace", "P2-sample", "P2-Nar", "replica"]
 file = "proofs/phase-02/orientation.md"
+
+[P8-COST]
+label = "Sharp rectangular costs"
+question = "Can one match preparation, site and raw precision bounds with actual finite spin states?"
+status = "proposed"
+scope = "Power-law uniform bias and divisor hypotheses, rectangular signs or adversarial raw precision. Matching logarithmic asymptotics for a scalar class and, under a stated sufficient exponent condition, pure qubit states on equal arcs. No common Hamiltonian."
+uses = ["P8-LOW","P8-RAW","R1"]
+inputs = ["P8-readout","P8-box","operator","rectangle"]
+file = "proofs/phase-08/cost.md"

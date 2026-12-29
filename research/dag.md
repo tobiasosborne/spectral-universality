@@ -105,6 +105,10 @@ flowchart LR
   P6-EXT["P6-EXT · Partial realization<br/>proposed"]
   P6-NET --> P6-EXT
   P6-CONE --> P6-EXT
+  P8-COST["P8-COST · Sharp rectangular costs<br/>proposed"]
+  P8-LOW --> P8-COST
+  P8-RAW --> P8-COST
+  R1 --> P8-COST
   P4-SEW["P4-SEW · Sewing construction<br/>proposed"]
   P4-HEAT --> P4-SEW
   P4-PROJECT --> P4-SEW
@@ -624,6 +628,14 @@ Conditional on McNamara–Wang v1, calibrated values and the full reflection tes
 Countable polynomial and positive-collar observations at a fixed signed spectrum. A finite polynomial hierarchy is exact with grade preparation bounds. Without bounds use an infinite branch, with no claimed decision rate.
 
 [P6-NET](#p6-net) · [P6-CONE](#p6-cone) · [P6-cylinder](glossary.md#p6-cylinder) · [P2-trace](glossary.md#p2-trace)
+
+## P8-COST
+
+**Proposed** · [Can one match preparation, site and raw precision bounds with actual finite spin states?](proofs/phase-08/cost.md)
+
+Power-law uniform bias and divisor hypotheses, rectangular signs or adversarial raw precision. Matching logarithmic asymptotics for a scalar class and, under a stated sufficient exponent condition, pure qubit states on equal arcs. No common Hamiltonian.
+
+[P8-LOW](#p8-low) · [P8-RAW](#p8-raw) · [R1](#r1) · [P8-readout](glossary.md#p8-readout) · [P8-box](glossary.md#p8-box) · [operator](glossary.md#operator) · [rectangle](glossary.md#rectangle)
 
 ## P4-SEW
 

@@ -101,3 +101,11 @@ reservations until registered. No independent review is claimed.
   radius. For II, these lower bounds permit a fixed known vacuum in
   the interior range. They address a spectral oracle without modular
   or local-field restrictions.
+
+* [P8-COST](cost.md) combines P8-LOW, P8-RAW and R1. For I, given
+  the power-law envelope (1) it gives sharp simultaneous-copy,
+  preparation, site and raw precision laws (2) in a rectangular
+  access model. Steps 5–6 also realize the hard instances by pure
+  qubit states at equal cuts. They do not have a specified common
+  local dynamics. For VI, the realization sets the divisor
+  independently in a stated interval.
