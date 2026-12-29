@@ -776,3 +776,12 @@ scope = "Any complex rank. Residue exponents with actual shifts, right monodromy
 uses = []
 inputs = ["P5-regularData", "P5-DM"]
 file = "proofs/phase-05/levelt.md"
+
+[P4-SPIN]
+label = "Spin to sewing"
+question = "Do smooth compatible calibrated spin limits already supply the whole collared representation?"
+status = "proposed"
+scope = "One ordered arc triple, complex calibrated limits at cycles of lengths 1, 2 and 4, scalar Weyl and Cauchy tests. Uses the simultaneous seam argument and derives heat tests without a prior Hilbert or reflection-positivity input."
+uses = ["P1-CAL", "P1-RP", "P3-COLLAR", "P4-CLOSED", "P4-SEW", "P4-CIRCLE", "P4-FIELD"]
+inputs = ["replica", "P3-relative", "P4-frame", "P4-collared", "P4-representation"]
+file = "proofs/phase-04/spin-sewing.md"

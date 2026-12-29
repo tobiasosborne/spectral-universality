@@ -132,3 +132,11 @@ For V and VII it supplies complex polarized insertions in chosen
 holomorphic chart germs, metric factors and an adjoint, at separated
 points. It does not choose a holomorphic block decomposition or
 background gauge sources.
+
+**Spin application.** [P4-SPIN](spin-sewing.md) imports P1-CAL,
+P1-RP, P3-COLLAR, P4-SEW, P4-CIRCLE and P4-FIELD. It only needs
+lengths $1,2,4$ at arbitrary fixed degree. See (10) for the numerical
+hypotheses. Smooth compatibility is independent. P1-RP supplies the
+positive trace pairings on all finite matchings, including cylinders,
+and geometry supplies collar shortening. There is no separate Hilbert
+or heat-trace input, nor any use of P4-SPIN upstream.

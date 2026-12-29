@@ -205,6 +205,14 @@ flowchart LR
   P7-TRUNC --> P7-PAR
   P7-X --> P7-PAR
   P5-AENT --> P7-PAR
+  P4-SPIN["P4-SPIN · Spin to sewing<br/>proposed"]
+  P1-CAL --> P4-SPIN
+  P1-RP --> P4-SPIN
+  P3-COLLAR --> P4-SPIN
+  P4-CLOSED --> P4-SPIN
+  P4-SEW --> P4-SPIN
+  P4-CIRCLE --> P4-SPIN
+  P4-FIELD --> P4-SPIN
 ```
 
 ## A1
@@ -902,3 +910,11 @@ Any finite list of finite-energy states in disjoint chart germs on a compact sur
 From the static germ (4.40), an explicit absolutely convergent coefficient at order $\ell^{-1}$ and $O(\ell^{-3/2})$ remainder. Strict negative sign if every limiting occupation lies below one half.
 
 [P7-PAIR](#p7-pair) · [P7-EDGE](#p7-edge) · [P7-TRUNC](#p7-trunc) · [P7-X](#p7-x) · [P5-AENT](#p5-aent) · [P7-front](glossary.md#p7-front) · [P7-KRS](glossary.md#p7-krs) · [charge](glossary.md#charge)
+
+## P4-SPIN
+
+**Proposed** · [Do smooth compatible calibrated spin limits already supply the whole collared representation?](proofs/phase-04/spin-sewing.md)
+
+One ordered arc triple, complex calibrated limits at cycles of lengths 1, 2 and 4, scalar Weyl and Cauchy tests. Uses the simultaneous seam argument and derives heat tests without a prior Hilbert or reflection-positivity input.
+
+[P1-CAL](#p1-cal) · [P1-RP](#p1-rp) · [P3-COLLAR](#p3-collar) · [P4-CLOSED](#p4-closed) · [P4-SEW](#p4-sew) · [P4-CIRCLE](#p4-circle) · [P4-FIELD](#p4-field) · [replica](glossary.md#replica) · [P3-relative](glossary.md#p3-relative) · [P4-frame](glossary.md#p4-frame) · [P4-collared](glossary.md#p4-collared) · [P4-representation](glossary.md#p4-representation)
