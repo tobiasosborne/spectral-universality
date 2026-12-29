@@ -172,3 +172,10 @@ large indices require the sewing anomaly calculation.
 multiplier directly from four smooth sphere amplitudes in P4-frame.
 It has no spectral or sewing imports. The normalization is equation
 (23), with a trivial factor at $n=1$.
+
+[P4-VIR](virasoro.md) uses P4-CIRCLE, P4-FIELD, P4-OPE, P4-MOBIUS,
+P4-JET and P4-ANNULUS. It derives both full Virasoro algebras with
+$c_L=c_R=c$ on the algebraic core, in the same basis as the product
+tensors. In particular II can use P2-V without assuming an additional
+unrelated action. Equation (28) exhibits the central multiplier and
+its domain.

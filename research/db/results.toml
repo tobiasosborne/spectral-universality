@@ -1037,3 +1037,12 @@ scope = "Neutral regular paths of any fixed unitary fusion category. A norm pair
 uses = ["P6-PATH", "P6-FIVE", "P6-GAP"]
 inputs = ["P6-paths"]
 file = "proofs/phase-06/cut.md"
+
+[P4-VIR]
+label = "Virasoro pair"
+question = "Does the Weyl anomaly give both Virasoro central terms in the product basis?"
+status = "proposed"
+scope = "Smooth conformal sewing and finite-energy geometric states. A two-sided deformed-disc identity gives the opposite-mode brackets and the commuting pair with charges equal to the Weyl coefficient."
+uses = ["P4-CIRCLE", "P4-FIELD", "P4-OPE", "P4-MOBIUS", "P4-JET", "P4-ANNULUS"]
+inputs = ["P4-radial", "P4-expansion", "P2-modes"]
+file = "proofs/phase-04/virasoro.md"

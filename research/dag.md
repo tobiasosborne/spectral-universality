@@ -30,6 +30,7 @@ flowchart LR
   P5-SECTOR["P5-SECTOR · Canonical sectors<br/>proposed"]
   P5-LEVELT["P5-LEVELT · Resonant flags<br/>proposed"]
   P6-PATH["P6-PATH · Fusion path cut<br/>proposed"]
+  P4-ANNULUS["P4-ANNULUS · Spherical sewing anomaly<br/>proposed"]
   P2-R["P2-R · Sparse positive moments<br/>proposed"]
   R1 --> P2-R
   P8-RAW["P8-RAW · Shot and size costs<br/>proposed"]
@@ -335,6 +336,13 @@ flowchart LR
   P4-MOBIUS --> P4-JET
   P4-OPE --> P4-JET
   P4-FIELD --> P4-JET
+  P4-VIR["P4-VIR · Virasoro pair<br/>proposed"]
+  P4-CIRCLE --> P4-VIR
+  P4-FIELD --> P4-VIR
+  P4-OPE --> P4-VIR
+  P4-MOBIUS --> P4-VIR
+  P4-JET --> P4-VIR
+  P4-ANNULUS --> P4-VIR
 ```
 
 ## A1
@@ -1264,3 +1272,11 @@ Any trial passing the fixed-word tests has the coefficient determined by (20). H
 Centred holomorphic embeddings on the finite-energy core. Derive finite-jet representations, the two nonnegative mode algebras and translation brackets, with adjoints. Mixed large indices are separate.
 
 [P4-MOBIUS](#p4-mobius) · [P4-OPE](#p4-ope) · [P4-FIELD](#p4-field) · [P4-radial](glossary.md#p4-radial) · [P2-modes](glossary.md#p2-modes)
+
+## P4-VIR
+
+**Proposed** · [Does the Weyl anomaly give both Virasoro central terms in the product basis?](proofs/phase-04/virasoro.md)
+
+Smooth conformal sewing and finite-energy geometric states. A two-sided deformed-disc identity gives the opposite-mode brackets and the commuting pair with charges equal to the Weyl coefficient.
+
+[P4-CIRCLE](#p4-circle) · [P4-FIELD](#p4-field) · [P4-OPE](#p4-ope) · [P4-MOBIUS](#p4-mobius) · [P4-JET](#p4-jet) · [P4-ANNULUS](#p4-annulus) · [P4-radial](glossary.md#p4-radial) · [P4-expansion](glossary.md#p4-expansion) · [P2-modes](glossary.md#p2-modes)
