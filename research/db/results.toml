@@ -1334,3 +1334,12 @@ scope = "Real analytic additive Hankel squares with the stated decay. The determ
 uses = ["P5-HANKEL"]
 inputs = ["P5-hankelData", "P5-FRED", "edge"]
 file = "proofs/phase-05/crossings.md"
+
+[P3-ACTION]
+label = "Arithmetic obstruction"
+question = "Which dessin actions preserve the physical normalizations?"
+status = "proposed"
+scope = '''Exact criteria for finite, local-factor and calibrated universal probes. Galois conjugation preserves algebraic towers but, outside identity and complex conjugation, fails even continuity on a nonconstant amplitude. Explicit eight-copy strict inequality under positive central charge and modular inversion.'''
+uses = ["P3-TRIPLE","P3-LIFT","P3-PRODUCT","P3-JOINT"]
+inputs = ["replica","P4-frame","SV","circle"]
+file = "proofs/phase-03/actions.md"

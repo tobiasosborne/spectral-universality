@@ -451,6 +451,11 @@ flowchart LR
   P7-CP --> P7-FUSE
   P4-SEW --> P7-FUSE
   P4-OPE --> P7-FUSE
+  P3-ACTION["P3-ACTION · Arithmetic obstruction<br/>proposed"]
+  P3-TRIPLE --> P3-ACTION
+  P3-LIFT --> P3-ACTION
+  P3-PRODUCT --> P3-ACTION
+  P3-JOINT --> P3-ACTION
   P4-VIR["P4-VIR · Virasoro pair<br/>proposed"]
   P4-CIRCLE --> P4-VIR
   P4-FIELD --> P4-VIR
@@ -1644,6 +1649,14 @@ Centred holomorphic embeddings on the finite-energy core. Derive finite-jet repr
 Separated marked seams with positive fixed collars. Commuting residues, one generic ray, and explicit information loss at coincident energies. Finite changes of block basis require a joint span and marked paths.
 
 [P7-CALC](#p7-calc) · [P7-CP](#p7-cp) · [P4-SEW](#p4-sew) · [P4-OPE](#p4-ope) · [P7-marked](glossary.md#p7-marked) · [P4-collared](glossary.md#p4-collared)
+
+## P3-ACTION
+
+**Proposed** · [Which dessin actions preserve the physical normalizations?](proofs/phase-03/actions.md)
+
+Exact criteria for finite, local-factor and calibrated universal probes. Galois conjugation preserves algebraic towers but, outside identity and complex conjugation, fails even continuity on a nonconstant amplitude. Explicit eight-copy strict inequality under positive central charge and modular inversion.
+
+[P3-TRIPLE](#p3-triple) · [P3-LIFT](#p3-lift) · [P3-PRODUCT](#p3-product) · [P3-JOINT](#p3-joint) · [replica](glossary.md#replica) · [P4-frame](glossary.md#p4-frame) · [SV](glossary.md#sv) · [circle](glossary.md#circle)
 
 ## P4-VIR
 
