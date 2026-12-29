@@ -102,3 +102,8 @@ statement = '''On $\mathbb Z$ use bond $\sigma^1\otimes\sigma^1+\sigma^2\otimes\
 term = "Cylindrical exterior"
 symbols = ["P1-vacuum","P1-geometry","P1-weight","P4-scalar","P4-weyl","hamiltonian"]
 statement = '''In target coordinates $z_p$ take metric $|dz_p|^2/|z_p|^2$ near the removed discs of radii $R_p$. Lift the exterior and insert the unit vacuum with phase of a smooth radial cap on every circle. Divide by the $n$th power of the one-sheet value. Then $\mathcal V_w(R)=G_w(R)\mathcal Z(X,h_X)$ under P1-FRAME, using its equation (1) for the smooth cap and double Weyl integrals.'''
+
+[P8-box]
+term = "Spectral box"
+symbols = ["P8-eigenlist", "P8-sums", "P8-radius", "thermal", "density"]
+statement = '''For order $M$ and real observations $y_k$ require $|y_k-s_k|\le\epsilon_k$ for $1\le k\le M$, where $s_k=\sum_j p_j^k$ and $\sum_j p_j\le1$. In the trace-one specialization, including $\omega$ or $\Omega_N$, use $s_1=1$ exactly. A known missing trace at zero in a weak limit must be removed from the first moment before using these power sums.'''

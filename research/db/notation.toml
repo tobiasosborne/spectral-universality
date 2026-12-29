@@ -170,3 +170,15 @@ type = 'Positive conversion from a sphere-normalized smooth scalar to the vacuum
 [P1-weight]
 symbol = 'x_\ell'
 type = 'Total twist dimension $c(\ell-1/\ell)/12$ of a cycle of length $\ell$'
+
+[P8-eigenlist]
+symbol = 'p_j'
+type = 'Ordered nonincreasing weights with repetitions, padded by zeros, of a positive operator of trace at most one. Index $j=1$ is the largest.'
+
+[P8-sums]
+symbol = 's_k'
+type = 'Power sum of order $k\ge1$ of the ordered weights, including repetitions'
+
+[P8-radius]
+symbol = '\epsilon_k'
+type = 'Nonnegative absolute error bound on a power sum, including all specified sources of error'

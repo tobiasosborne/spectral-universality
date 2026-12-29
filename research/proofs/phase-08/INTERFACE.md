@@ -71,3 +71,11 @@ reservations until registered. No independent review is claimed.
   Use the minimum denominator modulus over the entire input box.
   No conclusion follows from an error of the same order with unknown
   coefficient.
+
+* [P8-COUNT](count.md) uses positive power sums through $M$ with
+  radii $\epsilon_k$ including finite-size bias. Equations (2) and (4)
+  are sufficient for I and II. Start with a floor below
+  $v e^{-2\pi E}$ for vacuum lower bound $v$. The default $h=1$,
+  $r=\lceil2/a\rceil$ permits arbitrary clusters. Only the distinct
+  multiplicity conclusion needs a gap separating different weights.
+  Each passing cut is valid without the uniform sufficient condition.

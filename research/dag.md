@@ -212,6 +212,14 @@ The rank is controlled by mean differentials on equal-energy blocks. In full ran
 
 [P2-trace](glossary.md#p2-trace)
 
+## P8-COUNT
+
+**Proposed** · [Which pole counts and multiplicities are forced by a noisy spectral box?](proofs/phase-08/count.md)
+
+Uniform enclosures for ordered weights above a floor. Explicit error budget from trace alone or an earlier heat bound, exact counts on successful contours and exact degeneracies with a gap prior.
+
+[P8-box](glossary.md#p8-box) · [pole](glossary.md#pole) · [circle](glossary.md#circle) · [P5-FRED](glossary.md#p5-fred)
+
 ## P2-R
 
 **Proposed** · [What do arbitrary unbounded subsets of the rectangular orders determine?](proofs/phase-02/rectangles.md)

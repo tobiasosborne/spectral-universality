@@ -326,3 +326,12 @@ scope = '''All positive indices and weight-zero scalar functions, exact flags, c
 uses = ["P3-TORUS","P3-LIFT"]
 inputs = ["P3-periods","P4-frame","P2-trace","circle","HK"]
 file = "proofs/phase-03/hecke.md"
+
+[P8-COUNT]
+label = "Certified counts"
+question = "Which pole counts and multiplicities are forced by a noisy spectral box?"
+status = "proposed"
+scope = "Uniform enclosures for ordered weights above a floor. Explicit error budget from trace alone or an earlier heat bound, exact counts on successful contours and exact degeneracies with a gap prior."
+uses = []
+inputs = ["P8-box","pole","circle","P5-FRED"]
+file = "proofs/phase-08/count.md"

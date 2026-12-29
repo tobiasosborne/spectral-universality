@@ -50,6 +50,9 @@ and [sources](db/sources.toml). See [claims and dependencies](dag.md).
 | `P1-vacuum` | $\mathcal V_w(R)$ | Complex normalized exterior amplitude at a fixed word and three positive local coordinate radii |
 | `P1-geometry` | $G_w(R)$ | Positive conversion from a sphere-normalized smooth scalar to the vacuum exterior amplitude |
 | `P1-weight` | $x_\ell$ | Total twist dimension $c(\ell-1/\ell)/12$ of a cycle of length $\ell$ |
+| `P8-eigenlist` | $p_j$ | Ordered nonincreasing weights with repetitions, padded by zeros, of a positive operator of trace at most one. Index $j=1$ is the largest. |
+| `P8-sums` | $s_k$ | Power sum of order $k\ge1$ of the ordered weights, including repetitions |
+| `P8-radius` | $\epsilon_k$ | Nonnegative absolute error bound on a power sum, including all specified sources of error |
 
 ## edge
 
@@ -176,6 +179,12 @@ On $\mathbb Z$ use bond $\sigma^1\otimes\sigma^1+\sigma^2\otimes\sigma^2+\Delta\
 **Cylindrical exterior** · $\mathcal V_w(R)$, $G_w(R)$, $x_\ell$, $\mathcal Z$, $L_h(u)$, $H$
 
 In target coordinates $z_p$ take metric $|dz_p|^2/|z_p|^2$ near the removed discs of radii $R_p$. Lift the exterior and insert the unit vacuum with phase of a smooth radial cap on every circle. Divide by the $n$th power of the one-sheet value. Then $\mathcal V_w(R)=G_w(R)\mathcal Z(X,h_X)$ under P1-FRAME, using its equation (1) for the smooth cap and double Weyl integrals.
+
+## P8-box
+
+**Spectral box** · $p_j$, $s_k$, $\epsilon_k$, $\omega$, $\Omega_N$
+
+For order $M$ and real observations $y_k$ require $|y_k-s_k|\le\epsilon_k$ for $1\le k\le M$, where $s_k=\sum_j p_j^k$ and $\sum_j p_j\le1$. In the trace-one specialization, including $\omega$ or $\Omega_N$, use $s_1=1$ exactly. A known missing trace at zero in a weak limit must be removed from the first moment before using these power sums.
 
 ## ER
 
