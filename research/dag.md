@@ -619,6 +619,10 @@ flowchart LR
   P4-MOBIUS --> P4-VIR
   P4-JET --> P4-VIR
   P4-ANNULUS --> P4-VIR
+  P5-CONST["P5-CONST · Higher gap constant<br/>proposed"]
+  P5-GFUN --> P5-CONST
+  P5-GAPDER --> P5-CONST
+  P5-RH --> P5-CONST
   P4-WARD["P4-WARD · Ward identities<br/>proposed"]
   P4-FIELD --> P4-WARD
   P4-OPE --> P4-WARD
@@ -2156,6 +2160,14 @@ P1-REFINE and P1-PLANE at a fixed trial suffice. The raw candidate is a downstre
 Smooth conformal sewing and finite-energy geometric states. A two-sided deformed-disc identity gives the opposite-mode brackets and the commuting pair with charges equal to the Weyl coefficient.
 
 [P4-CIRCLE](#p4-circle) · [P4-FIELD](#p4-field) · [P4-OPE](#p4-ope) · [P4-MOBIUS](#p4-mobius) · [P4-JET](#p4-jet) · [P4-ANNULUS](#p4-annulus) · [P4-radial](glossary.md#p4-radial) · [P4-expansion](glossary.md#p4-expansion) · [P2-modes](glossary.md#p2-modes)
+
+## P5-CONST
+
+**Proposed** · [Which absolute connection constant fixes the unit-amplitude higher Airy hierarchy?](proofs/phase-05/gap-constant.md)
+
+Uniform large-gap formula, lower-time independence in a specified polynomial frame, degree degeneration to the ordinary Airy constant, and both signed factors. The predicted log power differs for higher orders from arXiv:1902.05595v2 (1.14).
+
+[P5-GFUN](#p5-gfun) · [P5-GAPDER](#p5-gapder) · [P5-RH](#p5-rh) · [P5-gap](glossary.md#p5-gap) · [P5-CCG](glossary.md#p5-ccg) · [P5-DIK](glossary.md#p5-dik)
 
 ## P4-WARD
 

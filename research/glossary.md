@@ -970,3 +970,9 @@ Context for a bounded doubled matrix test evaluating the normalized squared modu
 [Bischoff, Kawahigashi, Longo and Rehren, Tensor categories and endomorphisms of von Neumann algebras](https://arxiv.org/pdf/1407.4793#page=9) · §2.2, equations (2.2.1)–(2.2.2) and the displayed index formula on p. 9
 
 Conjugates of normal homomorphisms of infinite factors, standard pairs and dimension squared equal to minimal index.
+
+## P5-DIK
+
+[Deift, Its and Krasovsky, Asymptotics of the Airy-kernel determinant](https://arxiv.org/pdf/math/0609451#page=2) · Theorem 1, (1)–(3), PDF p. 2
+
+The ordinary determinant on $(-s,\infty)$ at unit amplitude has logarithmic constant $(\log2)/24+\zeta_{\rm R}'(-1)$ as $s\to+\infty$. The higher-order constants are not inputs.
