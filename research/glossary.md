@@ -146,6 +146,12 @@ In the square case write $L=\langle d,b+ai\rangle\le\mathbb Z[i]$, $a,d>0$ integ
 
 Write $\mu=\mu_{\rm Ai}$. Assume $\int e^{-br}\,d|\mu|(r)<\infty$ for some $b>0$. Use $L_{\mu,s}(u,v)=\int\operatorname{Ai}(s+u+r)\operatorname{Ai}(s+v+r)\,d\mu(r)$ on $L^2(\mathbb R_+)$ and $\mathcal D_\mu(s,a)=\det(I-aL_{\mu,s})$. Lebesgue measure on $[0,\infty)$ recovers the translated Airy compression. The counting convention is $a=1-\zeta$.
 
+## P8-readout
+
+**Replica sign experiment** · $\psi_N$, $n$, $W$, $\sigma_A,\sigma_B,\sigma_C$
+
+A query chooses one word, one size and one real or imaginary quadrature. A shot consumes $n$ fresh preparations of $\psi_N$ and returns a sign with conditional mean the chosen quadrature of $W$. Count simultaneous copies, total preparations, largest $N$ and the sum of $nN$ over shots separately. Coherent calls to a preparation map and direct normalized readout are separate models.
+
 ## ER
 
 [Eisler and Rácz, propagating quantum front](https://arxiv.org/pdf/1211.2321#page=2) · p. 2, equations (10)–(12)
@@ -277,3 +283,15 @@ The scalar modular turn fixes the square and forces the first logarithmic-temper
 [NIST DLMF, Airy integral representations](https://dlmf.nist.gov/9.5.E4) · §9.5(ii), (9.5.4)
 
 Oriented cubic contour integral for the entire Airy function. The vertical-line deformation, bounds and transform identities are derived in Phase V.
+
+## P8-EK
+
+[Ekert et al., Direct estimations of linear and non-linear functionals of a quantum state](https://arxiv.org/pdf/quant-ph/0203016#page=1) · Fig. 1 and (1), pp. 1–2, cyclic shift in (3)–(4)
+
+Controlled-unitary interference estimates a trace. Implementing controlled permutations and preparing fresh copies are access assumptions.
+
+## P8-KCG
+
+[Kaufmann, Cappé and Garivier, On the Complexity of Best-Arm Identification in Multi-Armed Bandit Models](https://jmlr.org/papers/volume17/kaufman16a/kaufman16a.pdf#page=7) · Lemma 1 and Appendix A
+
+Adaptive change of measure at an almost surely finite stopping time for finitely many arms with mutually absolutely continuous laws. The countable sign-oracle version is proved locally.

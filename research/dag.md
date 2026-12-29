@@ -17,6 +17,8 @@ flowchart LR
   P5-DIV["P5-DIV · Divisor calibration<br/>proposed"]
   P2-R["P2-R · Sparse positive moments<br/>proposed"]
   R1 --> P2-R
+  P8-RAW["P8-RAW · Shot and size costs<br/>proposed"]
+  R1 --> P8-RAW
   T1["T1 · Thermal moments<br/>open"]
   R1 --> T1
   G1 --> T1
@@ -178,6 +180,14 @@ Exact contraction, bounded weak operator convergence and additive error (3) for 
 Classifies all fixed-order subsequential power-sum data of positive trace-one matrices, including mass at zero. For thermal limits recovers total dimensions and degeneracies. A scalar turn or one additional nonredundant height fixes the vacuum energy.
 
 [R1](#r1) · [operator](glossary.md#operator) · [P2-trace](glossary.md#p2-trace) · [circle](glossary.md#circle) · [P2-Hell](glossary.md#p2-hell)
+
+## P8-RAW
+
+**Proposed** · [What precision and how many preparations does normalization cost?](proofs/phase-08/raw.md)
+
+Simultaneous estimates with explicit bias and denominator budgets. Matching adaptive cost bounds for a single real sign oracle with arbitrary size-dependent additive bias.
+
+[R1](#r1) · [replica](glossary.md#replica) · [rectangle](glossary.md#rectangle) · [P8-readout](glossary.md#p8-readout) · [P8-EK](glossary.md#p8-ek) · [P8-KCG](glossary.md#p8-kcg)
 
 ## T1
 

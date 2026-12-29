@@ -236,3 +236,12 @@ scope = "Any complex spectral measure with one finite exponential tilt. Entire o
 uses = ["P5-DIV"]
 inputs = ["P5-weight", "P5-AICON", "P5-FRED", "edge"]
 file = "proofs/phase-05/airy-growth.md"
+
+[P8-RAW]
+label = "Shot and size costs"
+question = "What precision and how many preparations does normalization cost?"
+status = "proposed"
+scope = "Simultaneous estimates with explicit bias and denominator budgets. Matching adaptive cost bounds for a single real sign oracle with arbitrary size-dependent additive bias."
+uses = ["R1"]
+inputs = ["replica","rectangle","P8-readout","P8-EK","P8-KCG"]
+file = "proofs/phase-08/raw.md"

@@ -82,3 +82,8 @@ statement = '''In the square case write $L=\langle d,b+ai\rangle\le\mathbb Z[i]$
 term = "Weighted Airy spectral problem"
 symbols = ["P5-spectralMeasure", "P5-operator", "P5-det", "airy"]
 statement = '''Write $\mu=\mu_{\rm Ai}$. Assume $\int e^{-br}\,d|\mu|(r)<\infty$ for some $b>0$. Use $L_{\mu,s}(u,v)=\int\operatorname{Ai}(s+u+r)\operatorname{Ai}(s+v+r)\,d\mu(r)$ on $L^2(\mathbb R_+)$ and $\mathcal D_\mu(s,a)=\det(I-aL_{\mu,s})$. Lebesgue measure on $[0,\infty)$ recovers the translated Airy compression. The counting convention is $a=1-\zeta$.'''
+
+[P8-readout]
+term = "Replica sign experiment"
+symbols = ["state", "copies", "overlap", "permutations"]
+statement = '''A query chooses one word, one size and one real or imaginary quadrature. A shot consumes $n$ fresh preparations of $\psi_N$ and returns a sign with conditional mean the chosen quadrature of $W$. Count simultaneous copies, total preparations, largest $N$ and the sum of $nN$ over shots separately. Coherent calls to a preparation map and direct normalized readout are separate models.'''

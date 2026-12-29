@@ -130,3 +130,15 @@ title = "NIST DLMF, Airy integral representations"
 url = "https://dlmf.nist.gov/9.5.E4"
 locator = "§9.5(ii), (9.5.4)"
 scope = "Oriented cubic contour integral for the entire Airy function. The vertical-line deformation, bounds and transform identities are derived in Phase V."
+
+[P8-EK]
+title = "Ekert et al., Direct estimations of linear and non-linear functionals of a quantum state"
+url = "https://arxiv.org/pdf/quant-ph/0203016#page=1"
+locator = "Fig. 1 and (1), pp. 1–2, cyclic shift in (3)–(4)"
+scope = "Controlled-unitary interference estimates a trace. Implementing controlled permutations and preparing fresh copies are access assumptions."
+
+[P8-KCG]
+title = "Kaufmann, Cappé and Garivier, On the Complexity of Best-Arm Identification in Multi-Armed Bandit Models"
+url = "https://jmlr.org/papers/volume17/kaufman16a/kaufman16a.pdf#page=7"
+locator = "Lemma 1 and Appendix A"
+scope = "Adaptive change of measure at an almost surely finite stopping time for finitely many arms with mutually absolutely continuous laws. The countable sign-oracle version is proved locally."

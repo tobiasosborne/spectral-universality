@@ -60,3 +60,14 @@ The conventions are [R1](../replicas.md), [S1](../spectrum.md) and
 These requests assume no solution of T0, T1, B1, S2 or U1. No open or
 diagnostic result will be used as a proof step. The P8 names above are
 reservations until registered. No independent review is claimed.
+
+## Live results
+
+* [P8-RAW](raw.md) uses R1 for the rectangular bound. See (1) for
+  numerator and common denominator tolerances and (3) for the optimal
+  size choice in a power-law scalar model. To VII, require the sum of
+  propagated absolute errors to be less than half the separation of two
+  predicted signals, even when that separation is exponentially small.
+  Use the minimum denominator modulus over the entire input box.
+  No conclusion follows from an error of the same order with unknown
+  coefficient.
