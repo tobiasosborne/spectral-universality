@@ -156,6 +156,11 @@ flowchart LR
   P5-TILT --> P5-AIRY
   P5-POS --> P5-AIRY
   P5-SPARSE --> P5-AIRY
+  P8-SEP["P8-SEP · Separated degeneracies<br/>proposed"]
+  P8-COUNT --> P8-SEP
+  P8-WIND --> P8-SEP
+  P8-LOW --> P8-SEP
+  P8-COST --> P8-SEP
   P7-PAIR["P7-PAIR · XXZ pair correction<br/>proposed"]
   P7-EDGE --> P7-PAIR
   P7-TRUNC --> P7-PAIR
@@ -751,6 +756,14 @@ From Krajnik (4.40), spin tail convergence after carrier rotation and cell embed
 One known nonzero coupling determines any complex spectral measure with one finite exponential tilt. Includes exact value sets, sparse divisor uncertainty, a sharp error-count power for lower bounded support and real-divisor counterexamples. No interacting charged lift.
 
 [P5-AENT](#p5-aent) · [P5-GL](#p5-gl) · [P5-TILT](#p5-tilt) · [P5-POS](#p5-pos) · [P5-SPARSE](#p5-sparse) · [P5-weight](glossary.md#p5-weight) · [KR](glossary.md#kr) · [charge](glossary.md#charge)
+
+## P8-SEP
+
+**Proposed** · [Does a known distinct-level gap remove the multiplicity penalty?](proofs/phase-08/separated.md)
+
+Exact integer multiplicities, rational root-group means and sharp fixed-gap moment and preparation laws in the rectangular model. The gap prior excludes arbitrarily small splitting.
+
+[P8-COUNT](#p8-count) · [P8-WIND](#p8-wind) · [P8-LOW](#p8-low) · [P8-COST](#p8-cost) · [P8-box](glossary.md#p8-box) · [circle](glossary.md#circle)
 
 ## P7-PAIR
 

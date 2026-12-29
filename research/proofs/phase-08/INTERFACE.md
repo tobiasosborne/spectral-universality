@@ -109,3 +109,9 @@ reservations until registered. No independent review is claimed.
   qubit states at equal cuts. They do not have a specified common
   local dynamics. For VI, the realization sets the divisor
   independently in a stated interval.
+
+* [P8-SEP](separated.md) uses P8-COUNT, P8-WIND, P8-LOW and
+  P8-COST. A known gap between distinct retained levels and to the
+  excluded tail allows unknown degeneracies with the sharp $r=1$
+  rates. Step 7 includes the dimension convention. Power sums and
+  grouped roots suffice without resolving numerical splits.
