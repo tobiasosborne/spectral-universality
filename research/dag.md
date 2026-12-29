@@ -945,6 +945,14 @@ Separable matrix indices with norm caps. Products, strong approximations, genera
 
 [P6-cylinder](glossary.md#p6-cylinder)
 
+## P4-BLIND
+
+**Proposed** · [Can the neutral braided category or even an underlying object select a multiplication?](proofs/phase-04/blind.md)
+
+Finite-group examples. Equal dimensions can give inequivalent module categories. With a fixed neutral arrow dictionary even the same graded object and coefficient magnitudes can conceal a product phase.
+
+[P4-mixed](glossary.md#p4-mixed) · [P4-DMNO](glossary.md#p4-dmno) · [P4-DAV](glossary.md#p4-dav)
+
 ## P2-R
 
 **Proposed** · [What do arbitrary unbounded subsets of the rectangular orders determine?](proofs/phase-02/rectangles.md)

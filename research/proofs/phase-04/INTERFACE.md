@@ -273,3 +273,10 @@ line and junction operations by P4-SEW on **joint** closed matchings.
 Relations have the norm test (50). A named loop dimension and even a
 background phase can vary invisibly on the unmarked theory. Coherent
 cross terms and orientation are required to use norm measurements.
+
+[P4-BLIND](blind.md) gives categorical no-go examples. In the same
+braided double of $S_3$ equal-dimensional algebra marks yield six
+invertible versus three representation types of modules. A second
+example fixes even the equivariant graded object and changes a
+rephasing-invariant product. These are categorical statements with
+their respective equivalences, not existence of particular spin nets.

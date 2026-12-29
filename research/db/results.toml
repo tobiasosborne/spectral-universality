@@ -1748,3 +1748,12 @@ scope = "Uniform large-gap formula, lower-time independence in a specified polyn
 uses = ["P5-GFUN", "P5-GAPDER", "P5-RH"]
 inputs = ["P5-gap", "P5-CCG", "P5-DIK"]
 file = "proofs/phase-05/gap-constant.md"
+
+[P4-BLIND]
+label = "Invisible algebra marking"
+question = "Can the neutral braided category or even an underlying object select a multiplication?"
+status = "proposed"
+scope = "Finite-group examples. Equal dimensions can give inequivalent module categories. With a fixed neutral arrow dictionary even the same graded object and coefficient magnitudes can conceal a product phase."
+uses = []
+inputs = ["P4-mixed", "P4-DMNO", "P4-DAV"]
+file = "proofs/phase-04/blind.md"

@@ -976,3 +976,15 @@ Conjugates of normal homomorphisms of infinite factors, standard pairs and dimen
 [Deift, Its and Krasovsky, Asymptotics of the Airy-kernel determinant](https://arxiv.org/pdf/math/0609451#page=2) · Theorem 1, (1)–(3), PDF p. 2
 
 The ordinary determinant on $(-s,\infty)$ at unit amplitude has logarithmic constant $(\log2)/24+\zeta_{\rm R}'(-1)$ as $s\to+\infty$. The higher-order constants are not inputs.
+
+## P4-DMNO
+
+[Davydov, Müger, Nikshych and Ostrik, The Witt group of non-degenerate braided fusion categories](https://arxiv.org/pdf/1009.2117v2#page=9) · §§3.2–3.4, Lemma 3.5, Example 3.6, equation (16), Lemma 3.9 and Remark 3.10
+
+Connected étale algebras, the two right-module tensor orders, and the canonical centre examples. Use the minus convention with its explicit inverse braiding.
+
+## P4-DAV
+
+[Davydov, Bogomolov multiplier, double class-preserving automorphisms and modular invariants](https://arxiv.org/pdf/1312.7466#page=10) · §3.1 and §4.1
+
+Context for cocycles invisible on commuting pairs and the distinction between an underlying object and a labelled multiplication. The specific finite group and commutator calculation in P4-BLIND are given directly.
