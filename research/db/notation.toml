@@ -266,3 +266,11 @@ type = 'Subspace of the continued solution coordinates with regular singular exp
 [P4-product]
 symbol = 'Y(u,z)v'
 type = 'Geometric two-state product on a punctured coordinate disc, in the product of energy spaces with strictly separated outer sewings'
+
+[P7-kdvQ]
+symbol = 'Q_\sigma'
+type = 'Normalized Airy Fredholm determinant in wave space and time for a lower-bounded spectral measure'
+
+[P7-kdvU]
+symbol = 'U_\sigma'
+type = 'Meromorphic KdV potential with linear background $x/(2\tau)$ and positive wave time $\tau$'

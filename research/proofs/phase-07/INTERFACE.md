@@ -68,6 +68,10 @@ For VI the local version of transfer will require positivity with arbitrary
 spectators and support-preserving adjoints. A trace prediction alone
 requires only a positive realization of the measured state.
 
+[P7-KDV](kdv.md) supplies a normalized nonlinear wave and composable
+linear transformations for lower-bounded Airy measures, including the
+decreasing XXZ profile outside the monotonicity hypotheses of P5-CCR.
+
 Other IDs are reservations until registered. Work fixes the probe before removing
 the regulator unless a simultaneous limit is stated. The split between
 observable and analytic data, and any independently needed input for a new

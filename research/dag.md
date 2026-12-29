@@ -124,6 +124,8 @@ flowchart LR
   P5-AENT --> P7-SAD
   P5-POS["P5-POS · Airy positivity<br/>proposed"]
   P5-AENT --> P5-POS
+  P7-KDV["P7-KDV · KdV spectral additions<br/>proposed"]
+  P5-AENT --> P7-KDV
   P4-MW["P4-MW · Functorial application<br/>proposed"]
   P4-CLOSED --> P4-MW
   P4-RP --> P4-MW
@@ -823,6 +825,14 @@ From the static mixed determinant, uniform on compact crossover and cut sets, al
 Full-line bounded realization exactly for bounded densities. Positivity and contractivity characterize densities in the unit interval. The two-variable kernel identifies the measure even for unknown or different admissible tilts.
 
 [P5-AENT](#p5-aent) · [P5-weight](glossary.md#p5-weight)
+
+## P7-KDV
+
+**Proposed** · [Do signed and decreasing Airy weights give normalized nonlinear waves with composable spectral insertions?](proofs/phase-07/kdv.md)
+
+Lower-bounded complex spectral measures of finite exponentially tilted variation. KdV and both linear wave equations by rank-one dressing, commutation, coincident marks, quadrature and meromorphic continuation.
+
+[P5-AENT](#p5-aent) · [P7-wave](glossary.md#p7-wave) · [P5-weight](glossary.md#p5-weight) · [P5-CCR](glossary.md#p5-ccr)
 
 ## P4-MW
 

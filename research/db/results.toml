@@ -893,3 +893,12 @@ scope = "Conditional T1 for every fixed order. Common microscopic cycle tests of
 uses = ["P1-SEW","P1-LIFT","P1-RADIAL","P1-CAL","R1","G1","P3-TORUS"]
 inputs = ["circle","replica","rectangle","operator","moments","P3-periods","P2-trace","P1-exterior"]
 file = "proofs/phase-01/thermal.md"
+
+[P7-KDV]
+label = "KdV spectral additions"
+question = "Do signed and decreasing Airy weights give normalized nonlinear waves with composable spectral insertions?"
+status = "proposed"
+scope = "Lower-bounded complex spectral measures of finite exponentially tilted variation. KdV and both linear wave equations by rank-one dressing, commutation, coincident marks, quadrature and meromorphic continuation."
+uses = ["P5-AENT"]
+inputs = ["P7-wave", "P5-weight", "P5-CCR"]
+file = "proofs/phase-07/kdv.md"

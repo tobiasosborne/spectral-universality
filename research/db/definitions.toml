@@ -187,3 +187,8 @@ statement = '''Record the actual residue exponents with their integer shifts, ri
 term = "Geometric product coefficients"
 symbols = ["P4-product", "P4-correlator", "P4-shift", "P4-momentum", "P4-reflection"]
 statement = '''For finite-energy states insert $u$ at $z$ and $v$ at zero in translation charts. Pair the output with $w$ by inserting $Jw$ in the inverse chart at infinity, dividing the resulting sphere amplitude by its empty value. Use the same graded basis in every product. For an enclosing disc of radius $R>|z|$, $R^{-D}Y(u,z)v$ is a Hilbert vector.'''
+
+[P7-wave]
+term = "Normalized Airy wave"
+symbols = ["P7-kdvQ", "P7-kdvU", "P5-det"]
+statement = '''For a lower-bounded complex measure $\sigma$ of finite exponentially tilted variation use $s=-x\tau^{-1/3}$ and $\mu_\tau=\tau^{2/3}(r\mapsto\tau^{2/3}r)_*\sigma$. Set $Q_\sigma(x,\tau)=\mathcal D_{\mu_\tau}(s,-1)$ with left-end value one and $U_\sigma=x/(2\tau)+\partial_x^2\log Q_\sigma$. The time $\tau>0$ is independent of spin-chain time.'''

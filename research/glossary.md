@@ -74,6 +74,8 @@ and [sources](db/sources.toml). See [claims and dependencies](dag.md).
 | `P5-stokes` | $S_j$ | Constant right transition between two ordered canonically normalized spectral frames |
 | `P5-filtration` | $\mathcal L_t$ | Subspace of the continued solution coordinates with regular singular exponents at least $t$ in the same integer congruence class |
 | `P4-product` | $Y(u,z)v$ | Geometric two-state product on a punctured coordinate disc, in the product of energy spaces with strictly separated outer sewings |
+| `P7-kdvQ` | $Q_\sigma$ | Normalized Airy Fredholm determinant in wave space and time for a lower-bounded spectral measure |
+| `P7-kdvU` | $U_\sigma$ | Meromorphic KdV potential with linear background $x/(2\tau)$ and positive wave time $\tau$ |
 
 ## edge
 
@@ -302,6 +304,12 @@ Record the actual residue exponents with their integer shifts, right monodromy o
 **Geometric product coefficients** · $Y(u,z)v$, $A_{X,h}$, $D$, $S$, $J$
 
 For finite-energy states insert $u$ at $z$ and $v$ at zero in translation charts. Pair the output with $w$ by inserting $Jw$ in the inverse chart at infinity, dividing the resulting sphere amplitude by its empty value. Use the same graded basis in every product. For an enclosing disc of radius $R>|z|$, $R^{-D}Y(u,z)v$ is a Hilbert vector.
+
+## P7-wave
+
+**Normalized Airy wave** · $Q_\sigma$, $U_\sigma$, $\mathcal D_\mu(s,a)$
+
+For a lower-bounded complex measure $\sigma$ of finite exponentially tilted variation use $s=-x\tau^{-1/3}$ and $\mu_\tau=\tau^{2/3}(r\mapsto\tau^{2/3}r)_*\sigma$. Set $Q_\sigma(x,\tau)=\mathcal D_{\mu_\tau}(s,-1)$ with left-end value one and $U_\sigma=x/(2\tau)+\partial_x^2\log Q_\sigma$. The time $\tau>0$ is independent of spin-chain time.
 
 ## ER
 
