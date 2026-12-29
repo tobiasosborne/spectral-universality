@@ -524,3 +524,12 @@ scope = "Conditional T0 for every fixed oriented word including mixed branching.
 uses = ["P1-LOCAL","P1-RADIAL","P1-FRAME","P1-HOLES","P3-TRIPLE"]
 inputs = ["replica","P3-relative","P1-cycle","P1-exterior","P4-frame","P1-BR2"]
 file = "proofs/phase-01/sewing.md"
+
+[P2-A]
+label = "Rational twist kernel"
+question = "Which rational angles distinguish signed integer spins and with what separation?"
+status = "proposed"
+scope = '''Exact cyclotomic divisibility criterion with fixed or arbitrary total multiplicity. One mixed real readout at an odd prime angle can resolve a bounded spin block. Includes precision bounds and trace-class collisions.'''
+uses = ["P2-R"]
+inputs = ["P2-trace", "P2-sample"]
+file = "proofs/phase-02/angles.md"

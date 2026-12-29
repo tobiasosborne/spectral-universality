@@ -67,6 +67,8 @@ flowchart LR
   P8-COUNT --> P8-WIND
   P4-PROJECT["P4-PROJECT · Energy contractions<br/>proposed"]
   P4-HEAT --> P4-PROJECT
+  P2-A["P2-A · Rational twist kernel<br/>proposed"]
+  P2-R --> P2-A
   S2["S2 · Finite precision<br/>open"]
   T1 --> S2
   S1 --> S2
@@ -462,6 +464,14 @@ Exact half-plane variant of the determinant test, rational Hermite forms, polyno
 Arbitrary typed collared scalar data. Recover all projected matchings by finite positive-length filters or independent long-neck limits. Absolute tails retain the exposed collar lengths.
 
 [P4-HEAT](#p4-heat) · [P4-collared](glossary.md#p4-collared) · [P4-cycles](glossary.md#p4-cycles)
+
+## P2-A
+
+**Proposed** · [Which rational angles distinguish signed integer spins and with what separation?](proofs/phase-02/angles.md)
+
+Exact cyclotomic divisibility criterion with fixed or arbitrary total multiplicity. One mixed real readout at an odd prime angle can resolve a bounded spin block. Includes precision bounds and trace-class collisions.
+
+[P2-R](#p2-r) · [P2-trace](glossary.md#p2-trace) · [P2-sample](glossary.md#p2-sample)
 
 ## S2
 
