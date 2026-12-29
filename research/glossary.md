@@ -317,3 +317,9 @@ Adaptive change of measure at an almost surely finite stopping time for finitely
 [Krajnik, extended annihilators in the XXZ chain](https://arxiv.org/pdf/2612.05902#page=18) · §§2–3, (2.1)–(2.20), (3.1)–(3.25), (3.29)–(3.45)
 
 Preprint. Rightmost removal, inclusion–exclusion, folded vertex and linear propagation. The spin density matrix with independent bra and ket positions requires an additional argument.
+
+## P6-CS
+
+[Coulhon and Sikora, Gaussian heat kernel upper bounds via Phragmén–Lindelöf theorem](https://arxiv.org/pdf/math/0609429#page=12) · §3.2, Theorem 3.4
+
+Context for finite propagation versus Davies–Gaffney bounds in the self-adjoint cosine problem. The discrete unequal-frequency complex-measure test is proved directly.

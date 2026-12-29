@@ -75,3 +75,9 @@ does not establish feasibility for every category.
   separately if present. For nets the intended stronger map will act on
   polarized words with spectator insertions. Equality of scalar traces
   is insufficient for this map.
+
+* [P6-CONE](cone.md) tests vanishing on the entire spacelike time interval
+  by two Gaussian multipliers on spectral coefficients. It includes a
+  finite frequency error bound and needs both the even and odd parts.
+  The input is a finite complex spectral measure for each ordered pair
+  and pair of external states. It may also be continuous.

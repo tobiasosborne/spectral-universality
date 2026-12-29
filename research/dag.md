@@ -188,6 +188,14 @@ Thermodynamic tail in trace norm at fixed time, projected propagation and positi
 
 [P7-wall](glossary.md#p7-wall) · [P7-KRV](glossary.md#p7-krv)
 
+## P6-CONE
+
+**Proposed** · [Do two sequences of Gaussian spectral sums certify spacelike vanishing?](proofs/phase-06/cone.md)
+
+Finite complex frequency measures, including continuous spectra. Necessary and sufficient bounds at integer orders, an exact gap formula and a finite bandwidth error estimate.
+
+[circle](glossary.md#circle) · [P6-CS](glossary.md#p6-cs)
+
 ## P2-R
 
 **Proposed** · [What do arbitrary unbounded subsets of the rectangular orders determine?](proofs/phase-02/rectangles.md)

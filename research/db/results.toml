@@ -281,3 +281,12 @@ scope = "Thermodynamic tail in trace norm at fixed time, projected propagation a
 uses = []
 inputs = ["P7-wall", "P7-KRV"]
 file = "proofs/phase-07/removal.md"
+
+[P6-CONE]
+label = "Causal gap"
+question = "Do two sequences of Gaussian spectral sums certify spacelike vanishing?"
+status = "proposed"
+scope = "Finite complex frequency measures, including continuous spectra. Necessary and sufficient bounds at integer orders, an exact gap formula and a finite bandwidth error estimate."
+uses = []
+inputs = ["circle", "P6-CS"]
+file = "proofs/phase-06/cone.md"
