@@ -47,7 +47,6 @@ reproduction guide require NumPy, SciPy and mpmath. The PDF rebuild
 requires TeX Live. To interact with the figures, open the local
 `figures.html` in a browser. It runs offline.
 
-The research directory travels independently of the Julia package and has
-no runtime dependency on the neighbouring repositories. The original
-Julia investigation remains in the root `RESEARCH.md`. This programme
-introduces no change to the package's API or release status.
+The research record has no runtime dependency on the original Julia package
+or neighbouring repositories. The [original Julia investigation](https://github.com/tobiasosborne/PadeTaylor.jl/blob/ffedde8f996d8430919433f3ea76c388114153cb/RESEARCH.md)
+remains available in its historical repository.

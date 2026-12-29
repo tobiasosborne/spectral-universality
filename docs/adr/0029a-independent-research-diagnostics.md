@@ -2,7 +2,7 @@
 
 Recorded 29 December 2026 for `padetaylor-dcly`. This documents the scope
 of the [research deposit](../../research/README.md). It leaves the
-[certified oracle pilot](0029-certified-ball-oracles.md) unchanged.
+[certified oracle pilot](https://github.com/tobiasosborne/PadeTaylor.jl/blob/ffedde8f996d8430919433f3ea76c388114153cb/docs/adr/0029-certified-ball-oracles.md) unchanged.
 
 ## Question
 
@@ -13,10 +13,10 @@ programme, including if the Julia project is archived?
 
 - Fornberg and Weideman give the Airy boundary family and the change in
   real-axis poles at unit amplitude in
-  `references/markdown/FW2014_second_PII_exploration_FoCM14/FW2014_second_PII_exploration_FoCM14.md:304–330`.
+  [the archived reference, lines 304–330](https://github.com/tobiasosborne/PadeTaylor.jl/blob/ffedde8f996d8430919433f3ea76c388114153cb/references/markdown/FW2014_second_PII_exploration_FoCM14/FW2014_second_PII_exploration_FoCM14.md#L304-L330).
   The package distinguishes point data from that connection problem in
-  `src/PainleveNamed.jl:17–29` and `docs/adr/0008-named-transcendent-constructors.md:44–49`.
-- `external/chebfun/padeapprox.m:104–134` computes and trims Padé
+  [the constructor, lines 17–29](https://github.com/tobiasosborne/PadeTaylor.jl/blob/ffedde8f996d8430919433f3ea76c388114153cb/src/PainleveNamed.jl#L17-L29) and [ADR-0008, lines 44–49](https://github.com/tobiasosborne/PadeTaylor.jl/blob/ffedde8f996d8430919433f3ea76c388114153cb/docs/adr/0008-named-transcendent-constructors.md#L44-L49).
+- [the archived Chebfun implementation, lines 104–134](https://github.com/tobiasosborne/PadeTaylor.jl/blob/ffedde8f996d8430919433f3ea76c388114153cb/external/chebfun/padeapprox.m#L104-L134) computes and trims Padé
   coefficients. The new comparison estimates pole locations independently
   of this algorithm.
 - `research/2026-12-29/sources.tex:6–22` lists the determinant, replica,
