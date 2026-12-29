@@ -1874,3 +1874,12 @@ scope = '''The pure XXZ wall at bounded positive anisotropy with $4\Delta^2\ell\
 uses = ["P7-SECT", "P7-STAT", "P7-SAD", "P7-TRUNC", "P7-EDGE", "P7-X"]
 inputs = ["P7-wall", "P7-KRR", "charge"]
 file = "proofs/phase-07/rare-parity.md"
+
+[P2-UNIFORM]
+label = "Orientation on uniform lifts"
+question = "At which uniform torus degrees can the raw and continuum signals first be nonreal?"
+status = "proposed"
+scope = '''The square family starts at 20 copies for finite words and 24 for scalar tori. The two triangular families start at 18 and 36 respectively. Includes a separate Gaussian-integer check on qubits.'''
+uses = ["P3-TORUS", "P3-TRIPLE", "P3-BOSON", "P2-I"]
+inputs = ["replica", "P3-relative", "P4-frame"]
+file = "proofs/phase-02/uniform.md"

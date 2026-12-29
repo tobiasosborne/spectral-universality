@@ -627,6 +627,11 @@ flowchart LR
   P2-PL --> P2-NINE
   P3-TRIPLE --> P2-NINE
   P3-BOSON --> P2-NINE
+  P2-UNIFORM["P2-UNIFORM · Orientation on uniform lifts<br/>proposed"]
+  P3-TORUS --> P2-UNIFORM
+  P3-TRIPLE --> P2-UNIFORM
+  P3-BOSON --> P2-UNIFORM
+  P2-I --> P2-UNIFORM
   P1-SLOTS["P1-SLOTS · All qubit cuts<br/>proposed"]
   P1-GRID --> P1-SLOTS
   P1-MOVE --> P1-SLOTS
@@ -2276,6 +2281,14 @@ Exact criteria for finite, local-factor and calibrated universal probes. Galois 
 The sharp threshold is nine. Includes finite small-degree enumeration, a signed cochain certificate for the nine-sheet torus, and exact integer reproduction code. Uses a two-boson separation probe.
 
 [P2-I](#p2-i) · [P2-PL](#p2-pl) · [P3-TRIPLE](#p3-triple) · [P3-BOSON](#p3-boson) · [replica](glossary.md#replica) · [P4-frame](glossary.md#p4-frame) · [P3-relative](glossary.md#p3-relative)
+
+## P2-UNIFORM
+
+**Proposed** · [At which uniform torus degrees can the raw and continuum signals first be nonreal?](proofs/phase-02/uniform.md)
+
+The square family starts at 20 copies for finite words and 24 for scalar tori. The two triangular families start at 18 and 36 respectively. Includes a separate Gaussian-integer check on qubits.
+
+[P3-TORUS](#p3-torus) · [P3-TRIPLE](#p3-triple) · [P3-BOSON](#p3-boson) · [P2-I](#p2-i) · [replica](glossary.md#replica) · [P3-relative](glossary.md#p3-relative) · [P4-frame](glossary.md#p4-frame)
 
 ## P1-SLOTS
 

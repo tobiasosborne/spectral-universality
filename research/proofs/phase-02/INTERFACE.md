@@ -38,6 +38,14 @@ Only linked results are offered as proposed arguments. The other IDs are reserve
   oriented torus law. Equation (1) agrees with
   [P4-CHARGE](../phase-04/coefficient.md) including multiple vacua.
   The torus-only criterion is independent of smooth sewing.
+* **[P2-I](first-orientation.md)**, **[P2-NINE](nine.md)** and
+  **[P2-UNIFORM](uniform.md)** · The first possible nonreal unmarked
+  continuum signals occur at 6 copies overall, 9 with relative
+  lengths $1,2,4$, 18 on uniform triangular lifts and 24 on square
+  lifts. Raw finite signals can occur earlier. **[P2-PL](period-bounds.md)**
+  supplies exact period enclosures from trial edge cochains. The two
+  integer checks are [orientation](verify_orientation.py) and
+  [row signs](verify_rows.py).
 * **[P2-Y](symmetry.md)** and **[P2-Z](sectors.md)** · Marked temporal
   traces recover internal representations. The scalar modular
   calibration uses the full circle trace. For a neutral vacuum sector
