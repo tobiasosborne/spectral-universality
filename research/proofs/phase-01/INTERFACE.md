@@ -152,3 +152,12 @@ No local observable, defect or extra boundary space is inferred.
   singularity and the rank bound from the shortest arc, including
   the traced arc. Imports P1-FRAME, P1-SEW, P3-TRIPLE and R1.
   Joint collision limits still require the moving error test.
+
+## Finite-spin construction
+
+- [P1-BLOCK](compression.md) uses P1-FRAME, P1-HOLES and the
+  interval cutting assumptions of P1-SEW. An annulus estimate plus
+  ordinary boundary Weyl covariance and bounded genus-zero exteriors
+  gives a simultaneous strip truncation to $O_q(\log^{3/2}(1/\epsilon))$
+  qubits per cell with error smaller than any power for fixed $q$.
+  No microscopic overlap comparison is an input to this estimate.

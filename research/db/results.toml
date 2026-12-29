@@ -1109,3 +1109,12 @@ scope = "Derivative rules, all mode commutators and bilinear inversion on finite
 uses = ["P4-FIELD", "P4-OPE", "P4-MOBIUS", "P4-JET", "P4-VIR"]
 inputs = ["P4-expansion", "P2-modes"]
 file = "proofs/phase-04/ward.md"
+
+[P1-BLOCK]
+label = "Open strip truncation"
+question = "Can a punctured hemisphere be compressed into finite spin blocks?"
+status = "proposed"
+scope = "Ordinary open and closed boundary sewing and local compact-family norm estimates. Fixed finite grid, vanishing physical radius. Superpolynomial vector accuracy at polylogarithmic qubit cost per interval."
+uses = ["P1-FRAME","P1-HOLES"]
+inputs = ["circle","P1-exterior","P1-BR2"]
+file = "proofs/phase-01/compression.md"

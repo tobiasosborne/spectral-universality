@@ -206,6 +206,9 @@ flowchart LR
   P1-FRAME --> P1-SEW
   P1-HOLES --> P1-SEW
   P3-TRIPLE --> P1-SEW
+  P1-BLOCK["P1-BLOCK · Open strip truncation<br/>proposed"]
+  P1-FRAME --> P1-BLOCK
+  P1-HOLES --> P1-BLOCK
   P7-EDGE["P7-EDGE · XXZ charged moments<br/>proposed"]
   P7-X --> P7-EDGE
   P7-REM --> P7-EDGE
@@ -1123,6 +1126,14 @@ Connected flag weights, Euler-normalized finite permutation sums, exponential an
 Conditional T0 for every fixed oriented word including mixed branching. Ordinary interval and circle sewing, quantitative vector and cycle comparisons, regular holes and normalized errors (1). No specified Hamiltonian is assumed to pass.
 
 [P1-LOCAL](#p1-local) · [P1-RADIAL](#p1-radial) · [P1-FRAME](#p1-frame) · [P1-HOLES](#p1-holes) · [P3-TRIPLE](#p3-triple) · [replica](glossary.md#replica) · [P3-relative](glossary.md#p3-relative) · [P1-cycle](glossary.md#p1-cycle) · [P1-exterior](glossary.md#p1-exterior) · [P4-frame](glossary.md#p4-frame) · [P1-BR2](glossary.md#p1-br2)
+
+## P1-BLOCK
+
+**Proposed** · [Can a punctured hemisphere be compressed into finite spin blocks?](proofs/phase-01/compression.md)
+
+Ordinary open and closed boundary sewing and local compact-family norm estimates. Fixed finite grid, vanishing physical radius. Superpolynomial vector accuracy at polylogarithmic qubit cost per interval.
+
+[P1-FRAME](#p1-frame) · [P1-HOLES](#p1-holes) · [circle](glossary.md#circle) · [P1-exterior](glossary.md#p1-exterior) · [P1-BR2](glossary.md#p1-br2)
 
 ## P7-EDGE
 
