@@ -382,3 +382,7 @@ type = 'Local charged intertwiner space for a specified neutral endomorphism $x$
 [P4-algebra]
 symbol = 'Q_{\rm ext}'
 type = 'Algebra object representing the charged field functor with the measured unit and ordered multiplication'
+
+[P3-shortscale]
+symbol = '\mathscr L(X,P)'
+type = 'Topological complexity plus reciprocal lengths of simultaneous short geodesics on a punctured target'

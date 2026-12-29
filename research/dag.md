@@ -64,6 +64,8 @@ flowchart LR
   P3-TRIPLE --> P1-CAL
   P3-JOINT["P3-JOINT · Conjugate density<br/>proposed"]
   P3-TRIPLE --> P3-JOINT
+  P3-LOW["P3-LOW · Degeneration cost<br/>proposed"]
+  P3-TRIPLE --> P3-LOW
   P5-AENT["P5-AENT · Airy growth<br/>proposed"]
   P5-DIV --> P5-AENT
   P5-SPARSE["P5-SPARSE · Sparse divisor errors<br/>proposed"]
@@ -986,6 +988,14 @@ Positive two- and three-junction sphere contractions under a scalar factorizatio
 For each genus and finite number of ordered points, simultaneous density at any finite list of embeddings distinct up to complex conjugation. The ordered passport agrees within a tuple. No degree bound for this simultaneous assertion.
 
 [P3-TRIPLE](#p3-triple) · [P3-RR](glossary.md#p3-rr) · [P3-Bertini](glossary.md#p3-bertini) · [P3-DM](glossary.md#p3-dm) · [SV](glossary.md#sv)
+
+## P3-LOW
+
+**Proposed** · [How much degree do simultaneous pinches force on arbitrary dessins?](proofs/phase-03/lower.md)
+
+Any degree and ramification. The number of sheets bounds the sum of disjoint essential annulus moduli up to the specified distortion. Includes punctured hyperbolic targets with ordered points required to be vertices.
+
+[P3-TRIPLE](#p3-triple) · [P3-size](glossary.md#p3-size) · [P3-distance](glossary.md#p3-distance) · [P3-MCM](glossary.md#p3-mcm)
 
 ## P5-AENT
 

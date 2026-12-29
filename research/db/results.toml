@@ -1604,3 +1604,12 @@ scope = "Separable matrix indices with norm caps. Products, strong approximation
 uses = []
 inputs = ["P6-cylinder"]
 file = "proofs/phase-06/scalar.md"
+
+[P3-LOW]
+label = "Degeneration cost"
+question = "How much degree do simultaneous pinches force on arbitrary dessins?"
+status = "proposed"
+scope = '''Any degree and ramification. The number of sheets bounds the sum of disjoint essential annulus moduli up to the specified distortion. Includes punctured hyperbolic targets with ordered points required to be vertices.'''
+uses = ["P3-TRIPLE"]
+inputs = ["P3-size","P3-distance","P3-MCM"]
+file = "proofs/phase-03/lower.md"

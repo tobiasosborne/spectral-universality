@@ -103,6 +103,7 @@ and [sources](db/sources.toml). See [claims and dependencies](dag.md).
 | `P7-airyFrame` | $\Psi_w$ | Rank-two weighted Airy frame in the spectral variable, with a fixed determinant-one bare frame |
 | `P4-coupons` | $\mathcal F(x)$ | Local charged intertwiner space for a specified neutral endomorphism $x$ in a represented extension |
 | `P4-algebra` | $Q_{\rm ext}$ | Algebra object representing the charged field functor with the measured unit and ordered multiplication |
+| `P3-shortscale` | $\mathscr L(X,P)$ | Topological complexity plus reciprocal lengths of simultaneous short geodesics on a punctured target |
 
 ## edge
 
@@ -451,6 +452,12 @@ For a bounded profile $w$ of bounded variation supported on the positive half-li
 **Charged channel measurement** · $N(I)\subset B(I)$, $\mathfrak A$, $\mathcal F(x)$, $Q_{\rm ext}$
 
 Use $b\pi(x(a))=\pi(a)b$ for $b\in\mathcal F(x)$ and every neutral $a$. With normalized charged lists measure $b_{yj}b_{xi}\pi(t)b_{zk}^*$ for each resolving arrow $t:z\to xy$, using the common vacuum state and retaining the complex phase. The ordered product of the fields for $x,y$ is $b_{yj}b_{xi}$.
+
+## P3-size
+
+**Short geodesic cost** · $\mathscr L(X,P)$, $d_{\rm T}$, $n$
+
+On a compact genus-$g$ curve with $k$ distinct marks $P$, if $2g-2+k>0$, set $\mathscr L=2g-2+k+\sum_{\ell<1/400}1/\ell$ in the complete hyperbolic metric on the complement, each primitive unoriented geodesic once. On an unmarked unit-area flat torus take $1+\operatorname{sys}^{-2}$ and on spheres with at most two marks take one. Marks cost vertices over the replica junctions.
 
 ## ER
 
@@ -913,3 +920,9 @@ Context for the vacuum decomposition and two-interval index of a full local irre
 [cft-anyons, Can the physical inclusion recover the fusion category itself?](https://github.com/tobiasosborne/cft-anyons/blob/6765e25b8c30acb3d1fc5a60ea1613c561e79c64/research/reconstruction/inclusion.md#L150-L217) · Revision 6765e25, §§4–5, D4 and D5
 
 The field-space orientation, proof under the additional D1–D3 inputs identifying the canonical algebra, and the right-module order. Abstract extensions need their own identification of the charged functor.
+
+## P3-MCM
+
+[McMullen, Complex Dynamics and Renormalization](https://legacy-www.math.harvard.edu/~ctm/papers/home/text/papers/real/real.pdf#page=23) · §§2.1–2.2, 2.6, 2.9 and Appendix A, Theorem A.2
+
+Uniformization, annulus modulus, quasiconformal distortion and the collar models. A separate elementary argument fixes the small numerical threshold used here.

@@ -460,3 +460,9 @@ title = "cft-anyons, Can the physical inclusion recover the fusion category itse
 url = "https://github.com/tobiasosborne/cft-anyons/blob/6765e25b8c30acb3d1fc5a60ea1613c561e79c64/research/reconstruction/inclusion.md#L150-L217"
 locator = "Revision 6765e25, §§4–5, D4 and D5"
 scope = '''The field-space orientation, proof under the additional D1–D3 inputs identifying the canonical algebra, and the right-module order. Abstract extensions need their own identification of the charged functor.'''
+
+[P3-MCM]
+title = "McMullen, Complex Dynamics and Renormalization"
+url = "https://legacy-www.math.harvard.edu/~ctm/papers/home/text/papers/real/real.pdf#page=23"
+locator = "§§2.1–2.2, 2.6, 2.9 and Appendix A, Theorem A.2"
+scope = '''Uniformization, annulus modulus, quasiconformal distortion and the collar models. A separate elementary argument fixes the small numerical threshold used here.'''

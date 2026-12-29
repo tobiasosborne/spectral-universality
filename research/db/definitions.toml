@@ -287,3 +287,8 @@ statement = '''For a bounded profile $w$ of bounded variation supported on the p
 term = "Charged channel measurement"
 symbols = ["P4-subnet", "P4-quasi", "P4-coupons", "P4-algebra"]
 statement = '''Use $b\pi(x(a))=\pi(a)b$ for $b\in\mathcal F(x)$ and every neutral $a$. With normalized charged lists measure $b_{yj}b_{xi}\pi(t)b_{zk}^*$ for each resolving arrow $t:z\to xy$, using the common vacuum state and retaining the complex phase. The ordered product of the fields for $x,y$ is $b_{yj}b_{xi}$.'''
+
+[P3-size]
+term = "Short geodesic cost"
+symbols = ["P3-shortscale","P3-teich","copies"]
+statement = '''On a compact genus-$g$ curve with $k$ distinct marks $P$, if $2g-2+k>0$, set $\mathscr L=2g-2+k+\sum_{\ell<1/400}1/\ell$ in the complete hyperbolic metric on the complement, each primitive unoriented geodesic once. On an unmarked unit-area flat torus take $1+\operatorname{sys}^{-2}$ and on spheres with at most two marks take one. Marks cost vertices over the replica junctions.'''
