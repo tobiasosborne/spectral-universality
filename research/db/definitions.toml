@@ -182,3 +182,8 @@ statement = '''Fix a spectral coordinate, ordered exponential factors, reference
 term = "Marked regular singular data"
 symbols = ["P5-filtration"]
 statement = '''Record the actual residue exponents with their integer shifts, right monodromy on a prescribed positive loop, and decreasing invariant flags in its generalized eigenspaces. Use the fixed local parameter and chosen paths to express all flags in common solution coordinates.'''
+
+[P4-expansion]
+term = "Geometric product coefficients"
+symbols = ["P4-product", "P4-correlator", "P4-shift", "P4-momentum", "P4-reflection"]
+statement = '''For finite-energy states insert $u$ at $z$ and $v$ at zero in translation charts. Pair the output with $w$ by inserting $Jw$ in the inverse chart at infinity, dividing the resulting sphere amplitude by its empty value. Use the same graded basis in every product. For an enclosing disc of radius $R>|z|$, $R^{-D}Y(u,z)v$ is a Hilbert vector.'''

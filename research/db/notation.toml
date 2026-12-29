@@ -262,3 +262,7 @@ type = 'Constant right transition between two ordered canonically normalized spe
 [P5-filtration]
 symbol = '\mathcal L_t'
 type = 'Subspace of the continued solution coordinates with regular singular exponents at least $t$ in the same integer congruence class'
+
+[P4-product]
+symbol = 'Y(u,z)v'
+type = 'Geometric two-state product on a punctured coordinate disc, in the product of energy spaces with strictly separated outer sewings'

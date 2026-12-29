@@ -140,3 +140,12 @@ hypotheses. Smooth compatibility is independent. P1-RP supplies the
 positive trace pairings on all finite matchings, including cylinders,
 and geometry supplies collar shortening. There is no separate Hilbert
 or heat-trace input, nor any use of P4-SPIN upstream.
+
+[P4-OPE](products.md) imports P4-FIELD, P4-CIRCLE and P4-SEW.
+Equations (11)–(14) give the full geometric products on finite-energy
+states, their normalized sphere coefficients, and absolute tails in
+any separated chart. A cutoff $M$ costs at most
+$(\rho/R)^M\|b_\rho\|\|L_R\|_{\rm HS}$ at that seam. The two norms
+are reflected amplitudes. Keep basis changes simultaneous over all
+states, pieces and legs. The undamped answer lives in a product of
+energy spaces.

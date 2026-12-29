@@ -73,6 +73,7 @@ and [sources](db/sources.toml). See [claims and dependencies](dag.md).
 | `P4-correlator` | $A_{X,h}$ | Multilinear amplitude of separated geometric insertions on an oriented smooth metric surface, with holomorphic local embeddings |
 | `P5-stokes` | $S_j$ | Constant right transition between two ordered canonically normalized spectral frames |
 | `P5-filtration` | $\mathcal L_t$ | Subspace of the continued solution coordinates with regular singular exponents at least $t$ in the same integer congruence class |
+| `P4-product` | $Y(u,z)v$ | Geometric two-state product on a punctured coordinate disc, in the product of energy spaces with strictly separated outer sewings |
 
 ## edge
 
@@ -295,6 +296,12 @@ Fix a spectral coordinate, ordered exponential factors, reference sector, paths 
 **Marked regular singular data** · $\mathcal L_t$
 
 Record the actual residue exponents with their integer shifts, right monodromy on a prescribed positive loop, and decreasing invariant flags in its generalized eigenspaces. Use the fixed local parameter and chosen paths to express all flags in common solution coordinates.
+
+## P4-expansion
+
+**Geometric product coefficients** · $Y(u,z)v$, $A_{X,h}$, $D$, $S$, $J$
+
+For finite-energy states insert $u$ at $z$ and $v$ at zero in translation charts. Pair the output with $w$ by inserting $Jw$ in the inverse chart at infinity, dividing the resulting sphere amplitude by its empty value. Use the same graded basis in every product. For an enclosing disc of radius $R>|z|$, $R^{-D}Y(u,z)v$ is a Hilbert vector.
 
 ## ER
 

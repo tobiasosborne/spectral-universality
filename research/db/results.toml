@@ -821,3 +821,12 @@ scope = '''Translation-invariant pure qubits match arbitrary thermal power sums 
 uses = ["R1", "P3-TORUS"]
 inputs = ["replica", "rectangle", "operator", "circle", "moments"]
 file = "proofs/phase-02/qubits.md"
+
+[P4-OPE]
+label = "Convergent field products"
+question = "Do the geometric state products converge and determine all coefficients?"
+status = "proposed"
+scope = "Finite-energy fields, oriented charts, any genus and separated sewings. Full three-point coefficients up to coherent graded basis, absolute annular tails and crossing. No bounded point field assertion."
+uses = ["P4-FIELD", "P4-CIRCLE", "P4-SEW"]
+inputs = ["P4-insertion", "P4-expansion"]
+file = "proofs/phase-04/products.md"

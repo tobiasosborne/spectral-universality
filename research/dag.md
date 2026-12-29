@@ -228,6 +228,10 @@ flowchart LR
   P4-SEW --> P4-SPIN
   P4-CIRCLE --> P4-SPIN
   P4-FIELD --> P4-SPIN
+  P4-OPE["P4-OPE · Convergent field products<br/>proposed"]
+  P4-FIELD --> P4-OPE
+  P4-CIRCLE --> P4-OPE
+  P4-SEW --> P4-OPE
   P7-X1["P7-X1 · XXZ physical transfer<br/>proposed"]
   P7-STAT --> P7-X1
   P7-REM --> P7-X1
@@ -965,6 +969,14 @@ From the static germ (4.40), an explicit absolutely convergent coefficient at or
 One ordered arc triple, complex calibrated limits at cycles of lengths 1, 2 and 4, scalar Weyl and Cauchy tests. Uses the simultaneous seam argument and derives heat tests without a prior Hilbert or reflection-positivity input.
 
 [P1-CAL](#p1-cal) · [P1-RP](#p1-rp) · [P3-COLLAR](#p3-collar) · [P4-CLOSED](#p4-closed) · [P4-SEW](#p4-sew) · [P4-CIRCLE](#p4-circle) · [P4-FIELD](#p4-field) · [replica](glossary.md#replica) · [P3-relative](glossary.md#p3-relative) · [P4-frame](glossary.md#p4-frame) · [P4-collared](glossary.md#p4-collared) · [P4-representation](glossary.md#p4-representation)
+
+## P4-OPE
+
+**Proposed** · [Do the geometric state products converge and determine all coefficients?](proofs/phase-04/products.md)
+
+Finite-energy fields, oriented charts, any genus and separated sewings. Full three-point coefficients up to coherent graded basis, absolute annular tails and crossing. No bounded point field assertion.
+
+[P4-FIELD](#p4-field) · [P4-CIRCLE](#p4-circle) · [P4-SEW](#p4-sew) · [P4-insertion](glossary.md#p4-insertion) · [P4-expansion](glossary.md#p4-expansion)
 
 ## P7-X1
 
