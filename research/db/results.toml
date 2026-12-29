@@ -1352,3 +1352,12 @@ scope = "At every finite size the regular closed path reading and every fiber fu
 uses = ["P6-PATH", "P6-GAPPED"]
 inputs = ["P6-paths", "P6-joint", "P6-functor", "P6-ANN", "P6-L3"]
 file = "proofs/phase-06/sectors.md"
+
+[P4-SMEAR]
+label = "Smeared fields"
+question = "Do the geometric products yield closable fields after spacetime smearing?"
+status = "proposed"
+scope = "A crossed reflected sphere expansion bounds the growth of each fixed input column. Gives smooth outputs, translation action and a dense adjoint domain, without an energy-band operator bound."
+uses = ["P4-CIRCLE", "P4-MOBIUS", "P4-OPE", "P4-JET", "P4-VIR", "P4-WARD"]
+inputs = ["P4-expansion", "P4-testfield"]
+file = "proofs/phase-04/smearing.md"

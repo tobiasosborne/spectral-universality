@@ -252,3 +252,8 @@ statement = '''Transport the finite system to common charts by the stated pullba
 term = "Joint central puncture Hamiltonian"
 symbols = ["P6-category", "P6-puncture"]
 statement = '''For a simple central object $p$ let $K_p(W)=\operatorname{Hom}(F_0p,W)$ with the spherical trace inner product and $F_0$ forgetting the half-braiding. Use the direct sum over simple central objects once. The same Hermitian word acts by postcomposition and its translates use the half-braided cyclic bend (30) of P6-SECT. All labels have one common energy subtraction.'''
+
+[P4-testfield]
+term = "Geometric cylinder smearing"
+symbols = ["P4-smeared", "P4-product", "P4-shift", "P4-momentum", "P4-reflection"]
+statement = '''Use the embedding $\xi\mapsto \exp(\tau+i\theta+\xi)$, continue each finite-grade entry to $\tau=it$, integrate linearly against $f(t,\theta)\,dt\,d\theta/(2\pi)$ and take the closure from the finite-energy core when forming a closed operator. The state involution for the adjoint on that core is $e^{i\pi S}J$.'''

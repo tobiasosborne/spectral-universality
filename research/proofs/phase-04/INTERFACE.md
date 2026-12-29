@@ -205,3 +205,10 @@ and a common cyclic neutral subspace. The squared projection norms
 vacuum space and hence the oriented inclusion by (36). Tests (37)
 characterize its image. The neutral vacuum space alone has no such
 extra information.
+
+[P4-SMEAR](smearing.md) derives the polynomial output bound (35a)
+for each fixed finite input from a reflected sphere correlator. It
+constructs closable spacetime-smeared fields on the core with the
+adjoint (35b). These are determined by unmarked sewing. No claim
+of bounded point insertions or generation of a local net from weak
+commutation alone.

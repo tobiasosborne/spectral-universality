@@ -350,3 +350,7 @@ type = 'Matrix one-form of the difference of the rescaled and limiting auxiliary
 [P6-puncture]
 symbol = 'K_p(W)'
 type = 'Puncture space for a central object $p$ and a finite word $W$'
+
+[P4-smeared]
+symbol = '\Phi(v,f)'
+type = 'Cylinder field smeared in both time and angle, for a finite-energy state and a smooth compactly supported test function'

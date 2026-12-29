@@ -491,6 +491,13 @@ flowchart LR
   P4-OPE --> P4-STRESS
   P4-VIR --> P4-STRESS
   P4-WARD --> P4-STRESS
+  P4-SMEAR["P4-SMEAR · Smeared fields<br/>proposed"]
+  P4-CIRCLE --> P4-SMEAR
+  P4-MOBIUS --> P4-SMEAR
+  P4-OPE --> P4-SMEAR
+  P4-JET --> P4-SMEAR
+  P4-VIR --> P4-SMEAR
+  P4-WARD --> P4-SMEAR
 ```
 
 ## A1
@@ -1700,3 +1707,11 @@ Downstream comparison at common ordered cuts. Equates the signed sectors, absolu
 Matrix elements at separated points and radially damped products. Vacuum translation, Ward brackets and two complementary Laurent expansions determine the two stress fields including the central term.
 
 [P4-CIRCLE](#p4-circle) · [P4-MOBIUS](#p4-mobius) · [P4-OPE](#p4-ope) · [P4-VIR](#p4-vir) · [P4-WARD](#p4-ward) · [P4-expansion](glossary.md#p4-expansion) · [P2-modes](glossary.md#p2-modes)
+
+## P4-SMEAR
+
+**Proposed** · [Do the geometric products yield closable fields after spacetime smearing?](proofs/phase-04/smearing.md)
+
+A crossed reflected sphere expansion bounds the growth of each fixed input column. Gives smooth outputs, translation action and a dense adjoint domain, without an energy-band operator bound.
+
+[P4-CIRCLE](#p4-circle) · [P4-MOBIUS](#p4-mobius) · [P4-OPE](#p4-ope) · [P4-JET](#p4-jet) · [P4-VIR](#p4-vir) · [P4-WARD](#p4-ward) · [P4-expansion](glossary.md#p4-expansion) · [P4-testfield](glossary.md#p4-testfield)

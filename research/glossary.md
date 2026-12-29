@@ -95,6 +95,7 @@ and [sources](db/sources.toml). See [claims and dependencies](dag.md).
 | `P4-jones` | $e_A$ | Orthogonal projection onto the common closed neutral vacuum orbit inside the enlarged vacuum Hilbert space |
 | `P7-relative` | $D_\epsilon$ | Matrix one-form of the difference of the rescaled and limiting auxiliary connections expressed in the limiting horizontal frame |
 | `P6-puncture` | $K_p(W)$ | Puncture space for a central object $p$ and a finite word $W$ |
+| `P4-smeared` | $\Phi(v,f)$ | Cylinder field smeared in both time and angle, for a finite-energy state and a smooth compactly supported test function |
 
 ## edge
 
@@ -401,6 +402,12 @@ Transport the finite system to common charts by the stated pullback and left gau
 **Joint central puncture Hamiltonian** · $\mathcal C$, $K_p(W)$
 
 For a simple central object $p$ let $K_p(W)=\operatorname{Hom}(F_0p,W)$ with the spherical trace inner product and $F_0$ forgetting the half-braiding. Use the direct sum over simple central objects once. The same Hermitian word acts by postcomposition and its translates use the half-braided cyclic bend (30) of P6-SECT. All labels have one common energy subtraction.
+
+## P4-testfield
+
+**Geometric cylinder smearing** · $\Phi(v,f)$, $Y(u,z)v$, $D$, $S$, $J$
+
+Use the embedding $\xi\mapsto \exp(\tau+i\theta+\xi)$, continue each finite-grade entry to $\tau=it$, integrate linearly against $f(t,\theta)\,dt\,d\theta/(2\pi)$ and take the closure from the finite-energy core when forming a closed operator. The state involution for the adjoint on that core is $e^{i\pi S}J$.
 
 ## ER
 
