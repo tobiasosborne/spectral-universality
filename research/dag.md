@@ -151,6 +151,10 @@ flowchart LR
   P4-HEAT --> P4-SEW
   P4-PROJECT --> P4-SEW
   P4-ORBIT --> P4-SEW
+  P8-DEG["P8-DEG · Optimal invariant degree<br/>proposed"]
+  P8-ORBIT --> P8-DEG
+  P8-WIND --> P8-DEG
+  P8-RAW --> P8-DEG
   P5-FN["P5-FN · Pole to Stokes inverse<br/>proposed"]
   P5-PII --> P5-FN
   P5-SECTOR --> P5-FN
@@ -960,6 +964,14 @@ Power-law uniform bias and divisor hypotheses, rectangular signs or adversarial 
 Independent construction for any set of bosonic boundary types, all ordered gluings and adjoints, finite positive heat loops or zero spaces, and arbitrary positive collars. No local net output at this step.
 
 [P4-HEAT](#p4-heat) · [P4-PROJECT](#p4-project) · [P4-ORBIT](#p4-orbit) · [P4-collared](glossary.md#p4-collared) · [P4-representation](glossary.md#p4-representation)
+
+## P8-DEG
+
+**Proposed** · [Can one compute the least separating degree and sharp noise exponent of a finite tensor signature?](proofs/phase-08/degree.md)
+
+Terminating real-algebraic decision and recovery algorithms. Optimal deterministic precision and adaptive direct-sign query and streaming costs up to constants at fixed signature. Directed cycles attain arbitrarily high exponents.
+
+[P8-ORBIT](#p8-orbit) · [P8-WIND](#p8-wind) · [P8-RAW](#p8-raw) · [P4-diagrams](glossary.md#p4-diagrams) · [P8-orbitBall](glossary.md#p8-orbitball)
 
 ## P5-FN
 

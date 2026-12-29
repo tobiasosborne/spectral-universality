@@ -154,3 +154,16 @@ reservations until registered. No independent review is claimed.
   required vertex block and all their mixed closed contractions.
   No lower bound on singular values or restriction on stabilizers
   is used.
+
+* [P8-DEG](degree.md) uses P8-ORBIT, P8-WIND and P8-RAW.
+  The smallest separating degree and the sharp rational noise
+  exponent at fixed tensor signature are computable. Equation (2)
+  decides exact uniform feasibility from bounded-error invariant
+  coordinates. The direct sign model has matching streaming bounds.
+  The cycle examples force arbitrary exponents and do not assume
+  a physical realization.
+* **Microscopic supply from I.** [P1-THERM](../phase-01/thermal.md)
+  equations (1)–(3) give the circle normalization, signed grids
+  and finite-size inputs for P8-RAW under that paper's local and
+  sewing hypotheses. Its fixed-order estimates do not by themselves
+  impose the uniform power laws of P8-COST.

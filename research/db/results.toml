@@ -1019,3 +1019,12 @@ scope = "Four smooth spheres, one common logarithmic seam, independent small com
 uses = []
 inputs = ["P4-frame"]
 file = "proofs/phase-04/annulus.md"
+
+[P8-DEG]
+label = "Optimal invariant degree"
+question = "Can one compute the least separating degree and sharp noise exponent of a finite tensor signature?"
+status = "proposed"
+scope = "Terminating real-algebraic decision and recovery algorithms. Optimal deterministic precision and adaptive direct-sign query and streaming costs up to constants at fixed signature. Directed cycles attain arbitrarily high exponents."
+uses = ["P8-ORBIT","P8-WIND","P8-RAW"]
+inputs = ["P4-diagrams","P8-orbitBall"]
+file = "proofs/phase-08/degree.md"
