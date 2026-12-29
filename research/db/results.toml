@@ -308,3 +308,12 @@ scope = "Conditional on McNamara–Wang v1, calibrated values and the full refle
 uses = ["P4-CLOSED", "P4-RP"]
 inputs = ["MW", "P4-frame", "P4-positive"]
 file = "proofs/phase-04/mcnamara-wang.md"
+
+[P2-J]
+label = "Local spectral coordinates"
+question = "How many high-order rectangles locally identify a smooth spectral family?"
+status = "proposed"
+scope = '''The rank is controlled by mean differentials on equal-energy blocks. In full rank any sufficiently high distinct orders numbering the parameter dimension suffice locally, with a matching adaptive lower bound for smooth real scalar probes.'''
+uses = []
+inputs = ["P2-trace"]
+file = "proofs/phase-02/jacobian.md"

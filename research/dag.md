@@ -201,6 +201,14 @@ Finite complex frequency measures, including continuous spectra. Necessary and s
 
 [circle](glossary.md#circle) · [P6-CS](glossary.md#p6-cs)
 
+## P2-J
+
+**Proposed** · [How many high-order rectangles locally identify a smooth spectral family?](proofs/phase-02/jacobian.md)
+
+The rank is controlled by mean differentials on equal-energy blocks. In full rank any sufficiently high distinct orders numbering the parameter dimension suffice locally, with a matching adaptive lower bound for smooth real scalar probes.
+
+[P2-trace](glossary.md#p2-trace)
+
 ## P2-R
 
 **Proposed** · [What do arbitrary unbounded subsets of the rectangular orders determine?](proofs/phase-02/rectangles.md)
