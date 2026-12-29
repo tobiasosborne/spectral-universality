@@ -1370,3 +1370,12 @@ scope = '''A specified compact unitary group action on joint weight spaces. Char
 uses = ["P2-S", "P2-A", "P2-V", "P2-F"]
 inputs = ["P2-trace", "P2-modes", "P2-BOS"]
 file = "proofs/phase-02/symmetry.md"
+
+[P8-NORM]
+label = "Exterior norm witness"
+question = "Can the unknown exterior norm for surface interpolation be bounded by replica data?"
+status = "proposed"
+scope = "A fixed auxiliary double on a planar region, its unramified pullback and sphere and torus bounds. Requires the specified geometric certificate and frame conversions, with no supplied modulus on moduli space."
+uses = ["P8-NET","P8-CIRCLE","P3-COLLAR","P3-TRIPLE","P4-SEW"]
+inputs = ["P4-representation","P4-frame","P4-UNIF","circle"]
+file = "proofs/phase-08/norm.md"

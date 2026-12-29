@@ -193,3 +193,11 @@ reservations until registered. No independent review is claimed.
   (2) replace an assumed modulus of continuity on this route.
   The number of grid values still depends on the number of simple
   ramification points. No sewing hypothesis is inferred by this test.
+
+* [P8-NORM](norm.md) uses P8-NET, P8-CIRCLE, P3-COLLAR,
+  P3-TRIPLE and P4-SEW. A single fixed auxiliary replica double
+  (or its connected components), with frame and heat data, bounds
+  the exterior norm in P8-NET. Steps 1–3 give a sufficient
+  geometric certificate and its existence. The calculation does
+  not need an unmeasured higher-genus norm or an assumed modulus
+  on moduli space.

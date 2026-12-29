@@ -411,6 +411,12 @@ flowchart LR
   P8-COUNT --> P8-SEW
   P8-SEP --> P8-SEW
   P8-LOW --> P8-SEW
+  P8-NORM["P8-NORM · Exterior norm witness<br/>proposed"]
+  P8-NET --> P8-NORM
+  P8-CIRCLE --> P8-NORM
+  P3-COLLAR --> P8-NORM
+  P3-TRIPLE --> P8-NORM
+  P4-SEW --> P8-NORM
   P4-MOBIUS["P4-MOBIUS · Positive light energies<br/>proposed"]
   P4-CIRCLE --> P4-MOBIUS
   P4-FIELD --> P4-MOBIUS
@@ -1600,6 +1606,14 @@ The mixed germ is supplied by the spin calculation. All integer charged limits a
 Several independent seams, possible self-gluing, additive complex errors and sharp factorial determinant tails with a total cylinder order. The physical supply of the smooth values is additional.
 
 [P4-SEW](#p4-sew) · [P4-CIRCLE](#p4-circle) · [P8-CIRCLE](#p8-circle) · [P8-COUNT](#p8-count) · [P8-SEP](#p8-sep) · [P8-LOW](#p8-low) · [P4-representation](glossary.md#p4-representation) · [P4-radial](glossary.md#p4-radial) · [circle](glossary.md#circle) · [P8-box](glossary.md#p8-box) · [P4-diagrams](glossary.md#p4-diagrams)
+
+## P8-NORM
+
+**Proposed** · [Can the unknown exterior norm for surface interpolation be bounded by replica data?](proofs/phase-08/norm.md)
+
+A fixed auxiliary double on a planar region, its unramified pullback and sphere and torus bounds. Requires the specified geometric certificate and frame conversions, with no supplied modulus on moduli space.
+
+[P8-NET](#p8-net) · [P8-CIRCLE](#p8-circle) · [P3-COLLAR](#p3-collar) · [P3-TRIPLE](#p3-triple) · [P4-SEW](#p4-sew) · [P4-representation](glossary.md#p4-representation) · [P4-frame](glossary.md#p4-frame) · [P4-UNIF](glossary.md#p4-unif) · [circle](glossary.md#circle)
 
 ## P4-MOBIUS
 
