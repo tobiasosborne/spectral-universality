@@ -875,3 +875,12 @@ scope = "Conditional oriented thermal identification with cutoff and distinct-le
 uses = ["P8-SPIN","P8-COUNT","P8-SEP","P8-RAW","P8-COST","P8-LOW","P2-R","P2-N","P3-HECKE"]
 inputs = ["circle","P2-trace","P2-sample","P8-readout","P8-box"]
 file = "proofs/phase-08/circle.md"
+
+[P4-MOBIUS]
+label = "Positive light energies"
+question = "Does geometric sewing force nonnegative left and right weights?"
+status = "proposed"
+scope = "Finite-energy core of the sphere-normalized construction. Translation and special conformal germ matrices, two commuting global conformal Lie algebras, positive light energies and a separate simple-vacuum test."
+uses = ["P4-CIRCLE", "P4-FIELD", "P4-OPE"]
+inputs = ["P4-radial", "P4-expansion", "P2-trace"]
+file = "proofs/phase-04/mobius.md"

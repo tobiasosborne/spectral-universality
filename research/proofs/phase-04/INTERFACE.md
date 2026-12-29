@@ -149,3 +149,9 @@ $(\rho/R)^M\|b_\rho\|\|L_R\|_{\rm HS}$ at that seam. The two norms
 are reflected amplitudes. Keep basis changes simultaneous over all
 states, pieces and legs. The undamped answer lives in a product of
 energy spaces.
+
+[P4-MOBIUS](mobius.md) derives the global modes and $D\ge|S|$
+from P4-OPE, P4-FIELD and P4-CIRCLE with no positive-energy assumption.
+For VI use grades $(\delta,s)$, $H=D-c/12$, with $g_0=1$ tested by
+the large-time formula after QED. No localized bounded contraction
+or spectator exchange test is inferred.

@@ -266,6 +266,10 @@ flowchart LR
   P7-EDGE --> P7-X1
   P7-X --> P7-X1
   P7-PAR --> P7-X1
+  P4-MOBIUS["P4-MOBIUS · Positive light energies<br/>proposed"]
+  P4-CIRCLE --> P4-MOBIUS
+  P4-FIELD --> P4-MOBIUS
+  P4-OPE --> P4-MOBIUS
 ```
 
 ## A1
@@ -1051,3 +1055,11 @@ Finite-energy fields, oriented charts, any genus and separated sewings. Full thr
 The mixed germ is supplied by the spin calculation. All integer charged limits are a root product of ordinary free counts. At filling one their first parity discrepancy is a differential functional of the free counting law, negative if the largest occupation is below one half.
 
 [P7-STAT](#p7-stat) · [P7-REM](#p7-rem) · [P7-SAD](#p7-sad) · [P7-TRUNC](#p7-trunc) · [P7-EDGE](#p7-edge) · [P7-X](#p7-x) · [P7-PAR](#p7-par) · [P7-front](glossary.md#p7-front) · [P7-wall](glossary.md#p7-wall) · [P7-KRS](glossary.md#p7-krs) · [P5-weight](glossary.md#p5-weight) · [charge](glossary.md#charge) · [BC](glossary.md#bc)
+
+## P4-MOBIUS
+
+**Proposed** · [Does geometric sewing force nonnegative left and right weights?](proofs/phase-04/mobius.md)
+
+Finite-energy core of the sphere-normalized construction. Translation and special conformal germ matrices, two commuting global conformal Lie algebras, positive light energies and a separate simple-vacuum test.
+
+[P4-CIRCLE](#p4-circle) · [P4-FIELD](#p4-field) · [P4-OPE](#p4-ope) · [P4-radial](glossary.md#p4-radial) · [P4-expansion](glossary.md#p4-expansion) · [P2-trace](glossary.md#p2-trace)
