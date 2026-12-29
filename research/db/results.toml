@@ -956,3 +956,12 @@ scope = "Arbitrary unitary fusion category, finite words, neutral vector. Arc de
 uses = []
 inputs = ["P6-paths", "replica", "P6-ANN", "P6-L3"]
 file = "proofs/phase-06/paths.md"
+
+[P4-JET]
+label = "Coordinate generators"
+question = "Does continuity imply finite jets and the positive conformal modes?"
+status = "proposed"
+scope = "Centred holomorphic embeddings on the finite-energy core. Derive finite-jet representations, the two nonnegative mode algebras and translation brackets, with adjoints. Mixed large indices are separate."
+uses = ["P4-MOBIUS", "P4-OPE", "P4-FIELD"]
+inputs = ["P4-radial", "P2-modes"]
+file = "proofs/phase-04/jets.md"

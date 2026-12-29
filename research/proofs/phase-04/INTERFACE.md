@@ -161,3 +161,9 @@ P4-CIRCLE, P4-MOBIUS and P2-R. Equation (20) fixes the only possible
 trial $c$ and tests vacuum simplicity from raw square lifts. This
 removes $c$ as independent information while retaining all consistency
 and continuity requirements. The Euler scale remains invisible.
+
+[P4-JET](jets.md) obtains finite-jet dependence, the positive modes
+in the actual product basis and their adjoints from P4-MOBIUS, P4-OPE
+and P4-FIELD. Every grade cutoff $M$ needs only an integer jet order
+$N>M$. No independent analytic chart hypothesis. Mixed brackets at
+large indices require the sewing anomaly calculation.

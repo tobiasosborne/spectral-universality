@@ -305,6 +305,10 @@ flowchart LR
   P4-MOBIUS --> P4-CHARGE
   P2-R --> P4-CHARGE
   R1 --> P4-CHARGE
+  P4-JET["P4-JET · Coordinate generators<br/>proposed"]
+  P4-MOBIUS --> P4-JET
+  P4-OPE --> P4-JET
+  P4-FIELD --> P4-JET
 ```
 
 ## A1
@@ -1162,3 +1166,11 @@ Physical pure wall. With $s=d^2$ and $1\ll d\le\ell^{1/48}$, the leading term is
 Any trial passing the fixed-word tests has the coefficient determined by (20). Heat and signed positive light spectrum are derived. Includes a vacuum multiplicity test and the zero-coefficient case.
 
 [P4-SPIN](#p4-spin) · [P3-TORUS](#p3-torus) · [P3-LIFT](#p3-lift) · [P4-CIRCLE](#p4-circle) · [P4-MOBIUS](#p4-mobius) · [P2-R](#p2-r) · [R1](#r1) · [P4-frame](glossary.md#p4-frame) · [P3-periods](glossary.md#p3-periods) · [rectangle](glossary.md#rectangle) · [P2-trace](glossary.md#p2-trace)
+
+## P4-JET
+
+**Proposed** · [Does continuity imply finite jets and the positive conformal modes?](proofs/phase-04/jets.md)
+
+Centred holomorphic embeddings on the finite-energy core. Derive finite-jet representations, the two nonnegative mode algebras and translation brackets, with adjoints. Mixed large indices are separate.
+
+[P4-MOBIUS](#p4-mobius) · [P4-OPE](#p4-ope) · [P4-FIELD](#p4-field) · [P4-radial](glossary.md#p4-radial) · [P2-modes](glossary.md#p2-modes)
