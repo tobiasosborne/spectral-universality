@@ -58,6 +58,7 @@ and [sources](db/sources.toml). See [claims and dependencies](dag.md).
 | `P6-triple` | $N^x_{pq}(a,b)$ | Three-insertion vacuum coefficient with independent joint grades on the two intermediate cylinders |
 | `P3-teich` | $d_{\rm T}$ | Teichmüller distance of oriented conformal surfaces with specified markings |
 | `P4-energy` | $E,d_E$ | Cylinder eigenvalue and its finite integer multiplicity before identification with a CFT energy |
+| `P4-filter` | $P_E$ | Cylinder insertion projecting a single oriented seam onto energy $E$ in a closed contraction |
 
 ## edge
 
@@ -214,6 +215,12 @@ For two conformal structures on one oriented compact topological surface with th
 **Closed cylinder test** · $\mathcal Z$, $C_t$, $E,d_E$
 
 Set $q(t)=\mathcal Z(\operatorname{cl} C_t)$, finite and continuous at $t>0$. In trace pairings of parallel unions of cylinders allow all relabellings of outputs. Each cycle gives $q$ of the total length and disjoint cycles multiply. Require the matrices of all such pairings to be positive semidefinite.
+
+## P4-collared
+
+**Collared scalar datum** · $\mathcal Z$, $C_t$, $G_{ij}$, $E,d_E$, $P_E$
+
+Finite lists of typed input and output circles admit all like-type output-to-input gluings, relabelling, reflection, finite disjoint union and positive self-adjoint cylinders of additive length. Each leg can expose a positive collar while leaving a genuine piece. Closed values are unital, multiplicative, independent of gluing order, conjugate under reflection and continuous on positive cylinder loops. Require positive trace Gram matrices for all finite families of parallel diagrams. See P4-PROJECT for the exact operations.
 
 ## ER
 

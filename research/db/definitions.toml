@@ -127,3 +127,8 @@ statement = '''For two conformal structures on one oriented compact topological 
 term = "Closed cylinder test"
 symbols = ["P4-scalar", "P4-cylinder", "P4-energy"]
 statement = '''Set $q(t)=\mathcal Z(\operatorname{cl} C_t)$, finite and continuous at $t>0$. In trace pairings of parallel unions of cylinders allow all relabellings of outputs. Each cycle gives $q$ of the total length and disjoint cycles multiply. Require the matrices of all such pairings to be positive semidefinite.'''
+
+[P4-collared]
+term = "Collared scalar datum"
+symbols = ["P4-scalar", "P4-cylinder", "P4-kernel", "P4-energy", "P4-filter"]
+statement = '''Finite lists of typed input and output circles admit all like-type output-to-input gluings, relabelling, reflection, finite disjoint union and positive self-adjoint cylinders of additive length. Each leg can expose a positive collar while leaving a genuine piece. Closed values are unital, multiplicative, independent of gluing order, conjugate under reflection and continuous on positive cylinder loops. Require positive trace Gram matrices for all finite families of parallel diagrams. See P4-PROJECT for the exact operations.'''

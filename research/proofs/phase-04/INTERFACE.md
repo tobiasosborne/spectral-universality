@@ -92,3 +92,11 @@ preassigned spectrum, reflection on permuted cylinder unions forces
 a unique discrete heat measure with positive integer weights. No MW
 import. For VI a negative signed cycle polynomial in ⟨1⟩5 is a finite
 obstruction. This alone does not ensure the vacuum or spin convention.
+
+[P4-PROJECT](projectors.md) imports P4-HEAT. Its abstract input is the
+closed trace pairing of all parallel pieces, with ordinary bosonic
+gluing, finite values and positive collars. P4-RP supplies the positivity
+for the geometric case. For VIII see (3) for approximate filters and
+(4)–(5) for absolute tails including self-gluing, after exhibiting one
+shortening per leg. For VII use the indicated ordered inputs and outputs.
+The coloured dimensions are $d_E$ until rotations are resolved.

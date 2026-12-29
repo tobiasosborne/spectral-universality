@@ -407,3 +407,12 @@ scope = "Entire functions of finite order with a common normalization and stretc
 uses = ["P5-DIV"]
 inputs = ["P5-section"]
 file = "proofs/phase-05/sparse.md"
+
+[P4-PROJECT]
+label = "Energy contractions"
+question = "Do closed values give positive complete contractions at prescribed seam energies?"
+status = "proposed"
+scope = "Arbitrary typed collared scalar data. Recover all projected matchings by finite positive-length filters or independent long-neck limits. Absolute tails retain the exposed collar lengths."
+uses = ["P4-HEAT"]
+inputs = ["P4-collared", "P4-cycles"]
+file = "proofs/phase-04/projectors.md"

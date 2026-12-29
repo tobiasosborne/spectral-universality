@@ -202,3 +202,7 @@ type = 'Teichmüller distance of oriented conformal surfaces with specified mark
 [P4-energy]
 symbol = 'E,d_E'
 type = 'Cylinder eigenvalue and its finite integer multiplicity before identification with a CFT energy'
+
+[P4-filter]
+symbol = 'P_E'
+type = 'Cylinder insertion projecting a single oriented seam onto energy $E$ in a closed contraction'

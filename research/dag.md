@@ -20,6 +20,7 @@ flowchart LR
   P7-REM["P7-REM · Polarized removals<br/>proposed"]
   P6-CONE["P6-CONE · Causal gap<br/>proposed"]
   P2-J["P2-J · Local spectral coordinates<br/>proposed"]
+  P4-HEAT["P4-HEAT · Integral heat spectrum<br/>proposed"]
   P2-R["P2-R · Sparse positive moments<br/>proposed"]
   R1 --> P2-R
   P8-RAW["P8-RAW · Shot and size costs<br/>proposed"]
@@ -57,6 +58,8 @@ flowchart LR
   P7-REM --> P7-TRUNC
   P6-NET["P6-NET · Vacuum net<br/>proposed"]
   P6-CONE --> P6-NET
+  P4-PROJECT["P4-PROJECT · Energy contractions<br/>proposed"]
+  P4-HEAT --> P4-PROJECT
   S2["S2 · Finite precision<br/>open"]
   T1 --> S2
   S1 --> S2
@@ -388,6 +391,14 @@ Pair cancellation of diagonal lists controls the omitted charges. Exterior-power
 Necessary and sufficient for generated cylinder nets with locally spanning grade projections, simple vacuum, discrete signed spectrum and finite heats. Constructs the mixed products, locality, local cyclicity and irreducibility. Conformal symmetry is separate.
 
 [P6-CONE](#p6-cone) · [P2-trace](glossary.md#p2-trace) · [P6-cylinder](glossary.md#p6-cylinder)
+
+## P4-PROJECT
+
+**Proposed** · [Do closed values give positive complete contractions at prescribed seam energies?](proofs/phase-04/projectors.md)
+
+Arbitrary typed collared scalar data. Recover all projected matchings by finite positive-length filters or independent long-neck limits. Absolute tails retain the exposed collar lengths.
+
+[P4-HEAT](#p4-heat) · [P4-collared](glossary.md#p4-collared) · [P4-cycles](glossary.md#p4-cycles)
 
 ## S2
 
