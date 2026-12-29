@@ -402,3 +402,7 @@ type = 'Residue matrix of a Fuchsian system at a moving labelled point in a fixe
 [P5-schTrace]
 symbol = 'G_{ij},C_{ijk}'
 type = 'Trace pairing and alternating triple trace of ordered Fuchsian residues'
+
+[P2-ordered]
+symbol = 'w_{s,k}'
+type = 'Unshifted weights $e^{-2\pi\Delta}$ in decreasing order within each signed spin, including repeats and padded by zeros'

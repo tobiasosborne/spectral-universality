@@ -1991,3 +1991,12 @@ scope = '''On each compact set of smooth fixed-type moduli, logarithmic degree s
 uses = ["P3-ANNULI","P3-COLLAR","P3-NET"]
 inputs = ["P3-distance","P3-Tan","P3-TMET"]
 file = "proofs/phase-03/log.md"
+
+[P2-STABLE]
+label = "Sparse inverse stability"
+question = "Does one mixed quadrature per sparse order admit a computable finite accuracy guarantee?"
+status = "proposed"
+scope = '''Explicit terminating search on a compact enlargement at bounded square scale. One nonzero sample supplies a scale bound. Gives spin-resolved repeated entries without separation, with a one-boson obstruction to global uniformity.'''
+uses = ["P2-S", "P2-F"]
+inputs = ["P2-trace", "P2-distance"]
+file = "proofs/phase-02/stability.md"

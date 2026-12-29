@@ -307,3 +307,8 @@ statement = '''Use a nontrivial separable chiral conformal net with positive int
 term = "Schlesinger scalar and trace invariants"
 symbols = ["P5-schResidue", "P5-schTrace", "P5-tau"]
 statement = '''On ordered independent finite positions put $\eta_{ij}=d\log(t_i-t_j)$, $dA_i=-\sum_{j\ne i}[A_i,A_j]\eta_{ij}$, $G_{ij}=\operatorname{tr}(A_i A_j)$ and $C_{ijk}=\operatorname{tr}([A_i,A_j]A_k)$. In the stated trace convention normalize $d\log\mathcal T=\sum_{i<j}G_{ij}\eta_{ij}$ by value one at a regular basepoint.'''
+
+[P2-distance]
+term = "Distance of ordered spin spectra"
+symbols = ["P2-ordered", "P2-offsets", "P2-base"]
+statement = '''For ordinary integer-spin data at zero momentum shift, use the maximum of the absolute errors in $2\pi\kappa$ and $\log Z_\square$ and the supremum of the entrywise errors in the ordered lists $w_{s,k}$. This allows levels to coalesce and split.'''

@@ -226,6 +226,9 @@ flowchart LR
   P2-A --> P2-Y
   P2-V --> P2-Y
   P2-F --> P2-Y
+  P2-STABLE["P2-STABLE · Sparse inverse stability<br/>proposed"]
+  P2-S --> P2-STABLE
+  P2-F --> P2-STABLE
   P3-COLLAR["P3-COLLAR · Common real seams<br/>proposed"]
   P3-TRIPLE --> P3-COLLAR
   P3-TORUS --> P3-COLLAR
@@ -1681,6 +1684,14 @@ Exact sparse-sample invariants are global reflection, folded counts at zero mome
 A specified compact unitary group action on joint weight spaces. Character restrictions give the exact ambiguity. For finite groups one generator per conjugacy class of cyclic subgroups is universally necessary and sufficient.
 
 [P2-S](#p2-s) · [P2-A](#p2-a) · [P2-V](#p2-v) · [P2-F](#p2-f) · [P2-trace](glossary.md#p2-trace) · [P2-modes](glossary.md#p2-modes) · [P2-BOS](glossary.md#p2-bos)
+
+## P2-STABLE
+
+**Proposed** · [Does one mixed quadrature per sparse order admit a computable finite accuracy guarantee?](proofs/phase-02/stability.md)
+
+Explicit terminating search on a compact enlargement at bounded square scale. One nonzero sample supplies a scale bound. Gives spin-resolved repeated entries without separation, with a one-boson obstruction to global uniformity.
+
+[P2-S](#p2-s) · [P2-F](#p2-f) · [P2-trace](glossary.md#p2-trace) · [P2-distance](glossary.md#p2-distance)
 
 ## P3-COLLAR
 

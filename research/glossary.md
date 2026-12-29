@@ -108,6 +108,7 @@ and [sources](db/sources.toml). See [claims and dependencies](dag.md).
 | `P6-chiralnet` | $\mathcal A(I)$ | Von Neumann algebra of a chiral vacuum net on a nonempty nondense open interval of the oriented circle |
 | `P5-schResidue` | $A_i(t)$ | Residue matrix of a Fuchsian system at a moving labelled point in a fixed trivialization |
 | `P5-schTrace` | $G_{ij},C_{ijk}$ | Trace pairing and alternating triple trace of ordered Fuchsian residues |
+| `P2-ordered` | $w_{s,k}$ | Unshifted weights $e^{-2\pi\Delta}$ in decreasing order within each signed spin, including repeats and padded by zeros |
 
 ## edge
 
@@ -480,6 +481,12 @@ Use a nontrivial separable chiral conformal net with positive integral rotation 
 **Schlesinger scalar and trace invariants** · $A_i(t)$, $G_{ij},C_{ijk}$, $\mathcal T$
 
 On ordered independent finite positions put $\eta_{ij}=d\log(t_i-t_j)$, $dA_i=-\sum_{j\ne i}[A_i,A_j]\eta_{ij}$, $G_{ij}=\operatorname{tr}(A_i A_j)$ and $C_{ijk}=\operatorname{tr}([A_i,A_j]A_k)$. In the stated trace convention normalize $d\log\mathcal T=\sum_{i<j}G_{ij}\eta_{ij}$ by value one at a regular basepoint.
+
+## P2-distance
+
+**Distance of ordered spin spectra** · $w_{s,k}$, $\kappa,\lambda$, $Z_\square$
+
+For ordinary integer-spin data at zero momentum shift, use the maximum of the absolute errors in $2\pi\kappa$ and $\log Z_\square$ and the supremum of the entrywise errors in the ordered lists $w_{s,k}$. This allows levels to coalesce and split.
 
 ## ER
 
