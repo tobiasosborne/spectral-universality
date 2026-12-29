@@ -1181,3 +1181,12 @@ scope = "For all unitary fusion categories, existence is equivalent to unitary f
 uses = ["P6-FIBER", "P6-PATH"]
 inputs = ["P6-paths", "P6-functor"]
 file = "proofs/phase-06/pair-model.md"
+
+[P8-SEWLOW]
+label = "Sharp seam costs"
+question = "Are the joint cylinder order and precision losses necessary even on known spectra?"
+status = "proposed"
+scope = "Sharp asymptotic total-degree, noise and sign shot costs for a linear closed-diagram oracle. Hard pairs remain small after fixed collar shortening. The high-temperature heat bound gives a sharp leading constant in the stated spectral classes."
+uses = ["P8-SEW","P8-LOW","P8-RAW","P8-CIRCLE","P8-SEP"]
+inputs = ["P8-box","P4-diagrams"]
+file = "proofs/phase-08/sew-lower.md"

@@ -378,6 +378,12 @@ flowchart LR
   P7-KDV --> P7-FLOW
   P5-AENT --> P7-FLOW
   P5-AIRY --> P7-FLOW
+  P8-SEWLOW["P8-SEWLOW · Sharp seam costs<br/>proposed"]
+  P8-SEW --> P8-SEWLOW
+  P8-LOW --> P8-SEWLOW
+  P8-RAW --> P8-SEWLOW
+  P8-CIRCLE --> P8-SEWLOW
+  P8-SEP --> P8-SEWLOW
   P4-CHARGE["P4-CHARGE · Unique Weyl coefficient<br/>proposed"]
   P4-SPIN --> P4-CHARGE
   P3-TORUS --> P4-CHARGE
@@ -1426,6 +1432,14 @@ Physical pure wall. With $s=d^2$ and $1\ll d\le\ell^{1/48}$, the leading term is
 The continuum scale equation is KdV in similarity coordinates. At any calibrated nonzero coupling the wave poles recover the profile via P5-AIRY. A second construction fixes the endpoint hierarchy by exponential one-body boundary data.
 
 [P7-X1](#p7-x1) · [P7-KDV](#p7-kdv) · [P5-AENT](#p5-aent) · [P5-AIRY](#p5-airy) · [P7-wave](glossary.md#p7-wave) · [P7-front](glossary.md#p7-front) · [P5-weight](glossary.md#p5-weight) · [BE](glossary.md#be)
+
+## P8-SEWLOW
+
+**Proposed** · [Are the joint cylinder order and precision losses necessary even on known spectra?](proofs/phase-08/sew-lower.md)
+
+Sharp asymptotic total-degree, noise and sign shot costs for a linear closed-diagram oracle. Hard pairs remain small after fixed collar shortening. The high-temperature heat bound gives a sharp leading constant in the stated spectral classes.
+
+[P8-SEW](#p8-sew) · [P8-LOW](#p8-low) · [P8-RAW](#p8-raw) · [P8-CIRCLE](#p8-circle) · [P8-SEP](#p8-sep) · [P8-box](glossary.md#p8-box) · [P4-diagrams](glossary.md#p4-diagrams)
 
 ## P4-CHARGE
 

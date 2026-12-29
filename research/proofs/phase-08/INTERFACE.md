@@ -176,3 +176,11 @@ reservations until registered. No independent review is claimed.
   (2)–(5) give tolerances, quadrature and tails, including for self-gluing.
   This step needs only coarse grade locations and can handle zero
   or complex contractions.
+
+* [P8-SEWLOW](sew-lower.md) uses P8-SEW, P8-LOW, P8-RAW,
+  P8-CIRCLE and P8-SEP. Known spectra and a single linear sewn
+  amplitude already need the factorial order for uniform accuracy
+  from trace alone. The sharp leading coefficient with heat
+  $\sum p_j^t\le U e^{A_0/t}$ is $4A_0$ in (5) of P8-CIRCLE
+  for the stated spectral classes. These lower bounds impose
+  the heat inequality, without requiring the modular equation.
