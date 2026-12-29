@@ -61,6 +61,8 @@ and [sources](db/sources.toml). See [claims and dependencies](dag.md).
 | `P4-filter` | $P_E$ | Cylinder insertion projecting a single oriented seam onto energy $E$ in a closed contraction |
 | `P2-generators` | $L_j,\bar L_j$ | Two commuting families of Virasoro generators on the algebraic finite-energy space, indexed by all integers |
 | `P7-length` | $\ell_t$ | XXZ front length $(2t)^{1/3}$ in lattice units |
+| `P4-tensor` | $T_v$ | Complex tensor at a labelled vertex with ordered positive and dual finite-dimensional ports |
+| `P4-basis` | $K_{\rm bas}$ | Product of unitary basis groups, one group per specified colour, with the dual action on negative ports |
 
 ## edge
 
@@ -235,6 +237,12 @@ On the algebraic sum of the finite joint weight spaces require $[L_j,L_k]=(j-k)L
 **Weakly interacting front** · $H_\Delta$, $\ell_t$, $L_{\mu,s}$, $\mu_{\rm Ai}$
 
 For the XXZ wall take $\ell=\ell_t$, $h=\ell^{-1/2}$, $\kappa>0$, $\Delta=\kappa h$ and cut $x=\lfloor4t+s\ell\rfloor$. On the translated continuous half-line put $K=L_{\mu,s}$ with $d\mu(r)=1_{r\ge0}[\nu(1-\nu)+\nu^2e^{-4\kappa^2 r}]\,dr$. The real variable $s$ here denotes the cut coordinate.
+
+## P4-diagrams
+
+**Complete coloured contractions** · $T_v$, $K_{\rm bas}$
+
+Match any positive and negative ports of the same colour, including self-gluings and all permutations, of finitely many labelled tensors and their formal reflections. Evaluation pairs vectors with duals and uses the prescribed positive integer dimension on a bare loop. Reflected closures of open diagrams pair all like-labelled free ports. Equivalence is by one simultaneous element of the product of basis groups.
 
 ## ER
 
@@ -439,3 +447,9 @@ Over an ordered field with real closure, the signature of the univariate Hermite
 [Ginsparg, Virasoro inner products and the bosonic oscillator spectrum](https://arxiv.org/pdf/hep-th/9108028#page=26) · §4.2 equations (4.4a)–(4.4b), and §8 near (8.9), PDF pp. 57–58
 
 Level-two Gram matrix and chiral Fock grade counts. The explicit unitary example uses these conventions and checks the commutators directly.
+
+## P4-SW
+
+[Collins and Śniady, Integration with respect to the Haar measure on unitary, orthogonal and symplectic group](https://arxiv.org/pdf/math-ph/0402073#page=3) · §§2.1–2.2, Theorem 2.1 and Proposition 2.2
+
+The commutant of the unitary tensor power is the span of place permutations, in all positive dimensions. Linear independence in small dimensions is not required.

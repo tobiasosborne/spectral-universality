@@ -100,3 +100,10 @@ for the geometric case. For VIII see (3) for approximate filters and
 (4)–(5) for absolute tails including self-gluing, after exhibiting one
 shortening per leg. For VII use the indicated ordered inputs and outputs.
 The coloured dimensions are $d_E$ until rotations are resolved.
+
+[P4-ORBIT](orbit.md) gives VI–VIII a realization and uniqueness criterion
+for complete coloured contractions. Inputs are dimensions, disjoint
+multiplicativity, conjugation and all open-diagram reflection matrices,
+including bare wires. No preassigned tensor realization. General vertex
+and colour sets are allowed. The output is one simultaneous unitary orbit,
+with no rate or canonical basis.

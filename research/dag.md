@@ -273,6 +273,14 @@ Exact finite continuous closed lengths and positive trace pairings with arbitrar
 
 [P4-cycles](glossary.md#p4-cycles) · [P4-SPEC](glossary.md#p4-spec)
 
+## P4-ORBIT
+
+**Proposed** · [Do positive closed contractions admit a simultaneous unitary tensor orbit?](proofs/phase-04/orbit.md)
+
+Any set of finite-dimensional colours and finite-valence labels, including reflected variables and bare wires. Character construction, positivity on entry polynomials and compact orbit uniqueness.
+
+[P4-diagrams](glossary.md#p4-diagrams) · [P4-SW](glossary.md#p4-sw) · [P4-SPEC](glossary.md#p4-spec)
+
 ## P2-R
 
 **Proposed** · [What do arbitrary unbounded subsets of the rectangular orders determine?](proofs/phase-02/rectangles.md)

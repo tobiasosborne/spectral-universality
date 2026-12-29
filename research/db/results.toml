@@ -479,3 +479,12 @@ scope = '''Finite sufficient certificate with rank and assignment tests. A unita
 uses = ["P2-V"]
 inputs = ["P2-trace", "P2-modes", "P2-Gra"]
 file = "proofs/phase-02/null-walls.md"
+
+[P4-ORBIT]
+label = "Tensor realization"
+question = "Do positive closed contractions admit a simultaneous unitary tensor orbit?"
+status = "proposed"
+scope = "Any set of finite-dimensional colours and finite-valence labels, including reflected variables and bare wires. Character construction, positivity on entry polynomials and compact orbit uniqueness."
+uses = []
+inputs = ["P4-diagrams", "P4-SW", "P4-SPEC"]
+file = "proofs/phase-04/orbit.md"

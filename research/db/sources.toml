@@ -202,3 +202,9 @@ title = "Ginsparg, Virasoro inner products and the bosonic oscillator spectrum"
 url = "https://arxiv.org/pdf/hep-th/9108028#page=26"
 locator = "§4.2 equations (4.4a)–(4.4b), and §8 near (8.9), PDF pp. 57–58"
 scope = '''Level-two Gram matrix and chiral Fock grade counts. The explicit unitary example uses these conventions and checks the commutators directly.'''
+
+[P4-SW]
+title = "Collins and Śniady, Integration with respect to the Haar measure on unitary, orthogonal and symplectic group"
+url = "https://arxiv.org/pdf/math-ph/0402073#page=3"
+locator = "§§2.1–2.2, Theorem 2.1 and Proposition 2.2"
+scope = '''The commutant of the unitary tensor power is the span of place permutations, in all positive dimensions. Linear independence in small dimensions is not required.'''

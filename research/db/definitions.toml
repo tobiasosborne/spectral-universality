@@ -142,3 +142,8 @@ statement = '''On the algebraic sum of the finite joint weight spaces require $[
 term = "Weakly interacting front"
 symbols = ["P7-chain", "P7-length", "P5-operator", "P5-spectralMeasure"]
 statement = '''For the XXZ wall take $\ell=\ell_t$, $h=\ell^{-1/2}$, $\kappa>0$, $\Delta=\kappa h$ and cut $x=\lfloor4t+s\ell\rfloor$. On the translated continuous half-line put $K=L_{\mu,s}$ with $d\mu(r)=1_{r\ge0}[\nu(1-\nu)+\nu^2e^{-4\kappa^2 r}]\,dr$. The real variable $s$ here denotes the cut coordinate.'''
+
+[P4-diagrams]
+term = "Complete coloured contractions"
+symbols = ["P4-tensor", "P4-basis"]
+statement = '''Match any positive and negative ports of the same colour, including self-gluings and all permutations, of finitely many labelled tensors and their formal reflections. Evaluation pairs vectors with duals and uses the prescribed positive integer dimension on a bare loop. Reflected closures of open diagrams pair all like-labelled free ports. Equivalence is by one simultaneous element of the product of basis groups.'''
