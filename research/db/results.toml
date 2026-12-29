@@ -1982,3 +1982,12 @@ scope = "Under ordinary boundary sewing, a finite library of position- and size-
 uses = ["P1-BLOCK","P1-GRID","P1-MOVE","P1-SLOTS","P1-CLOCK","P1-PROGRAM","P1-SHAPE","P1-CAL","P1-LIFT","P1-THERM"]
 inputs = ["replica","circle","P1-exterior","P4-frame"]
 file = "proofs/phase-01/ground.md"
+
+[P3-LOG]
+label = "Logarithmic accuracy"
+question = "Can an approximation error decrease exponentially in the replica degree?"
+status = "proposed"
+scope = '''On each compact set of smooth fixed-type moduli, logarithmic degree suffices for arbitrary small marked conformal error. Reuses finitely many collared pieces, only lengths 1, 2, 4. No effective uniform bound on the library size at degeneration.'''
+uses = ["P3-ANNULI","P3-COLLAR","P3-NET"]
+inputs = ["P3-distance","P3-Tan","P3-TMET"]
+file = "proofs/phase-03/log.md"

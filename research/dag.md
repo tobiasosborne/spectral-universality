@@ -399,6 +399,10 @@ flowchart LR
   P6-FIBER --> P6-ALIGN
   P6-QTEST["P6-QTEST · Extension products<br/>proposed"]
   P6-MARK --> P6-QTEST
+  P3-LOG["P3-LOG · Logarithmic accuracy<br/>proposed"]
+  P3-ANNULI --> P3-LOG
+  P3-COLLAR --> P3-LOG
+  P3-NET --> P3-LOG
   P3-COST["P3-COST · Sharp degeneration order<br/>proposed"]
   P3-LOW --> P3-COST
   P3-BOUNDED --> P3-COST
@@ -2029,6 +2033,14 @@ Four arcs from the five-block neutral state. Faithful marginal slices give coher
 Completely rational chiral base with its sectors, complete multiplicity lists and complex ordered products. Necessary and sufficient finite Q-system equations after the statistical-dimension conversion, giving an irreducible finite-index inclusion.
 
 [P6-MARK](#p6-mark) · [P6-chiraldata](glossary.md#p6-chiraldata) · [P6-DHR](glossary.md#p6-dhr) · [P6-BKLR](glossary.md#p6-bklr) · [P6-QSYS](glossary.md#p6-qsys) · [P6-BKL](glossary.md#p6-bkl) · [P6-GUI](glossary.md#p6-gui) · [P6-LONGO](glossary.md#p6-longo)
+
+## P3-LOG
+
+**Proposed** · [Can an approximation error decrease exponentially in the replica degree?](proofs/phase-03/log.md)
+
+On each compact set of smooth fixed-type moduli, logarithmic degree suffices for arbitrary small marked conformal error. Reuses finitely many collared pieces, only lengths 1, 2, 4. No effective uniform bound on the library size at degeneration.
+
+[P3-ANNULI](#p3-annuli) · [P3-COLLAR](#p3-collar) · [P3-NET](#p3-net) · [P3-distance](glossary.md#p3-distance) · [P3-Tan](glossary.md#p3-tan) · [P3-TMET](glossary.md#p3-tmet)
 
 ## P3-COST
 

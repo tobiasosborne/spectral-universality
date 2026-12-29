@@ -1086,3 +1086,15 @@ Extension construction and covariance for a finite-index local extension of an i
 [Longo, Conformal subnets and intermediate subfactors](https://arxiv.org/pdf/math/0102196) · Lemma 22 and Theorem 24
 
 Finite-index conformal inclusions transfer complete rationality, with the smaller two-interval index equal to the larger one times squared interval index.
+
+## P3-Tan
+
+[Tanigawa, Holomorphic families of geodesic discs in infinite dimensional Teichmüller spaces](https://doi.org/10.1017/S0027763000004128) · §2, pp. 118–119, canonical projection and integrable quadratic differentials
+
+The general setup for hyperbolic Riemann surfaces, including finite type. The Beltrami unit ball projects holomorphically to Teichmüller space. No infinite-dimensional rigidity assertion is used.
+
+## P3-TMET
+
+[Antonakoudis, Isometric disks are holomorphic](https://arxiv.org/pdf/1510.07335#page=4) · PDF pp. 3–4, Teichmüller space and Teichmüller metric
+
+Finite-type marking and orbifold conventions, Bers coordinates, cotangent pairing with integrable quadratic differentials and the Teichmüller–Kobayashi metric. Used as classical background.
