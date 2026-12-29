@@ -75,3 +75,22 @@ The following conditional arguments are proposed.
   of P5-POLAR with the displayed density and separation hypotheses.
   The sign of the counting coupling in [P7-FLOW](../phase-07/crossover.md)
   is opposite to ours by definition, giving the same determinant.
+
+* [P5-HANKEL](hankel.md) recovers a scalar profile from one divisor
+  up to sign. [P5-RH](two-lines.md) identifies the reflected
+  continuous jump, and [P5-GAUGE](rational-gauge.md) characterizes
+  the common rational-logarithmic changes making both jumps constant.
+  [P5-CROSS](crossings.md) counts $m$ simultaneous real crossings
+  at a zero of order $m^2$. [P5-HIER](hierarchy.md) recovers the
+  full higher Airy polynomial, amplitude squared and Stokes data.
+* **For the advisor and VII.** [P5-CONST](gap-constant.md) proposes
+  the unit-amplitude higher Airy connection constant including the
+  signed factors. It uses [P5-GFUN](gap-phase.md),
+  [P5-MATCH](gap-matching.md), [P5-GAPDER](gap-derivatives.md)
+  and the ordinary Airy theorem P5-DIK. The log power in the pure
+  $n$th member is $-(2n+1)/(24n)$. This conflicts for $n>1$
+  with arXiv:1902.05595v2 (1.14) and its endpoint evaluation (4.50).
+  [P5-ASYM](hierarchy-tail.md) forces that power from the nonlinear
+  equation and just the leading branch, independently of the
+  endpoint calculation. No use of the disputed subleading term is
+  made. Both arguments require independent review.

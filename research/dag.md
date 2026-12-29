@@ -503,6 +503,8 @@ flowchart LR
   P5-GFUN["P5-GFUN · Uniform gap phase<br/>proposed"]
   P5-RH --> P5-GFUN
   P5-HIER --> P5-GFUN
+  P5-ASYM["P5-ASYM · Hierarchy tail rigidity<br/>proposed"]
+  P5-HIER --> P5-ASYM
   P8-SEW["P8-SEW · Noisy graded sewing<br/>proposed"]
   P4-SEW --> P8-SEW
   P4-CIRCLE --> P8-SEW
@@ -2049,6 +2051,14 @@ The mixed germ is supplied by the spin calculation. All integer charged limits a
 Unit-amplitude higher Airy phases. Explicit scalar phase, contour orientations, two endpoint coordinates and uniform decay for the full nonnegative coefficient simplex, also compact lower real deformations at fixed leading degree.
 
 [P5-RH](#p5-rh) · [P5-HIER](#p5-hier) · [P5-gap](glossary.md#p5-gap) · [P5-twoLines](glossary.md#p5-twolines) · [P5-CCG](glossary.md#p5-ccg)
+
+## P5-ASYM
+
+**Proposed** · [Does the pure nonlinear hierarchy already force the large-gap logarithmic power?](proofs/phase-05/hierarchy-tail.md)
+
+Any real-ray solution on the stated leading branch. An independent differential-equation argument proves an all-orders expansion and the logarithmic coefficient, leaving affine scalar terms free.
+
+[P5-HIER](#p5-hier) · [P5-higher](glossary.md#p5-higher) · [P5-CCG](glossary.md#p5-ccg)
 
 ## P8-SEW
 

@@ -1829,3 +1829,12 @@ scope = "Explicit half-grid neighbours and ordered sheet banks for the square-ti
 uses = ["P8-TILE","P3-TRIPLE"]
 inputs = ["P8-squareDiagram","replica","P3-relative"]
 file = "proofs/phase-08/compiler.md"
+
+[P5-ASYM]
+label = "Hierarchy tail rigidity"
+question = "Does the pure nonlinear hierarchy already force the large-gap logarithmic power?"
+status = "proposed"
+scope = "Any real-ray solution on the stated leading branch. An independent differential-equation argument proves an all-orders expansion and the logarithmic coefficient, leaving affine scalar terms free."
+uses = ["P5-HIER"]
+inputs = ["P5-higher", "P5-CCG"]
+file = "proofs/phase-05/hierarchy-tail.md"
