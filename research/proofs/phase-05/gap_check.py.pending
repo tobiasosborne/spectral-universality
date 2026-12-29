@@ -1,0 +1,109 @@
+"""Diagnostic only. Higher Airy gaps by two contour rays at variable precision."""
+import math
+import csv
+import sys
+import mpmath as mp
+from functools import lru_cache
+
+
+@lru_cache(maxsize=None)
+def nodes(order, precision):
+    return mp.gauss_quadrature(order,"legendre")
+
+
+def determinant(points, weights, sign):
+    # Diagonal plus symmetric Cauchy, with rank-two displacement at x_i^2.
+    poles = [z*z for z in points]
+    v = [mp.sqrt(sign*w) for w in weights]
+    u = [z*vi for z,vi in zip(points,v)]
+    diag = [1+sign*w/(2*z) for w,z in zip(weights,points)]
+    prod = mp.mpc(1)
+    for k in range(len(points)):
+        r = max(range(k,len(points)),key=lambda i: abs(diag[i]))
+        if r != k:
+            for a in (poles,u,v,diag):
+                a[k],a[r] = a[r],a[k]
+        p = diag[k]
+        prod *= p
+        for i in range(k+1,len(points)):
+            a = (u[i]*v[k]-v[i]*u[k])/(poles[i]-poles[k])
+            t = a/p
+            diag[i] -= t*a
+            u[i] -= t*u[k]
+            v[i] -= t*v[k]
+    return prod
+
+
+def compare(times,x,order,precision,b="0.45",radius=None):
+    with mp.workdps(precision):
+        x,b=mp.mpf(x),mp.mpf(b)
+        n=len(times)
+        power=2*n+1
+        phi = mp.pi*n/power + (mp.mpf('0.075') if n >= 3 else 0)
+        xi = mp.exp(mp.j*phi)
+        z,w=nodes(order,precision)
+        if radius is None:
+            radius=(mp.mpf(power)*(3*precision+3*x)/times[-1])**(mp.mpf(1)/power)
+        r=mp.mpf(radius)/2
+        points=[b+xi*r*(zi+1) for zi in z]
+        def phase(u):
+            return sum((-1)**j*t*u**(2*j+3)/(2*j+3) for j,t in enumerate(times))
+        weights=[r*xi*wi/(2*mp.pi*mp.j)*mp.exp(phase(zi)+x*zi) for wi,zi in zip(w,points)]
+        points += [mp.conj(v) for v in points]
+        weights += [mp.conj(v) for v in weights]
+        dminus=determinant(points,weights,-1)
+        dplus=determinant(points,weights,1)
+        if not (mp.re(dminus) > 0 and mp.re(dplus) > 0):
+            raise ArithmeticError("nonpositive approximate signed determinant")
+        coeff=[math.comb(2*j,j)*t for j,t in enumerate(times,1)]
+        def Q(y):
+            return sum(v*y**j for j,v in enumerate(coeff,1))
+        y=mp.findroot(lambda y: Q(y)-x,(x/coeff[-1])**(mp.mpf(1)/n))
+        F=mp.quad(lambda u: (x-Q(u))**2,[0,y])/2
+        B=mp.log(mp.diff(Q,y))/12+mp.log(y)/8
+        I=sum(v*y**j*mp.sqrt(y)*2*j/(2*j+1) for j,v in enumerate(coeff,1))
+        const=mp.diff(mp.zeta,-1)
+        ld=mp.log(dminus*dplus)
+        lr=mp.log(dminus/dplus)
+        errD=ld+F+B-const
+        errR=lr+I+mp.log(2)/2
+        imag = max(abs(mp.im(ld)),abs(mp.im(lr)))
+        return [mp.re(ld),mp.re(lr),mp.re(ld)+F,mp.re(errD),mp.re(errR),imag]
+
+
+def check_elimination():
+    """Compare the structured recurrence with a dense determinant on a small example."""
+    with mp.workdps(45):
+        points = [mp.mpc(j+1,(j-2)/4) for j in range(7)]
+        weights = [mp.mpc(j-2,j+3)/29 for j in range(7)]
+        for sign in (-1,1):
+            dense = mp.eye(7)
+            for i,zi in enumerate(points):
+                for j,zj in enumerate(points):
+                    dense[i,j] += sign*weights[j]/(zi+zj)
+            diff = determinant(points,weights,sign)-mp.det(dense)
+            if abs(diff)>mp.mpf('1e-38'):
+                raise ArithmeticError("structured elimination inconsistent with dense determinant")
+
+
+def main():
+    check_elimination()
+    table = csv.writer(sys.stdout,lineterminator="\n")
+    table.writerow(["times","x","nodes_per_ray","dps","b","log_gap","log_ratio",
+                    "log_gap_plus_F","gap_remainder","ratio_remainder","imag_leakage"])
+    settings = [(140,55,"0.45"),(188,70,"0.50")]
+    cases = [([1],(4,8)),([0,1],(8,16,24)),([0,0,1],(8,16)),
+             ([0,0,0,1],(8,16)),([1,1],(8,16)),([-1,1],(8,16))]
+    for times,cuts in cases:
+        for x in cuts:
+            for order,precision,b in settings:
+                if len(times) >= 3:
+                    b = "0.17" if order==140 else "0.19"
+                row = compare(times,x,order,precision,b)
+                table.writerow([":".join(map(str,times)),x,order,precision,b]+
+                               [mp.nstr(value,20) for value in row])
+                sys.stdout.flush()
+
+
+if __name__=="__main__":
+    main()

@@ -1,0 +1,90 @@
+Phase V stop record, 2026-12-29. UNFINISHED / UNREVIEWED.
+Owner stopped work. No item below is a proof or a dependency.
+No live database changes at stop. Existing registered proofs remain proposed.
+Last registered step 09a08f9, P5-FUCH in rank-two.md after P5-SCH in
+schlesinger.md (9c3f53d), with P5-LEVELT. Earlier handoff in INTERFACE.md.
+P5-CONST at 6ca414e and P5-ASYM at 8daa495 flag a discrepancy with
+arXiv:1902.05595v2 (1.14) and (4.50). No independent review.
+
+Pending diagnostic files in this directory (both unfinished and unreviewed)
+  gap_check.py.pending
+  gap_check.csv.pending
+The latter is the last completed run of the former, Python with mpmath 1.3.0.
+No running experiment at stop. The script compares a contour quadrature
+at two settings with the proposed signed and gap asymptotics. A dense
+small matrix comparison is included. No rigorous quadrature error bounds.
+The earlier vertical double-precision trial lost accuracy for deep cuts.
+Earlier shifted rays at b=.45 or .50 without the small angular correction
+were unstable for degree nine and inaccurate for degree seven. Those
+superseded settings are not the ones in the final CSV. The Cauchy
+elimination recurrence uses the rank-two displacement at squared nodes.
+No diagnostic has been registered. No other pending files at stop.
+
+Unfinished scratch on eliminating the unknown exponent data of P5-FUCH
+  Use its G,C and d_i. In the dC equation, varying the unknown diagonal
+  by D_i gives cyclic terms 2 D_i G_jk (eta_ij-eta_ik). The homogeneous
+  constraints at a point can be written D wedge W=0 for
+  W_ij=(t_i-t_j) G_ij. If W has rank at least four, there is no freedom.
+  For rank-three span use C minors to read coordinates of every column
+  relative to a basis of three. A missing diagonal at i is found by
+  expressing A_i as a combination of other columns and pairing with A_i.
+  If four or more nonzero residues are pairwise noncollinear, at most
+  one column can be indispensable. For one missing i the remaining
+  residues in a plane should have a pair with nonzero trace pairing,
+  and dC then determines d_i. The intended generic irreducible argument
+  used persistence of a proportional pair forcing the normalizer of its
+  line under all brackets, and persistence of a rank-two span forcing
+  constant Gram and conjugacy. In moving conjugate coordinates this
+  would require a B_k with B_k+A_k/(t_j-t_k) proportional to A_j
+  simultaneously for every j different from k. Independent positions
+  should obstruct this for at least four noncollinear active residues.
+  The generic argument, low-rank cases and quantifiers were not completed.
+
+  For three finite residues let x=G23,y=G31,z=G12, S=x+y+z and
+  C=C123, a,b,c the diagonal traces. Restrict positions to (0,1,t).
+  Scratch identities x'=-C/t, y'=C/(t-1), z'=-C/(t(t-1)).
+  The determinant equation is
+  abc+2xyz-a x^2-b y^2-c z^2+C^2/2=0.
+  If C is not identically zero the prospective fibre consists of choices
+  obeying this identity along the germ. The dC equation should follow
+  by differentiating it on C nonzero and using the other equations.
+  An ambiguity yields a linear relation in x^2,y^2,z^2 modulo constants.
+  A relation missing a coordinate would put two functions on a conic
+  a' x^2+b' y^2=K. The proposed obstruction uses a rational parameter u
+  tending to infinity where x,y,x+y all have simple poles. The slope
+  determines t, with t finite nonzero there and dt/du=O(u^-3). Hence
+  C^2 from -t dx/dt should grow too fast for the cubic. Linear and
+  degenerate cases and the exact reduction from free positions still
+  need checking. If every relation has all three coefficients nonzero
+  the linear ambiguity has dimension at most one, and the cubic would
+  leave at most three diagonal triples. Possible sharp example from
+  symbolic substitution (not established)
+     S=1, K=-1/8, u^2=K(t-1)/t,
+     x=1+u, y=1+K/u, z=1-x-y, C=(u-K/u)/2,
+     a=b=-15/8-c, c=-2 or -7/8 plus or minus i/sqrt(2).
+  More generally the hyperbola scratch gave K=-S/8, a=b=1/8-2S-c
+  and (2S+c)((S+c)^2+(S-c)/4+1/64)=0. Parabola exploration used
+  S=-2, A=1/(h(h-1)), x=A u^2-2Ah u+l, y=-hA u^2+2hA u-hl,
+  z=S-x-y, C=-2A(u-h)(u-1)u, with no conclusion.
+  For C identically zero the tentative constraints include
+  yz-ax=xz-by=xy-cz=r. For xyz nonzero the determinant becomes
+  r^2(-r+xy+xz+yz)/(xyz). No classification completed.
+
+Other pending directions, all unproved
+  Higher rank if residues span sl_r, G and C should determine the
+  Lie bracket with trace form up to automorphism, including negative
+  transpose. Two disjoint full bases avoiding i would give the missing
+  diagonal by G_iK (G_JK)^-1 G_Ji. For general tuples an ideal of
+  Lie derivatives of the scalar identities was contemplated as a
+  finite-jet bound via stabilization. No theorem recorded.
+  P5-BLOCK was to use polarization of a positive analytic norm on
+  marked paths and a minimal span to identify unitary transport.
+  No CFT realization or map from unmarked sheet permutations.
+  P5-FIN was to test finite analytic parameter families by arbitrary
+  dimensional cubes of independently varied continuous weights. The
+  present P5-GAUGE maximality is restricted to the common right frame.
+  P5-TILT's whole-line estimate still lacks a finite query certificate
+  for VIII. The real supercritical and thinned higher Airy connection
+  problem was not completed. arXiv:2306.14835 (2.2), (2.6) and
+  Remark 2.4 need a normalization check before use.
+No pending work was promoted. No state outside this directory needs saving.
