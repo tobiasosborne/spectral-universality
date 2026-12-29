@@ -1487,3 +1487,12 @@ scope = "One quadrature, two calibrated radii. Fourier inversion, power sums, ac
 uses = ["P5-CUBIC"]
 inputs = ["P5-SHIM", "P5-MAS"]
 file = "proofs/phase-07/rings.md"
+
+[P6-JOINTGAP]
+label = "Joint gap obstruction"
+question = "Can the unscaled joint gap stay positive on a nontrivial fusion chain?"
+status = "proposed"
+scope = "Every nontrivial unitary fusion category, fixed site and word interaction with simple joint unit ground. The unscaled gap tends to zero without heat assumptions. Five-block compactness and clustering imply an inverse-length upper bound, with a nonunit excitation if the whole height reading remains gapped."
+uses = ["P6-SECT", "P6-NORMAL", "P6-ALIGN", "P6-GAPPED", "P6-SPIN", "P6-GAP"]
+inputs = ["P6-joint", "P6-paths", "P6-PR1"]
+file = "proofs/phase-06/joint.md"

@@ -228,3 +228,21 @@ conventions only.
   a fixed four-site factor dictated by the category and four ancillary
   pairs. This uses the inverse recouplings of P6-CUT and P6-PATH, the
   tensor law of P6-FIBER and the special site of P6-GAPPED.
+
+* **[P6-JOINTGAP](joint.md)** uses the four-block form P6-NORMAL in
+  the two readings of P6-SECT. For **every nontrivial** unitary fusion
+  category, if the unit ground is simple and lowest on all central
+  punctures, the unscaled joint gap tends to zero. No heat hypothesis.
+  Under the five-block compactness and clustering input there is the
+  inverse-length estimate (35a). In particular uniform gap on the
+  regular heights alone forces a low **nonunit** puncture. No lower
+  bound at conformal scale is claimed.
+
+**Full and neutral roles.** The word action in P6-PATH is a marked
+subalgebra of the closed height algebra. Its unit representation is on
+the neutral subspace (17). P6-COLLAR acts on the entire supplied sewing
+circle. Applying it to a modular-invariant scalar does not identify that
+circle with a PR1 neutral word vacuum. The height theory is one candidate
+for a full circle, still requiring a common realization. Any restriction
+must specify its generating labels and take their cyclic vacuum subspace.
+Phase IV owns the separate conditional index obstruction.

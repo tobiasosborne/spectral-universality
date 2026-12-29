@@ -465,6 +465,13 @@ flowchart LR
   P7-CALC --> P7-CONF
   P5-SECTOR --> P7-CONF
   P5-DIV --> P7-CONF
+  P6-JOINTGAP["P6-JOINTGAP · Joint gap obstruction<br/>proposed"]
+  P6-SECT --> P6-JOINTGAP
+  P6-NORMAL --> P6-JOINTGAP
+  P6-ALIGN --> P6-JOINTGAP
+  P6-GAPPED --> P6-JOINTGAP
+  P6-SPIN --> P6-JOINTGAP
+  P6-GAP --> P6-JOINTGAP
   P3-PRODUCT["P3-PRODUCT · Closed products<br/>proposed"]
   P3-BOSON --> P3-PRODUCT
   P7-RARE["P7-RARE · Exponential parity signal<br/>proposed"]
@@ -1765,6 +1772,14 @@ Normal unital completely positive maps on marked type I spaces. Exact scalar ker
 Necessary and sufficient primitive criterion on all framed subpaths at bounded variation, finite-rank limiting recipes and smaller-scale variations. Explicit regular-singular approximants to every P5-SECTOR infinity frame with a convergence rate.
 
 [P7-CALC](#p7-calc) · [P5-SECTOR](#p5-sector) · [P5-DIV](#p5-div) · [P7-confluent](glossary.md#p7-confluent) · [P7-marked](glossary.md#p7-marked)
+
+## P6-JOINTGAP
+
+**Proposed** · [Can the unscaled joint gap stay positive on a nontrivial fusion chain?](proofs/phase-06/joint.md)
+
+Every nontrivial unitary fusion category, fixed site and word interaction with simple joint unit ground. The unscaled gap tends to zero without heat assumptions. Five-block compactness and clustering imply an inverse-length upper bound, with a nonunit excitation if the whole height reading remains gapped.
+
+[P6-SECT](#p6-sect) · [P6-NORMAL](#p6-normal) · [P6-ALIGN](#p6-align) · [P6-GAPPED](#p6-gapped) · [P6-SPIN](#p6-spin) · [P6-GAP](#p6-gap) · [P6-joint](glossary.md#p6-joint) · [P6-paths](glossary.md#p6-paths) · [P6-PR1](glossary.md#p6-pr1)
 
 ## P3-PRODUCT
 

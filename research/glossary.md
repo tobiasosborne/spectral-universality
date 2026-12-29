@@ -842,3 +842,9 @@ Principal branches at zero and one with nonintegral exponent differences, contin
 [NIST DLMF, Gamma identities and sectorial asymptotics](https://dlmf.nist.gov/5.11#E13) · §5.5 (5.5.1), (5.5.3), (5.5.5) and §5.11 (5.11.1), (5.11.13)
 
 Recurrence, reflection, duplication and shifted Gamma ratios off the negative axis.
+
+## P6-PR1
+
+[cft-anyons, Reconstructing a fusion category from a critical chain](https://github.com/tobiasosborne/cft-anyons/blob/6765e25b8c30acb3d1fc5a60ea1613c561e79c64/research/reconstruction/principle.md#L13-L71) · Revision 6765e25, §§1–2 and §6
+
+Pinned definitions of the joint puncture tests, common subtraction, frequency convention and regular-height inclusion. PR1 is conditional, PR0 asks for existence for every nontrivial category.
