@@ -380,3 +380,12 @@ scope = "Pair cancellation of diagonal lists controls the omitted charges. Exter
 uses = ["P7-REM"]
 inputs = ["P7-product", "P7-KRV", "KR"]
 file = "proofs/phase-07/triangular.md"
+
+[P4-HEAT]
+label = "Integral heat spectrum"
+question = "Do disconnected cylinder tests force a discrete spectrum with integer multiplicities?"
+status = "proposed"
+scope = "Exact finite continuous closed lengths and positive trace pairings with arbitrary permutations. No spectral ansatz or functor. The zero space is allowed."
+uses = []
+inputs = ["P4-cycles", "P4-SPEC"]
+file = "proofs/phase-04/heat.md"

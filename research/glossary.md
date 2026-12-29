@@ -57,6 +57,7 @@ and [sources](db/sources.toml). See [claims and dependencies](dag.md).
 | `P6-pair` | $M_p(a,b)$ | Grade-resolved scalar two-insertion vacuum kernel with the first label reflected |
 | `P6-triple` | $N^x_{pq}(a,b)$ | Three-insertion vacuum coefficient with independent joint grades on the two intermediate cylinders |
 | `P3-teich` | $d_{\rm T}$ | Teichmüller distance of oriented conformal surfaces with specified markings |
+| `P4-energy` | $E,d_E$ | Cylinder eigenvalue and its finite integer multiplicity before identification with a CFT energy |
 
 ## edge
 
@@ -207,6 +208,12 @@ Use a countable adjoint- and rational-rotation-labelled set of contractive inser
 **Marked conformal distance** · $d_{\rm T}$
 
 For two conformal structures on one oriented compact topological surface with the same finite ordered set of distinct points, take $d_{\rm T}=\tfrac12\inf_F\log K(F)$ over orientation-preserving quasiconformal homeomorphisms in the given marking class relative to the points. $K$ is the essential supremum of the ratio of larger to smaller infinitesimal stretch. Forgetting the marking takes the infimum over admissible changes of marking.
+
+## P4-cycles
+
+**Closed cylinder test** · $\mathcal Z$, $C_t$, $E,d_E$
+
+Set $q(t)=\mathcal Z(\operatorname{cl} C_t)$, finite and continuous at $t>0$. In trace pairings of parallel unions of cylinders allow all relabellings of outputs. Each cycle gives $q$ of the total length and disjoint cycles multiply. Require the matrices of all such pairings to be positive semidefinite.
 
 ## ER
 
@@ -381,3 +388,9 @@ Forward KdV, wave and integro-differential identities under their hypotheses. Co
 [Maloney and Witten, averaging over Narain moduli space](https://arxiv.org/pdf/2006.04855#page=11) · §§2.1–2.2, equations (2.3)–(2.6), (2.19), §3.1 equation (3.1), appendix (A.5)–(A.7), (A.22)–(A.24)
 
 Free compact bosons with constant positive metric and skew two-form. Use the torus oscillator exponent $2D$ of (2.19) and the displayed momentum-winding sums. No averaging formula or convergence assumption on an ensemble.
+
+## P4-SPEC
+
+[Shapiro, Functional Analysis, Princeton MAT520](https://web.math.princeton.edu/~js129/PDFs/teaching/MAT520_fall_2024/MAT520_Lecture_Notes.pdf#page=121) · §§10.2–10.4, spectral measures and bounded measurable functional calculus
+
+Spectral resolution of a bounded self-adjoint operator, including the scalar measures of vectors and strong convergence for uniformly bounded pointwise limits.

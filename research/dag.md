@@ -240,6 +240,14 @@ Complex symmetric, exponentially decaying trace-class kernels satisfying a speci
 
 [P5-moving](glossary.md#p5-moving) · [P5-FRED](glossary.md#p5-fred) · [P5-CCR](glossary.md#p5-ccr)
 
+## P4-HEAT
+
+**Proposed** · [Do disconnected cylinder tests force a discrete spectrum with integer multiplicities?](proofs/phase-04/heat.md)
+
+Exact finite continuous closed lengths and positive trace pairings with arbitrary permutations. No spectral ansatz or functor. The zero space is allowed.
+
+[P4-cycles](glossary.md#p4-cycles) · [P4-SPEC](glossary.md#p4-spec)
+
 ## P2-R
 
 **Proposed** · [What do arbitrary unbounded subsets of the rectangular orders determine?](proofs/phase-02/rectangles.md)

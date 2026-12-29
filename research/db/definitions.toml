@@ -122,3 +122,8 @@ statement = '''Use a countable adjoint- and rational-rotation-labelled set of co
 term = "Marked conformal distance"
 symbols = ["P3-teich"]
 statement = '''For two conformal structures on one oriented compact topological surface with the same finite ordered set of distinct points, take $d_{\rm T}=\tfrac12\inf_F\log K(F)$ over orientation-preserving quasiconformal homeomorphisms in the given marking class relative to the points. $K$ is the essential supremum of the ratio of larger to smaller infinitesimal stretch. Forgetting the marking takes the infimum over admissible changes of marking.'''
+
+[P4-cycles]
+term = "Closed cylinder test"
+symbols = ["P4-scalar", "P4-cylinder", "P4-energy"]
+statement = '''Set $q(t)=\mathcal Z(\operatorname{cl} C_t)$, finite and continuous at $t>0$. In trace pairings of parallel unions of cylinders allow all relabellings of outputs. Each cycle gives $q$ of the total length and disjoint cycles multiply. Require the matrices of all such pairings to be positive semidefinite.'''

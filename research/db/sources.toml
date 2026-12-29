@@ -172,3 +172,9 @@ title = "Maloney and Witten, averaging over Narain moduli space"
 url = "https://arxiv.org/pdf/2006.04855#page=11"
 locator = "§§2.1–2.2, equations (2.3)–(2.6), (2.19), §3.1 equation (3.1), appendix (A.5)–(A.7), (A.22)–(A.24)"
 scope = '''Free compact bosons with constant positive metric and skew two-form. Use the torus oscillator exponent $2D$ of (2.19) and the displayed momentum-winding sums. No averaging formula or convergence assumption on an ensemble.'''
+
+[P4-SPEC]
+title = "Shapiro, Functional Analysis, Princeton MAT520"
+url = "https://web.math.princeton.edu/~js129/PDFs/teaching/MAT520_fall_2024/MAT520_Lecture_Notes.pdf#page=121"
+locator = "§§10.2–10.4, spectral measures and bounded measurable functional calculus"
+scope = "Spectral resolution of a bounded self-adjoint operator, including the scalar measures of vectors and strong convergence for uniformly bounded pointwise limits."

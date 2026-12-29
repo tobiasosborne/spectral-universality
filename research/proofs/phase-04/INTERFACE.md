@@ -86,3 +86,9 @@ P4-RP and the v1 theorem as an explicit external hypothesis. It records
 the unitary equivalence, the weaker span of prepared states and the gap
 to local algebras. An independent construction below will avoid this
 external hypothesis.
+
+[P4-HEAT](heat.md) starts the independent construction. With no
+preassigned spectrum, reflection on permuted cylinder unions forces
+a unique discrete heat measure with positive integer weights. No MW
+import. For VI a negative signed cycle polynomial in ⟨1⟩5 is a finite
+obstruction. This alone does not ensure the vacuum or spin convention.
