@@ -394,6 +394,12 @@ flowchart LR
   P4-MOBIUS --> P4-WARD
   P4-JET --> P4-WARD
   P4-VIR --> P4-WARD
+  P4-STRESS["P4-STRESS · Stress fields<br/>proposed"]
+  P4-CIRCLE --> P4-STRESS
+  P4-MOBIUS --> P4-STRESS
+  P4-OPE --> P4-STRESS
+  P4-VIR --> P4-STRESS
+  P4-WARD --> P4-STRESS
 ```
 
 ## A1
@@ -1419,3 +1425,11 @@ Smooth conformal sewing and finite-energy geometric states. A two-sided deformed
 Derivative rules, all mode commutators and bilinear inversion on finite external states. Joint real analyticity in separated translation charts from normally convergent expansions.
 
 [P4-FIELD](#p4-field) · [P4-OPE](#p4-ope) · [P4-MOBIUS](#p4-mobius) · [P4-JET](#p4-jet) · [P4-VIR](#p4-vir) · [P4-expansion](glossary.md#p4-expansion) · [P2-modes](glossary.md#p2-modes)
+
+## P4-STRESS
+
+**Proposed** · [Do the geometric stress descendants realize the recovered Virasoro modes?](proofs/phase-04/stress.md)
+
+Matrix elements at separated points and radially damped products. Vacuum translation, Ward brackets and two complementary Laurent expansions determine the two stress fields including the central term.
+
+[P4-CIRCLE](#p4-circle) · [P4-MOBIUS](#p4-mobius) · [P4-OPE](#p4-ope) · [P4-VIR](#p4-vir) · [P4-WARD](#p4-ward) · [P4-expansion](glossary.md#p4-expansion) · [P2-modes](glossary.md#p2-modes)

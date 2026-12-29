@@ -185,3 +185,8 @@ products, including negative modes by the bilinear inversion rule.
 See (29)–(32). Separated amplitudes are real analytic in translation
 charts. V may complexify locally in the two independent coordinates.
 A choice of block subspace is extra.
+
+[P4-STRESS](stress.md) identifies both stress states and their modes
+by (33), using P4-VIR, P4-WARD, P4-OPE, P4-MOBIUS and P4-CIRCLE.
+The statement is on the core and with enclosing radial damping. It
+does not by itself assign smeared bounded generators to arcs.

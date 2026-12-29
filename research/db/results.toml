@@ -1145,3 +1145,12 @@ scope = '''Under the explicit momentum-winding formula, complex linear independe
 uses = ["P3-TRANSFER","P3-FREE"]
 inputs = ["P4-frame","P2-Nar","P3-Torelli","P3-RR","P3-sums"]
 file = "proofs/phase-03/boson.md"
+
+[P4-STRESS]
+label = "Stress fields"
+question = "Do the geometric stress descendants realize the recovered Virasoro modes?"
+status = "proposed"
+scope = "Matrix elements at separated points and radially damped products. Vacuum translation, Ward brackets and two complementary Laurent expansions determine the two stress fields including the central term."
+uses = ["P4-CIRCLE", "P4-MOBIUS", "P4-OPE", "P4-VIR", "P4-WARD"]
+inputs = ["P4-expansion", "P2-modes"]
+file = "proofs/phase-04/stress.md"
