@@ -36,6 +36,8 @@ flowchart LR
   P3-TRIPLE --> P3-TORUS
   P4-EULER["P4-EULER · Euler ambiguity<br/>proposed"]
   P3-TRIPLE --> P4-EULER
+  P3-LIFT["P3-LIFT · Marked lifts<br/>proposed"]
+  P3-TRIPLE --> P3-LIFT
   P5-AENT["P5-AENT · Airy growth<br/>proposed"]
   P5-DIV --> P5-AENT
   S2["S2 · Finite precision<br/>open"]
@@ -244,6 +246,14 @@ All Euclidean triples, including the converse, marked periods, sublattice rotati
 Fixed connected words with known metric conversion and common nonzero cycle factors. Laurent calibration, zero-safe targets and an exact positive Euler ambiguity of the functor.
 
 [P3-TRIPLE](#p3-triple) · [replica](glossary.md#replica) · [P4-frame](glossary.md#p4-frame)
+
+## P3-LIFT
+
+**Proposed** · [Which factorizations preserve local replica normalizations?](proofs/phase-03/lifts.md)
+
+Arbitrary intermediate branching and fibre returns, marked weights, then fixed-word scalar sewing with compatible smooth metrics as a hypothesis. Joint leading data include zeros.
+
+[P3-TRIPLE](#p3-triple) · [replica](glossary.md#replica) · [P3-relative](glossary.md#p3-relative) · [P1-cycle](glossary.md#p1-cycle) · [P4-frame](glossary.md#p4-frame)
 
 ## P5-AENT
 

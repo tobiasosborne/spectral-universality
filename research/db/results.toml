@@ -245,3 +245,12 @@ scope = "Simultaneous estimates with explicit bias and denominator budgets. Matc
 uses = ["R1"]
 inputs = ["replica","rectangle","P8-readout","P8-EK","P8-KCG"]
 file = "proofs/phase-08/raw.md"
+
+[P3-LIFT]
+label = "Marked lifts"
+question = "Which factorizations preserve local replica normalizations?"
+status = "proposed"
+scope = '''Arbitrary intermediate branching and fibre returns, marked weights, then fixed-word scalar sewing with compatible smooth metrics as a hypothesis. Joint leading data include zeros.'''
+uses = ["P3-TRIPLE"]
+inputs = ["replica","P3-relative","P1-cycle","P4-frame"]
+file = "proofs/phase-03/lifts.md"
