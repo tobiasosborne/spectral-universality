@@ -16,6 +16,7 @@ flowchart LR
   P3-TRIPLE["P3-TRIPLE · Replica covers<br/>proposed"]
   P5-DIV["P5-DIV · Divisor calibration<br/>proposed"]
   P4-CLOSED["P4-CLOSED · Closed amplitudes<br/>proposed"]
+  P7-REM["P7-REM · Polarized removals<br/>proposed"]
   P6-CONE["P6-CONE · Causal gap<br/>proposed"]
   P2-J["P2-J · Local spectral coordinates<br/>proposed"]
   P2-R["P2-R · Sparse positive moments<br/>proposed"]
@@ -47,6 +48,8 @@ flowchart LR
   P5-DIV --> P5-AENT
   P4-RP["P4-RP · Reflection test<br/>proposed"]
   P4-CLOSED --> P4-RP
+  P7-TRUNC["P7-TRUNC · All-charge truncation<br/>proposed"]
+  P7-REM --> P7-TRUNC
   P6-NET["P6-NET · Vacuum net<br/>proposed"]
   P6-CONE --> P6-NET
   S2["S2 · Finite precision<br/>open"]
@@ -340,6 +343,14 @@ Any complex spectral measure with one finite exponential tilt. Entire order at m
 Smooth scalar Weyl law and continuous closed data. Arbitrarily many boundaries, common seam frames and finite families. Includes a sufficient microscopic Gram criterion.
 
 [P4-CLOSED](#p4-closed) · [P4-frame](glossary.md#p4-frame) · [P4-positive](glossary.md#p4-positive) · [MW](glossary.md#mw)
+
+## P7-TRUNC
+
+**Proposed** · [Does a single total removal order control the entire state in trace norm?](proofs/phase-07/triangular.md)
+
+Pair cancellation of diagonal lists controls the omitted charges. Exterior-power comparison and a quantitative bound for all blocks simultaneously.
+
+[P7-REM](#p7-rem) · [P7-product](glossary.md#p7-product) · [P7-KRV](glossary.md#p7-krv) · [KR](glossary.md#kr)
 
 ## P6-NET
 

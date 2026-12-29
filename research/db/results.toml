@@ -371,3 +371,12 @@ scope = '''Explicit rounding and matching worst order of the minimum index in ev
 uses = ["P3-TORUS"]
 inputs = ["P3-periods","P3-distance"]
 file = "proofs/phase-03/torus-cost.md"
+
+[P7-TRUNC]
+label = "All-charge truncation"
+question = "Does a single total removal order control the entire state in trace norm?"
+status = "proposed"
+scope = "Pair cancellation of diagonal lists controls the omitted charges. Exterior-power comparison and a quantitative bound for all blocks simultaneously."
+uses = ["P7-REM"]
+inputs = ["P7-product", "P7-KRV", "KR"]
+file = "proofs/phase-07/triangular.md"

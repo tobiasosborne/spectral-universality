@@ -46,7 +46,9 @@ arguments. This handoff supplies no premise by itself.
 [P7-X](sector-lift.md) is proposed. It gives the extra block-spectral
 condition, the closed-disc bound and two independent obstructions. [P7-REM](removal.md)
 retains both spin configurations with positive trace-class remainders.
-The remaining input is the scaling of the static mixed correlations.
+[P7-TRUNC](triangular.md) controls every charge by one total removal
+order using an exact diagonal cancellation. The remaining input is
+the scaling of the static mixed correlations.
 For VI the local version of transfer will require positivity with arbitrary
 spectators and support-preserving adjoints. A trace prediction alone
 requires only a positive realization of the measured state.
