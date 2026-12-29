@@ -84,6 +84,9 @@ and [sources](db/sources.toml). See [claims and dependencies](dag.md).
 | `P6-global` | $\mathcal D$ | Global dimension of the fusion category, the sum of squared simple dimensions |
 | `P6-right` | $P(X)_{ab}$ | Path Hilbert space for an interval word $X$ with initial and final heights $a,b$ |
 | `P6-left` | $Q(x)_{ab}$ | Multiplicity space for the left action of a spectator object $x$ |
+| `P2-transfer` | $T_{N,d}$ | Positive transfer of one row of width $d$ on paired arc indices, divided by $W_4^d$ |
+| `P2-cyclic` | $U_d$ | Cyclic right shift of the $d$ paired indices in a row |
+| `P2-overlaps` | $R_N(d,a,b)$ | Finite complex overlap for the marked square lift, divided by $W_4^{ad}$ |
 
 ## edge
 
@@ -336,6 +339,12 @@ On a connected genus-$g$ surface $X$, sum a scalar of the lifted surface over co
 **Regular fusion paths** · $\mathcal C$, $d_a$, $\mathcal D$, $P(X)_{ab}$, $Q(x)_{ab}$
 
 Use $P(X)_{ab}=\operatorname{Hom}(b,a X)$ and $Q(x)_{ab}=\operatorname{Hom}(b,x a)$, inner product $f^*g$ as a scalar for simple domain. Multiply matrices by summing Hilbert tensor products over matching heights. A spin stores both heights and an orthonormal edge index. On a closed word $X$, the neutral vector $f:1\to X$ has component $(d_a/\sqrt{\mathcal D})(1_a\otimes f)$ at the initial height $a$.
+
+## P2-row
+
+**Square-lift row data** · $T_{N,d}$, $U_d$, $R_N(d,a,b)$, $L$, $W$
+
+For $L=\langle d,b+ai\rangle$, $a,d\ge1$ integral and $b\in\mathbb Z$, take $R_N(d,a,b)=W_N(L)/W_4^{ad}$. Use paired $C$ labels on vertical edges, with $U_d|(s_x)_x\rangle=|(s_{x-1})_x\rangle$ and $T_{N,d}$ the horizontal row contraction with lower indices on rows and upper indices on columns, normalized by $W_4^d$ as in P2-T (5).
 
 ## ER
 

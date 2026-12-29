@@ -117,6 +117,9 @@ flowchart LR
   P2-K["P2-K · Rectangular counterexample<br/>proposed"]
   R1 --> P2-K
   P3-TORUS --> P2-K
+  P2-T["P2-T · Positive finite rows<br/>proposed"]
+  R1 --> P2-T
+  P3-TORUS --> P2-T
   P3-HECKE["P3-HECKE · Torus transfer<br/>proposed"]
   P3-TORUS --> P3-HECKE
   P3-LIFT --> P3-HECKE
@@ -853,6 +856,14 @@ At one denominator d greater than one, exact power sums with twist k/d and heigh
 Translation-invariant pure qubits match arbitrary thermal power sums at every fixed order with errors smaller than any inverse power, but fail the eight-copy square prediction. One state per size for all macroscopic arcs.
 
 [R1](#r1) · [P3-TORUS](#p3-torus) · [replica](glossary.md#replica) · [rectangle](glossary.md#rectangle) · [operator](glossary.md#operator) · [circle](glossary.md#circle) · [moments](glossary.md#moments)
+
+## P2-T
+
+**Proposed** · [Does every skew square lift admit a positive row transfer before taking any limit?](proofs/phase-02/rows.md)
+
+All normalized pure finite spin states, every marked square lift. A positive row commutes with the cyclic shift, giving exact Fourier-sector power sums, a signed closure and a universal absolute bound on the normalized scalar.
+
+[R1](#r1) · [P3-TORUS](#p3-torus) · [replica](glossary.md#replica) · [P3-periods](glossary.md#p3-periods) · [P2-row](glossary.md#p2-row) · [operator](glossary.md#operator)
 
 ## P3-HECKE
 

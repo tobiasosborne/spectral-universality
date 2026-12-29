@@ -1001,3 +1001,12 @@ scope = "Every unitary fusion category, generating site with vacancy and fixed e
 uses = ["P6-PATH"]
 inputs = ["P6-paths", "P6-PR44"]
 file = "proofs/phase-06/spin.md"
+
+[P2-T]
+label = "Positive finite rows"
+question = "Does every skew square lift admit a positive row transfer before taking any limit?"
+status = "proposed"
+scope = '''All normalized pure finite spin states, every marked square lift. A positive row commutes with the cyclic shift, giving exact Fourier-sector power sums, a signed closure and a universal absolute bound on the normalized scalar.'''
+uses = ["R1", "P3-TORUS"]
+inputs = ["replica", "P3-periods", "P2-row", "operator"]
+file = "proofs/phase-02/rows.md"

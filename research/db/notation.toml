@@ -306,3 +306,15 @@ type = 'Path Hilbert space for an interval word $X$ with initial and final heigh
 [P6-left]
 symbol = 'Q(x)_{ab}'
 type = 'Multiplicity space for the left action of a spectator object $x$'
+
+[P2-transfer]
+symbol = 'T_{N,d}'
+type = 'Positive transfer of one row of width $d$ on paired arc indices, divided by $W_4^d$'
+
+[P2-cyclic]
+symbol = 'U_d'
+type = 'Cyclic right shift of the $d$ paired indices in a row'
+
+[P2-overlaps]
+symbol = 'R_N(d,a,b)'
+type = 'Finite complex overlap for the marked square lift, divided by $W_4^{ad}$'

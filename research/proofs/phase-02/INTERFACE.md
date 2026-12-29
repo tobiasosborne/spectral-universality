@@ -32,6 +32,15 @@ a choice of internal symmetry.
 
 Only linked results are offered as proposed arguments. The other IDs are reserved.
 
+* **[P2-T](rows.md)** · For I, III and VIII, every square lift has
+  an exact finite positive row and cyclic shift. Equations (1)–(2)
+  give $|W_N(L)|\le W_4^{ad}$ for all sizes and all states. Equation
+  (6) gives actual nonnegative power sums in the twist Fourier sectors.
+  This strengthens the finite skew raw bound to one without a heat input.
+* **[P2-K](qubits.md)** and **[P2-H](parents.md)** · All macroscopic
+  cuts and rectangular limits can coexist with a strictly wrong rotated
+  square even for unique translation-invariant qubit ground states at
+  each size. The constructed parents have growing range and tiny gaps.
 * **[P2-R](rectangles.md)** · Exact inversion from any unbounded
   subsequence of rectangular orders. The scalar modular turn gives
   $\kappa=\sum_{\alpha}\Delta_\alpha g_\alpha e^{-2\pi\Delta_\alpha}/B(1)$

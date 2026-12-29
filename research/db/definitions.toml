@@ -207,3 +207,8 @@ statement = '''On a connected genus-$g$ surface $X$, sum a scalar of the lifted 
 term = "Regular fusion paths"
 symbols = ["P6-category", "P6-dim", "P6-global", "P6-right", "P6-left"]
 statement = '''Use $P(X)_{ab}=\operatorname{Hom}(b,a X)$ and $Q(x)_{ab}=\operatorname{Hom}(b,x a)$, inner product $f^*g$ as a scalar for simple domain. Multiply matrices by summing Hilbert tensor products over matching heights. A spin stores both heights and an orthonormal edge index. On a closed word $X$, the neutral vector $f:1\to X$ has component $(d_a/\sqrt{\mathcal D})(1_a\otimes f)$ at the initial height $a$.'''
+
+[P2-row]
+term = "Square-lift row data"
+symbols = ["P2-transfer", "P2-cyclic", "P2-overlaps", "P3-lattice", "overlap"]
+statement = '''For $L=\langle d,b+ai\rangle$, $a,d\ge1$ integral and $b\in\mathbb Z$, take $R_N(d,a,b)=W_N(L)/W_4^{ad}$. Use paired $C$ labels on vertical edges, with $U_d|(s_x)_x\rangle=|(s_{x-1})_x\rangle$ and $T_{N,d}$ the horizontal row contraction with lower indices on rows and upper indices on columns, normalized by $W_4^d$ as in P2-T (5).'''
