@@ -794,3 +794,12 @@ scope = "Conditional on the sewing and signed-circle implications for a common e
 uses = ["P4-SEW", "P4-CIRCLE", "P6-NET", "P6-CONE"]
 inputs = ["P4-collared", "P6-cylinder", "P2-trace"]
 file = "proofs/phase-06/collar.md"
+
+[P8-SPIN]
+label = "Stable spin grids"
+question = "Can one resolve signed spin counts with fewer simultaneous replicas?"
+status = "proposed"
+scope = "Finite positive residue moment boxes, certified angular aliases and polynomial integer decoding. Sharp maximal denominator orders for unrestricted and fixed bounded totals on the isolated angular menu."
+uses = ["P8-COUNT","P8-WIND","P8-SEP","P8-RAW","P3-TORUS","P2-A"]
+inputs = ["P2-trace","P2-sample","P8-box","P3-periods"]
+file = "proofs/phase-08/spin.md"

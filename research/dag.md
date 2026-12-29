@@ -196,6 +196,13 @@ flowchart LR
   P8-WIND --> P8-POST
   P8-COUNT --> P8-POST
   P8-SEP --> P8-POST
+  P8-SPIN["P8-SPIN · Stable spin grids<br/>proposed"]
+  P8-COUNT --> P8-SPIN
+  P8-WIND --> P8-SPIN
+  P8-SEP --> P8-SPIN
+  P8-RAW --> P8-SPIN
+  P3-TORUS --> P8-SPIN
+  P2-A --> P8-SPIN
   P4-FIELD["P4-FIELD · State insertions<br/>proposed"]
   P4-CIRCLE --> P4-FIELD
   P4-SEW --> P4-FIELD
@@ -899,6 +906,14 @@ Pure-wall crossover from the mixed static identity. A trace-class differential c
 Exact integer count and prescribed accuracy of the mean on a certified window. Rational code and a one-sided variance test for distinct weights.
 
 [P8-WIND](#p8-wind) · [P8-COUNT](#p8-count) · [P8-SEP](#p8-sep) · [P8-box](glossary.md#p8-box)
+
+## P8-SPIN
+
+**Proposed** · [Can one resolve signed spin counts with fewer simultaneous replicas?](proofs/phase-08/spin.md)
+
+Finite positive residue moment boxes, certified angular aliases and polynomial integer decoding. Sharp maximal denominator orders for unrestricted and fixed bounded totals on the isolated angular menu.
+
+[P8-COUNT](#p8-count) · [P8-WIND](#p8-wind) · [P8-SEP](#p8-sep) · [P8-RAW](#p8-raw) · [P3-TORUS](#p3-torus) · [P2-A](#p2-a) · [P2-trace](glossary.md#p2-trace) · [P2-sample](glossary.md#p2-sample) · [P8-box](glossary.md#p8-box) · [P3-periods](glossary.md#p3-periods)
 
 ## P4-FIELD
 

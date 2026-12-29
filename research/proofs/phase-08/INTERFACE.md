@@ -127,3 +127,14 @@ reservations until registered. No independent review is claimed.
   ```
 
   Here the count is two, with no assumption that the two weights agree.
+
+* [P8-SPIN](spin.md) uses P8-COUNT, P8-WIND, P8-SEP, P8-RAW,
+  P3-TORUS and P2-A. To I–IV, a smaller maximum denominator is
+  available than in the initial single-grid request. At each integer
+  height $k$ use complete grids for $1\le d\le D$ with index $d^2 k$.
+  For unrestricted totals use the first $D$ with
+  $\sum_{d\le D}\varphi(d)>2\lfloor E\rfloor$. For totals at most
+  $G$, prime-power grids with $\operatorname{lcm}(1,\ldots,D)>
+  2(1+\lfloor E\rfloor)^G$ also suffice. Count residues before
+  decoding them to prevent high-energy aliases. Lower bounds in step
+  5 specify the restricted angular menu.
