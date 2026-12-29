@@ -52,6 +52,9 @@ flowchart LR
   B1 --> U1
   P5-TILT["P5-TILT · Airy trace inverse<br/>proposed"]
   P5-AENT --> P5-TILT
+  P4-MW["P4-MW · Functorial application<br/>proposed"]
+  P4-CLOSED --> P4-MW
+  P4-RP --> P4-MW
 ```
 
 ## A1
@@ -325,3 +328,11 @@ Reconstruction up to equivalence in the specified bosonic class. Establish the a
 One exponential tilt, exact Fourier reconstruction, complex and positive range tests, and a finite-frequency bound from whole-line weighted error. Coupling divisors suffice on an accumulating set of cuts.
 
 [P5-AENT](#p5-aent) · [P5-weight](glossary.md#p5-weight) · [P5-FRED](glossary.md#p5-fred)
+
+## P4-MW
+
+**Proposed** · [Which preprint hypotheses and conclusions match three-cut data?](proofs/phase-04/mcnamara-wang.md)
+
+Conditional on McNamara–Wang v1, calibrated values and the full reflection test. Oriented Riemannian source with static cut germs. Gives functorial equivalence and invariant spans, with separate local and marking questions.
+
+[P4-CLOSED](#p4-closed) · [P4-RP](#p4-rp) · [MW](glossary.md#mw) · [P4-frame](glossary.md#p4-frame) · [P4-positive](glossary.md#p4-positive)

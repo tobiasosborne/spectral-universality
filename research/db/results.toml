@@ -299,3 +299,12 @@ scope = "All fixed oriented covers, nonuniform branching and disconnected compon
 uses = ["P3-TRIPLE"]
 inputs = ["circle","P3-relative","P4-frame","P1-exterior","P4-UNIF","JI","P1-BR2"]
 file = "proofs/phase-01/frame.md"
+
+[P4-MW]
+label = "Functorial application"
+question = "Which preprint hypotheses and conclusions match three-cut data?"
+status = "proposed"
+scope = "Conditional on McNamara–Wang v1, calibrated values and the full reflection test. Oriented Riemannian source with static cut germs. Gives functorial equivalence and invariant spans, with separate local and marking questions."
+uses = ["P4-CLOSED", "P4-RP"]
+inputs = ["MW", "P4-frame", "P4-positive"]
+file = "proofs/phase-04/mcnamara-wang.md"

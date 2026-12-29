@@ -80,3 +80,9 @@ many matrices with standard collars and any number of boundary circles.
 Each entry uses P4-CLOSED. For I, VI and VIII a compatible family of
 finite Gram limits as in step ⟨1⟩4 suffices. Entrywise positivity or
 unrelated renormalizations do not give this test.
+
+[P4-MW](mcnamara-wang.md) is a scoped implication from P4-CLOSED,
+P4-RP and the v1 theorem as an explicit external hypothesis. It records
+the unitary equivalence, the weaker span of prepared states and the gap
+to local algebras. An independent construction below will avoid this
+external hypothesis.
