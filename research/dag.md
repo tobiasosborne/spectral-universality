@@ -124,6 +124,10 @@ flowchart LR
   P4-HEAT --> P4-SEW
   P4-PROJECT --> P4-SEW
   P4-ORBIT --> P4-SEW
+  P5-SHARE["P5-SHARE · Pole sharing<br/>proposed"]
+  P5-PII --> P5-SHARE
+  P5-PIV --> P5-SHARE
+  P5-DIV --> P5-SHARE
   P2-Q["P2-Q · Two twists per height<br/>proposed"]
   P2-A --> P2-Q
   P2-R --> P2-Q
@@ -691,6 +695,14 @@ Power-law uniform bias and divisor hypotheses, rectangular signs or adversarial 
 Independent construction for any set of bosonic boundary types, all ordered gluings and adjoints, finite positive heat loops or zero spaces, and arbitrary positive collars. No local net output at this step.
 
 [P4-HEAT](#p4-heat) · [P4-PROJECT](#p4-project) · [P4-ORBIT](#p4-orbit) · [P4-collared](glossary.md#p4-collared) · [P4-representation](glossary.md#p4-representation)
+
+## P5-SHARE
+
+**Proposed** · [How many pole sites must two distinct Painlevé divisors disagree on?](proofs/phase-05/pole-overlap.md)
+
+Integrated count inequalities from contact orders in I, II and IV with possibly different parameters. For an infinite union, a vanishing fraction of exact site errors is removable in the uniqueness sense.
+
+[P5-PII](#p5-pii) · [P5-PIV](#p5-piv) · [P5-DIV](#p5-div) · [P5-polarData](glossary.md#p5-polardata) · [P5-STEIN](glossary.md#p5-stein)
 
 ## P2-Q
 

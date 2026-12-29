@@ -659,3 +659,12 @@ scope = '''Sharp reciprocal-sum criterion for general probability measures and b
 uses = ["P2-R"]
 inputs = ["P2-trace", "P2-Muntz", "operator"]
 file = "proofs/phase-02/continuation.md"
+
+[P5-SHARE]
+label = "Pole sharing"
+question = "How many pole sites must two distinct Painlevé divisors disagree on?"
+status = "proposed"
+scope = "Integrated count inequalities from contact orders in I, II and IV with possibly different parameters. For an infinite union, a vanishing fraction of exact site errors is removable in the uniqueness sense."
+uses = ["P5-PII", "P5-PIV", "P5-DIV"]
+inputs = ["P5-polarData", "P5-STEIN"]
+file = "proofs/phase-05/pole-overlap.md"
