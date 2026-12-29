@@ -110,6 +110,11 @@ frames. Their Stieltjes limit retains the moving-cut normalization.
 motion, KdV compatibility and an $O_n(N^{-1}+\ell^{-1})$ transfer from
 physical step approximants to the interacting front. It distinguishes
 endpoint confluence, disappearance of the cluster and pole condensation.
+[P7-RANK](rank.md) classifies finite separated Cauchy numerators
+in every rational coordinate for P5-weight. The result excludes that
+direct ansatz at positive XXZ interaction and filling, and excludes a
+rational dual-pair ansatz for the pure dual kernel. It imposes no
+general lower bound on all representations of a scalar.
 
 Other IDs are reservations until registered. Work fixes the probe before removing
 the regulator unless a simultaneous limit is stated. The split between

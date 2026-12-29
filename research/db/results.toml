@@ -1730,3 +1730,12 @@ scope = "Strongly additive chiral conformal case. A conjugate for one two-interv
 uses = ["P6-CHIRAL", "P6-SCALAR"]
 inputs = ["P6-chiraldata", "P6-BKLR", "P4-KLM"]
 file = "proofs/phase-06/index.md"
+
+[P7-RANK]
+label = "Cauchy numerator rank"
+question = "Which weighted Airy kernels have a finite Cauchy numerator after a rational change of variable?"
+status = "proposed"
+scope = '''For any one-tilt complex measure the exact class is finite steps plus atoms. Each active step costs twice the rational degree and each isolated pure atom costs two. Direct obstruction for the XXZ weight and a separate test on the dual kernel.'''
+uses = ["P5-AENT", "P5-POS", "P7-JUMP"]
+inputs = ["P5-weight", "P7-front", "P7-Ai"]
+file = "proofs/phase-07/rank.md"

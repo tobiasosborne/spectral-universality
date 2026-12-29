@@ -258,6 +258,10 @@ flowchart LR
   P5-TILT --> P5-AIRY
   P5-POS --> P5-AIRY
   P5-SPARSE --> P5-AIRY
+  P7-RANK["P7-RANK · Cauchy numerator rank<br/>proposed"]
+  P5-AENT --> P7-RANK
+  P5-POS --> P7-RANK
+  P7-JUMP --> P7-RANK
   P5-RH["P5-RH · Continuous jump inverse<br/>proposed"]
   P5-HANKEL --> P5-RH
   P5-CROSS["P5-CROSS · Multiple real crossings<br/>proposed"]
@@ -1568,6 +1572,14 @@ From Krajnik (4.40), spin tail convergence after carrier rotation and cell embed
 One known nonzero coupling determines any complex spectral measure with one finite exponential tilt. Includes exact value sets, sparse divisor uncertainty, a sharp error-count power for lower bounded support and real-divisor counterexamples. No interacting charged lift.
 
 [P5-AENT](#p5-aent) · [P5-GL](#p5-gl) · [P5-TILT](#p5-tilt) · [P5-POS](#p5-pos) · [P5-SPARSE](#p5-sparse) · [P5-weight](glossary.md#p5-weight) · [KR](glossary.md#kr) · [charge](glossary.md#charge)
+
+## P7-RANK
+
+**Proposed** · [Which weighted Airy kernels have a finite Cauchy numerator after a rational change of variable?](proofs/phase-07/rank.md)
+
+For any one-tilt complex measure the exact class is finite steps plus atoms. Each active step costs twice the rational degree and each isolated pure atom costs two. Direct obstruction for the XXZ weight and a separate test on the dual kernel.
+
+[P5-AENT](#p5-aent) · [P5-POS](#p5-pos) · [P7-JUMP](#p7-jump) · [P5-weight](glossary.md#p5-weight) · [P7-front](glossary.md#p7-front) · [P7-Ai](glossary.md#p7-ai)
 
 ## P5-RH
 
