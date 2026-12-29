@@ -134,6 +134,12 @@ flowchart LR
   P7-EDGE --> P7-PAIR
   P7-TRUNC --> P7-PAIR
   P7-SAD --> P7-PAIR
+  P7-PAR["P7-PAR · Finite-time parity difference<br/>proposed"]
+  P7-PAIR --> P7-PAR
+  P7-EDGE --> P7-PAR
+  P7-TRUNC --> P7-PAR
+  P7-X --> P7-PAR
+  P5-AENT --> P7-PAR
 ```
 
 ## A1
@@ -663,3 +669,11 @@ One known nonzero coupling determines any complex spectral measure with one fini
 Pure-wall crossover from the mixed static identity. A trace-class differential correction of order $\ell^{-1}$ and an $O(\ell^{-3/2})$ trace-norm remainder, uniform on compact cut and positive crossover sets.
 
 [P7-EDGE](#p7-edge) · [P7-TRUNC](#p7-trunc) · [P7-SAD](#p7-sad) · [P7-front](glossary.md#p7-front) · [P7-KRS](glossary.md#p7-krs)
+
+## P7-PAR
+
+**Proposed** · [Does the pure XXZ wall keep exact parity equality at the first subleading order?](proofs/phase-07/parity.md)
+
+From the static germ (4.40), an explicit absolutely convergent coefficient at order $\ell^{-1}$ and $O(\ell^{-3/2})$ remainder. Strict negative sign if every limiting occupation lies below one half.
+
+[P7-PAIR](#p7-pair) · [P7-EDGE](#p7-edge) · [P7-TRUNC](#p7-trunc) · [P7-X](#p7-x) · [P5-AENT](#p5-aent) · [P7-front](glossary.md#p7-front) · [P7-KRS](glossary.md#p7-krs) · [charge](glossary.md#charge)

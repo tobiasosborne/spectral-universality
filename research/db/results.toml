@@ -587,3 +587,12 @@ scope = "Pure vector on five separable blocks with finite single-block entropies
 uses = []
 inputs = ["replica", "P6-JP", "P6-HJPW"]
 file = "proofs/phase-06/five.md"
+
+[P7-PAR]
+label = "Finite-time parity difference"
+question = "Does the pure XXZ wall keep exact parity equality at the first subleading order?"
+status = "proposed"
+scope = '''From the static germ (4.40), an explicit absolutely convergent coefficient at order $\ell^{-1}$ and $O(\ell^{-3/2})$ remainder. Strict negative sign if every limiting occupation lies below one half.'''
+uses = ["P7-PAIR", "P7-EDGE", "P7-TRUNC", "P7-X", "P5-AENT"]
+inputs = ["P7-front", "P7-KRS", "charge"]
+file = "proofs/phase-07/parity.md"
