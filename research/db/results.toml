@@ -1793,3 +1793,12 @@ scope = "Coherent path projection, total preparations with mixed Gram limits, an
 uses = ["P6-PATH", "P4-PROJECTION"]
 inputs = ["P4-expected", "P6-PR1", "P4-PR8"]
 file = "proofs/phase-04/height-mark.md"
+
+[P3-COST]
+label = "Sharp degeneration order"
+question = "What is the degree cost of arbitrary marked geometry with simultaneous pinches?"
+status = "proposed"
+scope = '''Two-sided bounds uniform in genus, ordered vertex marks and the entire punctured moduli space. At fixed accuracy the cost is comparable to topology plus the sum of reciprocal short lengths. Explicit inverse-square upper dependence on tanh of tolerance. No matching accuracy lower law claimed.'''
+uses = ["P3-LOW","P3-BOUNDED","P3-CORRECT","P3-PEAK","P3-THICK","P3-NET","P3-GRAPH"]
+inputs = ["P3-size","P3-distance"]
+file = "proofs/phase-03/cost.md"

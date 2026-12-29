@@ -381,6 +381,14 @@ flowchart LR
   P6-FIVE --> P6-ALIGN
   P6-CUT --> P6-ALIGN
   P6-FIBER --> P6-ALIGN
+  P3-COST["P3-COST · Sharp degeneration order<br/>proposed"]
+  P3-LOW --> P3-COST
+  P3-BOUNDED --> P3-COST
+  P3-CORRECT --> P3-COST
+  P3-PEAK --> P3-COST
+  P3-THICK --> P3-COST
+  P3-NET --> P3-COST
+  P3-GRAPH --> P3-COST
   P2-B["P2-B · Sparse recognition menu<br/>proposed"]
   P2-T --> P2-B
   P2-A --> P2-B
@@ -1856,6 +1864,14 @@ For all unitary fusion categories, existence is equivalent to unitary fiber cohe
 Four arcs from the five-block neutral state. Faithful marginal slices give coherent individual left and right maps and their common gluing identity on three internal joins.
 
 [P6-PATH](#p6-path) · [P6-FIVE](#p6-five) · [P6-CUT](#p6-cut) · [P6-FIBER](#p6-fiber) · [P6-paths](glossary.md#p6-paths) · [P6-functor](glossary.md#p6-functor)
+
+## P3-COST
+
+**Proposed** · [What is the degree cost of arbitrary marked geometry with simultaneous pinches?](proofs/phase-03/cost.md)
+
+Two-sided bounds uniform in genus, ordered vertex marks and the entire punctured moduli space. At fixed accuracy the cost is comparable to topology plus the sum of reciprocal short lengths. Explicit inverse-square upper dependence on tanh of tolerance. No matching accuracy lower law claimed.
+
+[P3-LOW](#p3-low) · [P3-BOUNDED](#p3-bounded) · [P3-CORRECT](#p3-correct) · [P3-PEAK](#p3-peak) · [P3-THICK](#p3-thick) · [P3-NET](#p3-net) · [P3-GRAPH](#p3-graph) · [P3-size](glossary.md#p3-size) · [P3-distance](glossary.md#p3-distance)
 
 ## P2-B
 
