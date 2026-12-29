@@ -1062,3 +1062,27 @@ Geometrically biased history amplitudes and the distinction between a path Hamil
 [Korotkin and Samtleben, Generalization of Okamoto’s Equation to Arbitrary 2 × 2 Schlesinger System](https://doi.org/10.1155/2009/461860) · §1, (1.1)–(1.5), §3, Theorem 3.1, (3.4)–(3.9) and concluding discussion
 
 Prior expression of trace invariants via scalar derivatives and higher Okamoto equations. Phase V uses independent positions and fixes its trace and Hamiltonian convention explicitly.
+
+## P6-BKL
+
+[Bischoff, Kawahigashi and Longo, Characterization of 2D rational local conformal nets and its boundary conditions](https://arxiv.org/pdf/1410.8848#page=33) · §6.1 and Proposition 6.4
+
+Chiral local finite irreducible extensions and commutative irreducible Q-systems in the localized DHR category. The finite-index comparison uses the chiral hypotheses.
+
+## P6-QSYS
+
+[Bischoff et al., Q-systems and extensions](https://arxiv.org/pdf/1407.4793#page=21) · §3.1, (3.1.1)–(3.1.4), §3.2, (3.2.1), Theorem 3.11, Remark 3.12 and §5.2.1
+
+Standard conjugate normalization, extension generator, charged intertwiners and localization of the Q-system construction.
+
+## P6-GUI
+
+[Gui, On a Connes fusion approach to finite index extensions of conformal nets](https://binguimath.github.io/Files/2021_Extensions.pdf#page=16) · Theorems 2.6, 2.12 and 5.7
+
+Extension construction and covariance for a finite-index local extension of an irreducible conformal base.
+
+## P6-LONGO
+
+[Longo, Conformal subnets and intermediate subfactors](https://arxiv.org/pdf/math/0102196) · Lemma 22 and Theorem 24
+
+Finite-index conformal inclusions transfer complete rationality, with the smaller two-interval index equal to the larger one times squared interval index.

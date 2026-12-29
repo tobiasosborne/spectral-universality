@@ -278,3 +278,12 @@ finite termination guarantee over all profiles.
   closing the double braiding in ⟨1⟩3. Sector completeness then follows
   by index saturation. The quantified branch is not known to exist for
   every category. This distinction keeps UR0 open.
+
+* [P6-QTEST](qtest.md) gives the finite inverse test for a chiral
+  irreducible finite-index local extension on a P6-MARK branch or a
+  supplied completely rational chiral base. In (46a) one must multiply
+  the physically orthonormal coefficients of P4-CHANNEL (46) by
+  $\sqrt{d_xd_y/d_z}$ before testing the standard dagger Frobenius
+  equations in categorical isometry bases. Step ⟨1⟩5 proves the
+  algebraic marking stays isomorphic. The ordered inclusion recovers
+  its index and the extension's two-interval index.

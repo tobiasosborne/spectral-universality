@@ -395,6 +395,8 @@ flowchart LR
   P6-FIVE --> P6-ALIGN
   P6-CUT --> P6-ALIGN
   P6-FIBER --> P6-ALIGN
+  P6-QTEST["P6-QTEST · Extension products<br/>proposed"]
+  P6-MARK --> P6-QTEST
   P3-COST["P3-COST · Sharp degeneration order<br/>proposed"]
   P3-LOW --> P3-COST
   P3-BOUNDED --> P3-COST
@@ -1978,6 +1980,14 @@ For all unitary fusion categories, existence is equivalent to unitary fiber cohe
 Four arcs from the five-block neutral state. Faithful marginal slices give coherent individual left and right maps and their common gluing identity on three internal joins.
 
 [P6-PATH](#p6-path) · [P6-FIVE](#p6-five) · [P6-CUT](#p6-cut) · [P6-FIBER](#p6-fiber) · [P6-paths](glossary.md#p6-paths) · [P6-functor](glossary.md#p6-functor)
+
+## P6-QTEST
+
+**Proposed** · [Which physically normalized charged products admit a local chiral extension?](proofs/phase-06/qtest.md)
+
+Completely rational chiral base with its sectors, complete multiplicity lists and complex ordered products. Necessary and sufficient finite Q-system equations after the statistical-dimension conversion, giving an irreducible finite-index inclusion.
+
+[P6-MARK](#p6-mark) · [P6-chiraldata](glossary.md#p6-chiraldata) · [P6-DHR](glossary.md#p6-dhr) · [P6-BKLR](glossary.md#p6-bklr) · [P6-QSYS](glossary.md#p6-qsys) · [P6-BKL](glossary.md#p6-bkl) · [P6-GUI](glossary.md#p6-gui) · [P6-LONGO](glossary.md#p6-longo)
 
 ## P3-COST
 

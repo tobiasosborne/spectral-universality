@@ -1937,3 +1937,12 @@ scope = "Two round holes in a round disc, or one round hole between flat cylinde
 uses = []
 inputs = ["P4-frame"]
 file = "proofs/phase-04/necks.md"
+
+[P6-QTEST]
+label = "Extension products"
+question = "Which physically normalized charged products admit a local chiral extension?"
+status = "proposed"
+scope = "Completely rational chiral base with its sectors, complete multiplicity lists and complex ordered products. Necessary and sufficient finite Q-system equations after the statistical-dimension conversion, giving an irreducible finite-index inclusion."
+uses = ["P6-MARK"]
+inputs = ["P6-chiraldata", "P6-DHR", "P6-BKLR", "P6-QSYS", "P6-BKL", "P6-GUI", "P6-LONGO"]
+file = "proofs/phase-06/qtest.md"
