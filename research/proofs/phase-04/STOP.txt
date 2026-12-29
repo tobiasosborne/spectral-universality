@@ -1,0 +1,52 @@
+Phase IV stop handoff — 29 December 2026
+UNFINISHED, UNREVIEWED. Research stopped by owner directive. No status change.
+
+The last research commit was 38b8455, P4-WINDOW in energy.md, after
+f248fde, P4-NECK in necks.md. INTERFACE.md records the local dependencies
+and handoffs for the proposed modules. All Phase IV working drafts had
+been promoted to committed proposed arguments by the time of the stop.
+No unsaved Phase IV paths, experiments, or independent reviews.
+
+Last step and pending items from memory
+
+* P4-WINDOW (57a) is a proposed uniform input/output window estimate for
+  the cylinder-chart field V(v), using repeated squaring (61), the two
+  near-tangent families of P4-NECK and the full scalar geometric sewing
+  representation. Its constants and the neck geometry have not had an
+  independent review. P4-SMEAR and P4-WEAK currently prove only the
+  fixed-core and weak exchange conclusions written there.
+* The announced rapid energy-shell transfer estimate, preservation of a
+  common smooth energy domain for arbitrary finite smeared products,
+  and a Wightman-domain argument were not written or established. The
+  intended inputs were (57a), the phases (37a), and time smearing.
+  Weak-to-strong promotion remains separate. Phase VI was told the
+  window bound and owns its sufficient strong-commutation route.
+  A possible idea of pinching an annulus outside a designated interval
+  for bounded local insertions remains exploratory with no limit proof.
+* P4-GRAPH (41) still requires the separate commutation test on the
+  graphs of the indicated closures. Local conformal covariance of these
+  algebras and exhaustion of larger nets have not been deduced from
+  scalar sewing. No claim is made about different closed extensions.
+* Other unworked ideas include reducing nonstandard static boundary
+  parametrizations of the representation by the collar changes in
+  P4-RP, and splitting multiple vacua by examining the products of
+  dimension-zero states, their proposed central idempotents and
+  sector-dependent sphere factors. Neither idea is used as a premise.
+* A unified final U1 statement and any further cross-checking remain
+  unfinished. The proposed route uses P4-SPIN, P4-CHARGE and P4-SELECT
+  with P1-RP and P3-COLLAR upstream. P1-PLANE is an optional sufficient
+  input at an independently fixed trial. Smooth consistency, or its
+  sufficient microscopic tests, are essential. P4-MW is an independent
+  conditional application. The construction P4-SEW uses P4-HEAT,
+  P4-PROJECT and P4-ORBIT, without importing that preprint.
+* P4-MARK assumes actual generated extensions. The later Phase VI
+  handoff P6-QTEST (46a) concerns the distinction between physical
+  charged coefficients (46) and standard isometric Q-system coefficients.
+  That comparison, P6-ORIENT, the Phase II sign comparison P2-L,
+  and Phase I's later parent-Hamiltonian examples were communicated
+  but not yet added to the Phase IV interface. No claim of identifying
+  a microscopic parent, automatic regulator, UR0 or PR0. For the
+  conditional anyons comparison use P4-ANYONS and P4-INDEX.
+
+All statuses stay proposed, open or diagnostic as already registered.
+This handoff records incomplete work only. It adds no theorem or DAG edge.
