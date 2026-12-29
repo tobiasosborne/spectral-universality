@@ -16,6 +16,7 @@ flowchart LR
   P3-TRIPLE["P3-TRIPLE · Replica covers<br/>proposed"]
   P5-DIV["P5-DIV · Divisor calibration<br/>proposed"]
   P4-CLOSED["P4-CLOSED · Closed amplitudes<br/>proposed"]
+  P2-J["P2-J · Local spectral coordinates<br/>proposed"]
   P2-R["P2-R · Sparse positive moments<br/>proposed"]
   R1 --> P2-R
   P8-RAW["P8-RAW · Shot and size costs<br/>proposed"]
@@ -50,6 +51,9 @@ flowchart LR
   S1 --> S2
   U1["U1 · Reconstruction<br/>open"]
   B1 --> U1
+  P2-F["P2-F · Finite replica obstruction<br/>proposed"]
+  P2-J --> P2-F
+  P2-C --> P2-F
   P3-HECKE["P3-HECKE · Torus transfer<br/>proposed"]
   P3-TORUS --> P3-HECKE
   P3-LIFT --> P3-HECKE
@@ -347,6 +351,14 @@ Pass from exact limits to certified resolution at fixed dimension cutoff with sp
 Reconstruction up to equivalence in the specified bosonic class. Establish the axioms for the recovered family of amplitudes.
 
 [B1](#b1) · [circle](glossary.md#circle) · [MW](glossary.md#mw)
+
+## P2-F
+
+**Proposed** · [Can any fixed finite replica budget distinguish all compact free-boson spectra?](proofs/phase-02/finite.md)
+
+For D compact bosons the generic local smooth real query count is D squared. Fewer smooth answers fail even adaptively. Across unbounded D, a fixed finite set of calibrated closed-surface data fails. No assumption about finite-size corrections.
+
+[P2-J](#p2-j) · [P2-C](#p2-c) · [P2-trace](glossary.md#p2-trace) · [P2-sample](glossary.md#p2-sample) · [P2-Nar](glossary.md#p2-nar) · [replica](glossary.md#replica)
 
 ## P3-HECKE
 

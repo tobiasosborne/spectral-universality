@@ -344,3 +344,12 @@ scope = "Complex symmetric, exponentially decaying trace-class kernels satisfyin
 uses = []
 inputs = ["P5-moving", "P5-FRED", "P5-CCR"]
 file = "proofs/phase-05/triangular.md"
+
+[P2-F]
+label = "Finite replica obstruction"
+question = "Can any fixed finite replica budget distinguish all compact free-boson spectra?"
+status = "proposed"
+scope = '''For D compact bosons the generic local smooth real query count is D squared. Fewer smooth answers fail even adaptively. Across unbounded D, a fixed finite set of calibrated closed-surface data fails. No assumption about finite-size corrections.'''
+uses = ["P2-J", "P2-C"]
+inputs = ["P2-trace", "P2-sample", "P2-Nar", "replica"]
+file = "proofs/phase-02/finite.md"

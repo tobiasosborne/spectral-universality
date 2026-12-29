@@ -49,6 +49,11 @@ Only linked results are offered as proposed arguments. The other IDs are reserve
   unbounded set of indices suffices. The exact theorem needs no rate.
   For finite precision use VIII's requested independent grid or the
   bounds below when registered.
+* **[P2-J](jacobian.md)** and **[P2-F](finite.md)** · For VIII, the
+  exact local query count is the parameter dimension on full-rank
+  smooth families. It is $D^2$ generically for $D$ compact bosons.
+  This gives the finite-budget obstruction complementary to P2-C even
+  with smooth calibrated closed surfaces in the measurement menu.
 * **P2-V** · For IV, decompose into irreducible unitary Virasoro pairs
   by grade, including null relations. This supplies multiplicity spaces
   only up to unitary basis change.
