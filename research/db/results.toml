@@ -1406,3 +1406,12 @@ scope = '''Fixed finite graph, degree, vacuum and gap under Hilbert sewing with 
 uses = ["P1-FRAME","P3-TRANSFER","P3-LIFT","P3-NET"]
 inputs = ["P3-sums","circle","P1-exterior","P4-frame"]
 file = "proofs/phase-03/neck.md"
+
+[P7-PULSE]
+label = "Pulse confluence"
+question = "Does a solvable finite pulse converge to the fully phased linear-crossing connection?"
+status = "proposed"
+scope = "Allen–Eberly to Landau–Zener in matched real-ray frames. Three regular singularities coalesce. Exact survival and transfer amplitudes, algebraic rate and an exponentially small survival correction after analytic normalization."
+uses = ["P7-CONF"]
+inputs = ["P7-confluent", "P7-TV", "P7-GAUSS", "P7-GAMMA"]
+file = "proofs/phase-07/pulse.md"

@@ -817,3 +817,21 @@ Geometric irreducibility of the parameter space for smooth tricanonically embedd
 [Benjamin, Ooguri, Shao and Wang, twist gap and global symmetry in two dimensions](https://arxiv.org/pdf/2003.02844#page=8) · §2, equations (2.12)–(2.17)
 
 The compact boson in the self-dual-radius-one convention has momentum and winding charges and the stated vertex weights. Used to distinguish two markings of the same theory.
+
+## P7-TV
+
+[Torosov and Vitanov, evolution of superpositions through a level crossing](https://doi.org/10.1103/PhysRevA.84.063411) · §III B, equations (15)–(20), pp. 063411-3–4
+
+Demkov–Kunike and Allen–Eberly pulse conventions, their transition probabilities, the limiting linear crossing and the role of phases. P7-PULSE specifies its own end frames.
+
+## P7-GAUSS
+
+[NIST DLMF, Gauss hypergeometric connection](https://dlmf.nist.gov/15.10#E21) · §15.10(ii), equations (15.10.11)–(15.10.14) and (15.10.21)
+
+Principal branches at zero and one with nonintegral exponent differences, continued along the interior real interval.
+
+## P7-GAMMA
+
+[NIST DLMF, Gamma identities and sectorial asymptotics](https://dlmf.nist.gov/5.11#E13) · §5.5 (5.5.1), (5.5.3), (5.5.5) and §5.11 (5.11.1), (5.11.13)
+
+Recurrence, reflection, duplication and shifted Gamma ratios off the negative axis.

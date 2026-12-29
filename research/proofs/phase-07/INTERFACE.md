@@ -92,6 +92,9 @@ extra tests for finite associators.
 subpath transports with bounded integrated residual. It supplies
 all-sector approximants by coalescing regular poles under P5-SECTOR,
 using open ports with specified independent normalizations.
+[P7-PULSE](pulse.md) tests that condition physically on two quantum
+evolutions. It gives the end-phase counterterm, complex limiting
+connection and a separate exponentially small probability term.
 
 Other IDs are reservations until registered. Work fixes the probe before removing
 the regulator unless a simultaneous limit is stated. The split between

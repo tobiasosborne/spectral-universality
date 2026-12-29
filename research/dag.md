@@ -481,6 +481,8 @@ flowchart LR
   P7-CP --> P7-FUSE
   P4-SEW --> P7-FUSE
   P4-OPE --> P7-FUSE
+  P7-PULSE["P7-PULSE · Pulse confluence<br/>proposed"]
+  P7-CONF --> P7-PULSE
   P3-ACTION["P3-ACTION · Arithmetic obstruction<br/>proposed"]
   P3-TRIPLE --> P3-ACTION
   P3-LIFT --> P3-ACTION
@@ -1734,6 +1736,14 @@ Centred holomorphic embeddings on the finite-energy core. Derive finite-jet repr
 Separated marked seams with positive fixed collars. Commuting residues, one generic ray, and explicit information loss at coincident energies. Finite changes of block basis require a joint span and marked paths.
 
 [P7-CALC](#p7-calc) · [P7-CP](#p7-cp) · [P4-SEW](#p4-sew) · [P4-OPE](#p4-ope) · [P7-marked](glossary.md#p7-marked) · [P4-collared](glossary.md#p4-collared)
+
+## P7-PULSE
+
+**Proposed** · [Does a solvable finite pulse converge to the fully phased linear-crossing connection?](proofs/phase-07/pulse.md)
+
+Allen–Eberly to Landau–Zener in matched real-ray frames. Three regular singularities coalesce. Exact survival and transfer amplitudes, algebraic rate and an exponentially small survival correction after analytic normalization.
+
+[P7-CONF](#p7-conf) · [P7-confluent](glossary.md#p7-confluent) · [P7-TV](glossary.md#p7-tv) · [P7-GAUSS](glossary.md#p7-gauss) · [P7-GAMMA](glossary.md#p7-gamma)
 
 ## P3-ACTION
 
