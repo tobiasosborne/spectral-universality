@@ -233,3 +233,13 @@ local inputs can come from P4-GRAPH or P6-COLLAR. P4-PROJECTION gives
 a corresponding relative defect statement when the inclusion is marked.
 The endomorphism description and exhaustion of any given puncture list
 are separate hypotheses.
+
+**Index obstruction for VI and the neighbouring programme.**
+[P4-INDEX](index-obstruction.md) applies P4-CIRCLE and P4-MOBIUS.
+For a rational comparison satisfying the separate chiral heat
+asymptotics and index identity (42)–(43), the modular-invariant
+full circle has two-interval index one. It cannot then be PR1's
+nontrivial neutral word vacuum. An enlarged circle and a separately
+measured restriction may be consistent. Formula (44) also gives an
+obstruction without a chiral decomposition if both vacuum traces
+are claimed scalar modular.

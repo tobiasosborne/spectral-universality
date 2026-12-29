@@ -879,3 +879,9 @@ The invariant projection is a temporal average. Turning the torus exchanges the 
 [Bertola and Tovbis, focusing NLS at gradient catastrophe](https://arxiv.org/pdf/1004.1828#page=43) · Definitions 2.1–2.3, (3-44), Corollary 3.2 (3-49), Theorems 4.1, 5.2 (5-19), 6.2–6.3 and (6-42)–(6-48)
 
 Solitonless admissible scattering data and a nondegenerate catastrophe. P7-NLS states its coordinate accuracy and additive inner and outer estimates explicitly, using no relative estimate at zeros.
+
+## P4-L75
+
+[cft-anyons, Full conformal nets from chiral input and a local extension](https://github.com/tobiasosborne/cft-anyons/blob/6765e25b8c30acb3d1fc5a60ea1613c561e79c64/research/categorical-full.md#L17-L75) · Revision 6765e25, §1 equation (1), Proposition 2.2 equation (2), proof lines 94–99
+
+Context for the vacuum decomposition and two-interval index of a full local irreducible commutative Q-system extension over completely rational chiral inputs. Analytic high-temperature character asymptotics are a separate hypothesis.

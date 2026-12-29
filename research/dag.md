@@ -520,6 +520,9 @@ flowchart LR
   P4-MOBIUS --> P4-JET
   P4-OPE --> P4-JET
   P4-FIELD --> P4-JET
+  P4-INDEX["P4-INDEX · Index obstruction<br/>proposed"]
+  P4-CIRCLE --> P4-INDEX
+  P4-MOBIUS --> P4-INDEX
   P7-FUSE["P7-FUSE · Marked fusion residues<br/>proposed"]
   P7-CALC --> P7-FUSE
   P7-CP --> P7-FUSE
@@ -1865,6 +1868,14 @@ Any trial passing the fixed-word tests has the coefficient determined by (20). H
 Centred holomorphic embeddings on the finite-energy core. Derive finite-jet representations, the two nonnegative mode algebras and translation brackets, with adjoints. Mixed large indices are separate.
 
 [P4-MOBIUS](#p4-mobius) · [P4-OPE](#p4-ope) · [P4-FIELD](#p4-field) · [P4-radial](glossary.md#p4-radial) · [P2-modes](glossary.md#p2-modes)
+
+## P4-INDEX
+
+**Proposed** · [Can the unmarked modular-invariant vacuum be the smaller word net?](proofs/phase-04/index-obstruction.md)
+
+A specified rational character asymptotic and two-interval formula force index one. A separate thermal obstruction applies to two simultaneously scalar-modular nested vacuum traces.
+
+[P4-CIRCLE](#p4-circle) · [P4-MOBIUS](#p4-mobius) · [P4-frame](glossary.md#p4-frame) · [P4-L75](glossary.md#p4-l75) · [P4-KLM](glossary.md#p4-klm) · [P6-PR1](glossary.md#p6-pr1)
 
 ## P7-FUSE
 
