@@ -69,6 +69,9 @@ and two relative corrections, in a joint moving-cut limit.
 [P7-SECT](rare-sectors.md) identifies the conditional quantum state
 and its charged powers on the rare side, uniformly also at fixed
 positive anisotropy in a bounded interval.
+[P7-RPAR](rare-parity.md) proves a signed parity discrepancy with
+relative error uniform even as the interaction factor tends to zero
+on that side of the crossover.
 For VI the local version of transfer will require positivity with arbitrary
 spectators and support-preserving adjoints. A trace prediction alone
 requires only a positive realization of the measured state.
