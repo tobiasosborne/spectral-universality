@@ -1658,3 +1658,12 @@ scope = "A source-local Weyl conversion for arbitrary finite grids under P1-GRID
 uses = ["P1-GRID","P1-BLOCK","P1-FRAME","P1-SHAPE","P3-TRIPLE","P3-NET"]
 inputs = ["replica","P1-exterior","P4-frame"]
 file = "proofs/phase-01/move.md"
+
+[P7-DIL]
+label = "Scale motion of poles"
+question = "Does the physical XXZ crossover have an explicit action on the auxiliary spectral singularities?"
+status = "proposed"
+scope = '''Scale dilation moves the poles of finite step profiles isomonodromically and gives a polynomial evolution with fixed jump in a moving coordinate. Simultaneous free step reservoir and interacting charged error $O_n(N^{-1}+\ell^{-1})$. Pole cancellation and condensation are distinct limits.'''
+uses = ["P7-JUMP", "P7-CONF", "P7-KDV", "P7-FLOW", "P7-X1", "P7-SAD", "P7-EDGE"]
+inputs = ["P7-jumpData", "P7-wave", "P7-front", "P7-confluent", "charge"]
+file = "proofs/phase-07/dilation.md"

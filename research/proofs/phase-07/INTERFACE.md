@@ -106,6 +106,10 @@ needed to reach sub-width accuracy.
 [P7-JUMP](jump.md) gives an explicit rank-two spectral connection
 for a bounded variation Airy profile. Step endpoints have logarithmic
 frames. Their Stieltjes limit retains the moving-cut normalization.
+[P7-DIL](dilation.md) proves the dilation law, exact finite-pole
+motion, KdV compatibility and an $O_n(N^{-1}+\ell^{-1})$ transfer from
+physical step approximants to the interacting front. It distinguishes
+endpoint confluence, disappearance of the cluster and pole condensation.
 
 Other IDs are reservations until registered. Work fixes the probe before removing
 the regulator unless a simultaneous limit is stated. The split between

@@ -569,6 +569,14 @@ flowchart LR
   P3-LIFT --> P3-ACTION
   P3-PRODUCT --> P3-ACTION
   P3-JOINT --> P3-ACTION
+  P7-DIL["P7-DIL · Scale motion of poles<br/>proposed"]
+  P7-JUMP --> P7-DIL
+  P7-CONF --> P7-DIL
+  P7-KDV --> P7-DIL
+  P7-FLOW --> P7-DIL
+  P7-X1 --> P7-DIL
+  P7-SAD --> P7-DIL
+  P7-EDGE --> P7-DIL
   P4-SELECT["P4-SELECT · Trial selection<br/>proposed"]
   P1-REFINE --> P4-SELECT
   P1-PLANE --> P4-SELECT
@@ -2032,6 +2040,14 @@ Allen–Eberly to Landau–Zener in matched real-ray frames. Three regular singu
 Exact criteria for finite, local-factor and calibrated universal probes. Galois conjugation preserves algebraic towers but, outside identity and complex conjugation, fails even continuity on a nonconstant amplitude. Explicit eight-copy strict inequality under positive central charge and modular inversion.
 
 [P3-TRIPLE](#p3-triple) · [P3-LIFT](#p3-lift) · [P3-PRODUCT](#p3-product) · [P3-JOINT](#p3-joint) · [replica](glossary.md#replica) · [P4-frame](glossary.md#p4-frame) · [SV](glossary.md#sv) · [circle](glossary.md#circle)
+
+## P7-DIL
+
+**Proposed** · [Does the physical XXZ crossover have an explicit action on the auxiliary spectral singularities?](proofs/phase-07/dilation.md)
+
+Scale dilation moves the poles of finite step profiles isomonodromically and gives a polynomial evolution with fixed jump in a moving coordinate. Simultaneous free step reservoir and interacting charged error $O_n(N^{-1}+\ell^{-1})$. Pole cancellation and condensation are distinct limits.
+
+[P7-JUMP](#p7-jump) · [P7-CONF](#p7-conf) · [P7-KDV](#p7-kdv) · [P7-FLOW](#p7-flow) · [P7-X1](#p7-x1) · [P7-SAD](#p7-sad) · [P7-EDGE](#p7-edge) · [P7-jumpData](glossary.md#p7-jumpdata) · [P7-wave](glossary.md#p7-wave) · [P7-front](glossary.md#p7-front) · [P7-confluent](glossary.md#p7-confluent) · [charge](glossary.md#charge)
 
 ## P4-SELECT
 
