@@ -1541,3 +1541,12 @@ scope = "A specified rational character asymptotic and two-interval formula forc
 uses = ["P4-CIRCLE", "P4-MOBIUS"]
 inputs = ["P4-frame", "P4-L75", "P4-KLM", "P6-PR1"]
 file = "proofs/phase-04/index-obstruction.md"
+
+[P1-PLANE]
+label = "Planar spin criterion"
+question = "Do open planar spin tests imply existence and smooth compatibility of all closed limits?"
+status = "proposed"
+scope = "One local substitution plus bounded, tight, locally Cauchy tensors on discs, annuli and pairs of pants with exact annular factorizations. Trial Weyl coefficient required. No continuum Hilbert structure or closed comparison is assumed."
+uses = ["P1-REFINE","P3-TRIPLE"]
+inputs = ["replica","P1-cycle","P4-frame","P3-relative"]
+file = "proofs/phase-01/planar.md"

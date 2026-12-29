@@ -279,6 +279,9 @@ flowchart LR
   P3-TRIPLE --> P3-GRAPH
   P3-NET --> P3-GRAPH
   P3-SPHERE --> P3-GRAPH
+  P1-PLANE["P1-PLANE · Planar spin criterion<br/>proposed"]
+  P1-REFINE --> P1-PLANE
+  P3-TRIPLE --> P1-PLANE
   P2-U["P2-U · Torus-only recognition<br/>proposed"]
   P2-P --> P2-U
   P2-V --> P2-U
@@ -1500,6 +1503,14 @@ Positive common cycle factors and the local smooth Weyl conversion, finite compa
 Finite edge data with vertex gauge, inversion, simple face branching and explicit sphere slits. Includes standard-library constructors. A specified target requires its actual transports.
 
 [P3-TRIPLE](#p3-triple) · [P3-NET](#p3-net) · [P3-SPHERE](#p3-sphere) · [P3-relative](glossary.md#p3-relative)
+
+## P1-PLANE
+
+**Proposed** · [Do open planar spin tests imply existence and smooth compatibility of all closed limits?](proofs/phase-01/planar.md)
+
+One local substitution plus bounded, tight, locally Cauchy tensors on discs, annuli and pairs of pants with exact annular factorizations. Trial Weyl coefficient required. No continuum Hilbert structure or closed comparison is assumed.
+
+[P1-REFINE](#p1-refine) · [P3-TRIPLE](#p3-triple) · [replica](glossary.md#replica) · [P1-cycle](glossary.md#p1-cycle) · [P4-frame](glossary.md#p4-frame) · [P3-relative](glossary.md#p3-relative)
 
 ## P2-U
 

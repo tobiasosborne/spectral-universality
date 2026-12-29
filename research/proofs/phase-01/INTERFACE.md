@@ -200,3 +200,33 @@ No local observable, defect or extra boundary space is inferred.
   suffices for arbitrary **fixed** levels of subdivision without
   assuming a continuum assignment or closed comparisons at positive
   genus. It still needs control on planar patches as the mesh shrinks.
+
+- **[P1-PLANE](planar.md)** imports only P1-REFINE and P3-TRIPLE
+  as results, with the geometric convention of P1-RP used by
+  definition. Local finite tensor calculations on discs, annuli
+  and pairs of pants, tightness and convergence of compressed
+  entries under smooth changes suffice for all the closed limits
+  and Cauchy tests needed by P1-RP. These are sufficient assumptions
+  on a growing mesh, stronger than existence of a closed scalar.
+  They are distinct from the ordinary boundary theory route.
+  A trial $c$, the symmetric target and the local Weyl integrals
+  are specified before the tests. No spin-chain proof of the
+  open estimates is assumed.
+
+## States and sectors
+
+The microscopic state is a **pure spin vector** in the ordinary
+site tensor product. The cut isometries of P1-LOCAL and the
+interval spaces of the construction are not a projection onto a
+chiral charge. Under the circle hypotheses the trace in P1-THERM
+is on the **full bosonic circle Hilbert space of the supplied
+sewing assignment**, with all its sectors at their actual
+multiplicities. P1-RP instead constructs closed numerical data
+for neutral undecorated surfaces, with no prior sector assignment.
+“Neutral” here describes the absence of insertions or defect
+labels. It does not impose projection of a torus trace to the
+vacuum representation of a chiral subnet. In particular there
+is no identification with a PR1 neutral word-net vacuum,
+a chosen extension or a marked inclusion. A claim about those
+states requires extra input specifying their local actions,
+sector projections, metric response and trace law.
