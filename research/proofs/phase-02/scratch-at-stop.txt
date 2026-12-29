@@ -1,0 +1,337 @@
+UNFINISHED AND UNREVIEWED. Exploratory snippets, no premises. Each section is separate.
+
+=== tquick ===
+import numpy as np
+from itertools import product
+r=np.random.default_rng(9253)
+psi=r.normal(size=(2,2,2))+1j*r.normal(size=(2,2,2))
+psi/=np.linalg.norm(psi)
+rho=np.einsum("abx,acy->bxcy",psi,psi.conj())
+R=rho.transpose(0,2,1,3).reshape((2,2,4))
+U=np.einsum("pax,qdx->adpq",psi,psi.conj()).reshape((4,4))
+K=U@U.conj().T
+K2=np.einsum("abe,dce->adbc",R,R.conj()).reshape((4,4))
+print("K",np.linalg.norm(K-K2))
+def contract(W):
+   factors=list(W)
+   while any(len(ind)>0 for _,ind in factors):
+      keys=sorted(set(i for _,ind in factors for i in ind))
+      def cost(i):
+         return len(set(j for _,ind in factors if i in ind for j in ind))
+      i=min(keys,key=cost)
+      selected=[(a,b) for a,b in factors if i in b]
+      factors=[(a,b) for a,b in factors if i not in b]
+      assert len(selected)==2
+      (f,k),(g,l)=selected
+      shared=[j for j in k if j in l]
+      res=np.tensordot(f,g,axes=([k.index(j) for j in shared],[l.index(j) for j in shared]))
+      factors.append((res,[j for j in k+l if j not in shared]))
+   return np.prod([x for x,i in factors])
+def direct(d,a,b):
+   def no(x,y,t,k):
+      h=(x-(y//a)*b)%d+d*(y%a)
+      return 3*(4*h+(t%4))+k
+   f=[]
+   for x,y,t in product(range(d),range(a),range(4)):
+      z1,z2,z3=[no(x,y,t,k) for k in range(3)]
+      bx=no(x,y,t+1,1)
+      cx=no(x+[1,0,-1,0][t],y+[0,1,0,-1][t],t+2,2)
+      f.append((psi,[z1,z2,z3]))
+      f.append((psi.conj(),[z1,bx,cx]))
+   return contract(f)
+def power(T,d):
+   B=T
+   for _ in range(1,d): B=np.kron(B,T)
+   return B
+def row(d):
+   sh=power(R.reshape((4,4)),d).reshape((2,)*(2*d)+(4**d,))
+   sh=sh.transpose(*[j for i in range(d) for j in [2*i,(2*i+3)%(2*d)]],2*d).reshape((4**d,4**d))
+   return sh.conj().T@power(K,d)@sh
+for d,a,b in [(1,1,0),(2,1,1),(3,2,1),(3,2,-1),(3,1,1),(4,1,2),(3,3,1),(5,1,2)]:
+   if d==5:continue
+   T=row(d)
+   U=np.arange(4**d).reshape((4,)*d)
+   sh=U.transpose(*[(k+b)%d for k in range(d)]).ravel()
+   v=np.linalg.matrix_power(T,a)[np.arange(4**d),sh].sum()
+   v0=direct(d,a,b)
+   print((d,a,b),v,v0,abs(v/v0-1),np.linalg.eigvalsh(T).min())
+
+=== small2 ===
+from itertools import permutations
+from collections import Counter
+import sys
+sys.path.insert(0,"/home/tobiasosborne/Projects/spectral-universality/research/proofs/phase-03")
+from replica import Cover,cycles,inverse
+def partitions(n, top):
+    if n==0:yield ()
+    for i in range(min(n,top),0,-1):
+        for p in partitions(n-i,i):yield (i,)+p
+def perm(p):
+    u=[]
+    for k in p:
+        s=len(u)
+        u.extend(list(range(s+1,s+k))+[s])
+    return tuple(u)
+def types(p):
+    return tuple(tuple(sorted([k for k,v in c.items() for i in range(v)],reverse=True)) for c in p)
+def canonical_all(w):
+    return min(Cover.from_word(tuple(w[h] if (j-i)%3==1 else inverse(w[h]) for h in (i,j,k))).canonical_word() for (i,j,k) in permutations(range(3)))
+for n in range(3,7):
+    count=0; raw={}; conj={}
+    for p in partitions(n,n):
+        if len(p)>n-2:continue
+        a=perm(p)
+        for b in permutations(range(n)):
+            z=Cover(a,b)
+            if sum(len(cycles(t)) for t in (z.a,z.b,z.c))!=n:continue
+            if len(z.components())!=1:continue
+            w=z.canonical_word()
+            if w==z.reflection().canonical_word():continue
+            pa=types(z.passport())
+            raw[w]=tuple(sorted(pa))
+            if canonical_all(w)!=canonical_all(z.reflection().word()):
+                conj[w]=tuple(sorted(pa))
+    print(n,len(raw),Counter(raw.values()))
+    print("extra",len(conj),Counter(conj.values()))
+    print("e.g.",next(iter(raw),None))
+
+=== torcost ===
+from fractions import Fraction as F
+def reduce(z):
+    x,y2=z
+    while True:
+       x-=int((x+F(1,2))//1)
+       q=x*x+y2
+       if q>=1:return x,y2
+       x,y2=-x/q,y2/q**2
+def fold(d,a,b,tri):
+    n=3 if tri else 4
+    x,y2=(F(2*b+a,2*d), F(3*a*a,4*d*d)) if tri else (F(b,d),F(a*a,d*d))
+    x,y2=reduce((x,y2))
+    torus_self=x*2==int(x*2) or x*x+y2==1
+    generators=[(d,0),(b+a if tri else b,-a)]
+    def member(u,v):return v%a==0 and (u-(v//a)*b)%d==0
+    lift_self=False
+    for _ in range(n):
+       if all(member(u,v) for u,v in generators): lift_self=True
+       generators=[(-v,u+v if tri else u) for u,v in generators]
+    return lift_self,torus_self,x,y2
+for tri in (False,True):
+    for m in range(1,11):
+        out=[]
+        for d in range(1,m+1):
+            if m%d:continue
+            for b in range(d):
+                f=fold(d,m//d,b,tri)
+                if not f[0]:out.append((d,m//d,b,*f[1:]))
+        print('tri' if tri else 'squ',m,out)
+
+=== small124 ===
+from itertools import permutations
+from collections import Counter
+import sys
+sys.path.insert(0,"/home/tobiasosborne/Projects/spectral-universality/research/proofs/phase-03")
+from replica import Cover,cycles,inverse,compose
+def partitions(n, top):
+    if n==0:yield ()
+    for i in [4,2,1]:
+        if i<=min(top,n):
+          for p in partitions(n-i,i):yield (i,)+p
+def perm(p):
+    u=[]
+    for k in p:
+        s=len(u)
+        u.extend(list(range(s+1,s+k))+[s])
+    return tuple(u)
+def canonical_all(w):
+    return min(Cover.from_word(tuple(w[h] if (j-i)%3==1 else inverse(w[h]) for h in (i,j,k))).canonical_word() for (i,j,k) in permutations(range(3)))
+def ptype(a):
+    return tuple(sorted(map(len,cycles(a)),reverse=True))
+for n in range(3,10):
+    raw={}; conj={}
+    pars=set(partitions(n,n))
+    ps={p:perm(p) for p in pars}
+    perms=[(b,ptype(b)) for b in permutations(range(n)) if ptype(b) in pars]
+    for b,bp in perms:
+        for ap,a in ps.items():
+            if bp>ap:continue
+            cp=ptype(compose(a,b))
+            if cp not in pars or cp>bp or sum(map(len,[cp,bp,ap]))!=n:continue
+            z=Cover(a,b)
+            if len(z.components())!=1:continue
+            w=z.canonical_word()
+            if w==z.reflection().canonical_word():continue
+            raw[w]=(ap,bp,cp)
+            if canonical_all(w)!=canonical_all(z.reflection().word()):
+                conj[w]=(ap,bp,cp)
+    print(n,len(raw),Counter(raw.values()))
+    print("extra",len(conj),Counter(conj.values()))
+    print("e.g.",next(iter(conj),None))
+
+=== smallproof ===
+from itertools import permutations
+import sys
+sys.path.insert(0,"/home/tobiasosborne/Projects/spectral-universality/research/proofs/phase-03")
+from replica import Cover,cycles,inverse,compose,identity
+def ptype(a):
+    return tuple(sorted(map(len,cycles(a)),reverse=True))
+def conjugate(p,g):return compose(compose(p,g),inverse(p))
+def check(a,hp,bp):
+   n=len(a)
+   perms=list(permutations(range(n)))
+   comm=[r for r in perms if compose(r,a)==compose(a,r)]
+   conj=[r for r in perms if compose(r,a)==compose(inverse(a),r)]
+   count=[0,0,0,0,0]
+   bad=[]
+   for h in perms:
+      if ptype(h)!=hp:continue
+      count[0]+=1
+      b=compose(inverse(a),h)
+      if ptype(b)!=bp: continue
+      count[1]+=1
+      if len(Cover(a,b).components())!=1:continue
+      count[2]+=1
+      if h!=min(conjugate(u,h) for u in comm):continue
+      count[3]+=1
+      if any(compose(u,h)==compose(inverse(h),u) for u in conj):continue
+      count[4]+=1
+      bad.append(h)
+   print(ptype(a),hp,bp,count)
+   for h in bad:
+      w=(identity(n),a,h)
+      print(h)
+      found=False
+      for i,j,k in permutations(range(3)):
+         if (j-i)%3==1:continue
+         for p in perms:
+           if all(conjugate(p,compose(inverse(w[i]),w[q]))==w[r] for q,r in [(j,1),(k,2)]):
+             print("odd",i,j,k,p);found=True;break
+         if found:break
+a6=(1,2,3,0,5,4)
+a8=(1,2,3,0,5,6,7,4)
+check(a6,(4,2),(4,2))
+for h,b in [((4,4),(4,4)),((4,4),(4,2,1,1)),((4,4),(2,2,2,2)),((4,2,2),(4,2,2))]:check(a8,h,b)
+
+
+=== meshcore ===
+from itertools import permutations
+import sys
+import numpy as np
+from scipy.sparse import coo_matrix
+from scipy.sparse.linalg import spsolve
+sys.path.insert(0,"/home/tobiasosborne/Projects/spectral-universality/research/proofs/phase-03")
+from replica import Cover,cycles,inverse,compose,identity
+def canonical_all(w):
+    return min(Cover.from_word(tuple(w[h] if (j-i)%3==1 else inverse(w[h]) for h in (i,j,k))).canonical_word() for (i,j,k) in permutations(range(3)))
+def ptype(a):
+    return tuple(sorted(map(len,cycles(a)),reverse=True))
+def cases():
+    alpha=(1,2,3,0,5,6,7,4,8)
+    ws=set()
+    for b in permutations(range(9)):
+        if ptype(b)!=(4,4,1):continue
+        if ptype(compose(alpha,b))!=(4,4,1):continue
+        z=Cover(alpha,b)
+        if len(z.components())!=1:continue
+        w=z.canonical_word()
+        if w==z.reflection().canonical_word():continue
+        if canonical_all(w)!=canonical_all(z.reflection().word()):
+            ws.add(canonical_all(w))
+    return sorted(ws)
+class Union:
+    def __init__(self,n):self.parent=list(range(n))
+    def find(self,i):
+        if i!=self.parent[i]:self.parent[i]=self.find(self.parent[i])
+        return self.parent[i]
+    def merge(self,i,j):
+        i,j=self.find(i),self.find(j)
+        if i==j:return False
+        self.parent[j]=i
+        return True
+def mesh(w):
+    n=len(w[0]);ne=3*n;faces=[tuple(i+k*n for k in range(3)) for i in range(n)]+[tuple(w[k][i]+k*n for k in range(3)) for i in range(n)]
+    # vertex = start of positive edge
+    V=Union(ne)
+    for i,f in enumerate(faces[n:]):
+        for k,e in enumerate(f):
+            V.merge((e+n)%ne,f[(k+1)%3])
+    roots=sorted({V.find(e) for e in range(ne)})
+    assert len(roots)==n
+    vert=[roots.index(V.find(e)) for e in range(ne)]
+    edges=[(vert[e],vert[(e+n)%ne]) for e in range(ne)]
+    X=Union(n);Y=Union(2*n);dual=[];free=[]
+    src=[j for j in range(n,2*n) for _ in ()]
+    target={e:i for i in range(n,2*n) for e in faces[i]}
+    for e,(u,v) in enumerate(edges):
+        if X.merge(u,v):continue
+        if Y.merge(e%n,target[e]):dual.append(e)
+        else:free.append(e)
+    assert len(free)==2 and len(dual)==2*n-1
+    M=np.zeros((2*n,ne),dtype=int)
+    for i,f in enumerate(faces):M[i,list(f)]=1
+    H=np.zeros((ne,2),dtype=int)
+    H[free,:]=np.eye(2,dtype=int)
+    H[dual]=np.rint(np.linalg.solve(M[:-1,dual],-M[:-1,free])).astype(int)
+    assert np.all(M@H==0)
+    return edges,[tuple((e,1) for e in f) for f in faces],H.copy()
+def divide(edges,faces,H):
+    nv=max(max(e) for e in edges)+1
+    newedges=[];labels=[];subfaces=[]
+    for i,(u,v) in enumerate(edges):
+        newedges.extend([(u,nv+i),(nv+i,v)])
+        labels.extend([H[i]/2,H[i]/2])
+    for f in faces:
+        for i in range(3):
+            a,x=f[i]
+            b,y=f[(i+1)%3]
+            c,z=f[(i+2)%3]
+            newedges.append((nv+a,nv+b)); labels.append(-z*H[c]/2)
+            subfaces.append(((2*a+(x==1),x),(2*b+(y==-1),y),(len(newedges)-1,-1)))
+        subfaces.append(tuple((k,1) for k in range(len(newedges)-3,len(newedges))))
+    assert all(np.linalg.norm(sum(labels[e]*s for e,s in f))==0.0 for f in subfaces)
+    return newedges,subfaces,np.array(labels)
+def lll(B):
+    M=np.eye(2,dtype=int)
+    while True:
+        a,b,c=B[0,0],B[0,1],B[1,1]
+        if a>c+1e-10:S=np.array([[0,1],[1,0]],dtype=int)
+        elif 2*abs(b)>a+1e-10:S=np.array([[1,-round(b/a)],[0,1]],dtype=int)
+        elif b<-1e-10:S=np.array([[1,0],[0,-1]],dtype=int)
+        else:return M,B
+        B=S.T@B@S;M=M@S
+def check(edges,faces,H):
+    n=max(max(e) for e in edges)+1
+    d=coo_matrix((np.tile([-1,1],len(edges)),(np.repeat(np.arange(len(edges)),2),np.ravel(edges))),shape=(len(edges),n)).tocsr()[:,1:]
+    v=spsolve((d.T@d).tocsc(), -d.T@H)
+    F=H+d@v
+    B=(F.T@F)/np.sqrt(3)
+    M,B=lll(B)
+    det=float(np.linalg.det(B))
+    a,b,c=B[0,0],B[0,1],B[1,1]
+    margins=np.array([2*np.sqrt(a*c),np.sqrt(a*(a-4*b+4*c)),np.sqrt((a+c)**2-4*b*b)])-det-1
+    return M,(a,b,c,det),margins
+
+
+=== meshcert ===
+w=(tuple(range(9)), (0,2,3,5,6,1,7,8,4), (2,3,6,7,0,1,4,5,8))
+e,f,h=mesh(w)
+h=h@np.array([[0,-1],[1,1]])
+print(e)
+print('f',f)
+print('h',h.T)
+print('products', [round(np.linalg.det(h[[a[0][0],a[1][0]],:])) for a in f])
+print('cocycle',all(all(sum(h[i]*s for i,s in a)==0) for a in f))
+e,f,h=divide(e,f,h)
+n=max(max(pair) for pair in e)+1
+d=coo_matrix((np.tile([-1,1],len(e)),(np.repeat(np.arange(len(e)),2),np.ravel(e))),shape=(len(e),n)).tocsr()
+v=np.vstack((np.zeros((1,2)),spsolve((d.T@d).tocsc()[1:,1:], -(d.T@h)[1:])))
+for denom in [8,12,16,24,32,64]:
+    v0=np.rint(v*denom).astype(int)
+    F=(h*denom+d@v0).astype(int)
+    print(denom,F.T@F)
+    B=(F.T@F)/(denom**2*np.sqrt(3))
+    a,b,c=B[0,0],B[0,1],B[1,1]
+    det=np.linalg.det(B)
+    eta=1-1/det
+    print(B,det, 'margins', b-eta*(np.sqrt(a*c)+b)/2, a/det-(2*b+eta*(np.sqrt(a*c)-b)), c/det-a)
+    print(v0.T)

@@ -1,0 +1,61 @@
+Phase II stop handoff — 2026-12-29
+UNFINISHED AND UNREVIEWED. No new claims in this file.
+
+Last mathematical checkpoint cb8512d registered P2-STABLE (stability.md).
+It gives a terminating compact-box search on bounded square scale.
+See INTERFACE.md for earlier modules, especially P2-T -> P2-P -> P2-U,
+P2-L for agreement with I and IV, and P2-Z for the full/sector distinction.
+All Phase II arguments remain proposed, without independent review.
+The exact arithmetic aids verify_orientation.py and verify_rows.py were run.
+There are no pending shared database entries from this phase.
+
+Unfinished scratch at stop
+
+1. Sharp stability at a coincident self-dual boson product, not written
+   as a proof. Dependencies P2-F, P2-J, P2-STABLE, P2-Nar. For r circle
+   factors try log radii t_i >= 0 and z_i=t_i^2. The anticipated local
+   exponent is 1/(2r) for sorted spin weights near all radii one.
+   Upper-bound idea: use elementary symmetric coordinates of z. Logs
+   of normalized rectangular traces are sums of an even analytic
+   single-radius function. The k-th coefficient of the unnormalized
+   log theta at large height m should have leading term
+   4 exp(-pi m)(2 pi m)^(2k)/(2k)! before subtraction of the square
+   term times m. Check independence of the first r coefficient columns,
+   then local inversion and a multiset root perturbation estimate.
+   Lower-bound idea: two positive root lists of polynomials differing
+   only in constant term give t_i=epsilon sqrt(root_i). Symmetric
+   even terms below degree 2r cancel. Check a uniform complex-radius
+   bound over all square lifts by reducing to height between sqrt(3)/2
+   and the index, and verify an order-epsilon displacement of the
+   lightest momentum/winding cluster. No uniform estimates or theorem
+   for this exponent have been registered.
+
+2. Very last step before stop: read P1-GROUND and checked whether a
+   fixed translation-invariant spectator obstruction was already in
+   the local notes. Candidate only, no verification or proof module.
+   Compare two on-site tensor additions with identical product vacuum:
+   an ordinary gapped field and a sum of translates of the projector
+   onto (|10> - exp(i theta)|01>)/sqrt(2) plus the |11> projector,
+   theta/(2 pi) irrational. Check the kernel on a periodic ring and
+   the one-particle dispersion near its minimum. Intended distinction
+   is unchanged overlaps versus extra low levels. This would not be a
+   counterexample inside a common single-speed conformal hypothesis.
+   A separate candidate was to vary the relative velocities of two
+   decoupled identical critical factors with the same product vacuum.
+   P2-H used growing range; P1-GROUND used programmed site-dependent
+   interactions. No fixed critical regulator has been identified here.
+
+3. Other limits of the current route: P2-U tests the sector bound. It
+   does not establish that the bound follows automatically from width
+   scaling, positivity, or a full modular law. P2-P retains compatible
+   residue labels before ordinary rotations are tested. P2-B necessity
+   is only for arbitrary positive rows at fixed width. No proof was
+   obtained of corresponding necessity for rows of a common spin
+   vacuum. The indication of a finite group action in P2-Y concerns
+   an untwisted representation only, with no background anomaly data.
+
+Saved exploratory code in scratch-at-stop.txt includes the calculations
+that led to the finite orientation certificates, the uniform-lattice
+scan and the initial independent numerical row check. This appendix
+is scratch only. The committed integer checks supersede it. No pending
+draft paths elsewhere in the checkout are owned by this phase.
