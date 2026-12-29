@@ -332,6 +332,11 @@ flowchart LR
   P6-FIVE --> P6-ALIGN
   P6-CUT --> P6-ALIGN
   P6-FIBER --> P6-ALIGN
+  P2-B["P2-B · Sparse recognition menu<br/>proposed"]
+  P2-T --> P2-B
+  P2-A --> P2-B
+  P2-P --> P2-B
+  P2-U --> P2-B
   P3-FREE["P3-FREE · Free transfer algebra<br/>proposed"]
   P3-TRANSFER --> P3-FREE
   P3-FLAG --> P3-FREE
@@ -1535,6 +1540,14 @@ For all unitary fusion categories, existence is equivalent to unitary fiber cohe
 Four arcs from the five-block neutral state. Faithful marginal slices give coherent individual left and right maps and their common gluing identity on three internal joins.
 
 [P6-PATH](#p6-path) · [P6-FIVE](#p6-five) · [P6-CUT](#p6-cut) · [P6-FIBER](#p6-fiber) · [P6-paths](glossary.md#p6-paths) · [P6-functor](glossary.md#p6-functor)
+
+## P2-B
+
+**Proposed** · [Can one mixed real readout per sampled height recover the full complex table without a thermal premise?](proofs/phase-02/menu.md)
+
+Unbounded heights per width with an explicit divisor and conjugation rule. Forces full higher moment limits on pure spin data. The matching necessity argument allows arbitrary positive commuting rows at a fixed width.
+
+[P2-T](#p2-t) · [P2-A](#p2-a) · [P2-P](#p2-p) · [P2-U](#p2-u) · [P2-row](glossary.md#p2-row) · [P2-width](glossary.md#p2-width)
 
 ## P3-FREE
 

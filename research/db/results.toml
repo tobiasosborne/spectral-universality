@@ -1424,3 +1424,12 @@ scope = "Distributional exchange on arbitrary external core states, via a common
 uses = ["P4-SMEAR", "P4-WARD", "P4-OPE", "P4-JET", "P4-MOBIUS", "P4-PROJECT"]
 inputs = ["P4-testfield", "P4-radial"]
 file = "proofs/phase-04/weak-locality.md"
+
+[P2-B]
+label = "Sparse recognition menu"
+question = "Can one mixed real readout per sampled height recover the full complex table without a thermal premise?"
+status = "proposed"
+scope = '''Unbounded heights per width with an explicit divisor and conjugation rule. Forces full higher moment limits on pure spin data. The matching necessity argument allows arbitrary positive commuting rows at a fixed width.'''
+uses = ["P2-T", "P2-A", "P2-P", "P2-U"]
+inputs = ["P2-row", "P2-width"]
+file = "proofs/phase-02/menu.md"
