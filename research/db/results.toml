@@ -830,3 +830,12 @@ scope = "Finite-energy fields, oriented charts, any genus and separated sewings.
 uses = ["P4-FIELD", "P4-CIRCLE", "P4-SEW"]
 inputs = ["P4-insertion", "P4-expansion"]
 file = "proofs/phase-04/products.md"
+
+[P5-FN]
+label = "Pole to Stokes inverse"
+question = "Do Painlevé II pole sites and marked spectral data determine each other?"
+status = "proposed"
+scope = "Meromorphic solutions for arbitrary parameter at a regular base time. Six Stokes matrices, parameter, and a regular singular filtration modulo simultaneous sign. The Riccati family at one half shows why a line can be indispensable."
+uses = ["P5-PII", "P5-SECTOR", "P5-LEVELT"]
+inputs = ["P5-painleveData", "P5-sectorData", "P5-regularData", "P5-LW"]
+file = "proofs/phase-05/flaschka-newell.md"

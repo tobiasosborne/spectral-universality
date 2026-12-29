@@ -27,6 +27,8 @@ flowchart LR
   P4-ORBIT["P4-ORBIT · Tensor realization<br/>proposed"]
   P5-POLAR["P5-POLAR · Polar interpolation<br/>proposed"]
   P6-FIVE["P6-FIVE · Five pure blocks<br/>proposed"]
+  P5-SECTOR["P5-SECTOR · Canonical sectors<br/>proposed"]
+  P5-LEVELT["P5-LEVELT · Resonant flags<br/>proposed"]
   P2-R["P2-R · Sparse positive moments<br/>proposed"]
   R1 --> P2-R
   P8-RAW["P8-RAW · Shot and size costs<br/>proposed"]
@@ -139,6 +141,10 @@ flowchart LR
   P4-HEAT --> P4-SEW
   P4-PROJECT --> P4-SEW
   P4-ORBIT --> P4-SEW
+  P5-FN["P5-FN · Pole to Stokes inverse<br/>proposed"]
+  P5-PII --> P5-FN
+  P5-SECTOR --> P5-FN
+  P5-LEVELT --> P5-FN
   P5-SHARE["P5-SHARE · Pole sharing<br/>proposed"]
   P5-PII --> P5-SHARE
   P5-PIV --> P5-SHARE
@@ -825,6 +831,14 @@ Power-law uniform bias and divisor hypotheses, rectangular signs or adversarial 
 Independent construction for any set of bosonic boundary types, all ordered gluings and adjoints, finite positive heat loops or zero spaces, and arbitrary positive collars. No local net output at this step.
 
 [P4-HEAT](#p4-heat) · [P4-PROJECT](#p4-project) · [P4-ORBIT](#p4-orbit) · [P4-collared](glossary.md#p4-collared) · [P4-representation](glossary.md#p4-representation)
+
+## P5-FN
+
+**Proposed** · [Do Painlevé II pole sites and marked spectral data determine each other?](proofs/phase-05/flaschka-newell.md)
+
+Meromorphic solutions for arbitrary parameter at a regular base time. Six Stokes matrices, parameter, and a regular singular filtration modulo simultaneous sign. The Riccati family at one half shows why a line can be indispensable.
+
+[P5-PII](#p5-pii) · [P5-SECTOR](#p5-sector) · [P5-LEVELT](#p5-levelt) · [P5-painleveData](glossary.md#p5-painlevedata) · [P5-sectorData](glossary.md#p5-sectordata) · [P5-regularData](glossary.md#p5-regulardata) · [P5-LW](glossary.md#p5-lw)
 
 ## P5-SHARE
 
