@@ -527,6 +527,13 @@ flowchart LR
   P4-JET --> P4-SMEAR
   P4-VIR --> P4-SMEAR
   P4-WARD --> P4-SMEAR
+  P4-WEAK["P4-WEAK · Weak locality<br/>proposed"]
+  P4-SMEAR --> P4-WEAK
+  P4-WARD --> P4-WEAK
+  P4-OPE --> P4-WEAK
+  P4-JET --> P4-WEAK
+  P4-MOBIUS --> P4-WEAK
+  P4-PROJECT --> P4-WEAK
 ```
 
 ## A1
@@ -1792,3 +1799,11 @@ Matrix elements at separated points and radially damped products. Vacuum transla
 A crossed reflected sphere expansion bounds the growth of each fixed input column. Gives smooth outputs, translation action and a dense adjoint domain, without an energy-band operator bound.
 
 [P4-CIRCLE](#p4-circle) · [P4-MOBIUS](#p4-mobius) · [P4-OPE](#p4-ope) · [P4-JET](#p4-jet) · [P4-VIR](#p4-vir) · [P4-WARD](#p4-ward) · [P4-expansion](glossary.md#p4-expansion) · [P4-testfield](glossary.md#p4-testfield)
+
+## P4-WEAK
+
+**Proposed** · [Do the geometric cylinder smears exchange at spacelike separation and prepare a dense vacuum orbit?](proofs/phase-04/weak-locality.md)
+
+Distributional exchange on arbitrary external core states, via a common analytic germ up to the angular distance. Local totality by positive frequencies and triangular translations. No strong commutation claim.
+
+[P4-SMEAR](#p4-smear) · [P4-WARD](#p4-ward) · [P4-OPE](#p4-ope) · [P4-JET](#p4-jet) · [P4-MOBIUS](#p4-mobius) · [P4-PROJECT](#p4-project) · [P4-testfield](glossary.md#p4-testfield) · [P4-radial](glossary.md#p4-radial)

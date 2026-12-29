@@ -1415,3 +1415,12 @@ scope = "Allen–Eberly to Landau–Zener in matched real-ray frames. Three regu
 uses = ["P7-CONF"]
 inputs = ["P7-confluent", "P7-TV", "P7-GAUSS", "P7-GAMMA"]
 file = "proofs/phase-07/pulse.md"
+
+[P4-WEAK]
+label = "Weak locality"
+question = "Do the geometric cylinder smears exchange at spacelike separation and prepare a dense vacuum orbit?"
+status = "proposed"
+scope = "Distributional exchange on arbitrary external core states, via a common analytic germ up to the angular distance. Local totality by positive frequencies and triangular translations. No strong commutation claim."
+uses = ["P4-SMEAR", "P4-WARD", "P4-OPE", "P4-JET", "P4-MOBIUS", "P4-PROJECT"]
+inputs = ["P4-testfield", "P4-radial"]
+file = "proofs/phase-04/weak-locality.md"

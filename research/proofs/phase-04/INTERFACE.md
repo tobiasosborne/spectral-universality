@@ -212,3 +212,10 @@ constructs closable spacetime-smeared fields on the core with the
 adjoint (35b). These are determined by unmarked sewing. No claim
 of bounded point insertions or generation of a local net from weak
 commutation alone.
+
+[P4-WEAK](weak-locality.md) derives spacelike exchange as forms for
+all core spectators and proves local density of smeared vacuum columns.
+The common holomorphic germ in (39) is obtained from the exponential
+chart in the **logarithmic** variable up to the angular distance.
+This is the unbounded-field statement. VI's marked bounded version
+remains P6-COLLAR.
