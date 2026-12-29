@@ -1811,3 +1811,12 @@ scope = "Arbitrary unitary fusion input. Necessary and sufficient branch criteri
 uses = ["P6-SCALAR", "P6-CHIRAL", "P6-INDEX"]
 inputs = ["P6-chiraldata", "P6-paths", "P6-MUG", "P6-DHR", "P4-KLM", "P6-KLINE", "P6-UR0"]
 file = "proofs/phase-06/marked.md"
+
+[P4-CATEGORY]
+label = "Oriented modules"
+question = "Which additional field identification recovers the original fusion category in order?"
+status = "proposed"
+scope = "Finite semisimple case. A measured connected commutative separable algebra determines its oriented module category. A product-preserving identification with a dominant central functor identifies the intended target."
+uses = ["P4-CHANNEL"]
+inputs = ["P4-mixed", "P4-DMNO", "P4-PR8"]
+file = "proofs/phase-04/category.md"

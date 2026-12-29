@@ -182,6 +182,8 @@ flowchart LR
   P8-ORBIT --> P8-DEG
   P8-WIND --> P8-DEG
   P8-RAW --> P8-DEG
+  P4-CATEGORY["P4-CATEGORY · Oriented modules<br/>proposed"]
+  P4-CHANNEL --> P4-CATEGORY
   P5-FN["P5-FN · Pole to Stokes inverse<br/>proposed"]
   P5-PII --> P5-FN
   P5-SECTOR --> P5-FN
@@ -1468,6 +1470,14 @@ Independent construction for any set of bosonic boundary types, all ordered glui
 Terminating real-algebraic decision and recovery algorithms. Optimal deterministic precision and adaptive direct-sign query and streaming costs up to constants at fixed signature. Directed cycles attain arbitrarily high exponents.
 
 [P8-ORBIT](#p8-orbit) · [P8-WIND](#p8-wind) · [P8-RAW](#p8-raw) · [P4-diagrams](glossary.md#p4-diagrams) · [P8-orbitBall](glossary.md#p8-orbitball)
+
+## P4-CATEGORY
+
+**Proposed** · [Which additional field identification recovers the original fusion category in order?](proofs/phase-04/category.md)
+
+Finite semisimple case. A measured connected commutative separable algebra determines its oriented module category. A product-preserving identification with a dominant central functor identifies the intended target.
+
+[P4-CHANNEL](#p4-channel) · [P4-mixed](glossary.md#p4-mixed) · [P4-DMNO](glossary.md#p4-dmno) · [P4-PR8](glossary.md#p4-pr8)
 
 ## P5-FN
 

@@ -287,3 +287,8 @@ projection across heights, not a histogram of the incoming height.
 Equation (53) checks for loss in a limit of projected Gram entries.
 Haag duality on the smaller vacuum gives the required expectation
 under the stated common comparison.
+
+[P4-CATEGORY](category.md) applies P4-CHANNEL to the measured algebra.
+A dominant central functor with the unit and product identification
+(54) gives the original tensor order on right modules with the minus
+convention. This condition is stronger than matching multiplicities.
