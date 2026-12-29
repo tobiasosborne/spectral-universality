@@ -63,7 +63,9 @@ derives the exact static input of P7-SAD for all Bernoulli fillings.
 limits and the finite-time parity coefficient directly from ordinary
 counts at a different, freely evolving, inhomogeneous front. This is
 the proposed physical answer to X1 and the starting point for auxiliary
-confluence and normalized analytic transfer.
+confluence and normalized analytic transfer. [P7-RARE](rare.md)
+resolves the exponentially small difference, including its prefactor
+and two relative corrections, in a joint moving-cut limit.
 For VI the local version of transfer will require positivity with arbitrary
 spectators and support-preserving adjoints. A trace prediction alone
 requires only a positive realization of the measured state.

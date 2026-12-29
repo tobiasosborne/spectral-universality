@@ -920,3 +920,12 @@ scope = "Necessary and sufficient finite jet tests at every site of an infinite 
 uses = ["P5-POLAR", "P5-PII", "P5-PIV"]
 inputs = ["P5-polarData", "P5-painleveData"]
 file = "proofs/phase-05/local-tests.md"
+
+[P7-RARE]
+label = "Exponential parity signal"
+question = "Does the XXZ parity mismatch have a controlled exponentially small moving-cut asymptotic?"
+status = "proposed"
+scope = '''Physical pure wall. With $s=d^2$ and $1\ll d\le\ell^{1/48}$, the leading term is $-4\kappa^2e^{-8d^3/3}/(8192\pi^2\ell d^{12})$ with two further relative coefficients and a uniform remainder.'''
+uses = ["P7-X1", "P7-PAR", "P7-PAIR", "P7-EDGE", "P7-SAD", "P7-TRUNC"]
+inputs = ["P7-Ai", "P7-front", "charge"]
+file = "proofs/phase-07/rare.md"

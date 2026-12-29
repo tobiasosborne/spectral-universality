@@ -284,6 +284,13 @@ flowchart LR
   P4-CIRCLE --> P4-MOBIUS
   P4-FIELD --> P4-MOBIUS
   P4-OPE --> P4-MOBIUS
+  P7-RARE["P7-RARE · Exponential parity signal<br/>proposed"]
+  P7-X1 --> P7-RARE
+  P7-PAR --> P7-RARE
+  P7-PAIR --> P7-RARE
+  P7-EDGE --> P7-RARE
+  P7-SAD --> P7-RARE
+  P7-TRUNC --> P7-RARE
   P4-CHARGE["P4-CHARGE · Unique Weyl coefficient<br/>proposed"]
   P4-SPIN --> P4-CHARGE
   P3-TORUS --> P4-CHARGE
@@ -1109,6 +1116,14 @@ The mixed germ is supplied by the spin calculation. All integer charged limits a
 Finite-energy core of the sphere-normalized construction. Translation and special conformal germ matrices, two commuting global conformal Lie algebras, positive light energies and a separate simple-vacuum test.
 
 [P4-CIRCLE](#p4-circle) · [P4-FIELD](#p4-field) · [P4-OPE](#p4-ope) · [P4-radial](glossary.md#p4-radial) · [P4-expansion](glossary.md#p4-expansion) · [P2-trace](glossary.md#p2-trace)
+
+## P7-RARE
+
+**Proposed** · [Does the XXZ parity mismatch have a controlled exponentially small moving-cut asymptotic?](proofs/phase-07/rare.md)
+
+Physical pure wall. With $s=d^2$ and $1\ll d\le\ell^{1/48}$, the leading term is $-4\kappa^2e^{-8d^3/3}/(8192\pi^2\ell d^{12})$ with two further relative coefficients and a uniform remainder.
+
+[P7-X1](#p7-x1) · [P7-PAR](#p7-par) · [P7-PAIR](#p7-pair) · [P7-EDGE](#p7-edge) · [P7-SAD](#p7-sad) · [P7-TRUNC](#p7-trunc) · [P7-Ai](glossary.md#p7-ai) · [P7-front](glossary.md#p7-front) · [charge](glossary.md#charge)
 
 ## P4-CHARGE
 
