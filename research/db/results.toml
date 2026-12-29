@@ -290,3 +290,12 @@ scope = "Finite complex frequency measures, including continuous spectra. Necess
 uses = []
 inputs = ["circle", "P6-CS"]
 file = "proofs/phase-06/cone.md"
+
+[P1-FRAME]
+label = "Vacuum cap and Weyl law"
+question = "How do unit vacuum collars compare with a smooth closed metric?"
+status = "proposed"
+scope = "All fixed oriented covers, nonuniform branching and disconnected components. Conditional on closed smooth Weyl covariance, circle sewing and heat propagation. No singular metric law is assumed."
+uses = ["P3-TRIPLE"]
+inputs = ["circle","P3-relative","P4-frame","P1-exterior","P4-UNIF","JI","P1-BR2"]
+file = "proofs/phase-01/frame.md"

@@ -97,3 +97,8 @@ statement = '''Use standard collars $dt^2+d\theta^2$, $\theta$ of period $2\pi$.
 term = "XXZ wall and ordered removals"
 symbols = ["P7-chain", "P7-germ", "charged"]
 statement = '''On $\mathbb Z$ use bond $\sigma^1\otimes\sigma^1+\sigma^2\otimes\sigma^2+\Delta\sigma^3\otimes\sigma^3$ and Schrödinger evolution $e^{-itH_\Delta}$. Initially sites $j<0$ have independent up-spin probability $\nu$ and $j\ge0$ are down. The pure wall has $\nu=1$. At cut $x$ take sites $j\ge x$ and order their up-spin positions decreasingly. The static germ is the mixed product in P7-REM (5) with the right endpoint at $-1$.'''
+
+[P1-exterior]
+term = "Cylindrical exterior"
+symbols = ["P1-vacuum","P1-geometry","P1-weight","P4-scalar","P4-weyl","hamiltonian"]
+statement = '''In target coordinates $z_p$ take metric $|dz_p|^2/|z_p|^2$ near the removed discs of radii $R_p$. Lift the exterior and insert the unit vacuum with phase of a smooth radial cap on every circle. Divide by the $n$th power of the one-sheet value. Then $\mathcal V_w(R)=G_w(R)\mathcal Z(X,h_X)$ under P1-FRAME, using its equation (1) for the smooth cap and double Weyl integrals.'''

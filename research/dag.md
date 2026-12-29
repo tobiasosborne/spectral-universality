@@ -39,6 +39,8 @@ flowchart LR
   P3-TRIPLE --> P4-EULER
   P3-LIFT["P3-LIFT · Marked lifts<br/>proposed"]
   P3-TRIPLE --> P3-LIFT
+  P1-FRAME["P1-FRAME · Vacuum cap and Weyl law<br/>proposed"]
+  P3-TRIPLE --> P1-FRAME
   P5-AENT["P5-AENT · Airy growth<br/>proposed"]
   P5-DIV --> P5-AENT
   P4-RP["P4-RP · Reflection test<br/>proposed"]
@@ -275,6 +277,14 @@ Fixed connected words with known metric conversion and common nonzero cycle fact
 Arbitrary intermediate branching and fibre returns, marked weights, then fixed-word scalar sewing with compatible smooth metrics as a hypothesis. Joint leading data include zeros.
 
 [P3-TRIPLE](#p3-triple) · [replica](glossary.md#replica) · [P3-relative](glossary.md#p3-relative) · [P1-cycle](glossary.md#p1-cycle) · [P4-frame](glossary.md#p4-frame)
+
+## P1-FRAME
+
+**Proposed** · [How do unit vacuum collars compare with a smooth closed metric?](proofs/phase-01/frame.md)
+
+All fixed oriented covers, nonuniform branching and disconnected components. Conditional on closed smooth Weyl covariance, circle sewing and heat propagation. No singular metric law is assumed.
+
+[P3-TRIPLE](#p3-triple) · [circle](glossary.md#circle) · [P3-relative](glossary.md#p3-relative) · [P4-frame](glossary.md#p4-frame) · [P1-exterior](glossary.md#p1-exterior) · [P4-UNIF](glossary.md#p4-unif) · [JI](glossary.md#ji) · [P1-BR2](glossary.md#p1-br2)
 
 ## P5-AENT
 

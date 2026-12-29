@@ -47,6 +47,9 @@ and [sources](db/sources.toml). See [claims and dependencies](dag.md).
 | `P4-cylinder` | $C_t$ | Standard oriented Euclidean cylinder of circumference $2\pi$ and length $t>0$, with labelled incoming and outgoing circles |
 | `P7-chain` | $H_\Delta$ | Spin-$1/2$ XXZ generator with Pauli-matrix bond normalization and anisotropy $\Delta$ |
 | `P7-germ` | $\mathcal W_k$ | Static mixed reservoir correlation as a germ in $k$ bra and $k$ ket spectral variables |
+| `P1-vacuum` | $\mathcal V_w(R)$ | Complex normalized exterior amplitude at a fixed word and three positive local coordinate radii |
+| `P1-geometry` | $G_w(R)$ | Positive conversion from a sphere-normalized smooth scalar to the vacuum exterior amplitude |
+| `P1-weight` | $x_\ell$ | Total twist dimension $c(\ell-1/\ell)/12$ of a cycle of length $\ell$ |
 
 ## edge
 
@@ -167,6 +170,12 @@ Use standard collars $dt^2+d\theta^2$, $\theta$ of period $2\pi$. For every fini
 **XXZ wall and ordered removals** · $H_\Delta$, $\mathcal W_k$, $Z_n(\zeta)$
 
 On $\mathbb Z$ use bond $\sigma^1\otimes\sigma^1+\sigma^2\otimes\sigma^2+\Delta\sigma^3\otimes\sigma^3$ and Schrödinger evolution $e^{-itH_\Delta}$. Initially sites $j<0$ have independent up-spin probability $\nu$ and $j\ge0$ are down. The pure wall has $\nu=1$. At cut $x$ take sites $j\ge x$ and order their up-spin positions decreasingly. The static germ is the mixed product in P7-REM (5) with the right endpoint at $-1$.
+
+## P1-exterior
+
+**Cylindrical exterior** · $\mathcal V_w(R)$, $G_w(R)$, $x_\ell$, $\mathcal Z$, $L_h(u)$, $H$
+
+In target coordinates $z_p$ take metric $|dz_p|^2/|z_p|^2$ near the removed discs of radii $R_p$. Lift the exterior and insert the unit vacuum with phase of a smooth radial cap on every circle. Divide by the $n$th power of the one-sheet value. Then $\mathcal V_w(R)=G_w(R)\mathcal Z(X,h_X)$ under P1-FRAME, using its equation (1) for the smooth cap and double Weyl integrals.
 
 ## ER
 
@@ -323,3 +332,9 @@ Preprint. Rightmost removal, inclusion–exclusion, folded vertex and linear pro
 [Coulhon and Sikora, Gaussian heat kernel upper bounds via Phragmén–Lindelöf theorem](https://arxiv.org/pdf/math/0609429#page=12) · §3.2, Theorem 3.4
 
 Context for finite propagation versus Davies–Gaffney bounds in the self-adjoint cosine problem. The discrete unequal-frequency complex-measure test is proved directly.
+
+## P1-BR2
+
+[Brehm and Runkel, lattice models from CFT on surfaces with holes II](https://arxiv.org/pdf/2410.19938#page=14) · §§3.1–3.3, equations (3.2), (3.11), (3.19) and Appendix B, especially (B.4) and (B.23)
+
+Continuum Weyl, cutting and cylinder conventions, with metric exponent twice ours. Formal sums and examples do not imply the Hilbert estimates, microscopic convergence or physical boundary hypothesis used here.

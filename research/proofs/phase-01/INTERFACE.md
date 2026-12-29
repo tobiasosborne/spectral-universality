@@ -55,3 +55,9 @@ a finite list will use a common lower bound for the four-sheet denominator.
 - [P1-LOCAL](local.md) gives exact junction operators and (3), a normalized
   error bound. Inputs are a single-copy vector and mixed traces at one
   pair of ends at a time. No import. It still needs a continuum identification.
+
+- [P1-FRAME](frame.md) converts a normalized exterior with unit vacuum
+  caps to the IV frame using only smooth closed Weyl data and ordinary
+  cylindrical sewing. It imports P3-TRIPLE. The cap phase is fixed by
+  its positive mixed doubles. The end dimensions follow from changing
+  the radii, even at a zero of a closed amplitude.

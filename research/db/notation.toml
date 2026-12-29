@@ -158,3 +158,15 @@ type = 'Spin-$1/2$ XXZ generator with Pauli-matrix bond normalization and anisot
 [P7-germ]
 symbol = '\mathcal W_k'
 type = 'Static mixed reservoir correlation as a germ in $k$ bra and $k$ ket spectral variables'
+
+[P1-vacuum]
+symbol = '\mathcal V_w(R)'
+type = 'Complex normalized exterior amplitude at a fixed word and three positive local coordinate radii'
+
+[P1-geometry]
+symbol = 'G_w(R)'
+type = 'Positive conversion from a sphere-normalized smooth scalar to the vacuum exterior amplitude'
+
+[P1-weight]
+symbol = 'x_\ell'
+type = 'Total twist dimension $c(\ell-1/\ell)/12$ of a cycle of length $\ell$'
