@@ -204,6 +204,11 @@ flowchart LR
   P4-CLOSED --> P4-CIRCLE
   P4-RP --> P4-CIRCLE
   P4-SEW --> P4-CIRCLE
+  P5-QUART["P5-QUART · Quartic oscillator fibre<br/>proposed"]
+  P5-FN --> P5-QUART
+  P5-PII --> P5-QUART
+  P5-SECTOR --> P5-QUART
+  P5-LEVELT --> P5-QUART
   P1-RP["P1-RP · Spin reflection positivity<br/>proposed"]
   P1-CAL --> P1-RP
   P3-TRIPLE --> P1-RP
@@ -1035,6 +1040,14 @@ Exact integer multiplicities, rational root-group means and sharp fixed-gap mome
 Standard Euclidean collars in the smooth scalar Weyl class. Recover the antiunitary pairing, rotations and a unit cap eigenvector of energy $-c/12$ without assuming a simple vacuum.
 
 [P4-CLOSED](#p4-closed) · [P4-RP](#p4-rp) · [P4-SEW](#p4-sew) · [P4-frame](glossary.md#p4-frame) · [P4-radial](glossary.md#p4-radial) · [P4-representation](glossary.md#p4-representation)
+
+## P5-QUART
+
+**Proposed** · [Which radial quartic oscillators carry the same marked Painlevé II data?](proofs/phase-05/quartic.md)
+
+Exact graph over all pole sites of the solution. A fourth-power sum gives the accessory constant. The Flaschka–Newell reduction tracks the full sector normalization and local resonance line for arbitrary complex parameter.
+
+[P5-FN](#p5-fn) · [P5-PII](#p5-pii) · [P5-SECTOR](#p5-sector) · [P5-LEVELT](#p5-levelt) · [P5-polarData](glossary.md#p5-polardata) · [P5-painleveData](glossary.md#p5-painlevedata) · [P5-sectorData](glossary.md#p5-sectordata) · [P5-regularData](glossary.md#p5-regulardata) · [P5-SHIM](glossary.md#p5-shim) · [P5-BCG](glossary.md#p5-bcg)
 
 ## P1-RP
 

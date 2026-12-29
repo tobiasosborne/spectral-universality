@@ -974,3 +974,12 @@ scope = '''The continuum scale equation is KdV in similarity coordinates. At any
 uses = ["P7-X1", "P7-KDV", "P5-AENT", "P5-AIRY"]
 inputs = ["P7-wave", "P7-front", "P5-weight", "BE"]
 file = "proofs/phase-07/crossover.md"
+
+[P5-QUART]
+label = "Quartic oscillator fibre"
+question = "Which radial quartic oscillators carry the same marked Painlevé II data?"
+status = "proposed"
+scope = "Exact graph over all pole sites of the solution. A fourth-power sum gives the accessory constant. The Flaschka–Newell reduction tracks the full sector normalization and local resonance line for arbitrary complex parameter."
+uses = ["P5-FN", "P5-PII", "P5-SECTOR", "P5-LEVELT"]
+inputs = ["P5-polarData", "P5-painleveData", "P5-sectorData", "P5-regularData", "P5-SHIM", "P5-BCG"]
+file = "proofs/phase-05/quartic.md"

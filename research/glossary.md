@@ -666,3 +666,15 @@ Pinned spherical trace and bending conventions. No annular theorem or dynamical 
 [cft-anyons, Seam paths split into punctures](https://github.com/tobiasosborne/cft-anyons/blob/6765e25b8c30acb3d1fc5a60ea1613c561e79c64/research/tube-paths.md#L9-L37) · Revision 6765e25, §§1–2, path norm and embedding
 
 Pinned orientation and normalizations for regular closed paths. The unit-puncture embedding used here is reproved in P6-PATH.
+
+## P5-SHIM
+
+[Shimomura, Proofs of the Painlevé property for all Painlevé equations](https://www.jstage.jst.go.jp/article/math1924/29/2/29_2_159/_pdf#page=2) · Japan. J. Math. 29 (2003), p. 160, Theorem 1.1
+
+Global meromorphic continuation in the plane for equations I, II and IV. Other equations have the covering domains specified in that theorem.
+
+## P5-BCG
+
+[Bertola, Chavez-Heredia and Grava, Exactly solvable anharmonic oscillator, degenerate orthogonal polynomials and Painlevé II](https://arxiv.org/pdf/2203.16889#page=8) · §2, (2.1)–(2.10), Proposition 2.1 and §2.1 (2.15)–(2.17)
+
+Prior Jimbo–Miwa pole reduction and Laurent convention. The radial quartic and marked line in Phase V use a different Lax system and are derived there.
