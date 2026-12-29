@@ -112,3 +112,8 @@ statement = '''For order $M$ and real observations $y_k$ require $|y_k-s_k|\le\e
 term = "Moving endpoint resolvent"
 symbols = ["P5-tail"]
 statement = '''For a scalar complex symmetric kernel $F$ let $F_s$ be its compression to $L^2([s,\infty))$ and $R_s=F_s(I-F_s)^{-1}$ wherever defined. The triangular kernel is $K(x,y)=R_x(x,y)$ for $y\ge x$.'''
+
+[P6-cylinder]
+term = "Polarized cylinder data"
+symbols = ["P6-pair", "P6-triple", "dimension", "P2-spin", "P2-joint", "P2-offsets"]
+statement = '''Use a countable adjoint- and rational-rotation-labelled set of contractive insertions with compact diamond supports on the cylinder of circumference $2\pi$. A grade $p=(\Delta_\alpha,s)$ has multiplicity $g_{\alpha,s}$. Each intervening collar gives the factor $e^{-t\Delta_\alpha+i\theta s}$ after vacuum subtraction. The first label in a kernel is reflected and conjugate linear. The pair and triple numbers are prospective coefficients before any local representation is given.'''

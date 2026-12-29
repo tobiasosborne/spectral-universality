@@ -353,3 +353,12 @@ scope = '''For D compact bosons the generic local smooth real query count is D s
 uses = ["P2-J", "P2-C"]
 inputs = ["P2-trace", "P2-sample", "P2-Nar", "replica"]
 file = "proofs/phase-02/finite.md"
+
+[P6-NET]
+label = "Vacuum net"
+question = "Do polarized cylinder coefficients admit a local positive-energy vacuum net?"
+status = "proposed"
+scope = "Necessary and sufficient for generated cylinder nets with locally spanning grade projections, simple vacuum, discrete signed spectrum and finite heats. Constructs the mixed products, locality, local cyclicity and irreducibility. Conformal symmetry is separate."
+uses = ["P6-CONE"]
+inputs = ["P2-trace", "P6-cylinder"]
+file = "proofs/phase-06/net.md"

@@ -186,3 +186,11 @@ type = 'Nonnegative absolute error bound on a power sum, including all specified
 [P5-tail]
 symbol = 'R_s(x,y)'
 type = 'Resolvent kernel of a trace-class compression to the right of a moving endpoint, in unshifted coordinates'
+
+[P6-pair]
+symbol = 'M_p(a,b)'
+type = 'Grade-resolved scalar two-insertion vacuum kernel with the first label reflected'
+
+[P6-triple]
+symbol = 'N^x_{pq}(a,b)'
+type = 'Three-insertion vacuum coefficient with independent joint grades on the two intermediate cylinders'

@@ -16,6 +16,7 @@ flowchart LR
   P3-TRIPLE["P3-TRIPLE · Replica covers<br/>proposed"]
   P5-DIV["P5-DIV · Divisor calibration<br/>proposed"]
   P4-CLOSED["P4-CLOSED · Closed amplitudes<br/>proposed"]
+  P6-CONE["P6-CONE · Causal gap<br/>proposed"]
   P2-J["P2-J · Local spectral coordinates<br/>proposed"]
   P2-R["P2-R · Sparse positive moments<br/>proposed"]
   R1 --> P2-R
@@ -46,6 +47,8 @@ flowchart LR
   P5-DIV --> P5-AENT
   P4-RP["P4-RP · Reflection test<br/>proposed"]
   P4-CLOSED --> P4-RP
+  P6-NET["P6-NET · Vacuum net<br/>proposed"]
+  P6-CONE --> P6-NET
   S2["S2 · Finite precision<br/>open"]
   T1 --> S2
   S1 --> S2
@@ -335,6 +338,14 @@ Any complex spectral measure with one finite exponential tilt. Entire order at m
 Smooth scalar Weyl law and continuous closed data. Arbitrarily many boundaries, common seam frames and finite families. Includes a sufficient microscopic Gram criterion.
 
 [P4-CLOSED](#p4-closed) · [P4-frame](glossary.md#p4-frame) · [P4-positive](glossary.md#p4-positive) · [MW](glossary.md#mw)
+
+## P6-NET
+
+**Proposed** · [Do polarized cylinder coefficients admit a local positive-energy vacuum net?](proofs/phase-06/net.md)
+
+Necessary and sufficient for generated cylinder nets with locally spanning grade projections, simple vacuum, discrete signed spectrum and finite heats. Constructs the mixed products, locality, local cyclicity and irreducibility. Conformal symmetry is separate.
+
+[P6-CONE](#p6-cone) · [P2-trace](glossary.md#p2-trace) · [P6-cylinder](glossary.md#p6-cylinder)
 
 ## S2
 

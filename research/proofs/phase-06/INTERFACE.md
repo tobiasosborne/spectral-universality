@@ -81,3 +81,14 @@ does not establish feasibility for every category.
   finite frequency error bound and needs both the even and odd parts.
   The input is a finite complex spectral measure for each ordered pair
   and pair of external states. It may also be continuous.
+
+* [P6-NET](net.md) gives exact necessary and sufficient scalar tests for
+  an irreducible generated cylinder net with a locally cyclic vacuum.
+  It imports P6-CONE and uses the joint weights and shifts of P2-trace.
+  **IV, V and VII** · The needed observations are two- and three-insertion
+  vacuum coefficients with grade resolution on each intervening collar.
+  Include arbitrarily small supports and the prescribed adjoints and
+  rotations. The local generators are contractions. With coincident
+  coefficients the constructed intertwiner preserves support, charge
+  tags if acted on by the labels, all translated products and the given
+  time scale. Conformal covariance and sector exhaustion are additional.

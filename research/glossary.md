@@ -54,6 +54,8 @@ and [sources](db/sources.toml). See [claims and dependencies](dag.md).
 | `P8-sums` | $s_k$ | Power sum of order $k\ge1$ of the ordered weights, including repetitions |
 | `P8-radius` | $\epsilon_k$ | Nonnegative absolute error bound on a power sum, including all specified sources of error |
 | `P5-tail` | $R_s(x,y)$ | Resolvent kernel of a trace-class compression to the right of a moving endpoint, in unshifted coordinates |
+| `P6-pair` | $M_p(a,b)$ | Grade-resolved scalar two-insertion vacuum kernel with the first label reflected |
+| `P6-triple` | $N^x_{pq}(a,b)$ | Three-insertion vacuum coefficient with independent joint grades on the two intermediate cylinders |
 
 ## edge
 
@@ -192,6 +194,12 @@ For order $M$ and real observations $y_k$ require $|y_k-s_k|\le\epsilon_k$ for $
 **Moving endpoint resolvent** · $R_s(x,y)$
 
 For a scalar complex symmetric kernel $F$ let $F_s$ be its compression to $L^2([s,\infty))$ and $R_s=F_s(I-F_s)^{-1}$ wherever defined. The triangular kernel is $K(x,y)=R_x(x,y)$ for $y\ge x$.
+
+## P6-cylinder
+
+**Polarized cylinder data** · $M_p(a,b)$, $N^x_{pq}(a,b)$, $\Delta_\alpha$, $s$, $g_{\alpha,s}$, $\kappa,\lambda$
+
+Use a countable adjoint- and rational-rotation-labelled set of contractive insertions with compact diamond supports on the cylinder of circumference $2\pi$. A grade $p=(\Delta_\alpha,s)$ has multiplicity $g_{\alpha,s}$. Each intervening collar gives the factor $e^{-t\Delta_\alpha+i\theta s}$ after vacuum subtraction. The first label in a kernel is reflected and conjugate linear. The pair and triple numbers are prospective coefficients before any local representation is given.
 
 ## ER
 
