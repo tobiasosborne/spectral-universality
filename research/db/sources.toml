@@ -478,3 +478,9 @@ title = "NIST DLMF, Airy connection and asymptotic formulas"
 url = "https://dlmf.nist.gov/9.7#ii"
 locator = "§9.7(ii), (9.7.5)–(9.7.6), coefficients (9.7.2), and §9.2(v) (9.2.12)"
 scope = "Airy and derivative sector expansions away from the negative axis, and the linear identity for the three rotated solutions. Used in the local endpoint matrix."
+
+[P6-MTW]
+title = "Morinelli, Tanimoto and Weiner, Conformal covariance and the split property"
+url = "https://arxiv.org/pdf/1609.02196#page=5"
+locator = "§2, axioms 1–6, consequences 7–12 and equation (1), Theorem 5.4"
+scope = "Möbius and diffeomorphism covariant chiral nets on the circle. Automatic split and the standard vacuum properties in this setting, with no inference for nonchiral cylinder nets."

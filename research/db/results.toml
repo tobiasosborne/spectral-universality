@@ -1667,3 +1667,12 @@ scope = '''Scale dilation moves the poles of finite step profiles isomonodromica
 uses = ["P7-JUMP", "P7-CONF", "P7-KDV", "P7-FLOW", "P7-X1", "P7-SAD", "P7-EDGE"]
 inputs = ["P7-jumpData", "P7-wave", "P7-front", "P7-confluent", "charge"]
 file = "proofs/phase-07/dilation.md"
+
+[P6-CHIRAL]
+label = "Chiral scalar test"
+question = "Do the scalar tests construct a separable chiral conformal vacuum net?"
+status = "proposed"
+scope = "Necessary and sufficient branch test with integer rotations, local diffeomorphism covariance, split and optional strong additivity. Neither a sector-completeness criterion by itself nor an identification of a full modular trace."
+uses = ["P6-SCALAR"]
+inputs = ["P6-chiraldata", "P6-MTW"]
+file = "proofs/phase-06/chiral.md"

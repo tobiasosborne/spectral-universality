@@ -33,6 +33,7 @@ flowchart LR
   P4-ANNULUS["P4-ANNULUS · Spherical sewing anomaly<br/>proposed"]
   P4-PROJECTION["P4-PROJECTION · Subnet projection<br/>proposed"]
   P3-PEAK["P3-PEAK · Uniform pencils<br/>proposed"]
+  P6-SCALAR["P6-SCALAR · Commutant tests<br/>proposed"]
   P2-R["P2-R · Sparse positive moments<br/>proposed"]
   R1 --> P2-R
   P8-RAW["P8-RAW · Shot and size costs<br/>proposed"]
@@ -101,6 +102,8 @@ flowchart LR
   R1 --> P6-GAP
   P6-SPIN["P6-SPIN · Fixed spin penalty<br/>proposed"]
   P6-PATH --> P6-SPIN
+  P6-CHIRAL["P6-CHIRAL · Chiral scalar test<br/>proposed"]
+  P6-SCALAR --> P6-CHIRAL
   P2-A["P2-A · Rational twist kernel<br/>proposed"]
   P2-R --> P2-A
   P2-M["P2-M · Replica continuation<br/>proposed"]
@@ -1152,6 +1155,14 @@ Bounded finite-range spin rings with unique ground line and uniform gap, or the 
 Every unitary fusion category, generating site with vacancy and fixed endpoint-preserving Hermitian interaction. Exact legal sector, gap per mismatch, heat comparison and interval compression at the same size.
 
 [P6-PATH](#p6-path) · [P6-paths](glossary.md#p6-paths) · [P6-PR44](glossary.md#p6-pr44)
+
+## P6-CHIRAL
+
+**Proposed** · [Do the scalar tests construct a separable chiral conformal vacuum net?](proofs/phase-06/chiral.md)
+
+Necessary and sufficient branch test with integer rotations, local diffeomorphism covariance, split and optional strong additivity. Neither a sector-completeness criterion by itself nor an identification of a full modular trace.
+
+[P6-SCALAR](#p6-scalar) · [P6-chiraldata](glossary.md#p6-chiraldata) · [P6-MTW](glossary.md#p6-mtw)
 
 ## P2-A
 

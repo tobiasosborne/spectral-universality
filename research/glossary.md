@@ -105,6 +105,7 @@ and [sources](db/sources.toml). See [claims and dependencies](dag.md).
 | `P4-algebra` | $Q_{\rm ext}$ | Algebra object representing the charged field functor with the measured unit and ordered multiplication |
 | `P3-shortscale` | $\mathscr L(X,P)$ | Topological complexity plus reciprocal lengths of simultaneous short geodesics on a punctured target |
 | `P8-vertex` | $F_{\rm sq}$ | Four-holed sphere with two incoming and two outgoing logarithmic cylindrical ends for the rational function $(z^2-1)/(z^2+1)$ |
+| `P6-chiralnet` | $\mathcal A(I)$ | Von Neumann algebra of a chiral vacuum net on a nonempty nondense open interval of the oriented circle |
 
 ## edge
 
@@ -465,6 +466,12 @@ On a compact genus-$g$ curve with $k$ distinct marks $P$, if $2g-2+k>0$, set $\m
 **Square-tiled four-point diagram** · $F_{\rm sq}$, $T_v$, $C_t$, $L$, $n$
 
 Restrict $q=(z^2-1)/(z^2+1)$ to $|\log|q||\le2\pi a$ at integer $a\ge1$. Use input holes at $1,-1$ and outputs at $i,-i$, with angle $\arg q$. Match outputs to inputs on copies of this piece and its adjoint by cylinders of lengths $2\pi k_e$ and twists $2\pi b_e/D$ for integral $k_e\ge0,b_e$ and fixed even $D\ge2$. Smooth each simple critical disc by the same profile in its power coordinate.
+
+## P6-chiraldata
+
+**Chiral scalar realization data** · $\mathcal A(I)$, $L_j,\bar L_j$
+
+Use a nontrivial separable chiral conformal net with positive integral rotation grading including a simple vacuum at zero, a true Möbius action and a strongly continuous projective action of orientation-preserving smooth diffeomorphisms fixing the algebras of pointwise fixed arcs. Its scalar tests may use countably many compact supports and dense group elements as in P6-CHIRAL. Finite heat traces are an extra condition.
 
 ## ER
 
@@ -945,3 +952,9 @@ Source of the degree-six example. With the square of the displayed cubic generat
 [NIST DLMF, Airy connection and asymptotic formulas](https://dlmf.nist.gov/9.7#ii) · §9.7(ii), (9.7.5)–(9.7.6), coefficients (9.7.2), and §9.2(v) (9.2.12)
 
 Airy and derivative sector expansions away from the negative axis, and the linear identity for the three rotated solutions. Used in the local endpoint matrix.
+
+## P6-MTW
+
+[Morinelli, Tanimoto and Weiner, Conformal covariance and the split property](https://arxiv.org/pdf/1609.02196#page=5) · §2, axioms 1–6, consequences 7–12 and equation (1), Theorem 5.4
+
+Möbius and diffeomorphism covariant chiral nets on the circle. Automatic split and the standard vacuum properties in this setting, with no inference for nonchiral cylinder nets.

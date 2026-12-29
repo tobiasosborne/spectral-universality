@@ -390,3 +390,7 @@ type = 'Topological complexity plus reciprocal lengths of simultaneous short geo
 [P8-vertex]
 symbol = 'F_{\rm sq}'
 type = 'Four-holed sphere with two incoming and two outgoing logarithmic cylindrical ends for the rational function $(z^2-1)/(z^2+1)$'
+
+[P6-chiralnet]
+symbol = '\mathcal A(I)'
+type = 'Von Neumann algebra of a chiral vacuum net on a nonempty nondense open interval of the oriented circle'

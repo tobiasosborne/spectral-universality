@@ -255,3 +255,12 @@ scalar tests. Formula (38) tests a universal linear bound without
 choosing in advance a complete commutant. This is inference from
 finite feasibility at a common discrete profile. It does not give a
 finite termination guarantee over all profiles.
+
+* [P6-CHIRAL](chiral.md) is a scalar branch criterion for a chiral
+  conformal net. Positive integral rotation grades, projective continuity
+  on a countable dense group, compact tags and cyclicity construct the
+  net, including local diffeomorphism implementers and split. It allows
+  infinite multiplicities when the heat assumption is omitted. Strong
+  additivity has a separate one-triple test. It uses P6-SCALAR and
+  Morinelli–Tanimoto–Weiner. No DHR category is prescribed by these
+  vacuum conditions alone.

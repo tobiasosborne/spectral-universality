@@ -297,3 +297,8 @@ statement = '''On a compact genus-$g$ curve with $k$ distinct marks $P$, if $2g-
 term = "Square-tiled four-point diagram"
 symbols = ["P8-vertex","P4-tensor","P4-cylinder","P3-lattice","copies"]
 statement = '''Restrict $q=(z^2-1)/(z^2+1)$ to $|\log|q||\le2\pi a$ at integer $a\ge1$. Use input holes at $1,-1$ and outputs at $i,-i$, with angle $\arg q$. Match outputs to inputs on copies of this piece and its adjoint by cylinders of lengths $2\pi k_e$ and twists $2\pi b_e/D$ for integral $k_e\ge0,b_e$ and fixed even $D\ge2$. Smooth each simple critical disc by the same profile in its power coordinate.'''
+
+[P6-chiraldata]
+term = "Chiral scalar realization data"
+symbols = ["P6-chiralnet", "P2-generators"]
+statement = '''Use a nontrivial separable chiral conformal net with positive integral rotation grading including a simple vacuum at zero, a true Möbius action and a strongly continuous projective action of orientation-preserving smooth diffeomorphisms fixing the algebras of pointwise fixed arcs. Its scalar tests may use countably many compact supports and dense group elements as in P6-CHIRAL. Finite heat traces are an extra condition.'''
