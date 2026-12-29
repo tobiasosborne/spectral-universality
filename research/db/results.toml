@@ -938,3 +938,12 @@ scope = "Uniform separation by explicit finite degree and precision, including a
 uses = ["P4-ORBIT"]
 inputs = ["P4-diagrams","P4-SW","P8-orbitBall"]
 file = "proofs/phase-08/orbit.md"
+
+[P3-TRANSFER]
+label = "All-genus transfer"
+question = "What is the transfer law for higher-genus replica words?"
+status = "proposed"
+scope = '''Connected flag weights, Euler-normalized finite permutation sums, exponential and wreath identities, conditional replica implementation and a scalar noncommutation witness for every genus at least two.'''
+uses = ["P3-LIFT","P3-NET","P3-HECKE"]
+inputs = ["P3-sums","P4-frame","P3-BNT","P3-ORB"]
+file = "proofs/phase-03/transfer.md"

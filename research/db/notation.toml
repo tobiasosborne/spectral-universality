@@ -278,3 +278,11 @@ type = 'Meromorphic KdV potential with linear background $x/(2\tau)$ and positiv
 [P8-orbitMetric]
 symbol = '\operatorname{dist}_K'
 type = 'Minimum Euclidean distance after a single simultaneous graded unitary change of bases on two finite tensor families with the same labelled ports'
+
+[P3-connected]
+symbol = '\mathcal T_m'
+type = 'Linear connected unramified degree-$m$ cover sum before replica normalization'
+
+[P3-gauged]
+symbol = '\mathcal A_G'
+type = 'Euler-normalized permutation-group cover sum on a connected base'

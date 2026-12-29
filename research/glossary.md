@@ -77,6 +77,8 @@ and [sources](db/sources.toml). See [claims and dependencies](dag.md).
 | `P7-kdvQ` | $Q_\sigma$ | Normalized Airy Fredholm determinant in wave space and time for a lower-bounded spectral measure |
 | `P7-kdvU` | $U_\sigma$ | Meromorphic KdV potential with linear background $x/(2\tau)$ and positive wave time $\tau$ |
 | `P8-orbitMetric` | $\operatorname{dist}_K$ | Minimum Euclidean distance after a single simultaneous graded unitary change of bases on two finite tensor families with the same labelled ports |
+| `P3-connected` | $\mathcal T_m$ | Linear connected unramified degree-$m$ cover sum before replica normalization |
+| `P3-gauged` | $\mathcal A_G$ | Euler-normalized permutation-group cover sum on a connected base |
 
 ## edge
 
@@ -317,6 +319,12 @@ For a lower-bounded complex measure $\sigma$ of finite exponentially tilted vari
 **Graded tensor orbit ball** · $T_v$, $K_{\rm bas}$, $\operatorname{dist}_K$
 
 Take a finite labelled family $X=(T_v)_v$ with fixed finite positive integer colour dimensions and ordered vector or dual ports. The squared norm is the sum of the squared Hilbert–Schmidt norms. Require $\|X\|\le1$ after any stated common scaling. For the product $K$ of unitary basis groups, $\operatorname{dist}_K(X,Y)=\min_{k\in K}\|kX-Y\|$ uses the same $k$ at every occurrence of each colour.
+
+## P3-sums
+
+**Unramified transfer conventions** · $\mathcal T_m$, $\mathcal A_G$, $\mathcal Z$
+
+On a connected genus-$g$ surface $X$, sum a scalar of the lifted surface over connected degree-$m$ projections with reciprocal deck order to get $\mathcal T_m$. For $G\le S_m$ sum over all homomorphisms $\pi_1(X)\to G$ with weight $|G|^{-g}$ to get $\mathcal A_G$, multiplying the scalar over components. The replica versions divide each sum by the $m$th power of the base scalar when nonzero.
 
 ## ER
 
@@ -623,3 +631,15 @@ Context for logarithmic generic spanning length and matrix product injectivity. 
 [Pérez-García, Verstraete, Wolf and Cirac, matrix product state representations](https://arxiv.org/pdf/quant-ph/0608197#page=16) · §3.2.4, condition C1, and §4.1, Theorem 10
 
 Finite periodic parent uniqueness for an injective translation-invariant matrix product representation. No uniform gap for size-dependent tensors is assumed.
+
+## P3-BNT
+
+[Bantay, Orbifoldization, covering surfaces and uniformization theory](https://arxiv.org/pdf/hep-th/9808023#page=4) · Equations (7)–(10) and the discussion of the marked subgroup
+
+The higher-genus permutation orbifold expression as a sum over homomorphisms weighted by inverse group order. An Euler scale must be removed for the sphere-normalized convention.
+
+## P3-ORB
+
+[Bantay, The orbifold transform and its applications](https://arxiv.org/pdf/0705.2323#page=5) · §§3–4, equations (22) and (27), Appendix A
+
+Successive transforms by permutation groups, wreath products and the formal exponential sum. No discrete torsion in these formulas.

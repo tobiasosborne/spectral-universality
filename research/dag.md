@@ -174,6 +174,10 @@ flowchart LR
   P4-EULER --> P3-SPHERE
   P2-H["P2-H · Unique qubit parents<br/>proposed"]
   P2-K --> P2-H
+  P3-TRANSFER["P3-TRANSFER · All-genus transfer<br/>proposed"]
+  P3-LIFT --> P3-TRANSFER
+  P3-NET --> P3-TRANSFER
+  P3-HECKE --> P3-TRANSFER
   P1-SEW["P1-SEW · Microscopic sewing<br/>proposed"]
   P1-LOCAL --> P1-SEW
   P1-RADIAL --> P1-SEW
@@ -966,6 +970,14 @@ A planar patch replacement gives a sphere of the forced degree n+g for every com
 Size-dependent, translation-invariant frustration-free qubit Hamiltonians with squared-logarithmic range have a unique ground state obeying the rectangular counterexample and an exponentially small gap. A logarithmic range suffices at fixed power accuracy.
 
 [P2-K](#p2-k) · [replica](glossary.md#replica) · [P2-JC](glossary.md#p2-jc) · [P2-PG](glossary.md#p2-pg)
+
+## P3-TRANSFER
+
+**Proposed** · [What is the transfer law for higher-genus replica words?](proofs/phase-03/transfer.md)
+
+Connected flag weights, Euler-normalized finite permutation sums, exponential and wreath identities, conditional replica implementation and a scalar noncommutation witness for every genus at least two.
+
+[P3-LIFT](#p3-lift) · [P3-NET](#p3-net) · [P3-HECKE](#p3-hecke) · [P3-sums](glossary.md#p3-sums) · [P4-frame](glossary.md#p4-frame) · [P3-BNT](glossary.md#p3-bnt) · [P3-ORB](glossary.md#p3-orb)
 
 ## P1-SEW
 

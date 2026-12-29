@@ -197,3 +197,8 @@ statement = '''For a lower-bounded complex measure $\sigma$ of finite exponentia
 term = "Graded tensor orbit ball"
 symbols = ["P4-tensor","P4-basis","P8-orbitMetric"]
 statement = '''Take a finite labelled family $X=(T_v)_v$ with fixed finite positive integer colour dimensions and ordered vector or dual ports. The squared norm is the sum of the squared Hilbert–Schmidt norms. Require $\|X\|\le1$ after any stated common scaling. For the product $K$ of unitary basis groups, $\operatorname{dist}_K(X,Y)=\min_{k\in K}\|kX-Y\|$ uses the same $k$ at every occurrence of each colour.'''
+
+[P3-sums]
+term = "Unramified transfer conventions"
+symbols = ["P3-connected","P3-gauged","P4-scalar"]
+statement = '''On a connected genus-$g$ surface $X$, sum a scalar of the lifted surface over connected degree-$m$ projections with reciprocal deck order to get $\mathcal T_m$. For $G\le S_m$ sum over all homomorphisms $\pi_1(X)\to G$ with weight $|G|^{-g}$ to get $\mathcal A_G$, multiplying the scalar over components. The replica versions divide each sum by the $m$th power of the base scalar when nonzero.'''

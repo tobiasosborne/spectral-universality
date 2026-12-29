@@ -304,3 +304,15 @@ title = "Pérez-García, Verstraete, Wolf and Cirac, matrix product state repres
 url = "https://arxiv.org/pdf/quant-ph/0608197#page=16"
 locator = "§3.2.4, condition C1, and §4.1, Theorem 10"
 scope = '''Finite periodic parent uniqueness for an injective translation-invariant matrix product representation. No uniform gap for size-dependent tensors is assumed.'''
+
+[P3-BNT]
+title = "Bantay, Orbifoldization, covering surfaces and uniformization theory"
+url = "https://arxiv.org/pdf/hep-th/9808023#page=4"
+locator = "Equations (7)–(10) and the discussion of the marked subgroup"
+scope = '''The higher-genus permutation orbifold expression as a sum over homomorphisms weighted by inverse group order. An Euler scale must be removed for the sphere-normalized convention.'''
+
+[P3-ORB]
+title = "Bantay, The orbifold transform and its applications"
+url = "https://arxiv.org/pdf/0705.2323#page=5"
+locator = "§§3–4, equations (22) and (27), Appendix A"
+scope = '''Successive transforms by permutation groups, wreath products and the formal exponential sum. No discrete torsion in these formulas.'''
