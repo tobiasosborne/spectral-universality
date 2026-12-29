@@ -542,3 +542,12 @@ scope = "Independent construction for any set of bosonic boundary types, all ord
 uses = ["P4-HEAT", "P4-PROJECT", "P4-ORBIT"]
 inputs = ["P4-collared", "P4-representation"]
 file = "proofs/phase-04/sewing.md"
+
+[P8-LOW]
+label = "Sharp moment budgets"
+question = "How many rectangular orders and digits does a fixed spectral floor require?"
+status = "proposed"
+scope = "Matching asymptotic replica order and noise threshold, including the first logarithmic correction, under a local count cap and a sorted tail envelope. Hard pairs agree at all low orders and are close at every higher order. Spectral oracle only."
+uses = ["P8-COUNT"]
+inputs = ["P8-box","P8-AOSS"]
+file = "proofs/phase-08/lower.md"

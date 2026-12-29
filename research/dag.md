@@ -66,6 +66,8 @@ flowchart LR
   P6-CONE --> P6-NET
   P8-WIND["P8-WIND · Rational counting<br/>proposed"]
   P8-COUNT --> P8-WIND
+  P8-LOW["P8-LOW · Sharp moment budgets<br/>proposed"]
+  P8-COUNT --> P8-LOW
   P4-PROJECT["P4-PROJECT · Energy contractions<br/>proposed"]
   P4-HEAT --> P4-PROJECT
   P2-A["P2-A · Rational twist kernel<br/>proposed"]
@@ -461,6 +463,14 @@ Necessary and sufficient for generated cylinder nets with locally spanning grade
 Exact half-plane variant of the determinant test, rational Hermite forms, polynomial bit bound per cut and a standard-library checker.
 
 [P8-COUNT](#p8-count) · [P8-box](glossary.md#p8-box) · [P8-HER](glossary.md#p8-her)
+
+## P8-LOW
+
+**Proposed** · [How many rectangular orders and digits does a fixed spectral floor require?](proofs/phase-08/lower.md)
+
+Matching asymptotic replica order and noise threshold, including the first logarithmic correction, under a local count cap and a sorted tail envelope. Hard pairs agree at all low orders and are close at every higher order. Spectral oracle only.
+
+[P8-COUNT](#p8-count) · [P8-box](glossary.md#p8-box) · [P8-AOSS](glossary.md#p8-aoss)
 
 ## P4-PROJECT
 

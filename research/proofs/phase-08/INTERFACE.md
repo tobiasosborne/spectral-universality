@@ -92,3 +92,12 @@ reservations until registered. No independent review is claimed.
   The first example certifies one weight above $1/2$ **given**
   rank at most two and feasibility of the stated box. Omit the rank
   parameter to allow an unrestricted tail. A null count is inconclusive.
+
+* [P8-LOW](lower.md) uses P8-COUNT. At fixed floor $a$, local
+  occupancy $r$ and trace alone the optimal maximum order is
+  asymptotic to $r\log(1/\eta)/\log\log(1/\eta)$ for ordered weight
+  error $\eta$ in the stated class. Equation (1) gives corrections,
+  improved rates with uniform tails and the sharp common noise
+  radius. For II, these lower bounds permit a fixed known vacuum in
+  the interior range. They address a spectral oracle without modular
+  or local-field restrictions.

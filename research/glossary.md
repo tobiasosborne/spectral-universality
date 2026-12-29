@@ -472,3 +472,9 @@ Geometric Riemann–Roch and the smooth Abel map to the degree-zero Picard torus
 [Milnor, On Lattès maps](https://arxiv.org/pdf/math/0402147#page=11) · §§3–4, Corollary 4.5, Figures 2–4
 
 Cyclic flat torus quotients and their cone orders. The division grid, local deformation bounds and replica passports are proved separately.
+
+## P8-AOSS
+
+[Anari, Oveis Gharan, Saberi and Srivastava, Approximating the Largest Root and Applications to Interlacing Families](https://arxiv.org/pdf/1704.03892#page=11) · §3, p. 11, construction around Lemma 3.8
+
+Chebyshev perturbations for finite-degree nonnegative real roots with matching leading coefficients. Context for moment matching. The fixed-floor noisy multiscale construction is proved locally.
