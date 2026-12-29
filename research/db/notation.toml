@@ -370,3 +370,7 @@ type = 'Quasilocal algebra of a specified vacuum net on a directed line or Minko
 [P5-gapPolynomial]
 symbol = 'Q_{\mathbf t}'
 type = 'Real polynomial with central binomial coefficients, fixing the large positive saddle in a higher Airy gap'
+
+[P7-airyFrame]
+symbol = '\Psi_w'
+type = 'Rank-two weighted Airy frame in the spectral variable, with a fixed determinant-one bare frame'

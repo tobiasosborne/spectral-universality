@@ -103,6 +103,10 @@ gives the NLS cross-realization prediction with calibrated scattering
 coordinates, separate inner and outer error windows and the precision
 needed to reach sub-width accuracy.
 
+[P7-JUMP](jump.md) gives an explicit rank-two spectral connection
+for a bounded variation Airy profile. Step endpoints have logarithmic
+frames. Their Stieltjes limit retains the moving-cut normalization.
+
 Other IDs are reservations until registered. Work fixes the probe before removing
 the regulator unless a simultaneous limit is stated. The split between
 observable and analytic data, and any independently needed input for a new

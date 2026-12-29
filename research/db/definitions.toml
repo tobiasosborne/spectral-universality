@@ -277,3 +277,8 @@ statement = '''Use locally normal representations equivalent to the vacuum on th
 term = "Unit-amplitude higher Airy gap"
 symbols = ["P5-gapPolynomial", "P5-hankelOperator", "P5-jump"]
 statement = '''Use $s=-x$, $x>0$, $h(\lambda)=\exp(\sum_{j=1}^n(-1)^{j+1}t_j\lambda^{2j+1}/(2j+1))$ with highest nonzero real coefficient $t_j>0$. Put $Q_{\mathbf t}(v)=\sum_{j=1}^n{2j\choose j}t_j v^j$, $Q_{\mathbf t}(y)=x$ on the large positive branch and $T=x\sqrt y$. For the monic hierarchy $t_j=(-1)^{n-j}\tau_j$.'''
+
+[P7-jumpData]
+term = "Weighted Airy jump data"
+symbols = ["P7-airyFrame", "P5-operator", "P5-det"]
+statement = '''For a bounded profile $w$ of bounded variation supported on the positive half-line, put $d\mu=w(r)dr$. In P7-JUMP use $D=\mathcal D_{\mu}(s,-a)$ and the continued Airy frame with upper-to-lower relation $\Psi_{w,+}=\Psi_{w,-}(I-2\pi i a w E_{12})$ on smooth pieces. The normalized determinant tends to one as $s\to+\infty$.'''

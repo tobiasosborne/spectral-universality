@@ -142,6 +142,8 @@ flowchart LR
   P5-AENT --> P5-POS
   P7-KDV["P7-KDV · KdV spectral additions<br/>proposed"]
   P5-AENT --> P7-KDV
+  P7-JUMP["P7-JUMP · Rank-two Airy transport<br/>proposed"]
+  P5-AENT --> P7-JUMP
   P5-HANKEL["P5-HANKEL · Hankel square inverse<br/>proposed"]
   P5-DIV --> P5-HANKEL
   P5-SPARSE --> P5-HANKEL
@@ -1238,6 +1240,14 @@ Full-line bounded realization exactly for bounded densities. Positivity and cont
 Lower-bounded complex spectral measures of finite exponentially tilted variation. KdV and both linear wave equations by rank-one dressing, commutation, coincident marks, quadrature and meromorphic continuation.
 
 [P5-AENT](#p5-aent) · [P7-wave](glossary.md#p7-wave) · [P5-weight](glossary.md#p5-weight) · [P5-CCR](glossary.md#p5-ccr)
+
+## P7-JUMP
+
+**Proposed** · [Does a bounded variation Airy weight admit a quantitative rank-two limit of endpoint connections?](proofs/phase-07/jump.md)
+
+Complex profiles on the positive half-line. Explicit spectral Stieltjes derivative, cut equation, determinant recovery and locally uniform weighted error for step approximations.
+
+[P5-AENT](#p5-aent) · [P7-jumpData](glossary.md#p7-jumpdata) · [P5-weight](glossary.md#p5-weight) · [P5-CCR](glossary.md#p5-ccr)
 
 ## P5-HANKEL
 

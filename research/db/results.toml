@@ -1577,3 +1577,12 @@ scope = "Unit-amplitude higher Airy phases. Explicit scalar phase, contour orien
 uses = ["P5-RH", "P5-HIER"]
 inputs = ["P5-gap", "P5-twoLines", "P5-CCG"]
 file = "proofs/phase-05/gap-phase.md"
+
+[P7-JUMP]
+label = "Rank-two Airy transport"
+question = "Does a bounded variation Airy weight admit a quantitative rank-two limit of endpoint connections?"
+status = "proposed"
+scope = "Complex profiles on the positive half-line. Explicit spectral Stieltjes derivative, cut equation, determinant recovery and locally uniform weighted error for step approximations."
+uses = ["P5-AENT"]
+inputs = ["P7-jumpData", "P5-weight", "P5-CCR"]
+file = "proofs/phase-07/jump.md"
