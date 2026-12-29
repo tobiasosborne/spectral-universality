@@ -804,3 +804,9 @@ Geometric irreducibility of a general hyperplane section with the stated codimen
 [Deligne and Mumford, The irreducibility of the space of curves of given genus](https://www.dam.brown.edu/people/mumford/alg_geom/papers/1969c--IrredModCurves-Deligne-Numdam.pdf#page=5) · §1, construction of the tricanonical Hilbert scheme and universal curve, and §3, pp. 93–96
 
 Geometric irreducibility of the parameter space for smooth tricanonically embedded curves of genus at least two in characteristic zero. Only smooth fibres are used.
+
+## P2-BOS
+
+[Benjamin, Ooguri, Shao and Wang, twist gap and global symmetry in two dimensions](https://arxiv.org/pdf/2003.02844#page=8) · §2, equations (2.12)–(2.17)
+
+The compact boson in the self-dual-radius-one convention has momentum and winding charges and the stated vertex weights. Used to distinguish two markings of the same theory.

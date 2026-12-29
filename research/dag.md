@@ -191,6 +191,11 @@ flowchart LR
   P2-O["P2-O · Orientation and phase<br/>proposed"]
   P2-S --> P2-O
   P2-F --> P2-O
+  P2-Y["P2-Y · Marked symmetry traces<br/>proposed"]
+  P2-S --> P2-Y
+  P2-A --> P2-Y
+  P2-V --> P2-Y
+  P2-F --> P2-Y
   P3-COLLAR["P3-COLLAR · Common real seams<br/>proposed"]
   P3-TRIPLE --> P3-COLLAR
   P3-TORUS --> P3-COLLAR
@@ -1227,6 +1232,14 @@ Two torus words per height and a finite list of separated total levels with encl
 Exact sparse-sample invariants are global reflection, folded counts at zero momentum shift, and reflected convolution respectively. Compact-boson products show strict loss even with all rectangular data.
 
 [P2-S](#p2-s) · [P2-F](#p2-f) · [P2-trace](glossary.md#p2-trace) · [P2-sample](glossary.md#p2-sample) · [P2-Nar](glossary.md#p2-nar) · [replica](glossary.md#replica)
+
+## P2-Y
+
+**Proposed** · [How many labelled symmetry insertions recover internal multiplicities?](proofs/phase-02/symmetry.md)
+
+A specified compact unitary group action on joint weight spaces. Character restrictions give the exact ambiguity. For finite groups one generator per conjugacy class of cyclic subgroups is universally necessary and sufficient.
+
+[P2-S](#p2-s) · [P2-A](#p2-a) · [P2-V](#p2-v) · [P2-F](#p2-f) · [P2-trace](glossary.md#p2-trace) · [P2-modes](glossary.md#p2-modes) · [P2-BOS](glossary.md#p2-bos)
 
 ## P3-COLLAR
 

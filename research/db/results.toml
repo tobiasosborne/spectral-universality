@@ -1361,3 +1361,12 @@ scope = "A crossed reflected sphere expansion bounds the growth of each fixed in
 uses = ["P4-CIRCLE", "P4-MOBIUS", "P4-OPE", "P4-JET", "P4-VIR", "P4-WARD"]
 inputs = ["P4-expansion", "P4-testfield"]
 file = "proofs/phase-04/smearing.md"
+
+[P2-Y]
+label = "Marked symmetry traces"
+question = "How many labelled symmetry insertions recover internal multiplicities?"
+status = "proposed"
+scope = '''A specified compact unitary group action on joint weight spaces. Character restrictions give the exact ambiguity. For finite groups one generator per conjugacy class of cyclic subgroups is universally necessary and sufficient.'''
+uses = ["P2-S", "P2-A", "P2-V", "P2-F"]
+inputs = ["P2-trace", "P2-modes", "P2-BOS"]
+file = "proofs/phase-02/symmetry.md"
