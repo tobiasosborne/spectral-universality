@@ -398,3 +398,12 @@ scope = "Noncommuting products at a fixed cycle length. Explicit direction, scal
 uses = ["P1-LOCAL"]
 inputs = ["circle","P1-cycle","P1-exterior","P1-BR2"]
 file = "proofs/phase-01/radial.md"
+
+[P5-SPARSE]
+label = "Sparse divisor errors"
+question = "Can exponential tail information correct errors at infinitely many divisor sites?"
+status = "proposed"
+scope = "Entire functions of finite order with a common normalization and stretched exponential log-derivative agreement. A sufficient radial density bound counts distinct mismatched sites independently of multiplicity."
+uses = ["P5-DIV"]
+inputs = ["P5-section"]
+file = "proofs/phase-05/sparse.md"

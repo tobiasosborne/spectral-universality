@@ -47,6 +47,8 @@ flowchart LR
   P3-TRIPLE --> P1-FRAME
   P5-AENT["P5-AENT · Airy growth<br/>proposed"]
   P5-DIV --> P5-AENT
+  P5-SPARSE["P5-SPARSE · Sparse divisor errors<br/>proposed"]
+  P5-DIV --> P5-SPARSE
   P4-RP["P4-RP · Reflection test<br/>proposed"]
   P4-CLOSED --> P4-RP
   P1-RADIAL["P1-RADIAL · Radial contraction<br/>proposed"]
@@ -346,6 +348,14 @@ All fixed oriented covers, nonuniform branching and disconnected components. Con
 Any complex spectral measure with one finite exponential tilt. Entire order at most five in the cut and at most three for support bounded below. Normalization by the right tail, separately from the product in the coupling.
 
 [P5-DIV](#p5-div) · [P5-weight](glossary.md#p5-weight) · [P5-AICON](glossary.md#p5-aicon) · [P5-FRED](glossary.md#p5-fred) · [edge](glossary.md#edge)
+
+## P5-SPARSE
+
+**Proposed** · [Can exponential tail information correct errors at infinitely many divisor sites?](proofs/phase-05/sparse.md)
+
+Entire functions of finite order with a common normalization and stretched exponential log-derivative agreement. A sufficient radial density bound counts distinct mismatched sites independently of multiplicity.
+
+[P5-DIV](#p5-div) · [P5-section](glossary.md#p5-section)
 
 ## P4-RP
 
