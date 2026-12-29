@@ -276,6 +276,11 @@ flowchart LR
   P2-V --> P2-U
   P3-FLAG["P3-FLAG · Marked flag freedom<br/>proposed"]
   P3-TRANSFER --> P3-FLAG
+  P3-NECK["P3-NECK · Neck coefficients<br/>proposed"]
+  P1-FRAME --> P3-NECK
+  P3-TRANSFER --> P3-NECK
+  P3-LIFT --> P3-NECK
+  P3-NET --> P3-NECK
   P1-LIFT["P1-LIFT · Unramified normalization<br/>proposed"]
   P1-SEW --> P1-LIFT
   P1-FRAME --> P1-LIFT
@@ -1417,6 +1422,14 @@ On square lifts from pure spin states, width consistency and sector spectral rad
 For every genus at least two and total degree, explicit two-generator actions realize each chain of block sizes and no others. The resulting integer flag submatrix is unimodular.
 
 [P3-TRANSFER](#p3-transfer) · [P3-sums](glossary.md#p3-sums)
+
+## P3-NECK
+
+**Proposed** · [What do transferred replicas predict when one or more cylinders lengthen?](proofs/phase-03/neck.md)
+
+Fixed finite graph, degree, vacuum and gap under Hilbert sewing with nonzero capped bases. Uniform twist bounds, all finite permutation groups and an independent two-point branched prediction for the transposition sector.
+
+[P1-FRAME](#p1-frame) · [P3-TRANSFER](#p3-transfer) · [P3-LIFT](#p3-lift) · [P3-NET](#p3-net) · [P3-sums](glossary.md#p3-sums) · [circle](glossary.md#circle) · [P1-exterior](glossary.md#p1-exterior) · [P4-frame](glossary.md#p4-frame)
 
 ## P1-LIFT
 

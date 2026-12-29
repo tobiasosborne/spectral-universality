@@ -1397,3 +1397,12 @@ scope = "Any complex deformation times and nonzero thinning parameter in the fix
 uses = ["P5-HANKEL", "P5-RH", "P5-GAUGE", "P5-SECTOR", "P5-CROSS"]
 inputs = ["P5-higher", "P5-CCG", "P5-sectorData"]
 file = "proofs/phase-05/hierarchy.md"
+
+[P3-NECK]
+label = "Neck coefficients"
+question = "What do transferred replicas predict when one or more cylinders lengthen?"
+status = "proposed"
+scope = '''Fixed finite graph, degree, vacuum and gap under Hilbert sewing with nonzero capped bases. Uniform twist bounds, all finite permutation groups and an independent two-point branched prediction for the transposition sector.'''
+uses = ["P1-FRAME","P3-TRANSFER","P3-LIFT","P3-NET"]
+inputs = ["P3-sums","circle","P1-exterior","P4-frame"]
+file = "proofs/phase-03/neck.md"
