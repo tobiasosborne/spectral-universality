@@ -621,6 +621,14 @@ flowchart LR
   P4-CHARGE --> P2-L
   P4-MOBIUS --> P2-L
   P4-VIR --> P2-L
+  P8-CHART["P8-CHART · One product tensor<br/>proposed"]
+  P8-TILE --> P8-CHART
+  P4-FIELD --> P8-CHART
+  P4-OPE --> P8-CHART
+  P4-MOBIUS --> P8-CHART
+  P4-JET --> P8-CHART
+  P4-VIR --> P8-CHART
+  P4-CIRCLE --> P8-CHART
   P4-STRESS["P4-STRESS · Stress fields<br/>proposed"]
   P4-CIRCLE --> P4-STRESS
   P4-MOBIUS --> P4-STRESS
@@ -2115,6 +2123,14 @@ Derivative rules, all mode commutators and bilinear inversion on finite external
 Downstream comparison at common ordered cuts. Equates the signed sectors, absolute scale, Weyl charge, vacuum multiplicity and graded towers. Smooth sewing supplies extra structure.
 
 [P2-P](#p2-p) · [P2-U](#p2-u) · [P2-T](#p2-t) · [P2-C](#p2-c) · [P2-V](#p2-v) · [P1-THERM](#p1-therm) · [P3-TORUS](#p3-torus) · [P4-SPIN](#p4-spin) · [P4-CIRCLE](#p4-circle) · [P4-CHARGE](#p4-charge) · [P4-MOBIUS](#p4-mobius) · [P4-VIR](#p4-vir) · [P2-trace](glossary.md#p2-trace) · [P2-width](glossary.md#p2-width) · [circle](glossary.md#circle) · [P3-periods](glossary.md#p3-periods) · [P4-frame](glossary.md#p4-frame)
+
+## P8-CHART
+
+**Proposed** · [Does one four-ended sphere tensor determine all finite-cutoff field products and conformal modes?](proofs/phase-08/charts.md)
+
+Canonical geometric product coefficients including descendants, antiunitary pairing and both Virasoro actions in the same graded basis. Two triangular inversions, a bilinear form and a finite jet log at a known cutoff, with explicit error propagation.
+
+[P8-TILE](#p8-tile) · [P4-FIELD](#p4-field) · [P4-OPE](#p4-ope) · [P4-MOBIUS](#p4-mobius) · [P4-JET](#p4-jet) · [P4-VIR](#p4-vir) · [P4-CIRCLE](#p4-circle) · [P4-radial](glossary.md#p4-radial) · [P8-squareDiagram](glossary.md#p8-squarediagram) · [P4-expansion](glossary.md#p4-expansion) · [P2-modes](glossary.md#p2-modes)
 
 ## P4-STRESS
 

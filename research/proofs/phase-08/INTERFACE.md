@@ -223,3 +223,11 @@ reservations until registered. No independent review is claimed.
   cover on $4D^2(4aV+\sum k_e)$ copies, with relative lengths
   only 2 and 4. Equation (3) gives the common smooth correction.
   This route avoids approximating long cylinders by dense nets.
+
+* [P8-CHART](charts.md) uses P8-TILE with P4-FIELD, P4-OPE,
+  P4-CIRCLE, P4-MOBIUS, P4-JET and P4-VIR. A single projected
+  four-ended tensor up to positive scale supplies **all** the
+  canonical products, the antiunitary pairing and both compressed
+  Virasoro actions in the same basis. The two-point blocks fix the
+  local chart actions by triangular elimination. The special
+  inverse germ yields both $L_1$ and $L_2$ in (3).

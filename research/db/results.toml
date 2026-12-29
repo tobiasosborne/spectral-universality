@@ -1694,3 +1694,12 @@ scope = "Specified bosonic decorated boundary types, collars and complete mixed 
 uses = ["P4-SPIN", "P4-SEW"]
 inputs = ["P4-collared", "P4-representation", "P4-CA1"]
 file = "proofs/phase-04/defects.md"
+
+[P8-CHART]
+label = "One product tensor"
+question = "Does one four-ended sphere tensor determine all finite-cutoff field products and conformal modes?"
+status = "proposed"
+scope = "Canonical geometric product coefficients including descendants, antiunitary pairing and both Virasoro actions in the same graded basis. Two triangular inversions, a bilinear form and a finite jet log at a known cutoff, with explicit error propagation."
+uses = ["P8-TILE","P4-FIELD","P4-OPE","P4-MOBIUS","P4-JET","P4-VIR","P4-CIRCLE"]
+inputs = ["P4-radial","P8-squareDiagram","P4-expansion","P2-modes"]
+file = "proofs/phase-08/charts.md"
