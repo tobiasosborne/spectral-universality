@@ -1,0 +1,94 @@
+Phase VIII stopped by owner directive, 29 December 2026.
+All items here are UNFINISHED / UNREVIEWED. No new claim is registered by this file.
+
+Last mathematical checkpoint 9d0ba95, P8-PRODUCT in products.md.
+INTERFACE.md is the handoff for the registered P8 modules, all proposed.
+Key dependencies include P8-CIRCLE, P8-SEW, P8-TILE, P8-WORD, P8-RATIO,
+P8-CHART, P8-BLOCK, P8-ORBIT and P8-DEG. The most recent mathematical
+commit passed the repository checks. All three local test files had
+also passed. These checks are not a mathematical review.
+
+Precise stopping point. I was reading P3-LOG after finishing P8-PRODUCT.
+The following are working notes only, not proofs or instructions to continue.
+
+* P3-LOG plus cap interpolation. Its step 1 uses independent Laurent
+  directions 1/z at 3g-3 marked chart centres (torus convention separate).
+  I had noticed that the displacement in P8-NET, step 1, has the same
+  first variation up to scale. A possible local chart uses a core chosen
+  once by P3-COLLAR so its reflected double is measurable, with small
+  variable caps. One would need the inverse function argument, certified
+  coordinate conversion to the target, normalized frame changes, and
+  uniform norm bounds. The kernel in P8-NET (3) suggests an analytic
+  expansion in the displacements and conjugates. Tentative idea only:
+  polynomial degree k on the order of log inverse error, with P3-LOG
+  giving replica samples on a sufficiently fine polynomial norming set
+  (a grid of mesh about 1/k^2 was under consideration via a polynomial
+  derivative inequality). Could this give degree logarithmic in k on
+  compact sets? No such improved degree has been proved here. Need to
+  account for exact locations of approximate samples, frame and input
+  errors, and the norms of the interpolation weights. The previous
+  alternative I had considered was moving a high-degree meromorphic
+  pencil with the conformal structure using surjective Dolbeault operators,
+  keeping simple branch values in small discs. This is also unfinished.
+  P8-MESH lower bounds are for a restricted fixed mesh or sample count.
+
+* General effective sewing reconstruction beyond the finite theorem.
+  Candidate distance on countably many collared pieces: compare the first
+  k pieces on the first k graded blocks up to the common product of
+  unitary groups, charge one for discrete signature mismatch, cap each
+  error at one, then sum with weights 2^-k. Need explicit conditions
+  for a dense effective library, compatibility of representatives,
+  locating enough levels or a final finite level, and the passage to
+  all pieces. For trace-norm tails use P4-SEW (6) on a shortened
+  piece with each collar s_i>0. The entrywise absolute bound suggests
+  a sum over omitted legs with a factor exp(-s_i E/2) and heat at
+  half that collar on the omitted leg. P4-OPE (13) gives the separate
+  annular tail. No full effective completion statement was written.
+  P1-GROUND reported by Phase I concerns bounded-range size- and
+  position-dependent parents with many small energies. Its obstruction
+  applies to identification of parent dynamics. It is not a fixed
+  translation-invariant example. I had read it and P1-PROGRAM after
+  the last checkpoint. There is no extension here of their rate to
+  the growing-order theorem.
+
+* Earlier alternative for keeping all additional cylinder lengths
+  bounded on a compact family. At times t0+kT/M, 0<=k<=M, use
+  x=exp(-T Delta/M), theta=acos(2x-1). A separated finite spectral band
+  in sqrt(Delta) suggests angular gap of order M^(-1/2). Convolve a
+  buffered even band indicator with a normalized power of the squared
+  sinc trigonometric kernel [sin(m theta/2)/(m sin(theta/2))]^(2q).
+  Candidate m comparable to inverse angular gap, q proportional to
+  log inverse filter error, with q(m-1)<=M. Convert cosines using
+  Chebyshev polynomials, allowing an exponential-in-M coefficient norm.
+  Positive t0 would allow an absolute heat majorant, then remove the
+  fixed damping on recovered grades. Missing full estimates, any sharp
+  lower bound, and comparison to P8-SEW. A related idea for arbitrary
+  signed measure priors was the dual error formula using uniform
+  polynomial approximation plus the weighted coefficient noise norm.
+  A candidate Chebyshev lower bound would symmetrize a step across a
+  gap [-g,g] and use 1 minus the squared odd polynomial in the squared
+  variable. These were not used in the registered results.
+
+* Weak-prior obstructions not written up. Candidate exact entropy
+  ambiguity for any fixed M: M distinct positive core weights of sum
+  1-tau plus a cloud of N equal weights tau/N, perturb the core via
+  the Vandermonde Jacobian to keep the first M sums exactly fixed as
+  N increases. Would require a proof and explicit scope. Modular
+  calibration in P8-CIRCLE is different. Other unfinished notes were
+  a stopped-transcript argument for delayed finite-size convergence,
+  infinitesimal splitting at a repeated root or cutoff, exact menu
+  decision via real elimination at finite spin dimension, and possible
+  finite-width tests using P2-T/P2-U. No claim is made for all physical
+  experiments by spectral-only examples.
+
+* Other unsolved issues. No matching lower bounds over local modular
+  CFTs for P8-PRODUCT (4)-(6). P8-BLOCK uses one fixed triple and
+  fixed widths under supplied continuum boundary assumptions.
+  No general effective rate from fixed-word convergence. Quantitative
+  field data are up to graded unitary equivalence and do not by
+  themselves decide exact null ranks or select local algebras. The
+  standing S2, T0, T1, B1 and U1 claims were not changed by Phase VIII.
+
+All completed Phase VIII drafts and code were committed in the phase
+directory and corresponding database entries before this stop. No
+unfinished proof files outside this handoff were intended to remain.
