@@ -488,3 +488,12 @@ scope = "Any set of finite-dimensional colours and finite-valence labels, includ
 uses = []
 inputs = ["P4-diagrams", "P4-SW", "P4-SPEC"]
 file = "proofs/phase-04/orbit.md"
+
+[P7-EDGE]
+label = "XXZ charged moments"
+question = "Does the physical weak-interaction XXZ front admit the full charged lift under the mixed static identity?"
+status = "proposed"
+scope = '''From Krajnik (4.40), spin tail convergence after carrier rotation and cell embedding. Closed-disc charged error $O(\ell^{-1})$ for all integer orders simultaneously at filling bounded below, including the pure wall. No finite-time Gaussian assumption.'''
+uses = ["P7-X", "P7-REM", "P7-TRUNC", "P7-SAD"]
+inputs = ["P7-wall", "P7-front", "P7-product", "P7-KRS", "charge"]
+file = "proofs/phase-07/edge.md"

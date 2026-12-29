@@ -48,8 +48,13 @@ condition, the closed-disc bound and two independent obstructions. [P7-REM](remo
 retains both spin configurations with positive trace-class remainders.
 [P7-TRUNC](triangular.md) controls every charge by one total removal
 order using an exact diagonal cancellation. [P7-SAD](saddle.md) gives growing-order trace bounds
-assuming the static identity (4.40) of P7-KRS. The next step compares
-its amplitude with a determinant of the actual one-pair coefficients.
+assuming the static identity (4.40) of P7-KRS. [P7-EDGE](edge.md)
+then gives trace-norm convergence of the XXZ spin tail and a simultaneous
+$O(\ell^{-1})$ charged error for all integer orders at filling one.
+This is a proposed route to X1 using the static reservoir identity,
+independent of the counting limit. The historical X1 row is unchanged.
+The next tests are the first non-Gaussian correction and an independent
+derivation of the mixed static input at filling one.
 For VI the local version of transfer will require positivity with arbitrary
 spectators and support-preserving adjoints. A trace prediction alone
 requires only a positive realization of the measured state.

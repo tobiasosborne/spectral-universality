@@ -16,6 +16,7 @@ flowchart LR
   P3-TRIPLE["P3-TRIPLE · Replica covers<br/>proposed"]
   P5-DIV["P5-DIV · Divisor calibration<br/>proposed"]
   P4-CLOSED["P4-CLOSED · Closed amplitudes<br/>proposed"]
+  P7-X["P7-X · Charged lift<br/>proposed"]
   P1-LOCAL["P1-LOCAL · Local cycle tests<br/>proposed"]
   P7-REM["P7-REM · Polarized removals<br/>proposed"]
   P6-CONE["P6-CONE · Causal gap<br/>proposed"]
@@ -95,6 +96,11 @@ flowchart LR
   P6-EXT["P6-EXT · Partial realization<br/>proposed"]
   P6-NET --> P6-EXT
   P6-CONE --> P6-EXT
+  P7-EDGE["P7-EDGE · XXZ charged moments<br/>proposed"]
+  P7-X --> P7-EDGE
+  P7-REM --> P7-EDGE
+  P7-TRUNC --> P7-EDGE
+  P7-SAD --> P7-EDGE
 ```
 
 ## A1
@@ -536,3 +542,11 @@ Conditional on McNamara–Wang v1, calibrated values and the full reflection tes
 Countable polynomial and positive-collar observations at a fixed signed spectrum. A finite polynomial hierarchy is exact with grade preparation bounds. Without bounds use an infinite branch, with no claimed decision rate.
 
 [P6-NET](#p6-net) · [P6-CONE](#p6-cone) · [P6-cylinder](glossary.md#p6-cylinder) · [P2-trace](glossary.md#p2-trace)
+
+## P7-EDGE
+
+**Proposed** · [Does the physical weak-interaction XXZ front admit the full charged lift under the mixed static identity?](proofs/phase-07/edge.md)
+
+From Krajnik (4.40), spin tail convergence after carrier rotation and cell embedding. Closed-disc charged error $O(\ell^{-1})$ for all integer orders simultaneously at filling bounded below, including the pure wall. No finite-time Gaussian assumption.
+
+[P7-X](#p7-x) · [P7-REM](#p7-rem) · [P7-TRUNC](#p7-trunc) · [P7-SAD](#p7-sad) · [P7-wall](glossary.md#p7-wall) · [P7-front](glossary.md#p7-front) · [P7-product](glossary.md#p7-product) · [P7-KRS](glossary.md#p7-krs) · [charge](glossary.md#charge)
