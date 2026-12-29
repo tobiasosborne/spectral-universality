@@ -87,3 +87,8 @@ statement = '''Write $\mu=\mu_{\rm Ai}$. Assume $\int e^{-br}\,d|\mu|(r)<\infty$
 term = "Replica sign experiment"
 symbols = ["state", "copies", "overlap", "permutations"]
 statement = '''A query chooses one word, one size and one real or imaginary quadrature. A shot consumes $n$ fresh preparations of $\psi_N$ and returns a sign with conditional mean the chosen quadrature of $W$. Count simultaneous copies, total preparations, largest $N$ and the sum of $nN$ over shots separately. Coherent calls to a preparation map and direct normalized readout are separate models.'''
+
+[P4-positive]
+term = "Reflection positivity on collared surfaces"
+symbols = ["P4-scalar", "P4-kernel", "P4-cylinder"]
+statement = '''Use standard collars $dt^2+d\theta^2$, $\theta$ of period $2\pi$. For every finite union of parametrized circles and every finite list of fillings $M_i$ of that same boundary, including disconnected fillings, require $G_{ij}=\mathcal Z(M_i^\dagger\circ M_j)$ positive semidefinite. Reflection conjugates orientation and reverses the time direction. Use complex coefficients and conjugate linearity in the first slot.'''

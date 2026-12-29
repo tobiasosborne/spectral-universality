@@ -15,6 +15,7 @@ flowchart LR
   P6-ARC["P6-ARC · Pure replica table<br/>proposed"]
   P3-TRIPLE["P3-TRIPLE · Replica covers<br/>proposed"]
   P5-DIV["P5-DIV · Divisor calibration<br/>proposed"]
+  P4-CLOSED["P4-CLOSED · Closed amplitudes<br/>proposed"]
   P2-R["P2-R · Sparse positive moments<br/>proposed"]
   R1 --> P2-R
   P8-RAW["P8-RAW · Shot and size costs<br/>proposed"]
@@ -40,6 +41,8 @@ flowchart LR
   P3-TRIPLE --> P3-LIFT
   P5-AENT["P5-AENT · Airy growth<br/>proposed"]
   P5-DIV --> P5-AENT
+  P4-RP["P4-RP · Reflection test<br/>proposed"]
+  P4-CLOSED --> P4-RP
   S2["S2 · Finite precision<br/>open"]
   T1 --> S2
   S1 --> S2
@@ -262,6 +265,14 @@ Arbitrary intermediate branching and fibre returns, marked weights, then fixed-w
 Any complex spectral measure with one finite exponential tilt. Entire order at most five in the cut and at most three for support bounded below. Normalization by the right tail, separately from the product in the coupling.
 
 [P5-DIV](#p5-div) · [P5-weight](glossary.md#p5-weight) · [P5-AICON](glossary.md#p5-aicon) · [P5-FRED](glossary.md#p5-fred) · [edge](glossary.md#edge)
+
+## P4-RP
+
+**Proposed** · [Do countable standard-collar tests give positivity on arbitrary static cuts?](proofs/phase-04/positivity.md)
+
+Smooth scalar Weyl law and continuous closed data. Arbitrarily many boundaries, common seam frames and finite families. Includes a sufficient microscopic Gram criterion.
+
+[P4-CLOSED](#p4-closed) · [P4-frame](glossary.md#p4-frame) · [P4-positive](glossary.md#p4-positive) · [MW](glossary.md#mw)
 
 ## S2
 

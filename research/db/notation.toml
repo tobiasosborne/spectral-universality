@@ -142,3 +142,11 @@ type = 'Trace-class bilinear weighted Airy kernel in translated half-line coordi
 [P5-det]
 symbol = '\mathcal D_\mu(s,a)'
 type = 'Ordinary determinant with cut $s$ and coupling $a$, both complex after continuation'
+
+[P4-kernel]
+symbol = 'G_{ij}'
+type = 'Entry of the Hermitian matrix of closed amplitudes obtained by reflecting one filling and gluing to another'
+
+[P4-cylinder]
+symbol = 'C_t'
+type = 'Standard oriented Euclidean cylinder of circumference $2\pi$ and length $t>0$, with labelled incoming and outgoing circles'

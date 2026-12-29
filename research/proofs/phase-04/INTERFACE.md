@@ -74,3 +74,9 @@ on equation (1) there. It imports P3-TRIPLE. Even complex nonzero local
 factors need no sign choice. An independent sphere normalization is needed
 for the absolute Euler scale. The full smooth metric conversion remains
 an input.
+
+[P4-RP](positivity.md) reduces closed reflection positivity to countably
+many matrices with standard collars and any number of boundary circles.
+Each entry uses P4-CLOSED. For I, VI and VIII a compatible family of
+finite Gram limits as in step ⟨1⟩4 suffices. Entrywise positivity or
+unrelated renormalizations do not give this test.

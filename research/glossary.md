@@ -43,6 +43,8 @@ and [sources](db/sources.toml). See [claims and dependencies](dag.md).
 | `P5-spectralMeasure` | $\mu_{\rm Ai}$ | Locally finite complex spectral measure on the real shift line, with finite exponentially tilted variation |
 | `P5-operator` | $L_{\mu,s}$ | Trace-class bilinear weighted Airy kernel in translated half-line coordinates |
 | `P5-det` | $\mathcal D_\mu(s,a)$ | Ordinary determinant with cut $s$ and coupling $a$, both complex after continuation |
+| `P4-kernel` | $G_{ij}$ | Entry of the Hermitian matrix of closed amplitudes obtained by reflecting one filling and gluing to another |
+| `P4-cylinder` | $C_t$ | Standard oriented Euclidean cylinder of circumference $2\pi$ and length $t>0$, with labelled incoming and outgoing circles |
 
 ## edge
 
@@ -151,6 +153,12 @@ Write $\mu=\mu_{\rm Ai}$. Assume $\int e^{-br}\,d|\mu|(r)<\infty$ for some $b>0$
 **Replica sign experiment** · $\psi_N$, $n$, $W$, $\sigma_A,\sigma_B,\sigma_C$
 
 A query chooses one word, one size and one real or imaginary quadrature. A shot consumes $n$ fresh preparations of $\psi_N$ and returns a sign with conditional mean the chosen quadrature of $W$. Count simultaneous copies, total preparations, largest $N$ and the sum of $nN$ over shots separately. Coherent calls to a preparation map and direct normalized readout are separate models.
+
+## P4-positive
+
+**Reflection positivity on collared surfaces** · $\mathcal Z$, $G_{ij}$, $C_t$
+
+Use standard collars $dt^2+d\theta^2$, $\theta$ of period $2\pi$. For every finite union of parametrized circles and every finite list of fillings $M_i$ of that same boundary, including disconnected fillings, require $G_{ij}=\mathcal Z(M_i^\dagger\circ M_j)$ positive semidefinite. Reflection conjugates orientation and reverses the time direction. Use complex coefficients and conjugate linearity in the first slot.
 
 ## ER
 

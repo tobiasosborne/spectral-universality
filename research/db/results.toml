@@ -254,3 +254,12 @@ scope = '''Arbitrary intermediate branching and fibre returns, marked weights, t
 uses = ["P3-TRIPLE"]
 inputs = ["replica","P3-relative","P1-cycle","P4-frame"]
 file = "proofs/phase-03/lifts.md"
+
+[P4-RP]
+label = "Reflection test"
+question = "Do countable standard-collar tests give positivity on arbitrary static cuts?"
+status = "proposed"
+scope = "Smooth scalar Weyl law and continuous closed data. Arbitrarily many boundaries, common seam frames and finite families. Includes a sufficient microscopic Gram criterion."
+uses = ["P4-CLOSED"]
+inputs = ["P4-frame", "P4-positive", "MW"]
+file = "proofs/phase-04/positivity.md"
