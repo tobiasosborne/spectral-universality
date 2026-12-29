@@ -867,3 +867,9 @@ Complete rationality with modular PCT in the line setting gives the index sum, b
 [Moser and Tardos, A constructive proof of the general Lovász local lemma](https://arxiv.org/pdf/0903.0544#page=3) · Theorem 1.2
 
 Finite independent variables and failed tests with the dependency graph of overlapping variables. Gives existence and an expected resampling count under the local product inequalities.
+
+## P2-Orb
+
+[Ginsparg, orbifold projections and boundary conditions](https://arxiv.org/pdf/hep-th/9108028#page=60) · §8, equations (8.15)–(8.17) on PDF pp. 60–61
+
+The invariant projection is a temporal average. Turning the torus exchanges the cycle labels and the full orbifold prescription includes spatial twists. A phase-free transformation is an explicit hypothesis.

@@ -1514,3 +1514,12 @@ scope = '''Closed hyperbolic surfaces with injectivity radius and marked-point s
 uses = []
 inputs = ["P3-RR","P4-UNIF","P3-MT"]
 file = "proofs/phase-03/peaks.md"
+
+[P2-Z]
+label = "Sector mixing"
+question = "Does a projected or neutral-sector trace support the scalar charge calibration?"
+status = "proposed"
+scope = '''A known turn matrix with common normalization yields a corrected derivative formula. Even-momentum projection of the compact boson gives a strict failure of scalar calibration. No identification of a particular neutral net.'''
+uses = ["P2-Y", "P2-L", "P2-R", "P2-F"]
+inputs = ["P2-trace", "P2-Orb", "P2-Nar"]
+file = "proofs/phase-02/sectors.md"

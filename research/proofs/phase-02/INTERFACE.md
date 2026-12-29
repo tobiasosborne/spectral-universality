@@ -38,6 +38,18 @@ Only linked results are offered as proposed arguments. The other IDs are reserve
   oriented torus law. Equation (1) agrees with
   [P4-CHARGE](../phase-04/coefficient.md) including multiple vacua.
   The torus-only criterion is independent of smooth sewing.
+* **[P2-Y](symmetry.md)** and **[P2-Z](sectors.md)** · Marked temporal
+  traces recover internal representations. The scalar modular
+  calibration uses the full circle trace. For a neutral vacuum sector
+  supply its actual turn law and relative normalization. P2-Z (3)
+  covers a known mixing matrix. A single projected trace can give a
+  strictly wrong charge if used in the full-trace formula.
+* **[P2-G](multipliers.md)** · One path removes an analytic unknown
+  twist factor. Two heights remove an arbitrary factor common to them.
+  A smooth phase can mask orientation on a single path.
+* **[P2-B](menu.md)** · The full torus recognition input can be
+  recovered from one mixed real number per chosen height and width
+  with the stated recurrence of twist residues.
 * **[P2-E](frames.md)** · Lifted cylinder energies and momenta without
   vacuum assumptions, exact scalar calibration freedoms, and constant
   modular multipliers. A full-turn phase alone gives only the charge

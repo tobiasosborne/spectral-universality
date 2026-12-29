@@ -568,6 +568,11 @@ flowchart LR
   P4-JET --> P4-SMEAR
   P4-VIR --> P4-SMEAR
   P4-WARD --> P4-SMEAR
+  P2-Z["P2-Z · Sector mixing<br/>proposed"]
+  P2-Y --> P2-Z
+  P2-L --> P2-Z
+  P2-R --> P2-Z
+  P2-F --> P2-Z
   P4-WEAK["P4-WEAK · Weak locality<br/>proposed"]
   P4-SMEAR --> P4-WEAK
   P4-WARD --> P4-WEAK
@@ -1913,6 +1918,14 @@ Matrix elements at separated points and radially damped products. Vacuum transla
 A crossed reflected sphere expansion bounds the growth of each fixed input column. Gives smooth outputs, translation action and a dense adjoint domain, without an energy-band operator bound.
 
 [P4-CIRCLE](#p4-circle) · [P4-MOBIUS](#p4-mobius) · [P4-OPE](#p4-ope) · [P4-JET](#p4-jet) · [P4-VIR](#p4-vir) · [P4-WARD](#p4-ward) · [P4-expansion](glossary.md#p4-expansion) · [P4-testfield](glossary.md#p4-testfield)
+
+## P2-Z
+
+**Proposed** · [Does a projected or neutral-sector trace support the scalar charge calibration?](proofs/phase-02/sectors.md)
+
+A known turn matrix with common normalization yields a corrected derivative formula. Even-momentum projection of the compact boson gives a strict failure of scalar calibration. No identification of a particular neutral net.
+
+[P2-Y](#p2-y) · [P2-L](#p2-l) · [P2-R](#p2-r) · [P2-F](#p2-f) · [P2-trace](glossary.md#p2-trace) · [P2-Orb](glossary.md#p2-orb) · [P2-Nar](glossary.md#p2-nar)
 
 ## P4-WEAK
 

@@ -125,3 +125,9 @@ Hamiltonian. Even when the graded representation test passes, those
 additional tasks require further inputs. The smooth route supplies
 extra structure and the microscopic route has its own local hypotheses.
 No earlier theorem in any of these routes uses this comparison.
+
+The closure in (2) is the full ordinary circle trace. A selected
+neutral vacuum representation, an invariant projection, and a
+spatially twisted sector require their own identification of the
+closing trace and its transformation under the turn. No equality
+between such a sector and the full trace enters this result.
