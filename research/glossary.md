@@ -933,3 +933,9 @@ The field-space orientation, proof under the additional D1–D3 inputs identifyi
 [McMullen, Complex Dynamics and Renormalization](https://legacy-www.math.harvard.edu/~ctm/papers/home/text/papers/real/real.pdf#page=23) · §§2.1–2.2, 2.6, 2.9 and Appendix A, Theorem A.2
 
 Uniformization, annulus modulus, quasiconformal distortion and the collar models. A separate elementary argument fixes the small numerical threshold used here.
+
+## P2-LMF
+
+[LMFDB, Belyi map orbit 6T16-6_6_3.1.1.1-a](https://www.lmfdb.org/Belyi/6T16/6/6/3.1.1.1/a/) · Curve, planar model, and Map, scalar multiple of the second coordinate
+
+Source of the degree-six example. With the square of the displayed cubic generator, normalization of the planar quadratic gives the cubic used in P2-I. The ramification and lack of mirror symmetry are checked independently of the listed embeddings.

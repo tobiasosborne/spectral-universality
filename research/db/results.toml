@@ -1622,3 +1622,12 @@ scope = "A rational four-holed sphere and its adjoint tile arbitrary directed ma
 uses = ["P3-TORUS","P3-TRIPLE","P4-CIRCLE","P1-FRAME"]
 inputs = ["P8-squareDiagram","P4-radial","P3-relative","P4-frame"]
 file = "proofs/phase-08/tile.md"
+
+[P2-I]
+label = "First orientation signal"
+question = "At which copy count can reflection change a finite overlap or a calibrated continuum scalar?"
+status = "proposed"
+scope = '''Among all ordered finite words the first possible nonreal contraction is at five copies. Among unmarked oriented closed source scalars it is at six, with an explicit elliptic three-point cover and a two-boson probe.'''
+uses = ["P3-TRIPLE", "P3-BOSON"]
+inputs = ["replica", "P4-frame", "P3-RR", "P2-LMF", "P2-Nar"]
+file = "proofs/phase-02/first-orientation.md"

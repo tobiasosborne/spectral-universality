@@ -500,6 +500,9 @@ flowchart LR
   P6-GAP --> P6-JOINTGAP
   P3-PRODUCT["P3-PRODUCT · Closed products<br/>proposed"]
   P3-BOSON --> P3-PRODUCT
+  P2-I["P2-I · First orientation signal<br/>proposed"]
+  P3-TRIPLE --> P2-I
+  P3-BOSON --> P2-I
   P7-RARE["P7-RARE · Exponential parity signal<br/>proposed"]
   P7-X1 --> P7-RARE
   P7-PAR --> P7-RARE
@@ -1913,6 +1916,14 @@ Every nontrivial unitary fusion category, fixed site and word interaction with s
 Under the displayed bosonic formula, products of distinct multisets up to total genus H are independent at rank at least 2H. Exact formal criterion for monomial ratios, including nontrivial connected unramified projections.
 
 [P3-BOSON](#p3-boson) · [P3-RR](glossary.md#p3-rr) · [P3-Torelli](glossary.md#p3-torelli) · [P2-Nar](glossary.md#p2-nar)
+
+## P2-I
+
+**Proposed** · [At which copy count can reflection change a finite overlap or a calibrated continuum scalar?](proofs/phase-02/first-orientation.md)
+
+Among all ordered finite words the first possible nonreal contraction is at five copies. Among unmarked oriented closed source scalars it is at six, with an explicit elliptic three-point cover and a two-boson probe.
+
+[P3-TRIPLE](#p3-triple) · [P3-BOSON](#p3-boson) · [replica](glossary.md#replica) · [P4-frame](glossary.md#p4-frame) · [P3-RR](glossary.md#p3-rr) · [P2-LMF](glossary.md#p2-lmf) · [P2-Nar](glossary.md#p2-nar)
 
 ## P7-RARE
 
