@@ -391,6 +391,9 @@ flowchart LR
   P4-FIELD --> P7-CALC
   P5-DIV --> P7-CALC
   P6-COLLAR --> P7-CALC
+  P8-MESH["P8-MESH · Optimal cap data<br/>proposed"]
+  P8-NET --> P8-MESH
+  P8-DEG --> P8-MESH
   P6-SECT["P6-SECT · Two spin readings<br/>proposed"]
   P6-PATH --> P6-SECT
   P6-GAPPED --> P6-SECT
@@ -1635,6 +1638,14 @@ Finite-energy fields, oriented charts, any genus and separated sewings. Full thr
 Faithful symmetric monoidal evaluation modulo separating mixed tests. Projective norm and calibrated limit domains. Conditional prediction from compatible closed and local data under the III, IV, V and VI hypotheses.
 
 [P3-LIFT](#p3-lift) · [P3-COLLAR](#p3-collar) · [P4-SEW](#p4-sew) · [P4-CIRCLE](#p4-circle) · [P4-FIELD](#p4-field) · [P5-DIV](#p5-div) · [P6-COLLAR](#p6-collar) · [P7-marked](glossary.md#p7-marked) · [P4-frame](glossary.md#p4-frame) · [P4-collared](glossary.md#p4-collared) · [replica](glossary.md#replica)
+
+## P8-MESH
+
+**Proposed** · [Which precision and sampling rates are sharp for bounded exterior functionals on a replica grid?](proofs/phase-08/mesh.md)
+
+Exact Gram-matrix minimax error, matching single-mesh degree at a nonaligned coordinate and optimal log-power simultaneous sample count on a local cap family. Lower bounds are for arbitrary bounded exterior functionals.
+
+[P8-NET](#p8-net) · [P8-DEG](#p8-deg) · [P4-frame](glossary.md#p4-frame) · [P4-representation](glossary.md#p4-representation)
 
 ## P6-SECT
 

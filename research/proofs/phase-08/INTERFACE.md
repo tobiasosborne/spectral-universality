@@ -209,3 +209,10 @@ reservations until registered. No independent review is claimed.
   inferring the rotated square just from rectangles and finite-size
   uniqueness, using size-dependent interactions of growing range.
   They do not settle fixed finite-range interactions.
+
+* [P8-MESH](mesh.md) uses P8-NET and P8-DEG. The cap Gram
+  matrix gives an exact minimax interpolation error for a
+  norm-bounded exterior functional. It yields matching lower
+  bounds on one nonaligned mesh and on the number of probes for
+  uniform prediction on a cap box. These lower bounds are for
+  the stated linear model, beyond the realizable CFT subclass.
