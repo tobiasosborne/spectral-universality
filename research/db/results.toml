@@ -1586,3 +1586,12 @@ scope = "Complex profiles on the positive half-line. Explicit spectral Stieltjes
 uses = ["P5-AENT"]
 inputs = ["P7-jumpData", "P5-weight", "P5-CCR"]
 file = "proofs/phase-07/jump.md"
+
+[P4-CHANNEL]
+label = "Charged multiplication"
+question = "Which finite charged measurements determine the represented algebra object?"
+status = "proposed"
+scope = "Specified finite neutral endomorphism category, irreducible inclusion, finite spanning field lists and oriented resolving arrows. Mixed complex products reconstruct the functor and multiplication, with a basis-free contraction option."
+uses = ["P4-ORBIT"]
+inputs = ["P4-localized", "P4-mixed", "P4-PR8"]
+file = "proofs/phase-04/channels.md"

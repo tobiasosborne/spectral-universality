@@ -101,6 +101,8 @@ and [sources](db/sources.toml). See [claims and dependencies](dag.md).
 | `P4-quasi` | $\mathfrak A$ | Quasilocal algebra of a specified vacuum net on a directed line or Minkowski patch with a fixed exterior relation |
 | `P5-gapPolynomial` | $Q_{\mathbf t}$ | Real polynomial with central binomial coefficients, fixing the large positive saddle in a higher Airy gap |
 | `P7-airyFrame` | $\Psi_w$ | Rank-two weighted Airy frame in the spectral variable, with a fixed determinant-one bare frame |
+| `P4-coupons` | $\mathcal F(x)$ | Local charged intertwiner space for a specified neutral endomorphism $x$ in a represented extension |
+| `P4-algebra` | $Q_{\rm ext}$ | Algebra object representing the charged field functor with the measured unit and ordered multiplication |
 
 ## edge
 
@@ -443,6 +445,12 @@ Use $s=-x$, $x>0$, $h(\lambda)=\exp(\sum_{j=1}^n(-1)^{j+1}t_j\lambda^{2j+1}/(2j+
 **Weighted Airy jump data** · $\Psi_w$, $L_{\mu,s}$, $\mathcal D_\mu(s,a)$
 
 For a bounded profile $w$ of bounded variation supported on the positive half-line, put $d\mu=w(r)dr$. In P7-JUMP use $D=\mathcal D_{\mu}(s,-a)$ and the continued Airy frame with upper-to-lower relation $\Psi_{w,+}=\Psi_{w,-}(I-2\pi i a w E_{12})$ on smooth pieces. The normalized determinant tends to one as $s\to+\infty$.
+
+## P4-mixed
+
+**Charged channel measurement** · $N(I)\subset B(I)$, $\mathfrak A$, $\mathcal F(x)$, $Q_{\rm ext}$
+
+Use $b\pi(x(a))=\pi(a)b$ for $b\in\mathcal F(x)$ and every neutral $a$. With normalized charged lists measure $b_{yj}b_{xi}\pi(t)b_{zk}^*$ for each resolving arrow $t:z\to xy$, using the common vacuum state and retaining the complex phase. The ordered product of the fields for $x,y$ is $b_{yj}b_{xi}$.
 
 ## ER
 
@@ -899,3 +907,9 @@ Solitonless admissible scattering data and a nondegenerate catastrophe. P7-NLS s
 [cft-anyons, Full conformal nets from chiral input and a local extension](https://github.com/tobiasosborne/cft-anyons/blob/6765e25b8c30acb3d1fc5a60ea1613c561e79c64/research/categorical-full.md#L17-L75) · Revision 6765e25, §1 equation (1), Proposition 2.2 equation (2), proof lines 94–99
 
 Context for the vacuum decomposition and two-interval index of a full local irreducible commutative Q-system extension over completely rational chiral inputs. Analytic high-temperature character asymptotics are a separate hypothesis.
+
+## P4-PR8
+
+[cft-anyons, Can the physical inclusion recover the fusion category itself?](https://github.com/tobiasosborne/cft-anyons/blob/6765e25b8c30acb3d1fc5a60ea1613c561e79c64/research/reconstruction/inclusion.md#L150-L217) · Revision 6765e25, §§4–5, D4 and D5
+
+The field-space orientation, proof under the additional D1–D3 inputs identifying the canonical algebra, and the right-module order. Abstract extensions need their own identification of the charged functor.

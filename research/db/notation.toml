@@ -374,3 +374,11 @@ type = 'Real polynomial with central binomial coefficients, fixing the large pos
 [P7-airyFrame]
 symbol = '\Psi_w'
 type = 'Rank-two weighted Airy frame in the spectral variable, with a fixed determinant-one bare frame'
+
+[P4-coupons]
+symbol = '\mathcal F(x)'
+type = 'Local charged intertwiner space for a specified neutral endomorphism $x$ in a represented extension'
+
+[P4-algebra]
+symbol = 'Q_{\rm ext}'
+type = 'Algebra object representing the charged field functor with the measured unit and ordered multiplication'

@@ -252,3 +252,10 @@ sequential limits first, then test the candidate. Their existence,
 the Weyl scheme, and all open estimates remain explicit. Replacing
 positive divisors preserves closed limits by sphere comparisons, with
 no assertion about stability of an open factorization gauge.
+
+[P4-CHANNEL](channels.md) gives the finite categorical measurement
+scheme when a neutral fusion category of localized endomorphisms is
+identified. Equations (45)–(48) require spanning charged lists,
+two-field Gram data and the complex ordered trivalent contractions
+with the neutral arrow. They determine the algebra object in the
+same orientation as PR8 §4. P4-ORBIT handles the basis-free option.

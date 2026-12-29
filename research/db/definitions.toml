@@ -282,3 +282,8 @@ statement = '''Use $s=-x$, $x>0$, $h(\lambda)=\exp(\sum_{j=1}^n(-1)^{j+1}t_j\lam
 term = "Weighted Airy jump data"
 symbols = ["P7-airyFrame", "P5-operator", "P5-det"]
 statement = '''For a bounded profile $w$ of bounded variation supported on the positive half-line, put $d\mu=w(r)dr$. In P7-JUMP use $D=\mathcal D_{\mu}(s,-a)$ and the continued Airy frame with upper-to-lower relation $\Psi_{w,+}=\Psi_{w,-}(I-2\pi i a w E_{12})$ on smooth pieces. The normalized determinant tends to one as $s\to+\infty$.'''
+
+[P4-mixed]
+term = "Charged channel measurement"
+symbols = ["P4-subnet", "P4-quasi", "P4-coupons", "P4-algebra"]
+statement = '''Use $b\pi(x(a))=\pi(a)b$ for $b\in\mathcal F(x)$ and every neutral $a$. With normalized charged lists measure $b_{yj}b_{xi}\pi(t)b_{zk}^*$ for each resolving arrow $t:z\to xy$, using the common vacuum state and retaining the complex phase. The ordered product of the fields for $x,y$ is $b_{yj}b_{xi}$.'''

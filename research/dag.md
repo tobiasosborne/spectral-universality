@@ -86,6 +86,8 @@ flowchart LR
   P4-HEAT --> P4-PROJECT
   P8-ORBIT["P8-ORBIT · Stable tensor orbits<br/>proposed"]
   P4-ORBIT --> P8-ORBIT
+  P4-CHANNEL["P4-CHANNEL · Charged multiplication<br/>proposed"]
+  P4-ORBIT --> P4-CHANNEL
   P5-PII["P5-PII · Painlevé pole inverse<br/>proposed"]
   P5-POLAR --> P5-PII
   P5-DIV --> P5-PII
@@ -1064,6 +1066,14 @@ Arbitrary typed collared scalar data. Recover all projected matchings by finite 
 Uniform separation by explicit finite degree and precision, including a rational search and bit bounds. The single unitary gauge applies to all vertices at once. No freeness or generic-rank hypothesis.
 
 [P4-ORBIT](#p4-orbit) · [P4-diagrams](glossary.md#p4-diagrams) · [P4-SW](glossary.md#p4-sw) · [P8-orbitBall](glossary.md#p8-orbitball)
+
+## P4-CHANNEL
+
+**Proposed** · [Which finite charged measurements determine the represented algebra object?](proofs/phase-04/channels.md)
+
+Specified finite neutral endomorphism category, irreducible inclusion, finite spanning field lists and oriented resolving arrows. Mixed complex products reconstruct the functor and multiplication, with a basis-free contraction option.
+
+[P4-ORBIT](#p4-orbit) · [P4-localized](glossary.md#p4-localized) · [P4-mixed](glossary.md#p4-mixed) · [P4-PR8](glossary.md#p4-pr8)
 
 ## P5-PII
 

@@ -454,3 +454,9 @@ title = "cft-anyons, Full conformal nets from chiral input and a local extension
 url = "https://github.com/tobiasosborne/cft-anyons/blob/6765e25b8c30acb3d1fc5a60ea1613c561e79c64/research/categorical-full.md#L17-L75"
 locator = "Revision 6765e25, §1 equation (1), Proposition 2.2 equation (2), proof lines 94–99"
 scope = '''Context for the vacuum decomposition and two-interval index of a full local irreducible commutative Q-system extension over completely rational chiral inputs. Analytic high-temperature character asymptotics are a separate hypothesis.'''
+
+[P4-PR8]
+title = "cft-anyons, Can the physical inclusion recover the fusion category itself?"
+url = "https://github.com/tobiasosborne/cft-anyons/blob/6765e25b8c30acb3d1fc5a60ea1613c561e79c64/research/reconstruction/inclusion.md#L150-L217"
+locator = "Revision 6765e25, §§4–5, D4 and D5"
+scope = '''The field-space orientation, proof under the additional D1–D3 inputs identifying the canonical algebra, and the right-module order. Abstract extensions need their own identification of the charged functor.'''
