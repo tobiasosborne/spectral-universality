@@ -839,3 +839,12 @@ scope = "Meromorphic solutions for arbitrary parameter at a regular base time. S
 uses = ["P5-PII", "P5-SECTOR", "P5-LEVELT"]
 inputs = ["P5-painleveData", "P5-sectorData", "P5-regularData", "P5-LW"]
 file = "proofs/phase-05/flaschka-newell.md"
+
+[P1-LIFT]
+label = "Unramified normalization"
+question = "When do the local factors and metric anomaly cancel on a lift?"
+status = "proposed"
+scope = "P1-SEW on a common list gives P3-LIFT with explicit errors. Balancing all ordered cycle counts is necessary even against ancillary qubit bond ground states and characterizes unramified towers in this scope."
+uses = ["P1-SEW","P1-FRAME","P3-LIFT"]
+inputs = ["replica","P1-cycle","P1-exterior","P4-frame"]
+file = "proofs/phase-01/lifts.md"

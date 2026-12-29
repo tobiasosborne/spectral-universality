@@ -197,6 +197,10 @@ flowchart LR
   P3-COLLAR --> P1-RP
   P4-CLOSED --> P1-RP
   P4-RP --> P1-RP
+  P1-LIFT["P1-LIFT · Unramified normalization<br/>proposed"]
+  P1-SEW --> P1-LIFT
+  P1-FRAME --> P1-LIFT
+  P3-LIFT --> P1-LIFT
   P7-PAIR["P7-PAIR · XXZ pair correction<br/>proposed"]
   P7-EDGE --> P7-PAIR
   P7-TRUNC --> P7-PAIR
@@ -927,6 +931,14 @@ Standard Euclidean collars in the smooth scalar Weyl class. Recover the antiunit
 Positive common cycle factors and the local smooth Weyl conversion, finite compatible closed limits and smooth Cauchy tests at lengths 1, 2, 4. Simultaneous seam approximation gives all neutral reflection tests without assuming continuum Hilbert sewing.
 
 [P1-CAL](#p1-cal) · [P3-TRIPLE](#p3-triple) · [P3-NET](#p3-net) · [P3-COLLAR](#p3-collar) · [P4-CLOSED](#p4-closed) · [P4-RP](#p4-rp) · [replica](glossary.md#replica) · [P1-exterior](glossary.md#p1-exterior) · [P4-frame](glossary.md#p4-frame) · [P4-positive](glossary.md#p4-positive) · [P4-collared](glossary.md#p4-collared)
+
+## P1-LIFT
+
+**Proposed** · [When do the local factors and metric anomaly cancel on a lift?](proofs/phase-01/lifts.md)
+
+P1-SEW on a common list gives P3-LIFT with explicit errors. Balancing all ordered cycle counts is necessary even against ancillary qubit bond ground states and characterizes unramified towers in this scope.
+
+[P1-SEW](#p1-sew) · [P1-FRAME](#p1-frame) · [P3-LIFT](#p3-lift) · [replica](glossary.md#replica) · [P1-cycle](glossary.md#p1-cycle) · [P1-exterior](glossary.md#p1-exterior) · [P4-frame](glossary.md#p4-frame)
 
 ## P7-PAIR
 

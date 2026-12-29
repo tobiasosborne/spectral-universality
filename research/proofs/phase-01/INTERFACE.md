@@ -131,3 +131,11 @@ including fixed points. The replica order is unbounded across probes.
    No reconstruction premise is fed back into steps 1–3.
 
 No local observable, defect or extra boundary space is inferred.
+
+## Lift and calibration handoff
+
+- **[P1-LIFT](lifts.md)** gives the dictionary to P3-LIFT, explicit
+  normalized quotient errors and exact cancellation on unbranched
+  towers. Independent gapped qubit bonds test necessity for all
+  ordered nontrivial cycle counts. Imports P1-SEW, P1-FRAME and
+  P3-LIFT. Equal local counts do not supply metric conversion.
