@@ -43,3 +43,15 @@ collisions and construction of non-Gaussian families. Quantitative statements
 will retain dependence on local errors, sewing norms and denominators.
 No identification of a particular chain follows just from its energy
 spectrum. The open baseline rows and the frozen record stay unchanged.
+
+## Live handoff
+
+The accepted convention for this work is the [III marking](../phase-03/INTERFACE.md)
+with ket above the ordered real line and the [IV frames](../phase-04/INTERFACE.md)
+with scalar curvature in the Weyl law. We keep the projection, local
+coordinates and artificial boundary labels until cancellation. For VIII
+a finite list will use a common lower bound for the four-sheet denominator.
+
+- [P1-LOCAL](local.md) gives exact junction operators and (3), a normalized
+  error bound. Inputs are a single-copy vector and mixed traces at one
+  pair of ends at a time. No import. It still needs a continuum identification.

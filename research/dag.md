@@ -153,6 +153,14 @@ Trace-norm alignment modulo charge-preserving isometries. Counting even with one
 
 [charge](glossary.md#charge) · [P7-product](glossary.md#p7-product) · [P7-Ai](glossary.md#p7-ai) · [KR](glossary.md#kr) · [BC](glossary.md#bc)
 
+## P1-LOCAL
+
+**Proposed** · [Which single-copy and one-junction tests control a renormalized overlap?](proofs/phase-01/local.md)
+
+Exact contraction, bounded weak operator convergence and additive error (3) for fixed words on spin tensor products. No continuum identification.
+
+[replica](glossary.md#replica) · [P1-cycle](glossary.md#p1-cycle)
+
 ## T1
 
 **Open** · [Do all the thermal moment limits hold for a specified critical family?](2026-12-29/replicas.tex)

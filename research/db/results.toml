@@ -191,3 +191,12 @@ scope = "Positive type with diagonal normalization and disjoint multiplication. 
 uses = ["P6-ARC"]
 inputs = ["replica", "P6-OK", "P6-NER"]
 file = "proofs/phase-06/separable.md"
+
+[P1-LOCAL]
+label = "Local cycle tests"
+question = "Which single-copy and one-junction tests control a renormalized overlap?"
+status = "proposed"
+scope = "Exact contraction, bounded weak operator convergence and additive error (3) for fixed words on spin tensor products. No continuum identification."
+uses = []
+inputs = ["replica","P1-cycle"]
+file = "proofs/phase-01/local.md"

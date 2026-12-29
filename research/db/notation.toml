@@ -118,3 +118,11 @@ type = 'Real logarithmic Weyl multiplier for a smooth surface metric $h$ and a r
 [P7-state]
 symbol = 'R(K)'
 type = 'Gauge-invariant fermionic independent occupation density operator with one-particle covariance $K$'
+
+[P1-end]
+symbol = 'J_{p,\ell}'
+type = 'Scaled operator on the $\ell$th tensor power of an auxiliary Hilbert space at the junction $p$'
+
+[P1-scale]
+symbol = 'L_w'
+type = 'Positive product of local normalizations for the word $w$, using the common microscopic cutoff'

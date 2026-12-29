@@ -37,6 +37,8 @@ and [sources](db/sources.toml). See [claims and dependencies](dag.md).
 | `P4-scalar` | $\mathcal Z$ | Complex amplitude of a compact oriented closed smooth metric surface, with one on the empty surface |
 | `P4-weyl` | $L_h(u)$ | Real logarithmic Weyl multiplier for a smooth surface metric $h$ and a real smooth exponent $u$ |
 | `P7-state` | $R(K)$ | Gauge-invariant fermionic independent occupation density operator with one-particle covariance $K$ |
+| `P1-end` | $J_{p,\ell}$ | Scaled operator on the $\ell$th tensor power of an auxiliary Hilbert space at the junction $p$ |
+| `P1-scale` | $L_w$ | Positive product of local normalizations for the word $w$, using the common microscopic cutoff |
 
 ## edge
 
@@ -121,6 +123,12 @@ Use unit round sphere value one, flat unit-area torus and curvature $-1$ in genu
 **Independent occupation state** · $R(K)$, $Z_n(\zeta)$
 
 For a positive trace-class contraction $K$ take the density operator diagonal in its exterior occupation basis with independent Bernoulli probabilities given by the eigenvalues of $K$. Use total particle number as charge, including the empty occupation of charge zero.
+
+## P1-cycle
+
+**Junction cycle test** · $J_{p,\ell}$, $L_w$, $\sigma_A,\sigma_B,\sigma_C$, $W$
+
+At the ordered junction $p$ let $E_p$ map an auxiliary leg into the two adjacent ends of the previous and next arcs. For each cycle of length $\ell$ of $\sigma_{\rm prev}^{-1}\sigma_{\rm next}$ use $J_{p,\ell}=(E_p^{\otimes\ell})^*P_\ell E_p^{\otimes\ell}/\lambda_{p,\ell}$, with positive $\lambda$ and next-arc output $t$ reading input $t+1$ cyclically. The product over junctions and cycles of $\lambda_{p,\ell}/\lambda_{p,1}^{\ell}$ is $L_w$.
 
 ## ER
 
