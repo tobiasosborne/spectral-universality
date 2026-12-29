@@ -24,6 +24,7 @@ flowchart LR
   P8-COUNT["P8-COUNT · Certified counts<br/>proposed"]
   P5-GL["P5-GL · Moving endpoint inverse<br/>proposed"]
   P4-HEAT["P4-HEAT · Integral heat spectrum<br/>proposed"]
+  P4-ORBIT["P4-ORBIT · Tensor realization<br/>proposed"]
   P2-R["P2-R · Sparse positive moments<br/>proposed"]
   R1 --> P2-R
   P8-RAW["P8-RAW · Shot and size costs<br/>proposed"]
@@ -102,6 +103,10 @@ flowchart LR
   P6-EXT["P6-EXT · Partial realization<br/>proposed"]
   P6-NET --> P6-EXT
   P6-CONE --> P6-EXT
+  P4-SEW["P4-SEW · Sewing construction<br/>proposed"]
+  P4-HEAT --> P4-SEW
+  P4-PROJECT --> P4-SEW
+  P4-ORBIT --> P4-SEW
   P1-SEW["P1-SEW · Microscopic sewing<br/>proposed"]
   P1-LOCAL --> P1-SEW
   P1-RADIAL --> P1-SEW
@@ -576,6 +581,14 @@ Conditional on McNamara–Wang v1, calibrated values and the full reflection tes
 Countable polynomial and positive-collar observations at a fixed signed spectrum. A finite polynomial hierarchy is exact with grade preparation bounds. Without bounds use an infinite branch, with no claimed decision rate.
 
 [P6-NET](#p6-net) · [P6-CONE](#p6-cone) · [P6-cylinder](glossary.md#p6-cylinder) · [P2-trace](glossary.md#p2-trace)
+
+## P4-SEW
+
+**Proposed** · [Do collared scalar data admit a unique nondegenerate unitary sewing representation?](proofs/phase-04/sewing.md)
+
+Independent construction for any set of bosonic boundary types, all ordered gluings and adjoints, finite positive heat loops or zero spaces, and arbitrary positive collars. No local net output at this step.
+
+[P4-HEAT](#p4-heat) · [P4-PROJECT](#p4-project) · [P4-ORBIT](#p4-orbit) · [P4-collared](glossary.md#p4-collared) · [P4-representation](glossary.md#p4-representation)
 
 ## P1-SEW
 

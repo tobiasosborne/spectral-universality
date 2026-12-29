@@ -63,6 +63,7 @@ and [sources](db/sources.toml). See [claims and dependencies](dag.md).
 | `P7-length` | $\ell_t$ | XXZ front length $(2t)^{1/3}$ in lattice units |
 | `P4-tensor` | $T_v$ | Complex tensor at a labelled vertex with ordered positive and dual finite-dimensional ports |
 | `P4-basis` | $K_{\rm bas}$ | Product of unitary basis groups, one group per specified colour, with the dual action on negative ports |
+| `P4-space` | $\mathcal H_b$ | Reconstructed separable Hilbert space of a connected boundary type $b$ with its chosen positive cylinder lengths |
 
 ## edge
 
@@ -243,6 +244,12 @@ For the XXZ wall take $\ell=\ell_t$, $h=\ell^{-1/2}$, $\kappa>0$, $\Delta=\kappa
 **Complete coloured contractions** · $T_v$, $K_{\rm bas}$
 
 Match any positive and negative ports of the same colour, including self-gluings and all permutations, of finitely many labelled tensors and their formal reflections. Evaluation pairs vectors with duals and uses the prescribed positive integer dimension on a bare loop. Reflected closures of open diagrams pair all like-labelled free ports. Equivalence is by one simultaneous element of the product of basis groups.
+
+## P4-representation
+
+**Unitary sewing representation** · $\mathcal H_b$, $C_t$, $T_v$, $E,d_E$
+
+Assign Hilbert tensor products to ordered boundary lists and trace-class maps to actual collared pieces. Preserve adjoints, disjoint products, permutations and all allowed partial and closed matchings, including self-gluing by ordinary trace. Positive cylinders converge strongly to identity at zero. Equivalence uses one unitary per type, its tensor products on lists and identity on the empty list, intertwining every piece.
 
 ## ER
 

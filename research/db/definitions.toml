@@ -147,3 +147,8 @@ statement = '''For the XXZ wall take $\ell=\ell_t$, $h=\ell^{-1/2}$, $\kappa>0$,
 term = "Complete coloured contractions"
 symbols = ["P4-tensor", "P4-basis"]
 statement = '''Match any positive and negative ports of the same colour, including self-gluings and all permutations, of finitely many labelled tensors and their formal reflections. Evaluation pairs vectors with duals and uses the prescribed positive integer dimension on a bare loop. Reflected closures of open diagrams pair all like-labelled free ports. Equivalence is by one simultaneous element of the product of basis groups.'''
+
+[P4-representation]
+term = "Unitary sewing representation"
+symbols = ["P4-space", "P4-cylinder", "P4-tensor", "P4-energy"]
+statement = '''Assign Hilbert tensor products to ordered boundary lists and trace-class maps to actual collared pieces. Preserve adjoints, disjoint products, permutations and all allowed partial and closed matchings, including self-gluing by ordinary trace. Positive cylinders converge strongly to identity at zero. Equivalence uses one unitary per type, its tensor products on lists and identity on the empty list, intertwining every piece.'''

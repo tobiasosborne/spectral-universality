@@ -107,3 +107,11 @@ multiplicativity, conjugation and all open-diagram reflection matrices,
 including bare wires. No preassigned tensor realization. General vertex
 and colour sets are allowed. The output is one simultaneous unitary orbit,
 with no rate or canonical basis.
+
+[P4-SEW](sewing.md) imports P4-HEAT, P4-PROJECT and P4-ORBIT. It
+constructs one nondegenerate Hilbert sewing representation of the
+collared data, with all labelled contractions and simultaneous unitary
+equivalence, independently of MW. Equation (6) controls entries and
+therefore trace norms. It applies also to *supplied* extra bosonic
+boundary types and vertices when their complete mixed table satisfies
+the same tests.

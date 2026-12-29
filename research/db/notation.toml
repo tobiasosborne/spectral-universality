@@ -222,3 +222,7 @@ type = 'Complex tensor at a labelled vertex with ordered positive and dual finit
 [P4-basis]
 symbol = 'K_{\rm bas}'
 type = 'Product of unitary basis groups, one group per specified colour, with the dual action on negative ports'
+
+[P4-space]
+symbol = '\mathcal H_b'
+type = 'Reconstructed separable Hilbert space of a connected boundary type $b$ with its chosen positive cylinder lengths'

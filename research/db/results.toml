@@ -533,3 +533,12 @@ scope = '''Exact cyclotomic divisibility criterion with fixed or arbitrary total
 uses = ["P2-R"]
 inputs = ["P2-trace", "P2-sample"]
 file = "proofs/phase-02/angles.md"
+
+[P4-SEW]
+label = "Sewing construction"
+question = "Do collared scalar data admit a unique nondegenerate unitary sewing representation?"
+status = "proposed"
+scope = "Independent construction for any set of bosonic boundary types, all ordered gluings and adjoints, finite positive heat loops or zero spaces, and arbitrary positive collars. No local net output at this step."
+uses = ["P4-HEAT", "P4-PROJECT", "P4-ORBIT"]
+inputs = ["P4-collared", "P4-representation"]
+file = "proofs/phase-04/sewing.md"
