@@ -84,3 +84,4 @@ result imports. Consult the proof for the other hypotheses.
 | [P3-TRIPLE](triples.md) | None | I, II, VI, VII · Oriented equivalence, all germs, deck and marking counts, canonicalization, conjugation, finite separation in the stable dimension range |
 | [P3-TORUS](torus.md) | P3-TRIPLE | I, II, VII, VIII · All three Euclidean rows. Equation (1) gives the word. Steps 5–7 give weights, periods and reflection |
 | [P3-LIFT](lifts.md) | P3-TRIPLE | I, IV, VI, VII · All lifts with specified target, sector and circle returns, multiplicity (3), conditional common factors and errors (1)–(4) |
+| [P3-HECKE](hecke.md) | P3-TORUS, P3-LIFT | I, II, VII, VIII · Conditional H1 with the full convolution, exact cyclic inversion and scale, square predictions and spin filters |

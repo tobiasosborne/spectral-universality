@@ -50,6 +50,9 @@ flowchart LR
   S1 --> S2
   U1["U1 · Reconstruction<br/>open"]
   B1 --> U1
+  P3-HECKE["P3-HECKE · Torus transfer<br/>proposed"]
+  P3-TORUS --> P3-HECKE
+  P3-LIFT --> P3-HECKE
   P5-TILT["P5-TILT · Airy trace inverse<br/>proposed"]
   P5-AENT --> P5-TILT
   P4-MW["P4-MW · Functorial application<br/>proposed"]
@@ -328,6 +331,14 @@ Pass from exact limits to certified resolution at fixed dimension cutoff with sp
 Reconstruction up to equivalence in the specified bosonic class. Establish the axioms for the recovered family of amplitudes.
 
 [B1](#b1) · [circle](glossary.md#circle) · [MW](glossary.md#mw)
+
+## P3-HECKE
+
+**Proposed** · [What is the full Hecke law with replica denominators?](proofs/phase-03/hecke.md)
+
+All positive indices and weight-zero scalar functions, exact flags, cyclic inversion and repeated sublattices. Fixed-word sewing gives the normalized H1 implication, square calibration, homothety predictions and spin filters.
+
+[P3-TORUS](#p3-torus) · [P3-LIFT](#p3-lift) · [P3-periods](glossary.md#p3-periods) · [P4-frame](glossary.md#p4-frame) · [P2-trace](glossary.md#p2-trace) · [circle](glossary.md#circle) · [HK](glossary.md#hk)
 
 ## P5-TILT
 

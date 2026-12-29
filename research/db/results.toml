@@ -317,3 +317,12 @@ scope = '''The rank is controlled by mean differentials on equal-energy blocks. 
 uses = []
 inputs = ["P2-trace"]
 file = "proofs/phase-02/jacobian.md"
+
+[P3-HECKE]
+label = "Torus transfer"
+question = "What is the full Hecke law with replica denominators?"
+status = "proposed"
+scope = '''All positive indices and weight-zero scalar functions, exact flags, cyclic inversion and repeated sublattices. Fixed-word sewing gives the normalized H1 implication, square calibration, homothety predictions and spin filters.'''
+uses = ["P3-TORUS","P3-LIFT"]
+inputs = ["P3-periods","P4-frame","P2-trace","circle","HK"]
+file = "proofs/phase-03/hecke.md"
