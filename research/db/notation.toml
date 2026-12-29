@@ -194,3 +194,7 @@ type = 'Grade-resolved scalar two-insertion vacuum kernel with the first label r
 [P6-triple]
 symbol = 'N^x_{pq}(a,b)'
 type = 'Three-insertion vacuum coefficient with independent joint grades on the two intermediate cylinders'
+
+[P3-teich]
+symbol = 'd_{\rm T}'
+type = 'Teichmüller distance of oriented conformal surfaces with specified markings'

@@ -362,3 +362,12 @@ scope = "Necessary and sufficient for generated cylinder nets with locally spann
 uses = ["P6-CONE"]
 inputs = ["P2-trace", "P6-cylinder"]
 file = "proofs/phase-06/net.md"
+
+[P3-TNET]
+label = "Torus degree"
+question = "How many square-lift copies suffice near a torus cusp?"
+status = "proposed"
+scope = '''Explicit rounding and matching worst order of the minimum index in every height band from Y to 2Y with Y at least one, in marked or unmarked conformal distance. Lower bound restricted to the square family.'''
+uses = ["P3-TORUS"]
+inputs = ["P3-periods","P3-distance"]
+file = "proofs/phase-03/torus-cost.md"

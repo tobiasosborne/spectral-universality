@@ -56,6 +56,7 @@ and [sources](db/sources.toml). See [claims and dependencies](dag.md).
 | `P5-tail` | $R_s(x,y)$ | Resolvent kernel of a trace-class compression to the right of a moving endpoint, in unshifted coordinates |
 | `P6-pair` | $M_p(a,b)$ | Grade-resolved scalar two-insertion vacuum kernel with the first label reflected |
 | `P6-triple` | $N^x_{pq}(a,b)$ | Three-insertion vacuum coefficient with independent joint grades on the two intermediate cylinders |
+| `P3-teich` | $d_{\rm T}$ | Teichmüller distance of oriented conformal surfaces with specified markings |
 
 ## edge
 
@@ -200,6 +201,12 @@ For a scalar complex symmetric kernel $F$ let $F_s$ be its compression to $L^2([
 **Polarized cylinder data** · $M_p(a,b)$, $N^x_{pq}(a,b)$, $\Delta_\alpha$, $s$, $g_{\alpha,s}$, $\kappa,\lambda$
 
 Use a countable adjoint- and rational-rotation-labelled set of contractive insertions with compact diamond supports on the cylinder of circumference $2\pi$. A grade $p=(\Delta_\alpha,s)$ has multiplicity $g_{\alpha,s}$. Each intervening collar gives the factor $e^{-t\Delta_\alpha+i\theta s}$ after vacuum subtraction. The first label in a kernel is reflected and conjugate linear. The pair and triple numbers are prospective coefficients before any local representation is given.
+
+## P3-distance
+
+**Marked conformal distance** · $d_{\rm T}$
+
+For two conformal structures on one oriented compact topological surface with the same finite ordered set of distinct points, take $d_{\rm T}=\tfrac12\inf_F\log K(F)$ over orientation-preserving quasiconformal homeomorphisms in the given marking class relative to the points. $K$ is the essential supremum of the ratio of larger to smaller infinitesimal stretch. Forgetting the marking takes the infimum over admissible changes of marking.
 
 ## ER
 

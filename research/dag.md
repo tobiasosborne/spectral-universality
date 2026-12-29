@@ -57,6 +57,8 @@ flowchart LR
   P2-F["P2-F · Finite replica obstruction<br/>proposed"]
   P2-J --> P2-F
   P2-C --> P2-F
+  P3-TNET["P3-TNET · Torus degree<br/>proposed"]
+  P3-TORUS --> P3-TNET
   P3-HECKE["P3-HECKE · Torus transfer<br/>proposed"]
   P3-TORUS --> P3-HECKE
   P3-LIFT --> P3-HECKE
@@ -370,6 +372,14 @@ Reconstruction up to equivalence in the specified bosonic class. Establish the a
 For D compact bosons the generic local smooth real query count is D squared. Fewer smooth answers fail even adaptively. Across unbounded D, a fixed finite set of calibrated closed-surface data fails. No assumption about finite-size corrections.
 
 [P2-J](#p2-j) · [P2-C](#p2-c) · [P2-trace](glossary.md#p2-trace) · [P2-sample](glossary.md#p2-sample) · [P2-Nar](glossary.md#p2-nar) · [replica](glossary.md#replica)
+
+## P3-TNET
+
+**Proposed** · [How many square-lift copies suffice near a torus cusp?](proofs/phase-03/torus-cost.md)
+
+Explicit rounding and matching worst order of the minimum index in every height band from Y to 2Y with Y at least one, in marked or unmarked conformal distance. Lower bound restricted to the square family.
+
+[P3-TORUS](#p3-torus) · [P3-periods](glossary.md#p3-periods) · [P3-distance](glossary.md#p3-distance)
 
 ## P3-HECKE
 

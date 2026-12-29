@@ -117,3 +117,8 @@ statement = '''For a scalar complex symmetric kernel $F$ let $F_s$ be its compre
 term = "Polarized cylinder data"
 symbols = ["P6-pair", "P6-triple", "dimension", "P2-spin", "P2-joint", "P2-offsets"]
 statement = '''Use a countable adjoint- and rational-rotation-labelled set of contractive insertions with compact diamond supports on the cylinder of circumference $2\pi$. A grade $p=(\Delta_\alpha,s)$ has multiplicity $g_{\alpha,s}$. Each intervening collar gives the factor $e^{-t\Delta_\alpha+i\theta s}$ after vacuum subtraction. The first label in a kernel is reflected and conjugate linear. The pair and triple numbers are prospective coefficients before any local representation is given.'''
+
+[P3-distance]
+term = "Marked conformal distance"
+symbols = ["P3-teich"]
+statement = '''For two conformal structures on one oriented compact topological surface with the same finite ordered set of distinct points, take $d_{\rm T}=\tfrac12\inf_F\log K(F)$ over orientation-preserving quasiconformal homeomorphisms in the given marking class relative to the points. $K$ is the essential supremum of the ratio of larger to smaller infinitesimal stretch. Forgetting the marking takes the infimum over admissible changes of marking.'''
