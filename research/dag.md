@@ -167,6 +167,10 @@ flowchart LR
   P5-POLAR --> P5-LOC
   P5-PII --> P5-LOC
   P5-PIV --> P5-LOC
+  P6-CUT["P6-CUT · Transport on supports<br/>proposed"]
+  P6-PATH --> P6-CUT
+  P6-FIVE --> P6-CUT
+  P6-GAP --> P6-CUT
   P2-Q["P2-Q · Two twists per height<br/>proposed"]
   P2-A --> P2-Q
   P2-R --> P2-Q
@@ -996,6 +1000,14 @@ Integrated count inequalities from contact orders in I, II and IV with possibly 
 Necessary and sufficient finite jet tests at every site of an infinite separated set for I, II and IV. In II no sign list, parameter or prior square-root test is required. Each coefficient still uses a full convergent sum.
 
 [P5-POLAR](#p5-polar) · [P5-PII](#p5-pii) · [P5-PIV](#p5-piv) · [P5-polarData](glossary.md#p5-polardata) · [P5-painleveData](glossary.md#p5-painlevedata)
+
+## P6-CUT
+
+**Proposed** · [Does a limiting three-pair state retain the fusion associator?](proofs/phase-06/cut.md)
+
+Neutral regular paths of any fixed unitary fusion category. A norm pair limit or the five-block conditions yield natural unitary spectator actions and their joint-support identity (25), also for countable Schmidt rank.
+
+[P6-PATH](#p6-path) · [P6-FIVE](#p6-five) · [P6-GAP](#p6-gap) · [P6-paths](glossary.md#p6-paths)
 
 ## P2-Q
 

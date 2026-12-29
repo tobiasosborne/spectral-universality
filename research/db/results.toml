@@ -1028,3 +1028,12 @@ scope = "Terminating real-algebraic decision and recovery algorithms. Optimal de
 uses = ["P8-ORBIT","P8-WIND","P8-RAW"]
 inputs = ["P4-diagrams","P8-orbitBall"]
 file = "proofs/phase-08/degree.md"
+
+[P6-CUT]
+label = "Transport on supports"
+question = "Does a limiting three-pair state retain the fusion associator?"
+status = "proposed"
+scope = "Neutral regular paths of any fixed unitary fusion category. A norm pair limit or the five-block conditions yield natural unitary spectator actions and their joint-support identity (25), also for countable Schmidt rank."
+uses = ["P6-PATH", "P6-FIVE", "P6-GAP"]
+inputs = ["P6-paths"]
+file = "proofs/phase-06/cut.md"

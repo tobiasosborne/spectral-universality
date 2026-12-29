@@ -185,3 +185,9 @@ conventions only.
   unit balls. Its sole import is P6-PATH. This is the closed regular
   path space, with its own energy subtraction. It does not impose
   the joint puncture tests of PR1.
+
+* [P6-CUT](cut.md) takes a neutral path sequence with a norm limit
+  made of three independent pairs, or the state input to P6-GAP.
+  The left spectator actions of P6-PATH survive on the limiting supports
+  as **unitary** maps. Inserting the intermediate pair gives (25), with
+  the full tensor coherence. No limiting local dynamics is assumed.
