@@ -1784,3 +1784,12 @@ scope = '''Two integral-period trial cochains give exact enclosures by the deter
 uses = ["P3-TRIPLE"]
 inputs = ["replica", "P3-relative", "P4-UNIF"]
 file = "proofs/phase-02/period-bounds.md"
+
+[P4-HEIGHT]
+label = "Height marking"
+question = "Can a finite unit-sector projection identify the height-net inclusion in a common scaling limit?"
+status = "proposed"
+scope = "Coherent path projection, total preparations with mixed Gram limits, an idempotence test and the Haag-dual compression argument. Requires a common comparison on the enlarged theory."
+uses = ["P6-PATH", "P4-PROJECTION"]
+inputs = ["P4-expected", "P6-PR1", "P4-PR8"]
+file = "proofs/phase-04/height-mark.md"

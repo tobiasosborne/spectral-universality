@@ -280,3 +280,10 @@ invertible versus three representation types of modules. A second
 example fixes even the equivariant graded object and changes a
 rephasing-invariant product. These are categorical statements with
 their respective equivalences, not existence of particular spin nets.
+
+[P4-HEIGHT](height-mark.md) implements the P4-PROJECTION mark on the
+closed path carrier of P6-PATH. The unit summand is a coherent
+projection across heights, not a histogram of the incoming height.
+Equation (53) checks for loss in a limit of projected Gram entries.
+Haag duality on the smaller vacuum gives the required expectation
+under the stated common comparison.

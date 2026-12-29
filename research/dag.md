@@ -104,6 +104,9 @@ flowchart LR
   R1 --> P6-GAP
   P6-SPIN["P6-SPIN · Fixed spin penalty<br/>proposed"]
   P6-PATH --> P6-SPIN
+  P4-HEIGHT["P4-HEIGHT · Height marking<br/>proposed"]
+  P6-PATH --> P4-HEIGHT
+  P4-PROJECTION --> P4-HEIGHT
   P6-CHIRAL["P6-CHIRAL · Chiral scalar test<br/>proposed"]
   P6-SCALAR --> P6-CHIRAL
   P2-A["P2-A · Rational twist kernel<br/>proposed"]
@@ -1221,6 +1224,14 @@ Bounded finite-range spin rings with unique ground line and uniform gap, or the 
 Every unitary fusion category, generating site with vacancy and fixed endpoint-preserving Hermitian interaction. Exact legal sector, gap per mismatch, heat comparison and interval compression at the same size.
 
 [P6-PATH](#p6-path) · [P6-paths](glossary.md#p6-paths) · [P6-PR44](glossary.md#p6-pr44)
+
+## P4-HEIGHT
+
+**Proposed** · [Can a finite unit-sector projection identify the height-net inclusion in a common scaling limit?](proofs/phase-04/height-mark.md)
+
+Coherent path projection, total preparations with mixed Gram limits, an idempotence test and the Haag-dual compression argument. Requires a common comparison on the enlarged theory.
+
+[P6-PATH](#p6-path) · [P4-PROJECTION](#p4-projection) · [P4-expected](glossary.md#p4-expected) · [P6-PR1](glossary.md#p6-pr1) · [P4-PR8](glossary.md#p4-pr8)
 
 ## P6-CHIRAL
 
