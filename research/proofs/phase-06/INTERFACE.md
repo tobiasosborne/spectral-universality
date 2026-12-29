@@ -199,3 +199,12 @@ conventions only.
   gapped neutral ground on the **whole closed height ring** whenever
   the category lacks a fiber functor. The physical gap is unscaled.
   This is compatible with PR0 and does not resolve its critical estimates.
+
+* **[P6-GAPPED](pair-model.md)** closes the converse of P6-FIBER.
+  For every unitary fusion category there is a finite coherence test.
+  It is equivalent to existence of a unique uniformly gapped neutral
+  ground model on closed heights and constructs a fixed, commuting,
+  range-two word interaction on success. A twisted pointed category
+  shows why testing only integer dimensions would fail. This result
+  settles a **gapped** question. It supplies neither the critical gap
+  scale and joint punctures of PR0 nor the chiral net of UR0.

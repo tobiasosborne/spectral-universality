@@ -1172,3 +1172,12 @@ scope = "Normal unital completely positive maps on marked type I spaces. Exact s
 uses = ["P7-CALC", "P6-COLLAR"]
 inputs = ["P7-marked", "P4-collared"]
 file = "proofs/phase-07/channels.md"
+
+[P6-GAPPED]
+label = "Gapped realization"
+question = "Which categories admit a fixed gapped neutral model on the whole closed height ring?"
+status = "proposed"
+scope = "For all unitary fusion categories, existence is equivalent to unitary fiber coherence, a finite algebraic test. Gives a range-two commuting word projector on success and an integral counterexample. No critical or joint-puncture claim."
+uses = ["P6-FIBER", "P6-PATH"]
+inputs = ["P6-paths", "P6-functor"]
+file = "proofs/phase-06/pair-model.md"

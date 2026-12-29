@@ -290,6 +290,9 @@ flowchart LR
   P4-CIRCLE --> P6-COLLAR
   P6-NET --> P6-COLLAR
   P6-CONE --> P6-COLLAR
+  P6-GAPPED["P6-GAPPED · Gapped realization<br/>proposed"]
+  P6-FIBER --> P6-GAPPED
+  P6-PATH --> P6-GAPPED
   P3-FREE["P3-FREE · Free transfer algebra<br/>proposed"]
   P3-TRANSFER --> P3-FREE
   P3-FLAG --> P3-FREE
@@ -1303,6 +1306,14 @@ Any finite list of finite-energy states in disjoint chart germs on a compact sur
 Conditional on the sewing and signed-circle implications for a common enlarged table. Closed tests for bounded collar removal, local preparation and causal exchange in a disk. Marked positivity by itself is insufficient.
 
 [P4-SEW](#p4-sew) · [P4-CIRCLE](#p4-circle) · [P6-NET](#p6-net) · [P6-CONE](#p6-cone) · [P4-collared](glossary.md#p4-collared) · [P6-cylinder](glossary.md#p6-cylinder) · [P2-trace](glossary.md#p2-trace)
+
+## P6-GAPPED
+
+**Proposed** · [Which categories admit a fixed gapped neutral model on the whole closed height ring?](proofs/phase-06/pair-model.md)
+
+For all unitary fusion categories, existence is equivalent to unitary fiber coherence, a finite algebraic test. Gives a range-two commuting word projector on success and an integral counterexample. No critical or joint-puncture claim.
+
+[P6-FIBER](#p6-fiber) · [P6-PATH](#p6-path) · [P6-paths](glossary.md#p6-paths) · [P6-functor](glossary.md#p6-functor)
 
 ## P3-FREE
 
