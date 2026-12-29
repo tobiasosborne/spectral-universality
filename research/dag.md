@@ -332,6 +332,9 @@ flowchart LR
   P3-NET --> P8-NET
   P4-CIRCLE --> P8-NET
   P4-ANNULUS --> P8-NET
+  P7-NLS["P7-NLS · Transfer of NLS spikes<br/>proposed"]
+  P7-RINGS --> P7-NLS
+  P5-CUBIC --> P7-NLS
   P6-GAPPED["P6-GAPPED · Gapped realization<br/>proposed"]
   P6-FIBER --> P6-GAPPED
   P6-PATH --> P6-GAPPED
@@ -1598,6 +1601,14 @@ Compact stabilizer of the complete collared representation. Invariant-span equal
 Tensor interpolation of the exact Hilbert kernel for displaced simple branch points, with all grid words in one passport. Requires a geometric degree certificate, exterior norm, frame data and finite readout errors.
 
 [P3-NET](#p3-net) · [P4-CIRCLE](#p4-circle) · [P4-ANNULUS](#p4-annulus) · [P4-representation](glossary.md#p4-representation) · [P4-frame](glossary.md#p4-frame) · [P4-radial](glossary.md#p4-radial) · [P3-relative](glossary.md#p3-relative)
+
+## P7-NLS
+
+**Proposed** · [Can intensities on two curves in one nonlinear wave forecast the hidden spikes of a second?](proofs/phase-07/waves.md)
+
+Conditional on the calibrated Bertola–Tovbis maps and error windows. Positions, outer subleading intensity, cubic oscillators, peak and nodal localization. Explicit precision to reach a fraction of the inner length scale.
+
+[P7-RINGS](#p7-rings) · [P5-CUBIC](#p5-cubic) · [P7-BT](glossary.md#p7-bt) · [P5-MAS](glossary.md#p5-mas)
 
 ## P6-GAPPED
 

@@ -873,3 +873,9 @@ Finite independent variables and failed tests with the dependency graph of overl
 [Ginsparg, orbifold projections and boundary conditions](https://arxiv.org/pdf/hep-th/9108028#page=60) · §8, equations (8.15)–(8.17) on PDF pp. 60–61
 
 The invariant projection is a temporal average. Turning the torus exchanges the cycle labels and the full orbifold prescription includes spatial twists. A phase-free transformation is an explicit hypothesis.
+
+## P7-BT
+
+[Bertola and Tovbis, focusing NLS at gradient catastrophe](https://arxiv.org/pdf/1004.1828#page=43) · Definitions 2.1–2.3, (3-44), Corollary 3.2 (3-49), Theorems 4.1, 5.2 (5-19), 6.2–6.3 and (6-42)–(6-48)
+
+Solitonless admissible scattering data and a nondegenerate catastrophe. P7-NLS states its coordinate accuracy and additive inner and outer estimates explicitly, using no relative estimate at zeros.

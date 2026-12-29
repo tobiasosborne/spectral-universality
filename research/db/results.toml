@@ -1523,3 +1523,12 @@ scope = '''A known turn matrix with common normalization yields a corrected deri
 uses = ["P2-Y", "P2-L", "P2-R", "P2-F"]
 inputs = ["P2-trace", "P2-Orb", "P2-Nar"]
 file = "proofs/phase-02/sectors.md"
+
+[P7-NLS]
+label = "Transfer of NLS spikes"
+question = "Can intensities on two curves in one nonlinear wave forecast the hidden spikes of a second?"
+status = "proposed"
+scope = '''Conditional on the calibrated Bertola–Tovbis maps and error windows. Positions, outer subleading intensity, cubic oscillators, peak and nodal localization. Explicit precision to reach a fraction of the inner length scale.'''
+uses = ["P7-RINGS", "P5-CUBIC"]
+inputs = ["P7-BT", "P5-MAS"]
+file = "proofs/phase-07/waves.md"

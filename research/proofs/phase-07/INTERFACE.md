@@ -41,7 +41,7 @@ arguments. This handoff supplies no premise by itself.
 | P7-EDGE | Off-diagonal information on the right tail | A quantitative criterion for the XXZ limit or a discrepancy |
 | P7-CALC | Marked realizations, analytic continuations and allowed contractions | A functor, its equivalences, domain of composition and descent obstructions |
 | P7-CONF | Rescaled auxiliary systems with matching across sectors | Controlled confluence, normalization and a test of the claimed renormalization rule |
-| P7-WAVE | A wave scaling map and marked monodromy | Predictions at a second realization with error and domain of validity |
+| P7-NLS | A wave scaling map and marked monodromy | Predictions at a second realization with error and domain of validity |
 
 [P7-X](sector-lift.md) is proposed. It gives the extra block-spectral
 condition, the closed-disc bound and two independent obstructions. [P7-REM](removal.md)
@@ -98,8 +98,10 @@ connection and a separate exponentially small probability term.
 
 [P7-RINGS](rings.md) recovers the interior poles and cubic oscillator
 coefficients of Painlevé I from two real angular traces. It uses
-P5-CUBIC with the explicit change of deformation sign. The wave
-application needs the scattering coordinates and both error windows.
+P5-CUBIC with the explicit change of deformation sign. [P7-NLS](waves.md)
+gives the NLS cross-realization prediction with calibrated scattering
+coordinates, separate inner and outer error windows and the precision
+needed to reach sub-width accuracy.
 
 Other IDs are reservations until registered. Work fixes the probe before removing
 the regulator unless a simultaneous limit is stated. The split between
