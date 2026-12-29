@@ -100,10 +100,34 @@ normalization is needed to restore another convention.
 Closed Hilbert sewing in P1-SEW applies to the specified pieces.
 It does not derive [P4-RP](../phase-04/positivity.md) for all
 arbitrarily matched fillings from the permutation Gram test alone.
-**[P1-RP](positivity.md)** derives all neutral collared Gram tests
-using P3-COLLAR and positive cycle calibration on lengths 1, 2, 4.
-It needs finite compatible limits and smooth continuity as in
-P4-CLOSED. Its proof assumes no continuum Hilbert structure and
-imports P1-CAL, P3-TRIPLE, P3-NET, P3-COLLAR, P4-CLOSED and P4-RP.
-[P4-SEW](../phase-04/sewing.md) owns the downstream implication.
+**[P1-RP](positivity.md)** proves the *standard-collar Gram
+inequalities* by the following one-way argument. Here 1, 2 and 4
+are the allowed **cycle lengths of the three relative permutations**,
+including fixed points. The replica order is unbounded across probes.
+
+1. P3-TRIPLE, P3-NET and P3-COLLAR give the gluing, density and
+   simultaneous approximation of any finite library with identical
+   labelled seams. P1-CAL supplies a positive common calibration if
+   needed. Fix real $c$, the P4-frame scalar curvature density with
+   no other counterterms, symmetric target coordinates, metric and
+   cap profile. Equation (1) of P1-RP defines a geometric multiplier.
+   No continuum cap state or Hilbert sewing is imported on this route.
+2. Require finite complex calibrated limits at fixed words, sphere
+   normalization, agreement on equal oriented sources, conjugation
+   and the Cauchy property along all smoothly converging sequences
+   of transported metrics in the smooth locus. **P4-CLOSED steps 2–5**
+   supply only the implication from those scalar tests to continuous
+   extension. Alternatively start with their scalar conclusion and
+   agreement on the words. These conditions do not include positivity.
+3. **P1-RP steps 2–5** prove positive semidefiniteness on arbitrary
+   finite sets of standard fillings. First take $N\to\infty$ at
+   the finite list of words for a given approximation. Then take the
+   smooth geometric limit. There is no uniform lattice limit over
+   degrees, moduli, collar lengths or simultaneous probe lists.
+4. **P4-RP steps 1 and 3** carry this newly proved standard test to
+   static collars and parallel trace closures. Its definition of the
+   tests and these conditional reductions are the only imports from
+   P4-RP. [P4-SEW](../phase-04/sewing.md) is a downstream consumer.
+   No reconstruction premise is fed back into steps 1–3.
+
 No local observable, defect or extra boundary space is inferred.
