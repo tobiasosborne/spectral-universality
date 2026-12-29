@@ -1703,3 +1703,12 @@ scope = "Canonical geometric product coefficients including descendants, antiuni
 uses = ["P8-TILE","P4-FIELD","P4-OPE","P4-MOBIUS","P4-JET","P4-VIR","P4-CIRCLE"]
 inputs = ["P4-radial","P8-squareDiagram","P4-expansion","P2-modes"]
 file = "proofs/phase-08/charts.md"
+
+[P3-BOUNDED]
+label = "Thick representative"
+question = "Can all conformal collars be thickened at additive area cost?"
+status = "proposed"
+scope = '''Explicit flat cylinder and smooth cusp modifications give uniform local conformal charts and separated marks on the same compact curve. Area is bounded by a universal multiple of the topological and reciprocal-length cost.'''
+uses = ["P3-LOW"]
+inputs = ["P3-size"]
+file = "proofs/phase-03/bounded.md"

@@ -140,6 +140,8 @@ flowchart LR
   P3-LIFT --> P3-HECKE
   P1-HOLES["P1-HOLES · Collar errors<br/>proposed"]
   P1-FRAME --> P1-HOLES
+  P3-BOUNDED["P3-BOUNDED · Thick representative<br/>proposed"]
+  P3-LOW --> P3-BOUNDED
   P5-TILT["P5-TILT · Airy trace inverse<br/>proposed"]
   P5-AENT --> P5-TILT
   P7-SAD["P7-SAD · Polarized edge saddle<br/>proposed"]
@@ -1291,6 +1293,14 @@ All positive indices and weight-zero scalar functions, exact flags, cyclic inver
 Independent Hilbert boundary states with nonzero vacuum projection, fixed or quantified moving data. Normalized error (1) retains functional norms, gap, degree and all cycle lengths.
 
 [P1-FRAME](#p1-frame) · [circle](glossary.md#circle) · [P1-exterior](glossary.md#p1-exterior) · [P1-BR2](glossary.md#p1-br2)
+
+## P3-BOUNDED
+
+**Proposed** · [Can all conformal collars be thickened at additive area cost?](proofs/phase-03/bounded.md)
+
+Explicit flat cylinder and smooth cusp modifications give uniform local conformal charts and separated marks on the same compact curve. Area is bounded by a universal multiple of the topological and reciprocal-length cost.
+
+[P3-LOW](#p3-low) · [P3-size](glossary.md#p3-size)
 
 ## P5-TILT
 
