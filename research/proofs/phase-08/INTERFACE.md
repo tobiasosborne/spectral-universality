@@ -244,3 +244,17 @@ reservations until registered. No independent review is claimed.
   twists and emits the three bra-to-ket permutations. The
   [tests](test_tile.py) compare with the Phase III signed torus
   and cover algorithms.
+
+* [P8-BLOCK](regulator.md) imports P1-BLOCK, P1-GRID, P1-HOLES,
+  P1-LIFT, P3-TORUS and the exact tiles and calibration. At one
+  **fixed** grid of three cuts in a supplied boundary theory, it
+  proves $|\eta_f|\le e^{Cn-\Delta_*t/4}$ for **all** the indicated
+  tiled graphs and torus words, uniformly for fixed widths.
+  With $t=\log(1/\epsilon)$ for hole radius $\epsilon$, only
+  $O(t)$ qubits are necessary by a second, whole-edge cut and
+  reflected doubles. The linear order is also necessary at $c>0$
+  for this particular square law. Padding to $N$ sites at radius
+  $1/N$ gives an $e^{Cn}N^{-\Delta_*/4}$ bound for this family.
+  This strengthens the fixed-word statement in the special setting.
+  It does not import an effective growing-grid rate or identify a
+  fixed microscopic Hamiltonian.

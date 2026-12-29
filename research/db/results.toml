@@ -1892,3 +1892,12 @@ scope = "A fixed finite alphabet of one-site and nearest-neighbour projectors, w
 uses = []
 inputs = ["P1-AGIK","P1-CLN"]
 file = "proofs/phase-01/clock.md"
+
+[P8-BLOCK]
+label = "Uniform growing products"
+question = "Do the supplied-theory qubit regulators work at growing replica orders?"
+status = "proposed"
+scope = "A three-cut construction from boundary sewing with fixed widths. Whole-edge reflected doubles give a linear active site budget in log inverse hole radius, sharp for the prescribed raw square law. Uniform exponential-in-degree bias bound on tiled graphs and torus grids."
+uses = ["P1-BLOCK","P1-GRID","P1-HOLES","P1-LIFT","P8-TILE","P8-RATIO","P8-CAL","P3-TORUS"]
+inputs = ["circle","P1-exterior","P1-cycle","P4-representation","P8-squareDiagram","replica"]
+file = "proofs/phase-08/regulator.md"

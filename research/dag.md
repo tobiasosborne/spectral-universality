@@ -732,6 +732,15 @@ flowchart LR
   P4-JET --> P4-WEAK
   P4-MOBIUS --> P4-WEAK
   P4-PROJECT --> P4-WEAK
+  P8-BLOCK["P8-BLOCK · Uniform growing products<br/>proposed"]
+  P1-BLOCK --> P8-BLOCK
+  P1-GRID --> P8-BLOCK
+  P1-HOLES --> P8-BLOCK
+  P1-LIFT --> P8-BLOCK
+  P8-TILE --> P8-BLOCK
+  P8-RATIO --> P8-BLOCK
+  P8-CAL --> P8-BLOCK
+  P3-TORUS --> P8-BLOCK
   P4-GRAPH["P4-GRAPH · Graph locality test<br/>proposed"]
   P4-SMEAR --> P4-GRAPH
   P4-WEAK --> P4-GRAPH
@@ -2409,6 +2418,14 @@ A square, its index-two calibration and one reflected double for all positive-le
 Distributional exchange on arbitrary external core states, via a common analytic germ up to the angular distance. Local totality by positive frequencies and triangular translations. No strong commutation claim.
 
 [P4-SMEAR](#p4-smear) · [P4-WARD](#p4-ward) · [P4-OPE](#p4-ope) · [P4-JET](#p4-jet) · [P4-MOBIUS](#p4-mobius) · [P4-PROJECT](#p4-project) · [P4-testfield](glossary.md#p4-testfield) · [P4-radial](glossary.md#p4-radial)
+
+## P8-BLOCK
+
+**Proposed** · [Do the supplied-theory qubit regulators work at growing replica orders?](proofs/phase-08/regulator.md)
+
+A three-cut construction from boundary sewing with fixed widths. Whole-edge reflected doubles give a linear active site budget in log inverse hole radius, sharp for the prescribed raw square law. Uniform exponential-in-degree bias bound on tiled graphs and torus grids.
+
+[P1-BLOCK](#p1-block) · [P1-GRID](#p1-grid) · [P1-HOLES](#p1-holes) · [P1-LIFT](#p1-lift) · [P8-TILE](#p8-tile) · [P8-RATIO](#p8-ratio) · [P8-CAL](#p8-cal) · [P3-TORUS](#p3-torus) · [circle](glossary.md#circle) · [P1-exterior](glossary.md#p1-exterior) · [P1-cycle](glossary.md#p1-cycle) · [P4-representation](glossary.md#p4-representation) · [P8-squareDiagram](glossary.md#p8-squarediagram) · [replica](glossary.md#replica)
 
 ## P4-GRAPH
 
