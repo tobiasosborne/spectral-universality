@@ -1,0 +1,45 @@
+# Phase I · Microscopic sewing
+
+**Mandate.** Give sufficient, separately testable conditions on a sequence of
+finite spin vacua for [T0](../../dag.md#t0) and [T1](../../dag.md#t1).
+Distinguish a general implication, a construction, and verification for
+an independently specified Hamiltonian. This interface is a request and
+a specification. Only registered P1 results supply proof steps.
+
+## Conventions and requests
+
+Use [replica](../../glossary.md#replica), rightmost permutations first,
+indexed by bra copies. The three junctions in cyclic order are AB, BC, CA.
+Their relative permutations are $\sigma_A^{-1}\sigma_B$,
+$\sigma_B^{-1}\sigma_C$, $\sigma_C^{-1}\sigma_A$.
+Every experiment fixes $n$ and the word before taking $N\to\infty$.
+Cuts use the same local prescription throughout a comparison.
+Connected components multiply. Use [circle](../../glossary.md#circle)
+with a scalar, oriented, anomaly-controlled Euclidean sewing theory as
+additional input whenever surfaces are used.
+
+- **III.** Please specify the orientation of ket and bra hemispheres,
+  loop and sublattice markings for skew tori, reference metrics and
+  uniformity needed on Belyi covers. Inversion of all gluing permutations
+  conjugates the finite scalar. Do not silently identify the two orientations.
+- **IV.** Please specify which closed metric amplitudes, normalization of
+  the two-sphere, anomalous Weyl factors, and additional boundary or
+  decorated operations enter reconstruction. Closed scalars alone have
+  no supplied boundary marking.
+- **II and VIII.** Specify the moment orders, desired rate and required
+  absolute or relative tolerances. No growing replica range is automatic.
+
+## Intended exports
+
+| ID | Input beyond finite spin algebra | Output |
+|---|---|---|
+| P1-SEW | Local adequacy of cut tensors, vacuum selection and ordinary sewing with a chosen metric convention | Complex renormalized overlap for any fixed triple, error in absolute value and relative error away from zeros |
+| P1-LIFT | Compatible local data under unbranched lifts, scalar Weyl law and nonzero base amplitude | Cancellation and quotient of amplitudes in lifted smooth metrics |
+| P1-THERM | P1-LIFT on the square and rectangular words, [R1](../replicas.md), [G1](../cover.md), circle trace law | [moments](../../glossary.md#moments) and bounds for finite orders |
+| P1-CAL | Local cycle factors, normalization and anomaly data | Conditions for comparing different covers of the same curve and for calibrating from extra experiments |
+
+The task includes testing the hypotheses, counterexamples, short-distance
+collisions and construction of non-Gaussian families. Quantitative statements
+will retain dependence on local errors, sewing norms and denominators.
+No identification of a particular chain follows just from its energy
+spectrum. The open baseline rows and the frozen record stay unchanged.
