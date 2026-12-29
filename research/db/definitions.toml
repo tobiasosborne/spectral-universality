@@ -92,3 +92,8 @@ statement = '''A query chooses one word, one size and one real or imaginary quad
 term = "Reflection positivity on collared surfaces"
 symbols = ["P4-scalar", "P4-kernel", "P4-cylinder"]
 statement = '''Use standard collars $dt^2+d\theta^2$, $\theta$ of period $2\pi$. For every finite union of parametrized circles and every finite list of fillings $M_i$ of that same boundary, including disconnected fillings, require $G_{ij}=\mathcal Z(M_i^\dagger\circ M_j)$ positive semidefinite. Reflection conjugates orientation and reverses the time direction. Use complex coefficients and conjugate linearity in the first slot.'''
+
+[P7-wall]
+term = "XXZ wall and ordered removals"
+symbols = ["P7-chain", "P7-germ", "charged"]
+statement = '''On $\mathbb Z$ use bond $\sigma^1\otimes\sigma^1+\sigma^2\otimes\sigma^2+\Delta\sigma^3\otimes\sigma^3$ and Schrödinger evolution $e^{-itH_\Delta}$. Initially sites $j<0$ have independent up-spin probability $\nu$ and $j\ge0$ are down. The pure wall has $\nu=1$. At cut $x$ take sites $j\ge x$ and order their up-spin positions decreasingly. The static germ is the mixed product in P7-REM (5) with the right endpoint at $-1$.'''

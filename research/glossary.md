@@ -45,6 +45,8 @@ and [sources](db/sources.toml). See [claims and dependencies](dag.md).
 | `P5-det` | $\mathcal D_\mu(s,a)$ | Ordinary determinant with cut $s$ and coupling $a$, both complex after continuation |
 | `P4-kernel` | $G_{ij}$ | Entry of the Hermitian matrix of closed amplitudes obtained by reflecting one filling and gluing to another |
 | `P4-cylinder` | $C_t$ | Standard oriented Euclidean cylinder of circumference $2\pi$ and length $t>0$, with labelled incoming and outgoing circles |
+| `P7-chain` | $H_\Delta$ | Spin-$1/2$ XXZ generator with Pauli-matrix bond normalization and anisotropy $\Delta$ |
+| `P7-germ` | $\mathcal W_k$ | Static mixed reservoir correlation as a germ in $k$ bra and $k$ ket spectral variables |
 
 ## edge
 
@@ -159,6 +161,12 @@ A query chooses one word, one size and one real or imaginary quadrature. A shot 
 **Reflection positivity on collared surfaces** · $\mathcal Z$, $G_{ij}$, $C_t$
 
 Use standard collars $dt^2+d\theta^2$, $\theta$ of period $2\pi$. For every finite union of parametrized circles and every finite list of fillings $M_i$ of that same boundary, including disconnected fillings, require $G_{ij}=\mathcal Z(M_i^\dagger\circ M_j)$ positive semidefinite. Reflection conjugates orientation and reverses the time direction. Use complex coefficients and conjugate linearity in the first slot.
+
+## P7-wall
+
+**XXZ wall and ordered removals** · $H_\Delta$, $\mathcal W_k$, $Z_n(\zeta)$
+
+On $\mathbb Z$ use bond $\sigma^1\otimes\sigma^1+\sigma^2\otimes\sigma^2+\Delta\sigma^3\otimes\sigma^3$ and Schrödinger evolution $e^{-itH_\Delta}$. Initially sites $j<0$ have independent up-spin probability $\nu$ and $j\ge0$ are down. The pure wall has $\nu=1$. At cut $x$ take sites $j\ge x$ and order their up-spin positions decreasingly. The static germ is the mixed product in P7-REM (5) with the right endpoint at $-1$.
 
 ## ER
 
@@ -303,3 +311,9 @@ Controlled-unitary interference estimates a trace. Implementing controlled permu
 [Kaufmann, Cappé and Garivier, On the Complexity of Best-Arm Identification in Multi-Armed Bandit Models](https://jmlr.org/papers/volume17/kaufman16a/kaufman16a.pdf#page=7) · Lemma 1 and Appendix A
 
 Adaptive change of measure at an almost surely finite stopping time for finitely many arms with mutually absolutely continuous laws. The countable sign-oracle version is proved locally.
+
+## P7-KRV
+
+[Krajnik, extended annihilators in the XXZ chain](https://arxiv.org/pdf/2612.05902#page=18) · §§2–3, (2.1)–(2.20), (3.1)–(3.25), (3.29)–(3.45)
+
+Preprint. Rightmost removal, inclusion–exclusion, folded vertex and linear propagation. The spin density matrix with independent bra and ket positions requires an additional argument.

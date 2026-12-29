@@ -150,3 +150,11 @@ type = 'Entry of the Hermitian matrix of closed amplitudes obtained by reflectin
 [P4-cylinder]
 symbol = 'C_t'
 type = 'Standard oriented Euclidean cylinder of circumference $2\pi$ and length $t>0$, with labelled incoming and outgoing circles'
+
+[P7-chain]
+symbol = 'H_\Delta'
+type = 'Spin-$1/2$ XXZ generator with Pauli-matrix bond normalization and anisotropy $\Delta$'
+
+[P7-germ]
+symbol = '\mathcal W_k'
+type = 'Static mixed reservoir correlation as a germ in $k$ bra and $k$ ket spectral variables'

@@ -180,6 +180,14 @@ Exact contraction, bounded weak operator convergence and additive error (3) for 
 
 [replica](glossary.md#replica) · [P1-cycle](glossary.md#p1-cycle)
 
+## P7-REM
+
+**Proposed** · [Does the XXZ removal expansion control the off-diagonal spin density matrix?](proofs/phase-07/removal.md)
+
+Thermodynamic tail in trace norm at fixed time, projected propagation and positive operator remainders for a Bernoulli reservoir. No assumption of Wick factorization.
+
+[P7-wall](glossary.md#p7-wall) · [P7-KRV](glossary.md#p7-krv)
+
 ## P2-R
 
 **Proposed** · [What do arbitrary unbounded subsets of the rectangular orders determine?](proofs/phase-02/rectangles.md)

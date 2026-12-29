@@ -44,8 +44,9 @@ arguments. This handoff supplies no premise by itself.
 | P7-WAVE | A wave scaling map and marked monodromy | Predictions at a second realization with error and domain of validity |
 
 [P7-X](sector-lift.md) is proposed. It gives the extra block-spectral
-condition, the closed-disc bound and two independent obstructions. The
-next step keeps both spin configurations in the removal expansion.
+condition, the closed-disc bound and two independent obstructions. [P7-REM](removal.md)
+retains both spin configurations with positive trace-class remainders.
+The remaining input is the scaling of the static mixed correlations.
 For VI the local version of transfer will require positivity with arbitrary
 spectators and support-preserving adjoints. A trace prediction alone
 requires only a positive realization of the measured state.

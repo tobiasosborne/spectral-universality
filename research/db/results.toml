@@ -272,3 +272,12 @@ scope = "One exponential tilt, exact Fourier reconstruction, complex and positiv
 uses = ["P5-AENT"]
 inputs = ["P5-weight", "P5-FRED"]
 file = "proofs/phase-05/airy-transform.md"
+
+[P7-REM]
+label = "Polarized removals"
+question = "Does the XXZ removal expansion control the off-diagonal spin density matrix?"
+status = "proposed"
+scope = "Thermodynamic tail in trace norm at fixed time, projected propagation and positive operator remainders for a Bernoulli reservoir. No assumption of Wick factorization."
+uses = []
+inputs = ["P7-wall", "P7-KRV"]
+file = "proofs/phase-07/removal.md"
