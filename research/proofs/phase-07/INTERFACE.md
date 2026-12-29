@@ -57,8 +57,9 @@ independent of the counting limit. The historical X1 row is unchanged.
 the state. [P7-PAR](parity.md) yields a negative $\ell^{-1}$ parity
 difference at $\|K\|<1/2$, although the limiting equality holds.
 [P7-FR](freezing.md) supplies the finite auxiliary calculation and
-pole control for the mixed static input, following Krajnik. The final
-residue argument applies also to partially filled reservoirs.
+pole control for the mixed static input, following Krajnik. [P7-STAT](static.md)
+derives the exact static input of P7-SAD for all Bernoulli fillings.
+The next step packages X1 as a prediction from a distinct free front.
 For VI the local version of transfer will require positivity with arbitrary
 spectators and support-preserving adjoints. A trace prediction alone
 requires only a positive realization of the measured state.

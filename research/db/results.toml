@@ -758,3 +758,12 @@ scope = "Traceless rational systems with ordered semisimple leading term and pol
 uses = []
 inputs = ["P5-sectorData", "P5-LW"]
 file = "proofs/phase-05/sectors.md"
+
+[P7-STAT]
+label = "XXZ reservoir identity"
+question = "Do the two static fusion residues determine the full mixed XXZ determinant?"
+status = "proposed"
+scope = "Derivation of Krajnik (4.40) from the folded spin vertex for every finite order and all Bernoulli fillings. Transposition, twist and both residue normalizations are retained."
+uses = ["P7-REM", "P7-FR"]
+inputs = ["P7-wall", "P7-KRF", "P7-KRS"]
+file = "proofs/phase-07/static.md"

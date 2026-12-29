@@ -122,6 +122,9 @@ flowchart LR
   P4-MW["P4-MW · Functorial application<br/>proposed"]
   P4-CLOSED --> P4-MW
   P4-RP --> P4-MW
+  P7-STAT["P7-STAT · XXZ reservoir identity<br/>proposed"]
+  P7-REM --> P7-STAT
+  P7-FR --> P7-STAT
   P6-EXT["P6-EXT · Partial realization<br/>proposed"]
   P6-NET --> P6-EXT
   P6-CONE --> P6-EXT
@@ -739,6 +742,14 @@ Full-line bounded realization exactly for bounded densities. Positivity and cont
 Conditional on McNamara–Wang v1, calibrated values and the full reflection test. Oriented Riemannian source with static cut germs. Gives functorial equivalence and invariant spans, with separate local and marking questions.
 
 [P4-CLOSED](#p4-closed) · [P4-RP](#p4-rp) · [MW](glossary.md#mw) · [P4-frame](glossary.md#p4-frame) · [P4-positive](glossary.md#p4-positive)
+
+## P7-STAT
+
+**Proposed** · [Do the two static fusion residues determine the full mixed XXZ determinant?](proofs/phase-07/static.md)
+
+Derivation of Krajnik (4.40) from the folded spin vertex for every finite order and all Bernoulli fillings. Transposition, twist and both residue normalizations are retained.
+
+[P7-REM](#p7-rem) · [P7-FR](#p7-fr) · [P7-wall](glossary.md#p7-wall) · [P7-KRF](glossary.md#p7-krf) · [P7-KRS](glossary.md#p7-krs)
 
 ## P6-EXT
 
