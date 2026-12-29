@@ -161,3 +161,12 @@ No local observable, defect or extra boundary space is inferred.
   gives a simultaneous strip truncation to $O_q(\log^{3/2}(1/\epsilon))$
   qubits per cell with error smaller than any power for fixed $q$.
   No microscopic overlap comparison is an input to this estimate.
+
+- **[P1-GRID](grid.md)** builds one sequence of $N$-qubit states
+  from any boundary theory passing the ordinary tests. It imports
+  P1-BLOCK, P1-FRAME, P1-HOLES, P1-SHAPE, P3-TRIPLE, P1-LIFT
+  and P1-THERM. Equation (1) gives normalized bias
+  $N^{-\Delta_*/k_w+o(1)}$ on a common increasing grid, with
+  $k_w$ the longest cycle. The construction permits any preassigned
+  countable set and almost every literal fixed cut, and arbitrary
+  limiting cuts by rounding. It leaves local dynamics open.

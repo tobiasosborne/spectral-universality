@@ -352,6 +352,14 @@ flowchart LR
   P3-BOSON["P3-BOSON · Bosonic separation<br/>proposed"]
   P3-TRANSFER --> P3-BOSON
   P3-FREE --> P3-BOSON
+  P1-GRID["P1-GRID · One qubit sequence<br/>proposed"]
+  P1-BLOCK --> P1-GRID
+  P1-FRAME --> P1-GRID
+  P1-HOLES --> P1-GRID
+  P1-SHAPE --> P1-GRID
+  P3-TRIPLE --> P1-GRID
+  P1-LIFT --> P1-GRID
+  P1-THERM --> P1-GRID
   P7-X1["P7-X1 · XXZ physical transfer<br/>proposed"]
   P7-STAT --> P7-X1
   P7-REM --> P7-X1
@@ -1413,6 +1421,14 @@ Faithful symmetric monoidal evaluation modulo separating mixed tests. Projective
 Under the explicit momentum-winding formula, complex linear independence on any finite set of oriented curves up to genus H at any target rank at least 2H. Includes normalized transfer words on the separating bases. No ensemble average.
 
 [P3-TRANSFER](#p3-transfer) · [P3-FREE](#p3-free) · [P4-frame](glossary.md#p4-frame) · [P2-Nar](glossary.md#p2-nar) · [P3-Torelli](glossary.md#p3-torelli) · [P3-RR](glossary.md#p3-rr) · [P3-sums](glossary.md#p3-sums)
+
+## P1-GRID
+
+**Proposed** · [Can a single finite-spin sequence realize every fixed word with an explicit bias exponent?](proofs/phase-01/grid.md)
+
+Construction from ordinary bosonic boundary sewing. Growing grid on qubit rings, prescribed countable and almost every literal cut, or increasing local dimensions. No claim for a fixed interaction or an effective grid size.
+
+[P1-BLOCK](#p1-block) · [P1-FRAME](#p1-frame) · [P1-HOLES](#p1-holes) · [P1-SHAPE](#p1-shape) · [P3-TRIPLE](#p3-triple) · [P1-LIFT](#p1-lift) · [P1-THERM](#p1-therm) · [replica](glossary.md#replica) · [circle](glossary.md#circle) · [P1-exterior](glossary.md#p1-exterior) · [P4-frame](glossary.md#p4-frame) · [P1-BR2](glossary.md#p1-br2)
 
 ## P7-X1
 

@@ -1217,3 +1217,12 @@ scope = "Separated marked seams with positive fixed collars. Commuting residues,
 uses = ["P7-CALC", "P7-CP", "P4-SEW", "P4-OPE"]
 inputs = ["P7-marked", "P4-collared"]
 file = "proofs/phase-07/fusion.md"
+
+[P1-GRID]
+label = "One qubit sequence"
+question = "Can a single finite-spin sequence realize every fixed word with an explicit bias exponent?"
+status = "proposed"
+scope = "Construction from ordinary bosonic boundary sewing. Growing grid on qubit rings, prescribed countable and almost every literal cut, or increasing local dimensions. No claim for a fixed interaction or an effective grid size."
+uses = ["P1-BLOCK","P1-FRAME","P1-HOLES","P1-SHAPE","P3-TRIPLE","P1-LIFT","P1-THERM"]
+inputs = ["replica","circle","P1-exterior","P4-frame","P1-BR2"]
+file = "proofs/phase-01/grid.md"
