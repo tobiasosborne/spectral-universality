@@ -232,3 +232,8 @@ statement = '''A physical tensor on a maximal real-analytic totally real slice w
 term = "Additive Hankel square determinant"
 symbols = ["P5-hankelOperator"]
 statement = '''Use kernel $f(s+x+y)$, with $|f(z+t)|\le C\exp(C(1+|z|)^p-ct)$ for all complex $z$, real $t\ge0$ and some $p\ge1$, $c,C>0$. The ordinary determinant is $\det(I-H_{f,s}^2)$ with a bilinear square. Its two signed factors are $\det(I\pm H_{f,s})$.'''
+
+[P5-twoLines]
+term = "Reflected two-line jump normalization"
+symbols = ["P5-jump", "P5-hankelOperator"]
+statement = '''Use upward lines of real parts $b,-b$ with plus to the left, and $f(x)=(2\pi i)^{-1}\int_{b+i\mathbb R} h(u)e^{-ux}\,du$. After removal of the cut phase, jumps are upper with entry $-h(\lambda)$ on the right and lower with entry $h(-\lambda)$ on the left. The normalized matrix tends to identity before the phase is restored.'''

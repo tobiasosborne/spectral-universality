@@ -376,3 +376,9 @@ title = "Chang and Lin, on exotic consistent anomalies in 1+1 dimensions"
 url = "https://arxiv.org/pdf/2009.07273#page=10"
 locator = "§2.2, equations (2.30)–(2.36), Lesson 2.1"
 scope = '''Flat-torus constant modular multipliers and the quantization distinction for positive square trace. No construction of an anomalous spin-chain sewing or general frame is assumed.'''
+
+[P5-CCG]
+title = "Cafasso, Claeys and Girotti, Fredholm determinant solutions of the Painlevé II hierarchy"
+url = "https://arxiv.org/pdf/1902.05595#page=3"
+locator = "v2, (1.1)–(1.7), Theorem 1.1, (2.21)–(2.27), Propositions 2.3 and 2.5, Appendix A"
+scope = '''Real odd phase deformations and thinning in $(0,1]$. These fix the higher Airy kernel, hierarchy conventions and constant jumps for comparison. Complex continuation and inverse claims here use independent arguments.'''

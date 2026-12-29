@@ -90,6 +90,7 @@ and [sources](db/sources.toml). See [claims and dependencies](dag.md).
 | `P2-residues` | $\nu=(\nu_d)_{d\ge1}$ | Compatible residues in the profinite integers, labelling the character of rational twists at every width |
 | `P7-ports` | $V_{\partial}$ | Completed projective tensor product of input duals and output spaces at the ordered boundary, with its scalar line |
 | `P5-hankelOperator` | $H_{f,s}$ | Additive Hankel operator on the positive half-line with entire scalar profile and cut $s$ |
+| `P5-jump` | $h(b+ik)$ | Scalar Laplace density on the upward line of real part $b>0$ used in a reflected pair of triangular jumps |
 
 ## edge
 
@@ -372,6 +373,12 @@ A physical tensor on a maximal real-analytic totally real slice with projective-
 **Additive Hankel square determinant** · $H_{f,s}$
 
 Use kernel $f(s+x+y)$, with $|f(z+t)|\le C\exp(C(1+|z|)^p-ct)$ for all complex $z$, real $t\ge0$ and some $p\ge1$, $c,C>0$. The ordinary determinant is $\det(I-H_{f,s}^2)$ with a bilinear square. Its two signed factors are $\det(I\pm H_{f,s})$.
+
+## P5-twoLines
+
+**Reflected two-line jump normalization** · $h(b+ik)$, $H_{f,s}$
+
+Use upward lines of real parts $b,-b$ with plus to the left, and $f(x)=(2\pi i)^{-1}\int_{b+i\mathbb R} h(u)e^{-ux}\,du$. After removal of the cut phase, jumps are upper with entry $-h(\lambda)$ on the right and lower with entry $h(-\lambda)$ on the left. The normalized matrix tends to identity before the phase is restored.
 
 ## ER
 
@@ -750,3 +757,9 @@ Forward second logarithmic derivative identity for additive Hankel compositions 
 [Chang and Lin, on exotic consistent anomalies in 1+1 dimensions](https://arxiv.org/pdf/2009.07273#page=10) · §2.2, equations (2.30)–(2.36), Lesson 2.1
 
 Flat-torus constant modular multipliers and the quantization distinction for positive square trace. No construction of an anomalous spin-chain sewing or general frame is assumed.
+
+## P5-CCG
+
+[Cafasso, Claeys and Girotti, Fredholm determinant solutions of the Painlevé II hierarchy](https://arxiv.org/pdf/1902.05595#page=3) · v2, (1.1)–(1.7), Theorem 1.1, (2.21)–(2.27), Propositions 2.3 and 2.5, Appendix A
+
+Real odd phase deformations and thinning in $(0,1]$. These fix the higher Airy kernel, hierarchy conventions and constant jumps for comparison. Complex continuation and inverse claims here use independent arguments.

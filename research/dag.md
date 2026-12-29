@@ -226,6 +226,8 @@ flowchart LR
   P5-TILT --> P5-AIRY
   P5-POS --> P5-AIRY
   P5-SPARSE --> P5-AIRY
+  P5-RH["P5-RH · Continuous jump inverse<br/>proposed"]
+  P5-HANKEL --> P5-RH
   P8-SEP["P8-SEP · Separated degeneracies<br/>proposed"]
   P8-COUNT --> P8-SEP
   P8-WIND --> P8-SEP
@@ -1234,6 +1236,14 @@ From Krajnik (4.40), spin tail convergence after carrier rotation and cell embed
 One known nonzero coupling determines any complex spectral measure with one finite exponential tilt. Includes exact value sets, sparse divisor uncertainty, a sharp error-count power for lower bounded support and real-divisor counterexamples. No interacting charged lift.
 
 [P5-AENT](#p5-aent) · [P5-GL](#p5-gl) · [P5-TILT](#p5-tilt) · [P5-POS](#p5-pos) · [P5-SPARSE](#p5-sparse) · [P5-weight](glossary.md#p5-weight) · [KR](glossary.md#kr) · [charge](glossary.md#charge)
+
+## P5-RH
+
+**Proposed** · [Does a single Hankel cut divisor determine a function of a continuous spectral parameter?](proofs/phase-05/two-lines.md)
+
+Rapid two-line data with exponential moment growth. Exact equivalence modulo sign, right normalization, solvability locus, both scalar log derivatives and the time equation in rank two.
+
+[P5-HANKEL](#p5-hankel) · [P5-twoLines](glossary.md#p5-twolines) · [P5-hankelData](glossary.md#p5-hankeldata) · [P5-FRED](glossary.md#p5-fred) · [P5-BOTH](glossary.md#p5-both) · [P5-CCG](glossary.md#p5-ccg)
 
 ## P8-SEP
 

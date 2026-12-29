@@ -1235,3 +1235,12 @@ scope = '''Downstream comparison at common ordered cuts. Equates the signed sect
 uses = ["P2-P", "P2-U", "P2-T", "P2-C", "P2-V", "P1-THERM", "P3-TORUS", "P4-SPIN", "P4-CIRCLE", "P4-CHARGE", "P4-MOBIUS", "P4-VIR"]
 inputs = ["P2-trace", "P2-width", "circle", "P3-periods", "P4-frame"]
 file = "proofs/phase-02/agreement.md"
+
+[P5-RH]
+label = "Continuous jump inverse"
+question = "Does a single Hankel cut divisor determine a function of a continuous spectral parameter?"
+status = "proposed"
+scope = "Rapid two-line data with exponential moment growth. Exact equivalence modulo sign, right normalization, solvability locus, both scalar log derivatives and the time equation in rank two."
+uses = ["P5-HANKEL"]
+inputs = ["P5-twoLines", "P5-hankelData", "P5-FRED", "P5-BOTH", "P5-CCG"]
+file = "proofs/phase-05/two-lines.md"

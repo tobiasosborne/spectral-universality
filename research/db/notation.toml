@@ -330,3 +330,7 @@ type = 'Completed projective tensor product of input duals and output spaces at 
 [P5-hankelOperator]
 symbol = 'H_{f,s}'
 type = 'Additive Hankel operator on the positive half-line with entire scalar profile and cut $s$'
+
+[P5-jump]
+symbol = 'h(b+ik)'
+type = 'Scalar Laplace density on the upward line of real part $b>0$ used in a reflected pair of triangular jumps'
