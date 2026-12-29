@@ -67,6 +67,8 @@ flowchart LR
   P3-TRIPLE --> P3-JOINT
   P3-LOW["P3-LOW · Degeneration cost<br/>proposed"]
   P3-TRIPLE --> P3-LOW
+  P2-PL["P2-PL · Period enclosures<br/>proposed"]
+  P3-TRIPLE --> P2-PL
   P5-AENT["P5-AENT · Airy growth<br/>proposed"]
   P5-DIV --> P5-AENT
   P5-SPARSE["P5-SPARSE · Sparse divisor errors<br/>proposed"]
@@ -1083,6 +1085,14 @@ For each genus and finite number of ordered points, simultaneous density at any 
 Any degree and ramification. The number of sheets bounds the sum of disjoint essential annulus moduli up to the specified distortion. Includes punctured hyperbolic targets with ordered points required to be vertices.
 
 [P3-TRIPLE](#p3-triple) · [P3-size](glossary.md#p3-size) · [P3-distance](glossary.md#p3-distance) · [P3-MCM](glossary.md#p3-mcm)
+
+## P2-PL
+
+**Proposed** · [Can a finite triangulation certify that a replica torus differs from its mirror?](proofs/phase-02/period-bounds.md)
+
+Two integral-period trial cochains give exact enclosures by the determinant-one harmonic Gram constraint. A strict reduction certificate exists on some refinement for every non-self-conjugate torus.
+
+[P3-TRIPLE](#p3-triple) · [replica](glossary.md#replica) · [P3-relative](glossary.md#p3-relative) · [P4-UNIF](glossary.md#p4-unif)
 
 ## P5-AENT
 

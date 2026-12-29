@@ -1775,3 +1775,12 @@ scope = "A square, its index-two calibration and one reflected double for all po
 uses = ["P8-TILE","P8-CHART","P8-SEW","P8-CAL","P1-FRAME","P1-SEW","P1-CAL","P4-SEW"]
 inputs = ["P4-frame","P4-representation","P1-cycle","P8-squareDiagram"]
 file = "proofs/phase-08/quotient.md"
+
+[P2-PL]
+label = "Period enclosures"
+question = "Can a finite triangulation certify that a replica torus differs from its mirror?"
+status = "proposed"
+scope = '''Two integral-period trial cochains give exact enclosures by the determinant-one harmonic Gram constraint. A strict reduction certificate exists on some refinement for every non-self-conjugate torus.'''
+uses = ["P3-TRIPLE"]
+inputs = ["replica", "P3-relative", "P4-UNIF"]
+file = "proofs/phase-02/period-bounds.md"
