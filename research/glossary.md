@@ -550,3 +550,9 @@ Uniform prefix entropy bound for finite-dimensional nearest-neighbour chains wit
 [Nachtergaele and Sims, Lieb–Robinson Bounds and the Exponential Clustering Theorem](https://arxiv.org/pdf/math-ph/0506030#page=5) · §§3.1–3.2 and Lemma 1
 
 Method of iterated commutators and a Gaussian gap filter. The interval-uniform estimate needed for rings in P6-GAP is derived there directly.
+
+## P7-KRF
+
+[Krajnik, freezing and fusion of spatial transfer columns](https://arxiv.org/pdf/2612.05902#page=30) · §§4.1–4.4, (4.1)–(4.42), and Appendix C (C.1)–(C.12)
+
+Preprint. Shifted column commutativity, freezing, exchange and residue argument for the Bernoulli reservoir. Re-derived in P7-FR and P7-STAT as input to the polarized expansion.

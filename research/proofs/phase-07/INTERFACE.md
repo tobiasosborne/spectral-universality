@@ -56,7 +56,9 @@ independent of the counting limit. The historical X1 row is unchanged.
 [P7-PAIR](connected.md) computes the first interaction correction to
 the state. [P7-PAR](parity.md) yields a negative $\ell^{-1}$ parity
 difference at $\|K\|<1/2$, although the limiting equality holds.
-Separate verification of the mixed static input at filling one is next.
+[P7-FR](freezing.md) supplies the finite auxiliary calculation and
+pole control for the mixed static input, following Krajnik. The final
+residue argument applies also to partially filled reservoirs.
 For VI the local version of transfer will require positivity with arbitrary
 spectators and support-preserving adjoints. A trace prediction alone
 requires only a positive realization of the measured state.

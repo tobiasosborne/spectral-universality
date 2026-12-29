@@ -66,6 +66,8 @@ flowchart LR
   P1-LOCAL --> P1-RADIAL
   P7-TRUNC["P7-TRUNC · All-charge truncation<br/>proposed"]
   P7-REM --> P7-TRUNC
+  P7-FR["P7-FR · Freezing and pole control<br/>proposed"]
+  P7-REM --> P7-FR
   P6-NET["P6-NET · Vacuum net<br/>proposed"]
   P6-CONE --> P6-NET
   P8-WIND["P8-WIND · Rational counting<br/>proposed"]
@@ -531,6 +533,14 @@ Noncommuting products at a fixed cycle length. Explicit direction, scalar and ph
 Pair cancellation of diagonal lists controls the omitted charges. Exterior-power comparison and a quantitative bound for all blocks simultaneously.
 
 [P7-REM](#p7-rem) · [P7-product](glossary.md#p7-product) · [P7-KRV](glossary.md#p7-krv) · [KR](glossary.md#kr)
+
+## P7-FR
+
+**Proposed** · [Which finite calculation and which pole divisors suffice for the mixed XXZ reservoir germ?](proofs/phase-07/freezing.md)
+
+Derivation of the shifted transfer, permutation symmetries, rationality, pair isolation and decay in the static XXZ product at generic anisotropy, following Krajnik.
+
+[P7-REM](#p7-rem) · [P7-wall](glossary.md#p7-wall) · [P7-KRF](glossary.md#p7-krf) · [P7-KRS](glossary.md#p7-krs)
 
 ## P6-NET
 
