@@ -408,6 +408,10 @@ flowchart LR
   P7-CP["P7-CP · Boundary channels<br/>proposed"]
   P7-CALC --> P7-CP
   P6-COLLAR --> P7-CP
+  P7-CONF["P7-CONF · Controlled confluence<br/>proposed"]
+  P7-CALC --> P7-CONF
+  P5-SECTOR --> P7-CONF
+  P5-DIV --> P7-CONF
   P3-PRODUCT["P3-PRODUCT · Closed products<br/>proposed"]
   P3-BOSON --> P3-PRODUCT
   P7-RARE["P7-RARE · Exponential parity signal<br/>proposed"]
@@ -1566,6 +1570,14 @@ Finite-energy core of the sphere-normalized construction. Translation and specia
 Normal unital completely positive maps on marked type I spaces. Exact scalar kernel tests, composition, multiplicative domain, support, unitary equivalence and the normalized limit criterion for trace inputs.
 
 [P7-CALC](#p7-calc) · [P6-COLLAR](#p6-collar) · [P7-marked](glossary.md#p7-marked) · [P4-collared](glossary.md#p4-collared)
+
+## P7-CONF
+
+**Proposed** · [When does physical scaling commute with normalized auxiliary transport through coalescing poles?](proofs/phase-07/confluence.md)
+
+Necessary and sufficient primitive criterion on all framed subpaths at bounded variation, finite-rank limiting recipes and smaller-scale variations. Explicit regular-singular approximants to every P5-SECTOR infinity frame with a convergence rate.
+
+[P7-CALC](#p7-calc) · [P5-SECTOR](#p5-sector) · [P5-DIV](#p5-div) · [P7-confluent](glossary.md#p7-confluent) · [P7-marked](glossary.md#p7-marked)
 
 ## P3-PRODUCT
 

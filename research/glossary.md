@@ -93,6 +93,7 @@ and [sources](db/sources.toml). See [claims and dependencies](dag.md).
 | `P5-jump` | $h(b+ik)$ | Scalar Laplace density on the upward line of real part $b>0$ used in a reflected pair of triangular jumps |
 | `P4-subnet` | $N(I)\subset B(I)$ | Oriented inclusion of a represented neutral von Neumann algebra in a local enlarged algebra on the enlarged vacuum space |
 | `P4-jones` | $e_A$ | Orthogonal projection onto the common closed neutral vacuum orbit inside the enlarged vacuum Hilbert space |
+| `P7-relative` | $D_\epsilon$ | Matrix one-form of the difference of the rescaled and limiting auxiliary connections expressed in the limiting horizontal frame |
 
 ## edge
 
@@ -387,6 +388,12 @@ Use upward lines of real parts $b,-b$ with plus to the left, and $f(x)=(2\pi i)^
 **Vacuum-preserving marked inclusion** · $N(I)\subset B(I)$, $e_A$
 
 On the specified oriented regions the enlarged vacuum separates $B(I)$, every $N(I)$ has one common closed vacuum orbit, and each inclusion admits a normal conditional expectation preserving the vacuum state. Mark the projection onto that common orbit in the enlarged representation. Equivalence intertwines both nets, the vacuum and the given spacetime action.
+
+## P7-confluent
+
+**Controlled confluence on marked paths** · $D_\epsilon$
+
+Transport the finite system to common charts by the stated pullback and left gauge. In a reference fundamental matrix $Y_0$ set $D_\epsilon=Y_0^{-1}(B_\epsilon-A_0)Y_0$. On a path require bounded integrated norm, a uniformly vanishing primitive and independently matched endpoint bases. Keep the chosen ordering and continuation of every sector.
 
 ## ER
 

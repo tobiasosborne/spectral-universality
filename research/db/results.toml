@@ -1316,3 +1316,12 @@ scope = "Weighted absolute convergence on all sublattices for every weight param
 uses = ["P2-T","R1","P1-THERM"]
 inputs = ["replica","circle","P3-periods","moments"]
 file = "proofs/phase-01/uniform.md"
+
+[P7-CONF]
+label = "Controlled confluence"
+question = "When does physical scaling commute with normalized auxiliary transport through coalescing poles?"
+status = "proposed"
+scope = "Necessary and sufficient primitive criterion on all framed subpaths at bounded variation, finite-rank limiting recipes and smaller-scale variations. Explicit regular-singular approximants to every P5-SECTOR infinity frame with a convergence rate."
+uses = ["P7-CALC", "P5-SECTOR", "P5-DIV"]
+inputs = ["P7-confluent", "P7-marked"]
+file = "proofs/phase-07/confluence.md"

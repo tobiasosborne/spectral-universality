@@ -242,3 +242,8 @@ statement = '''Use upward lines of real parts $b,-b$ with plus to the left, and 
 term = "Vacuum-preserving marked inclusion"
 symbols = ["P4-subnet", "P4-jones"]
 statement = '''On the specified oriented regions the enlarged vacuum separates $B(I)$, every $N(I)$ has one common closed vacuum orbit, and each inclusion admits a normal conditional expectation preserving the vacuum state. Mark the projection onto that common orbit in the enlarged representation. Equivalence intertwines both nets, the vacuum and the given spacetime action.'''
+
+[P7-confluent]
+term = "Controlled confluence on marked paths"
+symbols = ["P7-relative"]
+statement = '''Transport the finite system to common charts by the stated pullback and left gauge. In a reference fundamental matrix $Y_0$ set $D_\epsilon=Y_0^{-1}(B_\epsilon-A_0)Y_0$. On a path require bounded integrated norm, a uniformly vanishing primitive and independently matched endpoint bases. Keep the chosen ordering and continuation of every sector.'''

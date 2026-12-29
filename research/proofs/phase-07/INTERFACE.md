@@ -88,6 +88,10 @@ for multiplicative transfer, composition and normalized limits.
 [P7-FUSE](fusion.md) resolves graded sewing and physical product
 coefficients by iterated residues, adding P4-OPE and stating the
 extra tests for finite associators.
+[P7-CONF](confluence.md) gives an equivalence on all normalized
+subpath transports with bounded integrated residual. It supplies
+all-sector approximants by coalescing regular poles under P5-SECTOR,
+using open ports with specified independent normalizations.
 
 Other IDs are reservations until registered. Work fixes the probe before removing
 the regulator unless a simultaneous limit is stated. The split between

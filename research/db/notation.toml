@@ -342,3 +342,7 @@ type = 'Oriented inclusion of a represented neutral von Neumann algebra in a loc
 [P4-jones]
 symbol = 'e_A'
 type = 'Orthogonal projection onto the common closed neutral vacuum orbit inside the enlarged vacuum Hilbert space'
+
+[P7-relative]
+symbol = 'D_\epsilon'
+type = 'Matrix one-form of the difference of the rescaled and limiting auxiliary connections expressed in the limiting horizontal frame'
