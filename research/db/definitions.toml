@@ -212,3 +212,8 @@ statement = '''Use $P(X)_{ab}=\operatorname{Hom}(b,a X)$ and $Q(x)_{ab}=\operato
 term = "Square-lift row data"
 symbols = ["P2-transfer", "P2-cyclic", "P2-overlaps", "P3-lattice", "overlap"]
 statement = '''For $L=\langle d,b+ai\rangle$, $a,d\ge1$ integral and $b\in\mathbb Z$, take $R_N(d,a,b)=W_N(L)/W_4^{ad}$. Use paired $C$ labels on vertical edges, with $U_d|(s_x)_x\rangle=|(s_{x-1})_x\rangle$ and $T_{N,d}$ the horizontal row contraction with lower indices on rows and upper indices on columns, normalized by $W_4^d$ as in P2-T (5).'''
+
+[P2-width]
+term = "Width consistency of square lifts"
+symbols = ["P2-overlaps", "P2-transfer", "P2-cyclic", "P2-residues", "P4-energy"]
+statement = '''Take fixed-word limits $R(d,a,b)$ of the normalized rows, initially at an unbounded set of heights $a\ge2$ per width for all twists modulo $d$. Complete the higher moments as in P2-P. Require $R(2,2,0)>0$, put $B=R(2,2,0)^{-1/3}$ and require $B^{ad}R(d,a,b)$ unchanged under $(d,a,b)\mapsto(ld,la,lb)$ for positive integers $l$. Only integer dilations are imposed.'''

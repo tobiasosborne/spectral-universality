@@ -87,6 +87,7 @@ and [sources](db/sources.toml). See [claims and dependencies](dag.md).
 | `P2-transfer` | $T_{N,d}$ | Positive transfer of one row of width $d$ on paired arc indices, divided by $W_4^d$ |
 | `P2-cyclic` | $U_d$ | Cyclic right shift of the $d$ paired indices in a row |
 | `P2-overlaps` | $R_N(d,a,b)$ | Finite complex overlap for the marked square lift, divided by $W_4^{ad}$ |
+| `P2-residues` | $\nu=(\nu_d)_{d\ge1}$ | Compatible residues in the profinite integers, labelling the character of rational twists at every width |
 
 ## edge
 
@@ -345,6 +346,12 @@ Use $P(X)_{ab}=\operatorname{Hom}(b,a X)$ and $Q(x)_{ab}=\operatorname{Hom}(b,x 
 **Square-lift row data** · $T_{N,d}$, $U_d$, $R_N(d,a,b)$, $L$, $W$
 
 For $L=\langle d,b+ai\rangle$, $a,d\ge1$ integral and $b\in\mathbb Z$, take $R_N(d,a,b)=W_N(L)/W_4^{ad}$. Use paired $C$ labels on vertical edges, with $U_d|(s_x)_x\rangle=|(s_{x-1})_x\rangle$ and $T_{N,d}$ the horizontal row contraction with lower indices on rows and upper indices on columns, normalized by $W_4^d$ as in P2-T (5).
+
+## P2-width
+
+**Width consistency of square lifts** · $R_N(d,a,b)$, $T_{N,d}$, $U_d$, $\nu=(\nu_d)_{d\ge1}$, $E,d_E$
+
+Take fixed-word limits $R(d,a,b)$ of the normalized rows, initially at an unbounded set of heights $a\ge2$ per width for all twists modulo $d$. Complete the higher moments as in P2-P. Require $R(2,2,0)>0$, put $B=R(2,2,0)^{-1/3}$ and require $B^{ad}R(d,a,b)$ unchanged under $(d,a,b)\mapsto(ld,la,lb)$ for positive integers $l$. Only integer dilations are imposed.
 
 ## ER
 

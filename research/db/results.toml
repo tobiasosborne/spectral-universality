@@ -1073,3 +1073,12 @@ scope = "Sixth inverse-power sum and explicit ramified normalization for the cla
 uses = ["P5-PII", "P5-POLAR", "P5-SECTOR"]
 inputs = ["P5-polarData", "P5-painleveData", "P5-sectorData", "P5-MAS", "P5-HZ", "P5-SHIM"]
 file = "proofs/phase-05/cubic.md"
+
+[P2-P]
+label = "Compatible heat spectra"
+question = "Do equal-shape tests on square lifts alone force discrete energies and consistent rational rotations?"
+status = "proposed"
+scope = '''From pure spin data with sparse height limits, a positive scale and integer-dilation consistency, obtain one integer-multiplicity heat spectrum, compatible residues and sectorwise summable convergence. No angular continuity or higher-genus assumptions.'''
+uses = ["P2-T", "P2-R"]
+inputs = ["P2-row", "P2-width", "replica"]
+file = "proofs/phase-02/tower.md"

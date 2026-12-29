@@ -193,6 +193,9 @@ flowchart LR
   P4-EULER --> P3-SPHERE
   P2-H["P2-H · Unique qubit parents<br/>proposed"]
   P2-K --> P2-H
+  P2-P["P2-P · Compatible heat spectra<br/>proposed"]
+  P2-T --> P2-P
+  P2-R --> P2-P
   P3-TRANSFER["P3-TRANSFER · All-genus transfer<br/>proposed"]
   P3-LIFT --> P3-TRANSFER
   P3-NET --> P3-TRANSFER
@@ -1077,6 +1080,14 @@ A planar patch replacement gives a sphere of the forced degree n+g for every com
 Size-dependent, translation-invariant frustration-free qubit Hamiltonians with squared-logarithmic range have a unique ground state obeying the rectangular counterexample and an exponentially small gap. A logarithmic range suffices at fixed power accuracy.
 
 [P2-K](#p2-k) · [replica](glossary.md#replica) · [P2-JC](glossary.md#p2-jc) · [P2-PG](glossary.md#p2-pg)
+
+## P2-P
+
+**Proposed** · [Do equal-shape tests on square lifts alone force discrete energies and consistent rational rotations?](proofs/phase-02/tower.md)
+
+From pure spin data with sparse height limits, a positive scale and integer-dilation consistency, obtain one integer-multiplicity heat spectrum, compatible residues and sectorwise summable convergence. No angular continuity or higher-genus assumptions.
+
+[P2-T](#p2-t) · [P2-R](#p2-r) · [P2-row](glossary.md#p2-row) · [P2-width](glossary.md#p2-width) · [replica](glossary.md#replica)
 
 ## P3-TRANSFER
 
