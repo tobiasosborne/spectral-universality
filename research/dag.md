@@ -580,6 +580,11 @@ flowchart LR
   P7-X1 --> P7-DIL
   P7-SAD --> P7-DIL
   P7-EDGE --> P7-DIL
+  P5-GAPDER["P5-GAPDER · Gap variations<br/>proposed"]
+  P5-GFUN --> P5-GAPDER
+  P5-MATCH --> P5-GAPDER
+  P5-RH --> P5-GAPDER
+  P5-HANKEL --> P5-GAPDER
   P4-SELECT["P4-SELECT · Trial selection<br/>proposed"]
   P1-REFINE --> P4-SELECT
   P1-PLANE --> P4-SELECT
@@ -2059,6 +2064,14 @@ Exact criteria for finite, local-factor and calibrated universal probes. Galois 
 Scale dilation moves the poles of finite step profiles isomonodromically and gives a polynomial evolution with fixed jump in a moving coordinate. Simultaneous free step reservoir and interacting charged error $O_n(N^{-1}+\ell^{-1})$. Pole cancellation and condensation are distinct limits.
 
 [P7-JUMP](#p7-jump) · [P7-CONF](#p7-conf) · [P7-KDV](#p7-kdv) · [P7-FLOW](#p7-flow) · [P7-X1](#p7-x1) · [P7-SAD](#p7-sad) · [P7-EDGE](#p7-edge) · [P7-jumpData](glossary.md#p7-jumpdata) · [P7-wave](glossary.md#p7-wave) · [P7-front](glossary.md#p7-front) · [P7-confluent](glossary.md#p7-confluent) · [charge](glossary.md#charge)
+
+## P5-GAPDER
+
+**Proposed** · [How do normalized higher Airy gaps and signed factors vary with the cut and lower times?](proofs/phase-05/gap-derivatives.md)
+
+Uniform first two terms of the cut derivative and the signed-factor connection ratio, plus exact spectral variation and vanishing absolute error for each lower-time derivative after polynomial subtraction.
+
+[P5-GFUN](#p5-gfun) · [P5-MATCH](#p5-match) · [P5-RH](#p5-rh) · [P5-HANKEL](#p5-hankel) · [P5-gap](glossary.md#p5-gap) · [P5-twoLines](glossary.md#p5-twolines)
 
 ## P4-SELECT
 

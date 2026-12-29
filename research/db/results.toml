@@ -1676,3 +1676,12 @@ scope = "Necessary and sufficient branch test with integer rotations, local diff
 uses = ["P6-SCALAR"]
 inputs = ["P6-chiraldata", "P6-MTW"]
 file = "proofs/phase-06/chiral.md"
+
+[P5-GAPDER]
+label = "Gap variations"
+question = "How do normalized higher Airy gaps and signed factors vary with the cut and lower times?"
+status = "proposed"
+scope = "Uniform first two terms of the cut derivative and the signed-factor connection ratio, plus exact spectral variation and vanishing absolute error for each lower-time derivative after polynomial subtraction."
+uses = ["P5-GFUN", "P5-MATCH", "P5-RH", "P5-HANKEL"]
+inputs = ["P5-gap", "P5-twoLines"]
+file = "proofs/phase-05/gap-derivatives.md"
