@@ -461,3 +461,12 @@ scope = "Exact half-plane variant of the determinant test, rational Hermite form
 uses = ["P8-COUNT"]
 inputs = ["P8-box","P8-HER"]
 file = "proofs/phase-08/wind.md"
+
+[P5-POS]
+label = "Airy positivity"
+question = "Which complex Airy spectral measures give positive contractions at every cut?"
+status = "proposed"
+scope = "Full-line bounded realization exactly for bounded densities. Positivity and contractivity characterize densities in the unit interval. The two-variable kernel identifies the measure even for unknown or different admissible tilts."
+uses = ["P5-AENT"]
+inputs = ["P5-weight"]
+file = "proofs/phase-05/airy-positive.md"

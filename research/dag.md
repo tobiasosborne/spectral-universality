@@ -85,6 +85,8 @@ flowchart LR
   P7-SAD["P7-SAD · Polarized edge saddle<br/>proposed"]
   P7-REM --> P7-SAD
   P5-AENT --> P7-SAD
+  P5-POS["P5-POS · Airy positivity<br/>proposed"]
+  P5-AENT --> P5-POS
   P4-MW["P4-MW · Functorial application<br/>proposed"]
   P4-CLOSED --> P4-MW
   P4-RP --> P4-MW
@@ -492,6 +494,14 @@ One exponential tilt, exact Fourier reconstruction, complex and positive range t
 From the static mixed determinant, uniform on compact crossover and cut sets, all fillings. Bounds through logarithmic order with factorial denominators, and one-body convergence with error of order $\ell^{-1/2}$.
 
 [P7-REM](#p7-rem) · [P5-AENT](#p5-aent) · [P7-wall](glossary.md#p7-wall) · [P7-front](glossary.md#p7-front) · [P5-weight](glossary.md#p5-weight) · [P7-KRS](glossary.md#p7-krs) · [KR](glossary.md#kr)
+
+## P5-POS
+
+**Proposed** · [Which complex Airy spectral measures give positive contractions at every cut?](proofs/phase-05/airy-positive.md)
+
+Full-line bounded realization exactly for bounded densities. Positivity and contractivity characterize densities in the unit interval. The two-variable kernel identifies the measure even for unknown or different admissible tilts.
+
+[P5-AENT](#p5-aent) · [P5-weight](glossary.md#p5-weight)
 
 ## P4-MW
 
