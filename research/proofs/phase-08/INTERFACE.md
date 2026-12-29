@@ -167,3 +167,12 @@ reservations until registered. No independent review is claimed.
   and finite-size inputs for P8-RAW under that paper's local and
   sewing hypotheses. Its fixed-order estimates do not by themselves
   impose the uniform power laws of P8-COST.
+
+* [P8-SEW](sew.md) uses P4-SEW and P4-CIRCLE together with the
+  determinant bounds. For each matching with $\ell$ edges request
+  independent cylinders of lengths $2\pi k_e$, positive integer
+  $k_e$ with **total** $\sum k_e\le M$, on a spin grid per seam.
+  The product of spectral determinants cancels the poles. Equations
+  (2)–(5) give tolerances, quadrature and tails, including for self-gluing.
+  This step needs only coarse grade locations and can handle zero
+  or complex contractions.

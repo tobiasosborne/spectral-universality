@@ -340,6 +340,13 @@ flowchart LR
   P7-EDGE --> P7-X1
   P7-X --> P7-X1
   P7-PAR --> P7-X1
+  P8-SEW["P8-SEW · Noisy graded sewing<br/>proposed"]
+  P4-SEW --> P8-SEW
+  P4-CIRCLE --> P8-SEW
+  P8-CIRCLE --> P8-SEW
+  P8-COUNT --> P8-SEW
+  P8-SEP --> P8-SEW
+  P8-LOW --> P8-SEW
   P4-MOBIUS["P4-MOBIUS · Positive light energies<br/>proposed"]
   P4-CIRCLE --> P4-MOBIUS
   P4-FIELD --> P4-MOBIUS
@@ -1326,6 +1333,14 @@ Faithful symmetric monoidal evaluation modulo separating mixed tests. Projective
 The mixed germ is supplied by the spin calculation. All integer charged limits are a root product of ordinary free counts. At filling one their first parity discrepancy is a differential functional of the free counting law, negative if the largest occupation is below one half.
 
 [P7-STAT](#p7-stat) · [P7-REM](#p7-rem) · [P7-SAD](#p7-sad) · [P7-TRUNC](#p7-trunc) · [P7-EDGE](#p7-edge) · [P7-X](#p7-x) · [P7-PAR](#p7-par) · [P7-front](glossary.md#p7-front) · [P7-wall](glossary.md#p7-wall) · [P7-KRS](glossary.md#p7-krs) · [P5-weight](glossary.md#p5-weight) · [charge](glossary.md#charge) · [BC](glossary.md#bc)
+
+## P8-SEW
+
+**Proposed** · [Which closed scalar measurements certify a specified contraction of joint-grade tensors?](proofs/phase-08/sew.md)
+
+Several independent seams, possible self-gluing, additive complex errors and sharp factorial determinant tails with a total cylinder order. The physical supply of the smooth values is additional.
+
+[P4-SEW](#p4-sew) · [P4-CIRCLE](#p4-circle) · [P8-CIRCLE](#p8-circle) · [P8-COUNT](#p8-count) · [P8-SEP](#p8-sep) · [P8-LOW](#p8-low) · [P4-representation](glossary.md#p4-representation) · [P4-radial](glossary.md#p4-radial) · [circle](glossary.md#circle) · [P8-box](glossary.md#p8-box) · [P4-diagrams](glossary.md#p4-diagrams)
 
 ## P4-MOBIUS
 

@@ -1118,3 +1118,12 @@ scope = "Ordinary open and closed boundary sewing and local compact-family norm 
 uses = ["P1-FRAME","P1-HOLES"]
 inputs = ["circle","P1-exterior","P1-BR2"]
 file = "proofs/phase-01/compression.md"
+
+[P8-SEW]
+label = "Noisy graded sewing"
+question = "Which closed scalar measurements certify a specified contraction of joint-grade tensors?"
+status = "proposed"
+scope = "Several independent seams, possible self-gluing, additive complex errors and sharp factorial determinant tails with a total cylinder order. The physical supply of the smooth values is additional."
+uses = ["P4-SEW","P4-CIRCLE","P8-CIRCLE","P8-COUNT","P8-SEP","P8-LOW"]
+inputs = ["P4-representation","P4-radial","circle","P8-box","P4-diagrams"]
+file = "proofs/phase-08/sew.md"
