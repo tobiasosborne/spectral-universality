@@ -732,6 +732,14 @@ flowchart LR
   P4-MARK["P4-MARK · Oriented extension<br/>proposed"]
   P4-CHANNEL --> P4-MARK
   P4-SECTORS --> P4-MARK
+  P4-ANYONS["P4-ANYONS · Comparison with anyons<br/>proposed"]
+  P4-GRAPH --> P4-ANYONS
+  P6-COLLAR --> P4-ANYONS
+  P4-HEIGHT --> P4-ANYONS
+  P4-MARK --> P4-ANYONS
+  P4-SECTORS --> P4-ANYONS
+  P4-CATEGORY --> P4-ANYONS
+  P4-INDEX --> P4-ANYONS
 ```
 
 ## A1
@@ -2389,3 +2397,11 @@ Spatial equivalence on a fixed oriented patch transports intrinsic representatio
 Specified neutral category and transporters, full finite field spaces, neutral vacuum copy and generation (49). Reconstruct all mixed moments and the vacuum inclusion. Relative gauge is finite and connected dynamics are unique when supplied compatibly.
 
 [P4-CHANNEL](#p4-channel) · [P4-SECTORS](#p4-sectors) · [P4-mixed](glossary.md#p4-mixed) · [P4-localized](glossary.md#p4-localized)
+
+## P4-ANYONS
+
+**Proposed** · [Which data connect the three-region theory to the supplied and direct lattice implications?](proofs/phase-04/anyons.md)
+
+Conditional comparison on total families, local generators, time and the represented neutral projection. Separate L94 and PR1 inputs, common subsequences, oriented category and relative defects.
+
+[P4-GRAPH](#p4-graph) · [P6-COLLAR](#p6-collar) · [P4-HEIGHT](#p4-height) · [P4-MARK](#p4-mark) · [P4-SECTORS](#p4-sectors) · [P4-CATEGORY](#p4-category) · [P4-INDEX](#p4-index) · [P4-expected](glossary.md#p4-expected) · [P4-L94](glossary.md#p4-l94) · [P6-PR1](glossary.md#p6-pr1) · [P4-PR8](glossary.md#p4-pr8) · [P4-PR9](glossary.md#p4-pr9)

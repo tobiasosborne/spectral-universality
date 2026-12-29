@@ -1856,3 +1856,12 @@ scope = '''The sharp threshold is nine. Includes finite small-degree enumeration
 uses = ["P2-I", "P2-PL", "P3-TRIPLE", "P3-BOSON"]
 inputs = ["replica", "P4-frame", "P3-relative"]
 file = "proofs/phase-02/nine.md"
+
+[P4-ANYONS]
+label = "Comparison with anyons"
+question = "Which data connect the three-region theory to the supplied and direct lattice implications?"
+status = "proposed"
+scope = "Conditional comparison on total families, local generators, time and the represented neutral projection. Separate L94 and PR1 inputs, common subsequences, oriented category and relative defects."
+uses = ["P4-GRAPH", "P6-COLLAR", "P4-HEIGHT", "P4-MARK", "P4-SECTORS", "P4-CATEGORY", "P4-INDEX"]
+inputs = ["P4-expected", "P4-L94", "P6-PR1", "P4-PR8", "P4-PR9"]
+file = "proofs/phase-04/anyons.md"

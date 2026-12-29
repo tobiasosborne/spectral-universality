@@ -1024,3 +1024,15 @@ Problem statements only. UR0 asks for a completely rational chiral center realiz
 [Krajnik, rare particle hierarchy on the cubic scale](https://arxiv.org/pdf/2612.05902#page=53) · §§5.4–5.5, (5.43)–(5.58) and (5.65)–(5.68), Appendix D (D.1)–(D.5)
 
 Preprint. Fixed-anisotropy counting coefficients, conditioned position densities, confluent Gram constants and matching by successive limits. The full postselected spin state is an additional probe.
+
+## P4-L94
+
+[cft-anyons, Can one lattice prescription realise both chiral and full conformal nets?](https://github.com/tobiasosborne/cft-anyons/blob/6765e25b8c30acb3d1fc5a60ea1613c561e79c64/research/uniform-inverse.md#L7-L72) · Revision 6765e25, §§1–2, especially lines 11–34 and 66–72
+
+Conditional vacuum realization from a supplied conformal net with its time-zero, covariance, finite-index, heat and specified sector inputs. No fixed-interaction or replica-regulator output.
+
+## P4-PR9
+
+[cft-anyons, Can the physical line defects themselves carry the input fusion category?](https://github.com/tobiasosborne/cft-anyons/blob/6765e25b8c30acb3d1fc5a60ea1613c561e79c64/research/reconstruction/seams.md#L128-L214) · Revision 6765e25, §§3–4, S-C and S-D
+
+Composition of one-sided endomorphisms in the indicated dual-seam convention and a relative classification with prescribed restrictions to the word net. Requires the common extension and puncture inputs.

@@ -292,3 +292,10 @@ under the stated common comparison.
 A dominant central functor with the unit and product identification
 (54) gives the original tensor order on right modules with the minus
 convention. This condition is stronger than matching multiplicities.
+
+[P4-ANYONS](anyons.md) gives the two pinned bridge contracts.
+Equation (55) compares total families and marked operator matrices
+on common subsequences. Keep L94's supplied-net hypotheses separate
+from PR1's fixed-interaction joint tests. The direct application also
+requires the enlarged vacuum, the unit projection, the D4 product
+identification and the restricted class of seams in PR9.
