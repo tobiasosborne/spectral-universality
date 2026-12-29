@@ -964,3 +964,9 @@ Möbius and diffeomorphism covariant chiral nets on the circle. Automatic split 
 [cft-anyons, Does a uniform joint gap make every charge locally accessible for a transfer?](https://github.com/tobiasosborne/cft-anyons/blob/6765e25b8c30acb3d1fc5a60ea1613c561e79c64/research/reconstruction/charged-probes/charged-access.md#L7-L38) · Revision 6765e25, §1, CA1 equation (1) and steps 1–2
 
 Context for a bounded doubled matrix test evaluating the normalized squared modulus of a particular charged component. Mixed operations and an overall phase reference need their own access argument.
+
+## P6-BKLR
+
+[Bischoff, Kawahigashi, Longo and Rehren, Tensor categories and endomorphisms of von Neumann algebras](https://arxiv.org/pdf/1407.4793#page=9) · §2.2, equations (2.2.1)–(2.2.2) and the displayed index formula on p. 9
+
+Conjugates of normal homomorphisms of infinite factors, standard pairs and dimension squared equal to minimal index.

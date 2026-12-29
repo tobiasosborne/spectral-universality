@@ -264,3 +264,9 @@ finite termination guarantee over all profiles.
   additivity has a separate one-triple test. It uses P6-SCALAR and
   Morinelli–Tanimoto–Weiner. No DHR category is prescribed by these
   vacuum conditions alone.
+
+* [P6-INDEX](index.md) gives the two-interval index ceiling by
+  equations (40a), including a spatial realization of the conjugate
+  homomorphism. It uses P6-CHIRAL and P6-SCALAR with the cited
+  conjugate-index and KLM theorems. Charged labels that saturate the
+  ceiling leave no hidden irreducible sector.

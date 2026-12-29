@@ -197,6 +197,9 @@ flowchart LR
   P6-PATH --> P6-CUT
   P6-FIVE --> P6-CUT
   P6-GAP --> P6-CUT
+  P6-INDEX["P6-INDEX · Sector ceiling<br/>proposed"]
+  P6-CHIRAL --> P6-INDEX
+  P6-SCALAR --> P6-INDEX
   P2-Q["P2-Q · Two twists per height<br/>proposed"]
   P2-A --> P2-Q
   P2-R --> P2-Q
@@ -1445,6 +1448,14 @@ Necessary and sufficient finite jet tests at every site of an infinite separated
 Neutral regular paths of any fixed unitary fusion category. A norm pair limit or the five-block conditions yield natural unitary spectator actions and their joint-support identity (25), also for countable Schmidt rank.
 
 [P6-PATH](#p6-path) · [P6-FIVE](#p6-five) · [P6-GAP](#p6-gap) · [P6-paths](glossary.md#p6-paths)
+
+## P6-INDEX
+
+**Proposed** · [Can finite scalar tasks test a two-interval index ceiling and bound unseen sectors?](proofs/phase-06/index.md)
+
+Strongly additive chiral conformal case. A conjugate for one two-interval inclusion with a prescribed norm bound is equivalent to complete rationality with that index ceiling.
+
+[P6-CHIRAL](#p6-chiral) · [P6-SCALAR](#p6-scalar) · [P6-chiraldata](glossary.md#p6-chiraldata) · [P6-BKLR](glossary.md#p6-bklr) · [P4-KLM](glossary.md#p4-klm)
 
 ## P2-Q
 

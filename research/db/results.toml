@@ -1721,3 +1721,12 @@ scope = "Under the ordinary boundary sewing and closed continuity hypotheses of 
 uses = ["P1-GRID","P1-MOVE","P1-BLOCK","P1-LOCAL","P1-SHAPE","P1-THERM","P1-CAL"]
 inputs = ["replica","P1-cycle","P1-exterior","P4-frame"]
 file = "proofs/phase-01/slots.md"
+
+[P6-INDEX]
+label = "Sector ceiling"
+question = "Can finite scalar tasks test a two-interval index ceiling and bound unseen sectors?"
+status = "proposed"
+scope = "Strongly additive chiral conformal case. A conjugate for one two-interval inclusion with a prescribed norm bound is equivalent to complete rationality with that index ceiling."
+uses = ["P6-CHIRAL", "P6-SCALAR"]
+inputs = ["P6-chiraldata", "P6-BKLR", "P4-KLM"]
+file = "proofs/phase-06/index.md"
