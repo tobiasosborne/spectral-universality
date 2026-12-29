@@ -247,3 +247,8 @@ statement = '''On the specified oriented regions the enlarged vacuum separates $
 term = "Controlled confluence on marked paths"
 symbols = ["P7-relative"]
 statement = '''Transport the finite system to common charts by the stated pullback and left gauge. In a reference fundamental matrix $Y_0$ set $D_\epsilon=Y_0^{-1}(B_\epsilon-A_0)Y_0$. On a path require bounded integrated norm, a uniformly vanishing primitive and independently matched endpoint bases. Keep the chosen ordering and continuation of every sector.'''
+
+[P6-joint]
+term = "Joint central puncture Hamiltonian"
+symbols = ["P6-category", "P6-puncture"]
+statement = '''For a simple central object $p$ let $K_p(W)=\operatorname{Hom}(F_0p,W)$ with the spherical trace inner product and $F_0$ forgetting the half-braiding. Use the direct sum over simple central objects once. The same Hermitian word acts by postcomposition and its translates use the half-braided cyclic bend (30) of P6-SECT. All labels have one common energy subtraction.'''

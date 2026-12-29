@@ -346,3 +346,7 @@ type = 'Orthogonal projection onto the common closed neutral vacuum orbit inside
 [P7-relative]
 symbol = 'D_\epsilon'
 type = 'Matrix one-form of the difference of the rescaled and limiting auxiliary connections expressed in the limiting horizontal frame'
+
+[P6-puncture]
+symbol = 'K_p(W)'
+type = 'Puncture space for a central object $p$ and a finite word $W$'

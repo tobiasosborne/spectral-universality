@@ -94,6 +94,7 @@ and [sources](db/sources.toml). See [claims and dependencies](dag.md).
 | `P4-subnet` | $N(I)\subset B(I)$ | Oriented inclusion of a represented neutral von Neumann algebra in a local enlarged algebra on the enlarged vacuum space |
 | `P4-jones` | $e_A$ | Orthogonal projection onto the common closed neutral vacuum orbit inside the enlarged vacuum Hilbert space |
 | `P7-relative` | $D_\epsilon$ | Matrix one-form of the difference of the rescaled and limiting auxiliary connections expressed in the limiting horizontal frame |
+| `P6-puncture` | $K_p(W)$ | Puncture space for a central object $p$ and a finite word $W$ |
 
 ## edge
 
@@ -394,6 +395,12 @@ On the specified oriented regions the enlarged vacuum separates $B(I)$, every $N
 **Controlled confluence on marked paths** · $D_\epsilon$
 
 Transport the finite system to common charts by the stated pullback and left gauge. In a reference fundamental matrix $Y_0$ set $D_\epsilon=Y_0^{-1}(B_\epsilon-A_0)Y_0$. On a path require bounded integrated norm, a uniformly vanishing primitive and independently matched endpoint bases. Keep the chosen ordering and continuation of every sector.
+
+## P6-joint
+
+**Joint central puncture Hamiltonian** · $\mathcal C$, $K_p(W)$
+
+For a simple central object $p$ let $K_p(W)=\operatorname{Hom}(F_0p,W)$ with the spherical trace inner product and $F_0$ forgetting the half-braiding. Use the direct sum over simple central objects once. The same Hermitian word acts by postcomposition and its translates use the half-braided cyclic bend (30) of P6-SECT. All labels have one common energy subtraction.
 
 ## ER
 

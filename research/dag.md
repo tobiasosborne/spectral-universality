@@ -365,6 +365,9 @@ flowchart LR
   P4-FIELD --> P7-CALC
   P5-DIV --> P7-CALC
   P6-COLLAR --> P7-CALC
+  P6-SECT["P6-SECT · Two spin readings<br/>proposed"]
+  P6-PATH --> P6-SECT
+  P6-GAPPED --> P6-SECT
   P3-BOSON["P3-BOSON · Bosonic separation<br/>proposed"]
   P3-TRANSFER --> P3-BOSON
   P3-FREE --> P3-BOSON
@@ -1521,6 +1524,14 @@ Finite-energy fields, oriented charts, any genus and separated sewings. Full thr
 Faithful symmetric monoidal evaluation modulo separating mixed tests. Projective norm and calibrated limit domains. Conditional prediction from compatible closed and local data under the III, IV, V and VI hypotheses.
 
 [P3-LIFT](#p3-lift) · [P3-COLLAR](#p3-collar) · [P4-SEW](#p4-sew) · [P4-CIRCLE](#p4-circle) · [P4-FIELD](#p4-field) · [P5-DIV](#p5-div) · [P6-COLLAR](#p6-collar) · [P7-marked](glossary.md#p7-marked) · [P4-frame](glossary.md#p4-frame) · [P4-collared](glossary.md#p4-collared) · [replica](glossary.md#replica)
+
+## P6-SECT
+
+**Proposed** · [Does a simple joint puncture gap control ordinary spin realizations?](proofs/phase-06/sectors.md)
+
+At every finite size the regular closed path reading and every fiber functor spin reading preserve a unique unit ground and at least the joint gap. Source representation and bend comparison proved directly.
+
+[P6-PATH](#p6-path) · [P6-GAPPED](#p6-gapped) · [P6-paths](glossary.md#p6-paths) · [P6-joint](glossary.md#p6-joint) · [P6-functor](glossary.md#p6-functor) · [P6-ANN](glossary.md#p6-ann) · [P6-L3](glossary.md#p6-l3)
 
 ## P3-BOSON
 

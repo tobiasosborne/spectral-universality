@@ -208,3 +208,10 @@ conventions only.
   shows why testing only integer dimensions would fail. This result
   settles a **gapped** question. It supplies neither the critical gap
   scale and joint punctures of PR0 nor the chiral net of UR0.
+
+* [P6-SECT](sectors.md) passes a simple joint unit ground and its gap
+  on all central punctures to the regular path reading and **each**
+  spin reading through a unitary fiber functor. It uses P6-PATH and
+  the dimension argument of P6-GAPPED. The comparison of bends and
+  the unit multiplicity are proved at finite size. The reverse gap
+  implication is not assumed.

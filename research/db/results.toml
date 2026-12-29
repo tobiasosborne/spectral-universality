@@ -1343,3 +1343,12 @@ scope = '''Exact criteria for finite, local-factor and calibrated universal prob
 uses = ["P3-TRIPLE","P3-LIFT","P3-PRODUCT","P3-JOINT"]
 inputs = ["replica","P4-frame","SV","circle"]
 file = "proofs/phase-03/actions.md"
+
+[P6-SECT]
+label = "Two spin readings"
+question = "Does a simple joint puncture gap control ordinary spin realizations?"
+status = "proposed"
+scope = "At every finite size the regular closed path reading and every fiber functor spin reading preserve a unique unit ground and at least the joint gap. Source representation and bend comparison proved directly."
+uses = ["P6-PATH", "P6-GAPPED"]
+inputs = ["P6-paths", "P6-joint", "P6-functor", "P6-ANN", "P6-L3"]
+file = "proofs/phase-06/sectors.md"
