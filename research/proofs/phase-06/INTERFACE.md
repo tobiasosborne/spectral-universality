@@ -215,3 +215,9 @@ conventions only.
   the dimension argument of P6-GAPPED. The comparison of bends and
   the unit multiplicity are proved at finite size. The reverse gap
   implication is not assumed.
+
+* [P6-ALIGN](align.md) proves that the four limiting arc supports can
+  use one common fiber functor on the three internal joins. It strengthens
+  the two-arc factorization by a faithful slice argument, without
+  imposing a monodromy condition at the remaining seam. Inputs are
+  P6-PATH, P6-FIVE, P6-CUT and P6-FIBER.

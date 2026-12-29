@@ -1379,3 +1379,12 @@ scope = "A fixed auxiliary double on a planar region, its unramified pullback an
 uses = ["P8-NET","P8-CIRCLE","P3-COLLAR","P3-TRIPLE","P4-SEW"]
 inputs = ["P4-representation","P4-frame","P4-UNIF","circle"]
 file = "proofs/phase-08/norm.md"
+
+[P6-ALIGN]
+label = "Compatible cuts"
+question = "Do the neighbouring cut factorizations use one common fiber functor?"
+status = "proposed"
+scope = "Four arcs from the five-block neutral state. Faithful marginal slices give coherent individual left and right maps and their common gluing identity on three internal joins."
+uses = ["P6-PATH", "P6-FIVE", "P6-CUT", "P6-FIBER"]
+inputs = ["P6-paths", "P6-functor"]
+file = "proofs/phase-06/align.md"

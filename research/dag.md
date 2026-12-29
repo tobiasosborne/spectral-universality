@@ -322,6 +322,11 @@ flowchart LR
   P6-GAPPED["P6-GAPPED · Gapped realization<br/>proposed"]
   P6-FIBER --> P6-GAPPED
   P6-PATH --> P6-GAPPED
+  P6-ALIGN["P6-ALIGN · Compatible cuts<br/>proposed"]
+  P6-PATH --> P6-ALIGN
+  P6-FIVE --> P6-ALIGN
+  P6-CUT --> P6-ALIGN
+  P6-FIBER --> P6-ALIGN
   P3-FREE["P3-FREE · Free transfer algebra<br/>proposed"]
   P3-TRANSFER --> P3-FREE
   P3-FLAG --> P3-FREE
@@ -1494,6 +1499,14 @@ Tensor interpolation of the exact Hilbert kernel for displaced simple branch poi
 For all unitary fusion categories, existence is equivalent to unitary fiber coherence, a finite algebraic test. Gives a range-two commuting word projector on success and an integral counterexample. No critical or joint-puncture claim.
 
 [P6-FIBER](#p6-fiber) · [P6-PATH](#p6-path) · [P6-paths](glossary.md#p6-paths) · [P6-functor](glossary.md#p6-functor)
+
+## P6-ALIGN
+
+**Proposed** · [Do the neighbouring cut factorizations use one common fiber functor?](proofs/phase-06/align.md)
+
+Four arcs from the five-block neutral state. Faithful marginal slices give coherent individual left and right maps and their common gluing identity on three internal joins.
+
+[P6-PATH](#p6-path) · [P6-FIVE](#p6-five) · [P6-CUT](#p6-cut) · [P6-FIBER](#p6-fiber) · [P6-paths](glossary.md#p6-paths) · [P6-functor](glossary.md#p6-functor)
 
 ## P3-FREE
 
