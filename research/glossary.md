@@ -91,6 +91,8 @@ and [sources](db/sources.toml). See [claims and dependencies](dag.md).
 | `P7-ports` | $V_{\partial}$ | Completed projective tensor product of input duals and output spaces at the ordered boundary, with its scalar line |
 | `P5-hankelOperator` | $H_{f,s}$ | Additive Hankel operator on the positive half-line with entire scalar profile and cut $s$ |
 | `P5-jump` | $h(b+ik)$ | Scalar Laplace density on the upward line of real part $b>0$ used in a reflected pair of triangular jumps |
+| `P4-subnet` | $N(I)\subset B(I)$ | Oriented inclusion of a represented neutral von Neumann algebra in a local enlarged algebra on the enlarged vacuum space |
+| `P4-jones` | $e_A$ | Orthogonal projection onto the common closed neutral vacuum orbit inside the enlarged vacuum Hilbert space |
 
 ## edge
 
@@ -379,6 +381,12 @@ Use kernel $f(s+x+y)$, with $|f(z+t)|\le C\exp(C(1+|z|)^p-ct)$ for all complex $
 **Reflected two-line jump normalization** · $h(b+ik)$, $H_{f,s}$
 
 Use upward lines of real parts $b,-b$ with plus to the left, and $f(x)=(2\pi i)^{-1}\int_{b+i\mathbb R} h(u)e^{-ux}\,du$. After removal of the cut phase, jumps are upper with entry $-h(\lambda)$ on the right and lower with entry $h(-\lambda)$ on the left. The normalized matrix tends to identity before the phase is restored.
+
+## P4-expected
+
+**Vacuum-preserving marked inclusion** · $N(I)\subset B(I)$, $e_A$
+
+On the specified oriented regions the enlarged vacuum separates $B(I)$, every $N(I)$ has one common closed vacuum orbit, and each inclusion admits a normal conditional expectation preserving the vacuum state. Mark the projection onto that common orbit in the enlarged representation. Equivalence intertwines both nets, the vacuum and the given spacetime action.
 
 ## ER
 

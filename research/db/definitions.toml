@@ -237,3 +237,8 @@ statement = '''Use kernel $f(s+x+y)$, with $|f(z+t)|\le C\exp(C(1+|z|)^p-ct)$ fo
 term = "Reflected two-line jump normalization"
 symbols = ["P5-jump", "P5-hankelOperator"]
 statement = '''Use upward lines of real parts $b,-b$ with plus to the left, and $f(x)=(2\pi i)^{-1}\int_{b+i\mathbb R} h(u)e^{-ux}\,du$. After removal of the cut phase, jumps are upper with entry $-h(\lambda)$ on the right and lower with entry $h(-\lambda)$ on the left. The normalized matrix tends to identity before the phase is restored.'''
+
+[P4-expected]
+term = "Vacuum-preserving marked inclusion"
+symbols = ["P4-subnet", "P4-jones"]
+statement = '''On the specified oriented regions the enlarged vacuum separates $B(I)$, every $N(I)$ has one common closed vacuum orbit, and each inclusion admits a normal conditional expectation preserving the vacuum state. Mark the projection onto that common orbit in the enlarged representation. Equivalence intertwines both nets, the vacuum and the given spacetime action.'''

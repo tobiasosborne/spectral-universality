@@ -1289,3 +1289,12 @@ scope = '''One sparse path works for analytic nonzero multipliers. Two heights a
 uses = ["P2-S", "P2-O", "P2-R"]
 inputs = ["P2-trace", "P3-periods"]
 file = "proofs/phase-02/multipliers.md"
+
+[P4-PROJECTION]
+label = "Subnet projection"
+question = "Does one neutral projection in a known enlarged vacuum representation determine the inclusion?"
+status = "proposed"
+scope = "Expected subnets with common cyclic neutral subspace and local separation. Coherent projection measurements, an exact image test, unitary equivalence and norm sensitivity. The enlarged theory is input."
+uses = []
+inputs = ["P4-expected", "P4-radial", "P4-SPEC"]
+file = "proofs/phase-04/projection.md"

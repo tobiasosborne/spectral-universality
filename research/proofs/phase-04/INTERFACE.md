@@ -197,3 +197,11 @@ is recovered, and actual unmarked pieces span exactly its simultaneous
 invariants. One additional insertion against unmarked pieces sees
 only its invariant projection. These symmetry types must be kept
 distinct from localized sectors of a specified net.
+
+[P4-PROJECTION](projection.md) gives a small M1 repair for a known
+enlarged net with vacuum-preserving local conditional expectations
+and a common cyclic neutral subspace. The squared projection norms
+(35), including coherent pairs, identify one projection on the **enlarged**
+vacuum space and hence the oriented inclusion by (36). Tests (37)
+characterize its image. The neutral vacuum space alone has no such
+extra information.

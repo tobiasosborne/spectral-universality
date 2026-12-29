@@ -334,3 +334,11 @@ type = 'Additive Hankel operator on the positive half-line with entire scalar pr
 [P5-jump]
 symbol = 'h(b+ik)'
 type = 'Scalar Laplace density on the upward line of real part $b>0$ used in a reflected pair of triangular jumps'
+
+[P4-subnet]
+symbol = 'N(I)\subset B(I)'
+type = 'Oriented inclusion of a represented neutral von Neumann algebra in a local enlarged algebra on the enlarged vacuum space'
+
+[P4-jones]
+symbol = 'e_A'
+type = 'Orthogonal projection onto the common closed neutral vacuum orbit inside the enlarged vacuum Hilbert space'

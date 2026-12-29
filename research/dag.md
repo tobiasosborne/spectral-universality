@@ -703,6 +703,14 @@ Four smooth spheres, one common logarithmic seam, independent small complex para
 
 [P4-frame](glossary.md#p4-frame)
 
+## P4-PROJECTION
+
+**Proposed** · [Does one neutral projection in a known enlarged vacuum representation determine the inclusion?](proofs/phase-04/projection.md)
+
+Expected subnets with common cyclic neutral subspace and local separation. Coherent projection measurements, an exact image test, unitary equivalence and norm sensitivity. The enlarged theory is input.
+
+[P4-expected](glossary.md#p4-expected) · [P4-radial](glossary.md#p4-radial) · [P4-SPEC](glossary.md#p4-spec)
+
 ## P2-R
 
 **Proposed** · [What do arbitrary unbounded subsets of the rectangular orders determine?](proofs/phase-02/rectangles.md)
