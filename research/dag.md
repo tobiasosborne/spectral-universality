@@ -320,6 +320,14 @@ Any set of finite-dimensional colours and finite-valence labels, including refle
 
 [P4-diagrams](glossary.md#p4-diagrams) · [P4-SW](glossary.md#p4-sw) · [P4-SPEC](glossary.md#p4-spec)
 
+## P5-POLAR
+
+**Proposed** · [Which Laurent coefficients are forced by separated polar data?](proofs/phase-05/polar.md)
+
+A convergent principal-part expansion with a bounded polynomial remainder, local coefficient sums and deterministic truncation and position errors under explicit geometric and growth estimates.
+
+[P5-polarData](glossary.md#p5-polardata) · [P5-STEIN](glossary.md#p5-stein) · [P5-HZ](glossary.md#p5-hz)
+
 ## P2-R
 
 **Proposed** · [What do arbitrary unbounded subsets of the rectangular orders determine?](proofs/phase-02/rectangles.md)

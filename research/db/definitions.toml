@@ -152,3 +152,8 @@ statement = '''Match any positive and negative ports of the same colour, includi
 term = "Unitary sewing representation"
 symbols = ["P4-space", "P4-cylinder", "P4-tensor", "P4-energy"]
 statement = '''Assign Hilbert tensor products to ordered boundary lists and trace-class maps to actual collared pieces. Preserve adjoints, disjoint products, permutations and all allowed partial and closed matchings, including self-gluing by ordinary trace. Positive cylinders converge strongly to identity at zero. Equivalence uses one unitary per type, its tensor products on lists and identity on the empty list, intertwining every piece.'''
+
+[P5-polarData]
+term = "Unlabelled pole data"
+symbols = ["P5-poles"]
+statement = '''Record each finite pole site once in the fixed complex coordinate. Residues, higher Laurent coefficients, Stokes sectors and parameters are not included. Pole orders and principal parts must follow from a stated equation or be independently supplied.'''

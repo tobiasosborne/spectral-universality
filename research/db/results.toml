@@ -569,3 +569,12 @@ scope = '''Pure-wall crossover from the mixed static identity. A trace-class dif
 uses = ["P7-EDGE", "P7-TRUNC", "P7-SAD"]
 inputs = ["P7-front", "P7-KRS"]
 file = "proofs/phase-07/connected.md"
+
+[P5-POLAR]
+label = "Polar interpolation"
+question = "Which Laurent coefficients are forced by separated polar data?"
+status = "proposed"
+scope = "A convergent principal-part expansion with a bounded polynomial remainder, local coefficient sums and deterministic truncation and position errors under explicit geometric and growth estimates."
+uses = []
+inputs = ["P5-polarData", "P5-STEIN", "P5-HZ"]
+file = "proofs/phase-05/polar.md"

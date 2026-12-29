@@ -226,3 +226,7 @@ type = 'Product of unitary basis groups, one group per specified colour, with th
 [P4-space]
 symbol = '\mathcal H_b'
 type = 'Reconstructed separable Hilbert space of a connected boundary type $b$ with its chosen positive cylinder lengths'
+
+[P5-poles]
+symbol = '\mathcal P'
+type = 'Locally finite set of distinct complex pole sites in a fixed deformation coordinate'

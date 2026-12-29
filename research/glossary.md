@@ -64,6 +64,7 @@ and [sources](db/sources.toml). See [claims and dependencies](dag.md).
 | `P4-tensor` | $T_v$ | Complex tensor at a labelled vertex with ordered positive and dual finite-dimensional ports |
 | `P4-basis` | $K_{\rm bas}$ | Product of unitary basis groups, one group per specified colour, with the dual action on negative ports |
 | `P4-space` | $\mathcal H_b$ | Reconstructed separable Hilbert space of a connected boundary type $b$ with its chosen positive cylinder lengths |
+| `P5-poles` | $\mathcal P$ | Locally finite set of distinct complex pole sites in a fixed deformation coordinate |
 
 ## edge
 
@@ -250,6 +251,12 @@ Match any positive and negative ports of the same colour, including self-gluings
 **Unitary sewing representation** · $\mathcal H_b$, $C_t$, $T_v$, $E,d_E$
 
 Assign Hilbert tensor products to ordered boundary lists and trace-class maps to actual collared pieces. Preserve adjoints, disjoint products, permutations and all allowed partial and closed matchings, including self-gluing by ordinary trace. Positive cylinders converge strongly to identity at zero. Equivalence uses one unitary per type, its tensor products on lists and identity on the empty list, intertwining every piece.
+
+## P5-polarData
+
+**Unlabelled pole data** · $\mathcal P$
+
+Record each finite pole site once in the fixed complex coordinate. Residues, higher Laurent coefficients, Stokes sectors and parameters are not included. Pole orders and principal parts must follow from a stated equation or be independently supplied.
 
 ## ER
 
@@ -478,3 +485,15 @@ Cyclic flat torus quotients and their cone orders. The division grid, local defo
 [Anari, Oveis Gharan, Saberi and Srivastava, Approximating the Largest Root and Applications to Interlacing Families](https://arxiv.org/pdf/1704.03892#page=11) · §3, p. 11, construction around Lemma 3.8
 
 Chebyshev perturbations for finite-degree nonnegative real roots with matching leading coefficients. Context for moment matching. The fixed-floor noisy multiscale construction is proved locally.
+
+## P5-STEIN
+
+[Steinmetz, A unified approach to the Painlevé Transcendents](https://arxiv.org/pdf/1601.04031#page=3) · §1 (I), (II), (IV), (1)–(2), §2 opening, Proposition 2.1, Remark 2.1 and §2.3(a)–(b)
+
+For transcendental solutions of I, II and IV the exterior pole discs have respective radii proportional to $|p|^{-1/4},|p|^{-1/2},|p|^{-1}$ and are disjoint for small factor. Off-disc growth powers are $1/2,1/2,1$. Proximity is $O(\log r)$. Also fixes the equation and local-series conventions.
+
+## P5-HZ
+
+[Hone, Ragnisco and Zullo, Properties of the series solution for Painlevé I](https://arxiv.org/pdf/1210.6822#page=8) · Equations (16), (23) and discussion immediately after (23)
+
+Prior Painlevé I partial fractions and pole sums in shifted coordinates. The contour estimate and inverse applications here are derived separately.
