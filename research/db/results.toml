@@ -1910,3 +1910,12 @@ scope = '''Uniform first Laurent coefficient selection, separation of the next c
 uses = ["P3-COLLAR","P3-NET"]
 inputs = ["P4-UNIF","P3-distance"]
 file = "proofs/phase-03/annuli.md"
+
+[P5-SCH]
+label = "Schlesinger jets"
+question = "Which scalar jets and marked data does a Schlesinger germ supply?"
+status = "proposed"
+scope = "Arbitrary complex rank on the trivial bundle. Monodromy with actual exponents and resonant flags, linear splitting criterion, independent moving positions and exact mixed log derivatives."
+uses = ["P5-LEVELT"]
+inputs = ["P5-schlesinger", "P5-regularData", "P5-DM", "P5-KS"]
+file = "proofs/phase-05/schlesinger.md"

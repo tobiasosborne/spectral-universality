@@ -102,6 +102,8 @@ flowchart LR
   P6-GAP["P6-GAP · Gapped spin obstruction<br/>proposed"]
   P6-FIVE --> P6-GAP
   R1 --> P6-GAP
+  P5-SCH["P5-SCH · Schlesinger jets<br/>proposed"]
+  P5-LEVELT --> P5-SCH
   P6-SPIN["P6-SPIN · Fixed spin penalty<br/>proposed"]
   P6-PATH --> P6-SPIN
   P4-HEIGHT["P4-HEIGHT · Height marking<br/>proposed"]
@@ -1285,6 +1287,14 @@ For infinite pole sets, exact inverse up to a two-member Riccati fibre with iden
 Bounded finite-range spin rings with unique ground line and uniform gap, or the five-block entropy and clustering hypotheses. Every raw limit splits into three pair tables. The fixed rectangular ratios tend to one.
 
 [P6-FIVE](#p6-five) · [R1](#r1) · [replica](glossary.md#replica) · [rectangle](glossary.md#rectangle) · [operator](glossary.md#operator) · [moments](glossary.md#moments) · [P6-HAST](glossary.md#p6-hast) · [P6-NS](glossary.md#p6-ns)
+
+## P5-SCH
+
+**Proposed** · [Which scalar jets and marked data does a Schlesinger germ supply?](proofs/phase-05/schlesinger.md)
+
+Arbitrary complex rank on the trivial bundle. Monodromy with actual exponents and resonant flags, linear splitting criterion, independent moving positions and exact mixed log derivatives.
+
+[P5-LEVELT](#p5-levelt) · [P5-schlesinger](glossary.md#p5-schlesinger) · [P5-regularData](glossary.md#p5-regulardata) · [P5-DM](glossary.md#p5-dm) · [P5-KS](glossary.md#p5-ks)
 
 ## P6-SPIN
 

@@ -106,6 +106,8 @@ and [sources](db/sources.toml). See [claims and dependencies](dag.md).
 | `P3-shortscale` | $\mathscr L(X,P)$ | Topological complexity plus reciprocal lengths of simultaneous short geodesics on a punctured target |
 | `P8-vertex` | $F_{\rm sq}$ | Four-holed sphere with two incoming and two outgoing logarithmic cylindrical ends for the rational function $(z^2-1)/(z^2+1)$ |
 | `P6-chiralnet` | $\mathcal A(I)$ | Von Neumann algebra of a chiral vacuum net on a nonempty nondense open interval of the oriented circle |
+| `P5-schResidue` | $A_i(t)$ | Residue matrix of a Fuchsian system at a moving labelled point in a fixed trivialization |
+| `P5-schTrace` | $G_{ij},C_{ijk}$ | Trace pairing and alternating triple trace of ordered Fuchsian residues |
 
 ## edge
 
@@ -472,6 +474,12 @@ Restrict $q=(z^2-1)/(z^2+1)$ to $|\log|q||\le2\pi a$ at integer $a\ge1$. Use inp
 **Chiral scalar realization data** · $\mathcal A(I)$, $L_j,\bar L_j$
 
 Use a nontrivial separable chiral conformal net with positive integral rotation grading including a simple vacuum at zero, a true Möbius action and a strongly continuous projective action of orientation-preserving smooth diffeomorphisms fixing the algebras of pointwise fixed arcs. Its scalar tests may use countably many compact supports and dense group elements as in P6-CHIRAL. Finite heat traces are an extra condition.
+
+## P5-schlesinger
+
+**Schlesinger scalar and trace invariants** · $A_i(t)$, $G_{ij},C_{ijk}$, $\mathcal T$
+
+On ordered independent finite positions put $\eta_{ij}=d\log(t_i-t_j)$, $dA_i=-\sum_{j\ne i}[A_i,A_j]\eta_{ij}$, $G_{ij}=\operatorname{tr}(A_i A_j)$ and $C_{ijk}=\operatorname{tr}([A_i,A_j]A_k)$. In the stated trace convention normalize $d\log\mathcal T=\sum_{i<j}G_{ij}\eta_{ij}$ by value one at a regular basepoint.
 
 ## ER
 
@@ -1048,3 +1056,9 @@ History-state propagation and detection of illegal configurations in one dimensi
 [Caha, Landau and Nagaj, the Feynman–Kitaev computer’s clock](https://arxiv.org/pdf/1712.07395#page=7) · §2.4, equations (18)–(20), and §2.4.2
 
 Geometrically biased history amplitudes and the distinction between a path Hamiltonian and extra input checks. The local rule set and the near-zero trial subspace are proved separately.
+
+## P5-KS
+
+[Korotkin and Samtleben, Generalization of Okamoto’s Equation to Arbitrary 2 × 2 Schlesinger System](https://doi.org/10.1155/2009/461860) · §1, (1.1)–(1.5), §3, Theorem 3.1, (3.4)–(3.9) and concluding discussion
+
+Prior expression of trace invariants via scalar derivatives and higher Okamoto equations. Phase V uses independent positions and fixes its trace and Hamiltonian convention explicitly.

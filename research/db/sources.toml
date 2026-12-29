@@ -574,3 +574,9 @@ title = "Caha, Landau and Nagaj, the Feynman–Kitaev computer’s clock"
 url = "https://arxiv.org/pdf/1712.07395#page=7"
 locator = "§2.4, equations (18)–(20), and §2.4.2"
 scope = "Geometrically biased history amplitudes and the distinction between a path Hamiltonian and extra input checks. The local rule set and the near-zero trial subspace are proved separately."
+
+[P5-KS]
+title = "Korotkin and Samtleben, Generalization of Okamoto’s Equation to Arbitrary 2 × 2 Schlesinger System"
+url = "https://doi.org/10.1155/2009/461860"
+locator = "§1, (1.1)–(1.5), §3, Theorem 3.1, (3.4)–(3.9) and concluding discussion"
+scope = "Prior expression of trace invariants via scalar derivatives and higher Okamoto equations. Phase V uses independent positions and fixes its trace and Hamiltonian convention explicitly."

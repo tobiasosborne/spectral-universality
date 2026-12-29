@@ -302,3 +302,8 @@ statement = '''Restrict $q=(z^2-1)/(z^2+1)$ to $|\log|q||\le2\pi a$ at integer $
 term = "Chiral scalar realization data"
 symbols = ["P6-chiralnet", "P2-generators"]
 statement = '''Use a nontrivial separable chiral conformal net with positive integral rotation grading including a simple vacuum at zero, a true Möbius action and a strongly continuous projective action of orientation-preserving smooth diffeomorphisms fixing the algebras of pointwise fixed arcs. Its scalar tests may use countably many compact supports and dense group elements as in P6-CHIRAL. Finite heat traces are an extra condition.'''
+
+[P5-schlesinger]
+term = "Schlesinger scalar and trace invariants"
+symbols = ["P5-schResidue", "P5-schTrace", "P5-tau"]
+statement = '''On ordered independent finite positions put $\eta_{ij}=d\log(t_i-t_j)$, $dA_i=-\sum_{j\ne i}[A_i,A_j]\eta_{ij}$, $G_{ij}=\operatorname{tr}(A_i A_j)$ and $C_{ijk}=\operatorname{tr}([A_i,A_j]A_k)$. In the stated trace convention normalize $d\log\mathcal T=\sum_{i<j}G_{ij}\eta_{ij}$ by value one at a regular basepoint.'''

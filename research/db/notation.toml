@@ -394,3 +394,11 @@ type = 'Four-holed sphere with two incoming and two outgoing logarithmic cylindr
 [P6-chiralnet]
 symbol = '\mathcal A(I)'
 type = 'Von Neumann algebra of a chiral vacuum net on a nonempty nondense open interval of the oriented circle'
+
+[P5-schResidue]
+symbol = 'A_i(t)'
+type = 'Residue matrix of a Fuchsian system at a moving labelled point in a fixed trivialization'
+
+[P5-schTrace]
+symbol = 'G_{ij},C_{ijk}'
+type = 'Trace pairing and alternating triple trace of ordered Fuchsian residues'
