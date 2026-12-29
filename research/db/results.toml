@@ -812,3 +812,12 @@ scope = '''The mixed germ is supplied by the spin calculation. All integer charg
 uses = ["P7-STAT", "P7-REM", "P7-SAD", "P7-TRUNC", "P7-EDGE", "P7-X", "P7-PAR"]
 inputs = ["P7-front", "P7-wall", "P7-KRS", "P5-weight", "charge", "BC"]
 file = "proofs/phase-07/xxz.md"
+
+[P2-K]
+label = "Rectangular counterexample"
+question = "Do all thermal moments, all macroscopic cuts and a raw power law force the rotated square?"
+status = "proposed"
+scope = '''Translation-invariant pure qubits match arbitrary thermal power sums at every fixed order with errors smaller than any inverse power, but fail the eight-copy square prediction. One state per size for all macroscopic arcs.'''
+uses = ["R1", "P3-TORUS"]
+inputs = ["replica", "rectangle", "operator", "circle", "moments"]
+file = "proofs/phase-02/qubits.md"

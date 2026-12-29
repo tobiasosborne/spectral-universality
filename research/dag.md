@@ -107,6 +107,9 @@ flowchart LR
   P2-D["P2-D · Rotated heat determinants<br/>proposed"]
   P2-R --> P2-D
   P3-TORUS --> P2-D
+  P2-K["P2-K · Rectangular counterexample<br/>proposed"]
+  R1 --> P2-K
+  P3-TORUS --> P2-K
   P3-HECKE["P3-HECKE · Torus transfer<br/>proposed"]
   P3-TORUS --> P3-HECKE
   P3-LIFT --> P3-HECKE
@@ -730,6 +733,14 @@ Every genus, ordered points and germs. A simple degree g+1 pencil with radius ce
 At one denominator d greater than one, exact power sums with twist k/d and height k give the absolute scale and spin classes modulo d. Also classifies the positive determinant limit when mass escapes.
 
 [P2-R](#p2-r) · [P3-TORUS](#p3-torus) · [pole](glossary.md#pole) · [P2-trace](glossary.md#p2-trace) · [P2-sample](glossary.md#p2-sample) · [P5-FRED](glossary.md#p5-fred) · [P3-periods](glossary.md#p3-periods)
+
+## P2-K
+
+**Proposed** · [Do all thermal moments, all macroscopic cuts and a raw power law force the rotated square?](proofs/phase-02/qubits.md)
+
+Translation-invariant pure qubits match arbitrary thermal power sums at every fixed order with errors smaller than any inverse power, but fail the eight-copy square prediction. One state per size for all macroscopic arcs.
+
+[R1](#r1) · [P3-TORUS](#p3-torus) · [replica](glossary.md#replica) · [rectangle](glossary.md#rectangle) · [operator](glossary.md#operator) · [circle](glossary.md#circle) · [moments](glossary.md#moments)
 
 ## P3-HECKE
 
