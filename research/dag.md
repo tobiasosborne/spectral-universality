@@ -430,6 +430,19 @@ flowchart LR
   P4-MOBIUS --> P4-WARD
   P4-JET --> P4-WARD
   P4-VIR --> P4-WARD
+  P2-L["P2-L · Agreement of circle routes<br/>proposed"]
+  P2-P --> P2-L
+  P2-U --> P2-L
+  P2-T --> P2-L
+  P2-C --> P2-L
+  P2-V --> P2-L
+  P1-THERM --> P2-L
+  P3-TORUS --> P2-L
+  P4-SPIN --> P2-L
+  P4-CIRCLE --> P2-L
+  P4-CHARGE --> P2-L
+  P4-MOBIUS --> P2-L
+  P4-VIR --> P2-L
   P4-STRESS["P4-STRESS · Stress fields<br/>proposed"]
   P4-CIRCLE --> P4-STRESS
   P4-MOBIUS --> P4-STRESS
@@ -1525,6 +1538,14 @@ Smooth conformal sewing and finite-energy geometric states. A two-sided deformed
 Derivative rules, all mode commutators and bilinear inversion on finite external states. Joint real analyticity in separated translation charts from normally convergent expansions.
 
 [P4-FIELD](#p4-field) · [P4-OPE](#p4-ope) · [P4-MOBIUS](#p4-mobius) · [P4-JET](#p4-jet) · [P4-VIR](#p4-vir) · [P4-expansion](glossary.md#p4-expansion) · [P2-modes](glossary.md#p2-modes)
+
+## P2-L
+
+**Proposed** · [Do the torus-only, microscopic and smooth sewing routes give the same signed spectrum?](proofs/phase-02/agreement.md)
+
+Downstream comparison at common ordered cuts. Equates the signed sectors, absolute scale, Weyl charge, vacuum multiplicity and graded towers. Smooth sewing supplies extra structure.
+
+[P2-P](#p2-p) · [P2-U](#p2-u) · [P2-T](#p2-t) · [P2-C](#p2-c) · [P2-V](#p2-v) · [P1-THERM](#p1-therm) · [P3-TORUS](#p3-torus) · [P4-SPIN](#p4-spin) · [P4-CIRCLE](#p4-circle) · [P4-CHARGE](#p4-charge) · [P4-MOBIUS](#p4-mobius) · [P4-VIR](#p4-vir) · [P2-trace](glossary.md#p2-trace) · [P2-width](glossary.md#p2-width) · [circle](glossary.md#circle) · [P3-periods](glossary.md#p3-periods) · [P4-frame](glossary.md#p4-frame)
 
 ## P4-STRESS
 

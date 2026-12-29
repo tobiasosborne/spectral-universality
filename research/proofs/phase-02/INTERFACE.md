@@ -32,6 +32,16 @@ a choice of internal symmetry.
 
 Only linked results are offered as proposed arguments. The other IDs are reserved.
 
+* **[P2-L](agreement.md)** · Compatibility checkpoint for I, III and IV.
+  [P1-THERM](../phase-01/thermal.md) or the
+  [P4-SPIN](../phase-04/spin-sewing.md) construction supplies the
+  oriented torus law. Equation (1) agrees with
+  [P4-CHARGE](../phase-04/coefficient.md) including multiple vacua.
+  The torus-only criterion is independent of smooth sewing.
+* **[P2-E](frames.md)** · Lifted cylinder energies and momenta without
+  vacuum assumptions, exact scalar calibration freedoms, and constant
+  modular multipliers. A full-turn phase alone gives only the charge
+  difference modulo $24$.
 * **[P2-T](rows.md)** · For I, III and VIII, every square lift has
   an exact finite positive row and cyclic shift. Equations (1)–(2)
   give $|W_N(L)|\le W_4^{ad}$ for all sizes and all states. Equation
