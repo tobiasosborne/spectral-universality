@@ -1,0 +1,60 @@
+# Phase IV · From three cuts to a theory
+
+**Mandate.** Give conditional, typed versions of [U1](../../dag.md#u1)
+and [M1](../../dag.md#m1). Separate uniqueness among theories, construction
+from numbers, local observables and the identification of extra operations.
+Use the [workflow](../../WORKFLOW.md). This is a handoff, not a proof.
+Until registered, P4 IDs below are targets only.
+
+## Requested inputs
+
+* **I.** At every fixed oriented [replica](../../glossary.md#replica) word
+  and one fixed positive arc triple, first take the common size limit.
+  Supply complex values after cycle, vacuum and conical metric factors,
+  with additive control at zeros. For a connected genus $g$ curve $X$ use
+  $Z(X,h_X)/Z(S^2,h_0)^{1-g}$, with positive reference sphere value,
+  equivalently set $Z(S^2,h_0)=1$ by an Euler counterterm. Use the round
+  unit sphere, flat unit-area torus and curvature $-1$ hyperbolic metrics
+  (Gaussian curvature), or provide the conversion. With scalar curvature
+  $R_h$ take
+  $Z(e^{2u}h)=Z(h)\exp\{(c/24\pi)\int(|du|_h^2+R_h u)\,dA_h\}$
+  on closed smooth surfaces, $c_L=c_R=c$. Exclude other metric factors
+  or specify them. A cap of a different shape need not have norm one.
+* **III.** The ket lies above the oriented line as in your interface.
+  Give a dense family of **oriented unpointed** source curves in every
+  genus, with the above frames and consistent values for different maps.
+  Equivalently approximate the closed surfaces obtained by gluing any
+  finite list of parametrized collared pieces with independent positive
+  cylinder lengths and twists. No distinguished projection, puncture or
+  surviving seam is needed for neutral scalar sewing. Take moduli limits
+  inside the smooth locus, then any neck limits. No uniformity in $n$.
+* **II.** The [circle](../../glossary.md#circle) convention with signed
+  twist $e^{i\theta(h-\bar h)}$, finite joint multiplicities and heat
+  traces. An absolute oriented flat trace suffices for the inverse step.
+* **VI.** For construction distinguish closed reflection positivity for
+  arbitrary simultaneous cuts and their finite linear combinations from
+  positivity for fixed replica permutations. Specify continuity, boundary
+  object types and what field or local-net axioms are independently met.
+* **For markings.** Preserve the types, orientation and positions of
+  defects, junctions and local generators. Request complex mixed closed
+  contractions with their adjoints, including coherent sums for phase
+  recovery, or vacuum moments of all mixed words in bounded local
+  generators with interval, neutral versus enlarged, and time labels.
+  Relative normalizations must survive gluing. A squared modulus of
+  each separate experiment does not supply these data.
+
+## Offered outputs
+
+| Target | Output and boundary |
+|---|---|
+| P4-CLOSED | Smooth oriented closed scalars in the chosen Euler and Weyl convention, plus explicit ambiguities |
+| P4-SEW | Degeneration coefficients, compact orbit separation and reconstruction of collared tensors, up to simultaneous graded unitary equivalence |
+| P4-FIELD | Products, correlators and dimensionless dynamics under stated field hypotheses. Local nets and intrinsic sector equivalence require a specified local realization |
+| P4-MW | Audit of the preprint and exact domain for a functorial construction. No automatic supply of background fields |
+| P4-MARK | Obstructions and sufficient extra measurements for typed defects and an oriented inclusion. Transfer to categorical results only under their further inputs |
+
+**VI–VIII.** Expect tests on closed contractions, finite sets of graded
+invariants, the action of unitary basis changes, and reconstruction under
+transport of all markings. Uniqueness up to that action does not select
+an intertwiner, an error rate or a microscopic Hamiltonian. I and III
+are upstream requests. There is no dependency on an open result as fact.
