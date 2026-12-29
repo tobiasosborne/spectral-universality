@@ -164,3 +164,12 @@ scope = "Oriented Belyi values at fixed words, Euler and smooth Weyl convention,
 uses = []
 inputs = ["replica", "P3-relative", "P4-frame", "SV", "BR", "P4-UNIF"]
 file = "proofs/phase-04/closed.md"
+
+[P2-C]
+label = "Any unbounded orders"
+question = "Can the replica indices for exact oriented inversion be arbitrarily sparse, even prime?"
+status = "proposed"
+scope = '''One explicitly chosen cyclic skew word per large allowed index, plus the four-copy reference. Requires the oriented ratio law and a scalar turn, or samples supplied in the specified basis.'''
+uses = ["P2-S"]
+inputs = ["P2-trace", "P2-sample", "rectangle", "replica"]
+file = "proofs/phase-02/indices.md"

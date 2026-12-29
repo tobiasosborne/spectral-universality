@@ -11,6 +11,7 @@ flowchart LR
   G1["G1 · Rectangular cover<br/>proposed"]
   T0["T0 · Twist normalization<br/>open"]
   S1["S1 · Conditional inversion<br/>proposed"]
+  P2-S["P2-S · Sparse skew inversion<br/>proposed"]
   T1["T1 · Thermal moments<br/>open"]
   R1 --> T1
   G1 --> T1
@@ -20,6 +21,8 @@ flowchart LR
   T0 --> H1
   B1["B1 · All genera<br/>open"]
   T0 --> B1
+  P2-C["P2-C · Any unbounded orders<br/>proposed"]
+  P2-S --> P2-C
   S2["S2 · Finite precision<br/>open"]
   T1 --> S2
   S1 --> S2
@@ -162,6 +165,14 @@ All unbranched lifts of the square base, including skew and repeated isomorphism
 Use all transitive permutation triples, a common metric convention and continuity in each genus. Density does not imply stability.
 
 [T0](#t0) · [replica](glossary.md#replica) · [SV](glossary.md#sv) · [BR](glossary.md#br)
+
+## P2-C
+
+**Proposed** · [Can the replica indices for exact oriented inversion be arbitrarily sparse, even prime?](proofs/phase-02/indices.md)
+
+One explicitly chosen cyclic skew word per large allowed index, plus the four-copy reference. Requires the oriented ratio law and a scalar turn, or samples supplied in the specified basis.
+
+[P2-S](#p2-s) · [P2-trace](glossary.md#p2-trace) · [P2-sample](glossary.md#p2-sample) · [rectangle](glossary.md#rectangle) · [replica](glossary.md#replica)
 
 ## S2
 

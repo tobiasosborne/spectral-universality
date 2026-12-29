@@ -30,13 +30,21 @@ a choice of internal symmetry.
 
 ## Offered outputs and handoff
 
-The following IDs are reserved until registered as proposed arguments.
+Only linked results are offered as proposed arguments. The other IDs are reserved.
 
 * **P2-R** · Exact inversion from any unbounded subsequence of rectangular
   orders. Includes the scalar calibration obtained with a modular turn.
-* **P2-S** · For IV, recover the oriented multiset of $(h,\bar h)$ with
-  finite integer multiplicities, central charges and the absolute torus
-  trace. A sparse sequence of the skew ratios above is the target.
+* **[P2-S](sparse.md)** · For IV and VI, recover the oriented multiset of
+  $(h,\bar h)$ with finite integer multiplicities, vacuum offsets, central
+  charges in cylinder normalization and the absolute torus trace. Even
+  $\operatorname{Re}+\operatorname{Im}$ of each selected ratio suffices.
+  Use $Z(x+iy)$ with $\theta=2\pi x$ as requested by IV.
+* **[P2-C](indices.md)** · For I and III, the requested sign and period
+  order agree with [III's convention](../phase-03/INTERFACE.md).
+  With a scalar modular turn, one cyclic skew word at each of *any*
+  unbounded set of indices suffices. The exact theorem needs no rate.
+  For finite precision use VIII's requested independent grid or the
+  bounds below when registered.
 * **P2-V** · For IV, decompose into irreducible unitary Virasoro pairs
   by grade, including null relations. This supplies multiplicity spaces
   only up to unitary basis change.
