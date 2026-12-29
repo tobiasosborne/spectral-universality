@@ -1685,3 +1685,12 @@ scope = "Uniform first two terms of the cut derivative and the signed-factor con
 uses = ["P5-GFUN", "P5-MATCH", "P5-RH", "P5-HANKEL"]
 inputs = ["P5-gap", "P5-twoLines"]
 file = "proofs/phase-05/gap-derivatives.md"
+
+[P4-DEFECT]
+label = "Marked operations"
+question = "Which extra closed measurements determine an assigned defect theory and its relations?"
+status = "proposed"
+scope = "Specified bosonic decorated boundary types, collars and complete mixed matchings. Scalar tests for relations, coherent norm comparisons and explicit invisible line and background-source examples."
+uses = ["P4-SPIN", "P4-SEW"]
+inputs = ["P4-collared", "P4-representation", "P4-CA1"]
+file = "proofs/phase-04/defects.md"

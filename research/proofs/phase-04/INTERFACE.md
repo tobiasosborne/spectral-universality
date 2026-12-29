@@ -267,3 +267,9 @@ inclusion (49), and connected time if it implements the given neutral
 action and geometry. The relative symmetry group has order at most
 $\sum_x(\dim\mathcal F(x))^2$. No abstract extension existence is
 assumed for arbitrary numerical inputs.
+
+[P4-DEFECT](defects.md) recovers a specified enlarged family including
+line and junction operations by P4-SEW on **joint** closed matchings.
+Relations have the norm test (50). A named loop dimension and even a
+background phase can vary invisibly on the unmarked theory. Coherent
+cross terms and orientation are required to use norm measurements.

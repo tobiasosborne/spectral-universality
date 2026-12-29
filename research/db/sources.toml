@@ -484,3 +484,9 @@ title = "Morinelli, Tanimoto and Weiner, Conformal covariance and the split prop
 url = "https://arxiv.org/pdf/1609.02196#page=5"
 locator = "§2, axioms 1–6, consequences 7–12 and equation (1), Theorem 5.4"
 scope = "Möbius and diffeomorphism covariant chiral nets on the circle. Automatic split and the standard vacuum properties in this setting, with no inference for nonchiral cylinder nets."
+
+[P4-CA1]
+title = "cft-anyons, Does a uniform joint gap make every charge locally accessible for a transfer?"
+url = "https://github.com/tobiasosborne/cft-anyons/blob/6765e25b8c30acb3d1fc5a60ea1613c561e79c64/research/reconstruction/charged-probes/charged-access.md#L7-L38"
+locator = "Revision 6765e25, §1, CA1 equation (1) and steps 1–2"
+scope = '''Context for a bounded doubled matrix test evaluating the normalized squared modulus of a particular charged component. Mixed operations and an overall phase reference need their own access argument.'''

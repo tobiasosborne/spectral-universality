@@ -483,6 +483,9 @@ flowchart LR
   P3-COLLAR --> P8-NORM
   P3-TRIPLE --> P8-NORM
   P4-SEW --> P8-NORM
+  P4-DEFECT["P4-DEFECT · Marked operations<br/>proposed"]
+  P4-SPIN --> P4-DEFECT
+  P4-SEW --> P4-DEFECT
   P4-MOBIUS["P4-MOBIUS · Positive light energies<br/>proposed"]
   P4-CIRCLE --> P4-MOBIUS
   P4-FIELD --> P4-MOBIUS
@@ -1912,6 +1915,14 @@ Several independent seams, possible self-gluing, additive complex errors and sha
 A fixed auxiliary double on a planar region, its unramified pullback and sphere and torus bounds. Requires the specified geometric certificate and frame conversions, with no supplied modulus on moduli space.
 
 [P8-NET](#p8-net) · [P8-CIRCLE](#p8-circle) · [P3-COLLAR](#p3-collar) · [P3-TRIPLE](#p3-triple) · [P4-SEW](#p4-sew) · [P4-representation](glossary.md#p4-representation) · [P4-frame](glossary.md#p4-frame) · [P4-UNIF](glossary.md#p4-unif) · [circle](glossary.md#circle)
+
+## P4-DEFECT
+
+**Proposed** · [Which extra closed measurements determine an assigned defect theory and its relations?](proofs/phase-04/defects.md)
+
+Specified bosonic decorated boundary types, collars and complete mixed matchings. Scalar tests for relations, coherent norm comparisons and explicit invisible line and background-source examples.
+
+[P4-SPIN](#p4-spin) · [P4-SEW](#p4-sew) · [P4-collared](glossary.md#p4-collared) · [P4-representation](glossary.md#p4-representation) · [P4-CA1](glossary.md#p4-ca1)
 
 ## P4-MOBIUS
 
