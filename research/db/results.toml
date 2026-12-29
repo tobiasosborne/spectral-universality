@@ -623,3 +623,12 @@ scope = "Full complex pole sets, including rational and empty cases. Explicit me
 uses = ["P5-POLAR", "P5-DIV"]
 inputs = ["P5-polarData", "P5-painleveData", "P5-STEIN", "P5-HZ"]
 file = "proofs/phase-05/painleve-i-ii.md"
+
+[P5-PIV]
+label = "Painlevé IV fibres"
+question = "Which Painlevé IV solutions with unknown parameters share all their poles?"
+status = "proposed"
+scope = "For infinite pole sets, exact inverse up to a two-member Riccati fibre with identical normalized Hamiltonian scalar. Parameters and residue signs are recovered off that locus. Finite pole sets admit explicit rational enumeration."
+uses = ["P5-POLAR", "P5-DIV"]
+inputs = ["P5-polarData", "P5-painleveData", "P5-STEIN"]
+file = "proofs/phase-05/painleve-iv.md"

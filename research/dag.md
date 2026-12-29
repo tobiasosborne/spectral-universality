@@ -74,6 +74,9 @@ flowchart LR
   P5-PII["P5-PII · Painlevé pole inverse<br/>proposed"]
   P5-POLAR --> P5-PII
   P5-DIV --> P5-PII
+  P5-PIV["P5-PIV · Painlevé IV fibres<br/>proposed"]
+  P5-POLAR --> P5-PIV
+  P5-DIV --> P5-PIV
   P2-A["P2-A · Rational twist kernel<br/>proposed"]
   P2-R --> P2-A
   S2["S2 · Finite precision<br/>open"]
@@ -528,6 +531,14 @@ Arbitrary typed collared scalar data. Recover all projected matchings by finite 
 Full complex pole sets, including rational and empty cases. Explicit meromorphic inverse, simultaneous sign gauge in II, pole coefficients, Hamiltonian-normalized scalars and marked connection ratios.
 
 [P5-POLAR](#p5-polar) · [P5-DIV](#p5-div) · [P5-polarData](glossary.md#p5-polardata) · [P5-painleveData](glossary.md#p5-painlevedata) · [P5-STEIN](glossary.md#p5-stein) · [P5-HZ](glossary.md#p5-hz)
+
+## P5-PIV
+
+**Proposed** · [Which Painlevé IV solutions with unknown parameters share all their poles?](proofs/phase-05/painleve-iv.md)
+
+For infinite pole sets, exact inverse up to a two-member Riccati fibre with identical normalized Hamiltonian scalar. Parameters and residue signs are recovered off that locus. Finite pole sets admit explicit rational enumeration.
+
+[P5-POLAR](#p5-polar) · [P5-DIV](#p5-div) · [P5-polarData](glossary.md#p5-polardata) · [P5-painleveData](glossary.md#p5-painlevedata) · [P5-STEIN](glossary.md#p5-stein)
 
 ## P2-A
 
