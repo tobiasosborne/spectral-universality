@@ -884,3 +884,12 @@ scope = "Finite-energy core of the sphere-normalized construction. Translation a
 uses = ["P4-CIRCLE", "P4-FIELD", "P4-OPE"]
 inputs = ["P4-radial", "P4-expansion", "P2-trace"]
 file = "proofs/phase-04/mobius.md"
+
+[P1-THERM]
+label = "Thermal sewing"
+question = "Do the local tests give all rectangular moments and the signed skew trace?"
+status = "proposed"
+scope = "Conditional T1 for every fixed order. Common microscopic cycle tests of lengths 1, 2, 4 and ordinary cylinder sewing. Explicit size and denominator bounds (3) given error and local scale inputs."
+uses = ["P1-SEW","P1-LIFT","P1-RADIAL","P1-CAL","R1","G1","P3-TORUS"]
+inputs = ["circle","replica","rectangle","operator","moments","P3-periods","P2-trace","P1-exterior"]
+file = "proofs/phase-01/thermal.md"

@@ -139,3 +139,10 @@ No local observable, defect or extra boundary space is inferred.
   towers. Independent gapped qubit bonds test necessity for all
   ordered nontrivial cycle counts. Imports P1-SEW, P1-FRAME and
   P3-LIFT. Equal local counts do not supply metric conversion.
+
+- **[P1-THERM](thermal.md)** supplies (1)–(2) for II and III at
+  every fixed positive order and (3) for VIII. It imports P1-SEW,
+  P1-LIFT, P1-RADIAL, P1-CAL, R1, G1 and P3-TORUS. The positive
+  heat trace needs the stated flat cylinder sewing. The sign of
+  the angular insertion is specified separately. The rotated square
+  and moments give $c$ before any higher-genus metric conversion.

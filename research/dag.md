@@ -230,6 +230,14 @@ flowchart LR
   P4-CIRCLE --> P6-COLLAR
   P6-NET --> P6-COLLAR
   P6-CONE --> P6-COLLAR
+  P1-THERM["P1-THERM · Thermal sewing<br/>proposed"]
+  P1-SEW --> P1-THERM
+  P1-LIFT --> P1-THERM
+  P1-RADIAL --> P1-THERM
+  P1-CAL --> P1-THERM
+  R1 --> P1-THERM
+  G1 --> P1-THERM
+  P3-TORUS --> P1-THERM
   P7-PAR["P7-PAR · Finite-time parity difference<br/>proposed"]
   P7-PAIR --> P7-PAR
   P7-EDGE --> P7-PAR
@@ -1015,6 +1023,14 @@ Any finite list of finite-energy states in disjoint chart germs on a compact sur
 Conditional on the sewing and signed-circle implications for a common enlarged table. Closed tests for bounded collar removal, local preparation and causal exchange in a disk. Marked positivity by itself is insufficient.
 
 [P4-SEW](#p4-sew) · [P4-CIRCLE](#p4-circle) · [P6-NET](#p6-net) · [P6-CONE](#p6-cone) · [P4-collared](glossary.md#p4-collared) · [P6-cylinder](glossary.md#p6-cylinder) · [P2-trace](glossary.md#p2-trace)
+
+## P1-THERM
+
+**Proposed** · [Do the local tests give all rectangular moments and the signed skew trace?](proofs/phase-01/thermal.md)
+
+Conditional T1 for every fixed order. Common microscopic cycle tests of lengths 1, 2, 4 and ordinary cylinder sewing. Explicit size and denominator bounds (3) given error and local scale inputs.
+
+[P1-SEW](#p1-sew) · [P1-LIFT](#p1-lift) · [P1-RADIAL](#p1-radial) · [P1-CAL](#p1-cal) · [R1](#r1) · [G1](#g1) · [P3-TORUS](#p3-torus) · [circle](glossary.md#circle) · [replica](glossary.md#replica) · [rectangle](glossary.md#rectangle) · [operator](glossary.md#operator) · [moments](glossary.md#moments) · [P3-periods](glossary.md#p3-periods) · [P2-trace](glossary.md#p2-trace) · [P1-exterior](glossary.md#p1-exterior)
 
 ## P7-PAR
 
