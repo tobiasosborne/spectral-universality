@@ -81,6 +81,8 @@ flowchart LR
   P5-DIV --> P5-PIV
   P2-A["P2-A · Rational twist kernel<br/>proposed"]
   P2-R --> P2-A
+  P2-M["P2-M · Replica continuation<br/>proposed"]
+  P2-R --> P2-M
   S2["S2 · Finite precision<br/>open"]
   T1 --> S2
   S1 --> S2
@@ -561,6 +563,14 @@ For infinite pole sets, exact inverse up to a two-member Riccati fibre with iden
 Exact cyclotomic divisibility criterion with fixed or arbitrary total multiplicity. One mixed real readout at an odd prime angle can resolve a bounded spin block. Includes precision bounds and trace-class collisions.
 
 [P2-R](#p2-r) · [P2-trace](glossary.md#p2-trace) · [P2-sample](glossary.md#p2-sample)
+
+## P2-M
+
+**Proposed** · [How does uniqueness change if a spectral sum is relaxed to a moment transform or bounded interpolation?](proofs/phase-02/continuation.md)
+
+Sharp reciprocal-sum criterion for general probability measures and bounded holomorphic functions, compared with unbounded-order uniqueness of discrete spectra. Separates analytic continuation of the limit, entropy and nonintegral-order convergence.
+
+[P2-R](#p2-r) · [P2-trace](glossary.md#p2-trace) · [P2-Muntz](glossary.md#p2-muntz) · [operator](glossary.md#operator)
 
 ## S2
 

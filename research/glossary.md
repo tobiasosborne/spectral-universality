@@ -522,3 +522,9 @@ Finite-dimensional middle-system equality theorem, for comparison. An arbitrary 
 [Fornæss, Forstnerič and Wold, Holomorphic approximation](https://users.fmf.uni-lj.si/forstneric/papers/2020Approximation.pdf#page=10) · §2, Theorem 4, PDF p. 10, citing Royden (1967), Theorem 10 for compact surfaces
 
 Approximate a function holomorphic near a compact set of a Riemann surface uniformly there by meromorphic functions on the surface, allowing poles off the set. Used on a finite union of annuli in a compact double.
+
+## P2-Muntz
+
+[Borwein and Erdélyi, the full Müntz theorem in C[0,1] and L1[0,1]](https://people.tamu.edu/~terdelyi/papers-online/Fullmuntz.pdf#page=6) · Theorems 2.1–2.2 and §4, PDF p. 6, proof of Theorem 2.2
+
+Classical density and Hilbert-space approximation for powers. The integer-exponent weighted variant and analytic uniqueness criterion are derived directly.

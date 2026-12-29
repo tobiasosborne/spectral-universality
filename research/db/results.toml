@@ -650,3 +650,12 @@ scope = '''Simultaneous smooth approximation of any finite library with fixed sm
 uses = ["P3-TRIPLE","P3-TORUS","P3-NET"]
 inputs = ["P4-positive","P4-collared","P3-Runge","P3-RR"]
 file = "proofs/phase-03/collar.md"
+
+[P2-M]
+label = "Replica continuation"
+question = "How does uniqueness change if a spectral sum is relaxed to a moment transform or bounded interpolation?"
+status = "proposed"
+scope = '''Sharp reciprocal-sum criterion for general probability measures and bounded holomorphic functions, compared with unbounded-order uniqueness of discrete spectra. Separates analytic continuation of the limit, entropy and nonintegral-order convergence.'''
+uses = ["P2-R"]
+inputs = ["P2-trace", "P2-Muntz", "operator"]
+file = "proofs/phase-02/continuation.md"
