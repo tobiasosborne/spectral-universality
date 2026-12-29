@@ -60,6 +60,8 @@ flowchart LR
   P3-TRIPLE --> P1-FRAME
   P1-CAL["P1-CAL · Spin phase calibration<br/>proposed"]
   P3-TRIPLE --> P1-CAL
+  P3-JOINT["P3-JOINT · Conjugate density<br/>proposed"]
+  P3-TRIPLE --> P3-JOINT
   P5-AENT["P5-AENT · Airy growth<br/>proposed"]
   P5-DIV --> P5-AENT
   P5-SPARSE["P5-SPARSE · Sparse divisor errors<br/>proposed"]
@@ -788,6 +790,14 @@ All fixed oriented covers, nonuniform branching and disconnected components. Con
 Positive two- and three-junction sphere contractions under a scalar factorization. Quantitative calibration by inverse pairs, including the restricted lengths 1, 2, 4 without length three.
 
 [P3-TRIPLE](#p3-triple) · [replica](glossary.md#replica) · [P1-exterior](glossary.md#p1-exterior) · [P4-frame](glossary.md#p4-frame)
+
+## P3-JOINT
+
+**Proposed** · [Can different conjugates of one dessin approximate unrelated marked curves?](proofs/phase-03/joint.md)
+
+For each genus and finite number of ordered points, simultaneous density at any finite list of embeddings distinct up to complex conjugation. The ordered passport agrees within a tuple. No degree bound for this simultaneous assertion.
+
+[P3-TRIPLE](#p3-triple) · [P3-RR](glossary.md#p3-rr) · [P3-Bertini](glossary.md#p3-bertini) · [P3-DM](glossary.md#p3-dm) · [SV](glossary.md#sv)
 
 ## P5-AENT
 

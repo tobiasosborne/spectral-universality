@@ -382,3 +382,15 @@ title = "Cafasso, Claeys and Girotti, Fredholm determinant solutions of the Pain
 url = "https://arxiv.org/pdf/1902.05595#page=3"
 locator = "v2, (1.1)–(1.7), Theorem 1.1, (2.21)–(2.27), Propositions 2.3 and 2.5, Appendix A"
 scope = '''Real odd phase deformations and thinning in $(0,1]$. These fix the higher Airy kernel, hierarchy conventions and constant jumps for comparison. Complex continuation and inverse claims here use independent arguments.'''
+
+[P3-Bertini]
+title = "Stacks Project, Bertini theorems"
+url = "https://stacks.math.columbia.edu/tag/0G4F"
+locator = "Lemma 37.32.3, tag 0G4F"
+scope = '''Geometric irreducibility of a general hyperplane section with the stated codimension hypotheses. Used for a projective embedding in dimension at least two over the algebraic closure.'''
+
+[P3-DM]
+title = "Deligne and Mumford, The irreducibility of the space of curves of given genus"
+url = "https://www.dam.brown.edu/people/mumford/alg_geom/papers/1969c--IrredModCurves-Deligne-Numdam.pdf#page=5"
+locator = "§1, construction of the tricanonical Hilbert scheme and universal curve, and §3, pp. 93–96"
+scope = '''Geometric irreducibility of the parameter space for smooth tricanonically embedded curves of genus at least two in characteristic zero. Only smooth fibres are used.'''

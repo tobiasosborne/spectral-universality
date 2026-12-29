@@ -763,3 +763,15 @@ Flat-torus constant modular multipliers and the quantization distinction for pos
 [Cafasso, Claeys and Girotti, Fredholm determinant solutions of the Painlevé II hierarchy](https://arxiv.org/pdf/1902.05595#page=3) · v2, (1.1)–(1.7), Theorem 1.1, (2.21)–(2.27), Propositions 2.3 and 2.5, Appendix A
 
 Real odd phase deformations and thinning in $(0,1]$. These fix the higher Airy kernel, hierarchy conventions and constant jumps for comparison. Complex continuation and inverse claims here use independent arguments.
+
+## P3-Bertini
+
+[Stacks Project, Bertini theorems](https://stacks.math.columbia.edu/tag/0G4F) · Lemma 37.32.3, tag 0G4F
+
+Geometric irreducibility of a general hyperplane section with the stated codimension hypotheses. Used for a projective embedding in dimension at least two over the algebraic closure.
+
+## P3-DM
+
+[Deligne and Mumford, The irreducibility of the space of curves of given genus](https://www.dam.brown.edu/people/mumford/alg_geom/papers/1969c--IrredModCurves-Deligne-Numdam.pdf#page=5) · §1, construction of the tricanonical Hilbert scheme and universal curve, and §3, pp. 93–96
+
+Geometric irreducibility of the parameter space for smooth tricanonically embedded curves of genus at least two in characteristic zero. Only smooth fibres are used.

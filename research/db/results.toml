@@ -1244,3 +1244,12 @@ scope = "Rapid two-line data with exponential moment growth. Exact equivalence m
 uses = ["P5-HANKEL"]
 inputs = ["P5-twoLines", "P5-hankelData", "P5-FRED", "P5-BOTH", "P5-CCG"]
 file = "proofs/phase-05/two-lines.md"
+
+[P3-JOINT]
+label = "Conjugate density"
+question = "Can different conjugates of one dessin approximate unrelated marked curves?"
+status = "proposed"
+scope = '''For each genus and finite number of ordered points, simultaneous density at any finite list of embeddings distinct up to complex conjugation. The ordered passport agrees within a tuple. No degree bound for this simultaneous assertion.'''
+uses = ["P3-TRIPLE"]
+inputs = ["P3-RR","P3-Bertini","P3-DM","SV"]
+file = "proofs/phase-03/joint.md"

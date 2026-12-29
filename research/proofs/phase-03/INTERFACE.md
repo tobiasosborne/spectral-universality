@@ -94,3 +94,4 @@ result imports. Consult the proof for the other hypotheses.
 | [P3-FLAG](flags.md) | P3-TRANSFER | VII · Two explicit permutations per ordered factorization give a determinant-one flag matrix over every base of genus at least two |
 | [P3-FREE](free.md) | P3-TRANSFER, P3-FLAG, P3-NET | VII · The connected operators freely generate on continuous unmarked conformal scalars. At each bounded degree the tests work on an open dense set containing replica bases |
 | [P3-BOSON](boson.md) | P3-TRANSFER, P3-FREE | II, IV, VII · Joint Gram and signed winding coefficients separate oriented source curves. A single rank at least twice the maximum genus detects all linear transfer relations, including replica-normalized ones, under the displayed formula |
+| [P3-JOINT](joint.md) | P3-TRIPLE | Arithmetic obstruction · Independent approximation of any finite tuple of pointed source curves at embeddings distinct up to complex conjugation. No simultaneous degree rate |
