@@ -16,6 +16,7 @@ flowchart LR
   P3-TRIPLE["P3-TRIPLE · Replica covers<br/>proposed"]
   P5-DIV["P5-DIV · Divisor calibration<br/>proposed"]
   P4-CLOSED["P4-CLOSED · Closed amplitudes<br/>proposed"]
+  P1-LOCAL["P1-LOCAL · Local cycle tests<br/>proposed"]
   P7-REM["P7-REM · Polarized removals<br/>proposed"]
   P6-CONE["P6-CONE · Causal gap<br/>proposed"]
   P2-J["P2-J · Local spectral coordinates<br/>proposed"]
@@ -48,6 +49,8 @@ flowchart LR
   P5-DIV --> P5-AENT
   P4-RP["P4-RP · Reflection test<br/>proposed"]
   P4-CLOSED --> P4-RP
+  P1-RADIAL["P1-RADIAL · Radial contraction<br/>proposed"]
+  P1-LOCAL --> P1-RADIAL
   P7-TRUNC["P7-TRUNC · All-charge truncation<br/>proposed"]
   P7-REM --> P7-TRUNC
   P6-NET["P6-NET · Vacuum net<br/>proposed"]
@@ -351,6 +354,14 @@ Any complex spectral measure with one finite exponential tilt. Entire order at m
 Smooth scalar Weyl law and continuous closed data. Arbitrarily many boundaries, common seam frames and finite families. Includes a sufficient microscopic Gram criterion.
 
 [P4-CLOSED](#p4-closed) · [P4-frame](glossary.md#p4-frame) · [P4-positive](glossary.md#p4-positive) · [MW](glossary.md#mw)
+
+## P1-RADIAL
+
+**Proposed** · [Which microscopic layer tests select a single vacuum direction at an end?](proofs/phase-01/radial.md)
+
+Noncommuting products at a fixed cycle length. Explicit direction, scalar and phase estimates under block contraction and a local terminal test. The vacuum energy growth law is an additional input.
+
+[P1-LOCAL](#p1-local) · [circle](glossary.md#circle) · [P1-cycle](glossary.md#p1-cycle) · [P1-exterior](glossary.md#p1-exterior) · [P1-BR2](glossary.md#p1-br2)
 
 ## P7-TRUNC
 

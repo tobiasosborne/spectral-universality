@@ -389,3 +389,12 @@ scope = "Exact finite continuous closed lengths and positive trace pairings with
 uses = []
 inputs = ["P4-cycles", "P4-SPEC"]
 file = "proofs/phase-04/heat.md"
+
+[P1-RADIAL]
+label = "Radial contraction"
+question = "Which microscopic layer tests select a single vacuum direction at an end?"
+status = "proposed"
+scope = "Noncommuting products at a fixed cycle length. Explicit direction, scalar and phase estimates under block contraction and a local terminal test. The vacuum energy growth law is an additional input."
+uses = ["P1-LOCAL"]
+inputs = ["circle","P1-cycle","P1-exterior","P1-BR2"]
+file = "proofs/phase-01/radial.md"

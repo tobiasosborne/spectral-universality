@@ -61,3 +61,9 @@ a finite list will use a common lower bound for the four-sheet denominator.
   cylindrical sewing. It imports P3-TRIPLE. The cap phase is fixed by
   its positive mixed doubles. The end dimensions follow from changing
   the radii, even at a zero of a closed amplitude.
+
+- [P1-RADIAL](radial.md) proves a sufficient microscopic test for
+  P1-LOCAL using gapped blocks at one end. The vacuum direction can
+  converge even when the accumulated scalar drifts. A positive diagonal
+  entry detects the overall phase. The exponent in (4) requires the
+  stated growth rates as separate layer tests.
