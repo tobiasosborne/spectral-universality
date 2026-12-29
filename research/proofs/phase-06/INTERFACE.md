@@ -142,3 +142,28 @@ collared data will use these as explicit hypotheses.
   decide this assertion from closed numbers. The scalar extension and
   continuity hypotheses remain separate. No density of local preparers
   or propagation law follows from positivity on the common seam.
+
+## Joint handoff for I, IV, V and VII
+
+[P6-COLLAR](collar.md) uses the **conditional** outputs of P4-SEW on
+the enlarged mixed table and P4-CIRCLE on its neutral restriction.
+It imports P6-NET and P6-CONE. There is no loop back to the neutral
+arguments. Fixed positive collars on both sides are enough if they
+can be shortened cofinally with all mixed matchings. The trace-power
+test (13) checks boundedness after the vacuum factor is removed.
+Equations (14) supply independent signed grades on each intervening leg.
+
+* **I** · [P1-RP](../phase-01/positivity.md) would supply the neutral
+  Gram condition given its calibration and smooth limits. For marks
+  need joint trace pairings, collar compatibility, contraction bounds,
+  local preparation and spectator exchange. Even the full marked Gram
+  test can fail to ensure spacelike exchange, as the final example shows.
+* **IV** · Once (12)–(14) and test 4 pass, there is one representation of
+  both the sewing maps and the generated net, with exactly the same
+  cap and time. No claim is made for removing a point field as a bounded
+  operator.
+* **V and VII** · Equation (16) gives the analytic exchange domain.
+  Request one common germ on the disk of radius the base separation,
+  in the scalar normalization there, with both restrictions. Moving
+  between frames or transferring a probe must preserve the mixed
+  spectators as well as adjoints and the two real branches.

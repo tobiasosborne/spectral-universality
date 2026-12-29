@@ -785,3 +785,12 @@ scope = "One ordered arc triple, complex calibrated limits at cycles of lengths 
 uses = ["P1-CAL", "P1-RP", "P3-COLLAR", "P4-CLOSED", "P4-SEW", "P4-CIRCLE", "P4-FIELD"]
 inputs = ["replica", "P3-relative", "P4-frame", "P4-collared", "P4-representation"]
 file = "proofs/phase-04/spin-sewing.md"
+
+[P6-COLLAR]
+label = "Joint marked sewing"
+question = "Do marked collared data and a local vacuum net have a joint realization?"
+status = "proposed"
+scope = "Conditional on the sewing and signed-circle implications for a common enlarged table. Closed tests for bounded collar removal, local preparation and causal exchange in a disk. Marked positivity by itself is insufficient."
+uses = ["P4-SEW", "P4-CIRCLE", "P6-NET", "P6-CONE"]
+inputs = ["P4-collared", "P6-cylinder", "P2-trace"]
+file = "proofs/phase-06/collar.md"

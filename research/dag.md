@@ -199,6 +199,11 @@ flowchart LR
   P4-FIELD["P4-FIELD · State insertions<br/>proposed"]
   P4-CIRCLE --> P4-FIELD
   P4-SEW --> P4-FIELD
+  P6-COLLAR["P6-COLLAR · Joint marked sewing<br/>proposed"]
+  P4-SEW --> P6-COLLAR
+  P4-CIRCLE --> P6-COLLAR
+  P6-NET --> P6-COLLAR
+  P6-CONE --> P6-COLLAR
   P7-PAR["P7-PAR · Finite-time parity difference<br/>proposed"]
   P7-PAIR --> P7-PAR
   P7-EDGE --> P7-PAR
@@ -902,6 +907,14 @@ Exact integer count and prescribed accuracy of the mean on a certified window. R
 Any finite list of finite-energy states in disjoint chart germs on a compact surface, with a nondegenerate two-point pairing. Vacuum deletion, Weyl factors, adjoints and external sewings. No distributional or net axiom assumed.
 
 [P4-CIRCLE](#p4-circle) · [P4-SEW](#p4-sew) · [P4-frame](glossary.md#p4-frame) · [P4-radial](glossary.md#p4-radial) · [P4-insertion](glossary.md#p4-insertion)
+
+## P6-COLLAR
+
+**Proposed** · [Do marked collared data and a local vacuum net have a joint realization?](proofs/phase-06/collar.md)
+
+Conditional on the sewing and signed-circle implications for a common enlarged table. Closed tests for bounded collar removal, local preparation and causal exchange in a disk. Marked positivity by itself is insufficient.
+
+[P4-SEW](#p4-sew) · [P4-CIRCLE](#p4-circle) · [P6-NET](#p6-net) · [P6-CONE](#p6-cone) · [P4-collared](glossary.md#p4-collared) · [P6-cylinder](glossary.md#p6-cylinder) · [P2-trace](glossary.md#p2-trace)
 
 ## P7-PAR
 
