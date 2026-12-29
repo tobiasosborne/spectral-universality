@@ -1820,3 +1820,12 @@ scope = "Finite semisimple case. A measured connected commutative separable alge
 uses = ["P4-CHANNEL"]
 inputs = ["P4-mixed", "P4-DMNO", "P4-PR8"]
 file = "proofs/phase-04/category.md"
+
+[P8-WORD]
+label = "Four-point word algorithm"
+question = "How can the measured permutations be generated directly from a matching?"
+status = "proposed"
+scope = "Explicit half-grid neighbours and ordered sheet banks for the square-tiled four-point experiment, including adjoint and angular conventions. A standard-library compiler is supplied."
+uses = ["P8-TILE","P3-TRIPLE"]
+inputs = ["P8-squareDiagram","replica","P3-relative"]
+file = "proofs/phase-08/compiler.md"

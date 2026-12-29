@@ -457,6 +457,9 @@ flowchart LR
   P8-MESH["P8-MESH · Optimal cap data<br/>proposed"]
   P8-NET --> P8-MESH
   P8-DEG --> P8-MESH
+  P8-WORD["P8-WORD · Four-point word algorithm<br/>proposed"]
+  P8-TILE --> P8-WORD
+  P3-TRIPLE --> P8-WORD
   P6-SECT["P6-SECT · Two spin readings<br/>proposed"]
   P6-PATH --> P6-SECT
   P6-GAPPED --> P6-SECT
@@ -1974,6 +1977,14 @@ Faithful symmetric monoidal evaluation modulo separating mixed tests. Projective
 Exact Gram-matrix minimax error, matching single-mesh degree at a nonaligned coordinate and optimal log-power simultaneous sample count on a local cap family. Lower bounds are for arbitrary bounded exterior functionals.
 
 [P8-NET](#p8-net) · [P8-DEG](#p8-deg) · [P4-frame](glossary.md#p4-frame) · [P4-representation](glossary.md#p4-representation)
+
+## P8-WORD
+
+**Proposed** · [How can the measured permutations be generated directly from a matching?](proofs/phase-08/compiler.md)
+
+Explicit half-grid neighbours and ordered sheet banks for the square-tiled four-point experiment, including adjoint and angular conventions. A standard-library compiler is supplied.
+
+[P8-TILE](#p8-tile) · [P3-TRIPLE](#p3-triple) · [P8-squareDiagram](glossary.md#p8-squarediagram) · [replica](glossary.md#replica) · [P3-relative](glossary.md#p3-relative)
 
 ## P6-SECT
 

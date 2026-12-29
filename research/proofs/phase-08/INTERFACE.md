@@ -238,3 +238,9 @@ reservations until registered. No independent review is claimed.
   to P8-SEW values for a unit-norm tensor. This cancels the
   fixed local metric replacement without computing its value
   on every genus. See (3) for the readout and bias errors.
+
+* [P8-WORD](compiler.md) uses P8-TILE and P3-TRIPLE. Its
+  [compiler](tile.py) accepts a port matching with lengths and
+  twists and emits the three bra-to-ket permutations. The
+  [tests](test_tile.py) compare with the Phase III signed torus
+  and cover algorithms.
