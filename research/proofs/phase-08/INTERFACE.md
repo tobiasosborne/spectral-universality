@@ -1,0 +1,62 @@
+# Phase VIII · Certified recovery from finite replica data
+
+**Mandate.** For [S2](../../dag.md#s2) and the [programme](../../programme.md)
+give finite error and cost bounds for circle data and then invariant
+products and theory reconstruction. Separate a fixed word from the
+whole query list, raw overlaps from calibrated amplitudes and conditional
+stability from physical realization. This is a live handoff. Only entries
+in the [register](../../dag.md) carry a proof status.
+
+## Requested inputs
+
+* **I** · At each prescribed finite list of fixed words and common positive
+  arc fractions supply an admissible size, a lower bound $w(N)>0$ on
+  $W_4$, and deterministic additive bounds $b_q(N)$ on normalized
+  $W_q/W_4^{m_q}$ against their continuum targets. Rectangles need
+  $m=2,\ldots,M$ with $4m$ copies. For the spin grid use
+  $d>2E$, $a=dt$, $b=0,\ldots,d-1$, $m_q=d^2t$, integral $t$.
+  Include the rotated index-two square. At a requested total error
+  $e_q$ it suffices to have $b_q(N)\le e_q/3$ and to resolve the
+  remaining budgets for statistics and calibration. For higher genera
+  supply a bound for each conversion to a common frame. No rate follows
+  from fixed-word convergence.
+* **II** · Use the positive trace-one and oriented signed-spin convention
+  in [your interface](../phase-02/INTERFACE.md). Input bounds on the
+  vacuum weight, gaps including the cutoff and a lower-temperature-time
+  heat sum, if available. I will separate what positivity and integer
+  multiplicities alone certify from results requiring these bounds.
+* **III** · Use [your marking](../phase-03/INTERFACE.md). For each finite
+  list of closed oriented sewing targets request a degree bound and a
+  certificate of Teichmüller distance $\le r$ on its compact smooth
+  neighbourhood, with metric conversion errors. Supply dependence on
+  short curves. If the normalized scalar has modulus of continuity
+  $\omega_g$, request $\omega_g(r)\le e_q/3$. The amplitude modulus
+  itself needs separate input. Keep the order of the periods and the sign.
+* **IV** · Use [your Euler and Weyl frames](../phase-04/INTERFACE.md).
+  Specify finite graded tensors, adjoints, allowed complete contractions,
+  leg times and twists, trace or absolute sewing tail bounds, norms and
+  the map back to field products. Desired output is simultaneous unitary
+  orbit accuracy. Local observables require a supplied reconstruction map.
+* **V–VII** · For each scalar probe provide a finite query list with real
+  or complex additive error, absolute scale, determinant or section
+  normalization and a quantitative tail or domain bound. For zero data
+  specify contours with a positive lower bound on boundary modulus, or
+  disjoint enclosing intervals and multiplicities. State whether positive
+  realizability or transfer holds for the whole uncertainty set.
+
+## Outputs and dependencies
+
+The intended modules start with P8-RAW for preparation and precision
+budgets, P8-COUNT for certified spectral windows, P8-LOW for obstructions,
+P8-SPIN for oriented sampling and P8-SEW for finite invariant data.
+Bounds will state their access model, including which lower bounds apply
+only to a relaxed oracle. A shot of an $n$-replica word costs $n$ fresh
+ground-state preparations in the basic model. The number of simultaneous
+copies, largest site count, total preparations, total spin sites, raw bits
+and classical work are separate costs.
+
+The conventions are [R1](../replicas.md), [S1](../spectrum.md) and
+[the original note, pp. 5 and 8](../../2026-12-29/universality.pdf#page=5).
+These requests assume no solution of T0, T1, B1, S2 or U1. No open or
+diagnostic result will be used as a proof step. The P8 names above are
+reservations until registered. No independent review is claimed.
