@@ -415,6 +415,14 @@ Traceless rational systems with ordered semisimple leading term and polynomial e
 
 [P5-sectorData](glossary.md#p5-sectordata) · [P5-LW](glossary.md#p5-lw)
 
+## P5-LEVELT
+
+**Proposed** · [Which finite data specify the extension of a local regular singular frame?](proofs/phase-05/levelt.md)
+
+Any complex rank. Residue exponents with actual shifts, right monodromy and invariant flags classify modulo holomorphic invertible left germs. Connection gauge and the rank-two scalar-monodromy exception are explicit.
+
+[P5-regularData](glossary.md#p5-regulardata) · [P5-DM](glossary.md#p5-dm)
+
 ## P2-R
 
 **Proposed** · [What do arbitrary unbounded subsets of the rectangular orders determine?](proofs/phase-02/rectangles.md)

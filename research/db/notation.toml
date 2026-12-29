@@ -258,3 +258,7 @@ type = 'Multilinear amplitude of separated geometric insertions on an oriented s
 [P5-stokes]
 symbol = 'S_j'
 type = 'Constant right transition between two ordered canonically normalized spectral frames'
+
+[P5-filtration]
+symbol = '\mathcal L_t'
+type = 'Subspace of the continued solution coordinates with regular singular exponents at least $t$ in the same integer congruence class'

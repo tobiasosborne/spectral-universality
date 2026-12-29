@@ -286,3 +286,9 @@ title = "Liechty and Wang, Two Lax systems for the Painlevé II equation, and tw
 url = "https://arxiv.org/pdf/1601.01603#page=3"
 locator = "§1.1, (1.5)–(1.12), Figure 1"
 scope = "Homogeneous Flaschka–Newell system, its cubic exponential and right jump convention. Phase V derives the additional residue term and the inverse argument separately."
+
+[P5-DM]
+title = "Dubrovin and Mazzocco, On the Reductions and Classical Solutions of the Schlesinger Equations"
+url = "https://arxiv.org/pdf/math/0610327#page=14"
+locator = "§2, Levelt form (2.10), Definition 2.3, Definition 2.5 and Lemma 2.6"
+scope = "Classical local and global connection conventions for Fuchsian systems, including resonances. Phase V spells out the filtration quotient and the global basis used in each application."

@@ -72,6 +72,7 @@ and [sources](db/sources.toml). See [claims and dependencies](dag.md).
 | `P4-unit` | $\Omega$ | Unit vector in the direction of a smooth outgoing circular cap, distinct from the finite matrix $\Omega_N$ |
 | `P4-correlator` | $A_{X,h}$ | Multilinear amplitude of separated geometric insertions on an oriented smooth metric surface, with holomorphic local embeddings |
 | `P5-stokes` | $S_j$ | Constant right transition between two ordered canonically normalized spectral frames |
+| `P5-filtration` | $\mathcal L_t$ | Subspace of the continued solution coordinates with regular singular exponents at least $t$ in the same integer congruence class |
 
 ## edge
 
@@ -288,6 +289,12 @@ For a finite-energy state $v$ and a holomorphic disc embedding $f$ centred at it
 **Marked spectral Stokes data** · $S_j$
 
 Fix a spectral coordinate, ordered exponential factors, reference sector, paths and local frames or their explicit equivalences. Continue counterclockwise at infinity with $Y_{j+1}=Y_j S_{j+1}$. For a polynomial exponential with trivial formal monodromy the ordered product is the inverse of counterclockwise continuation of the first frame.
+
+## P5-regularData
+
+**Marked regular singular data** · $\mathcal L_t$
+
+Record the actual residue exponents with their integer shifts, right monodromy on a prescribed positive loop, and decreasing invariant flags in its generalized eigenspaces. Use the fixed local parameter and chosen paths to express all flags in common solution coordinates.
 
 ## ER
 
@@ -576,3 +583,9 @@ Preprint. Shifted column commutativity, freezing, exchange and residue argument 
 [Liechty and Wang, Two Lax systems for the Painlevé II equation, and two related kernels in random matrix theory](https://arxiv.org/pdf/1601.01603#page=3) · §1.1, (1.5)–(1.12), Figure 1
 
 Homogeneous Flaschka–Newell system, its cubic exponential and right jump convention. Phase V derives the additional residue term and the inverse argument separately.
+
+## P5-DM
+
+[Dubrovin and Mazzocco, On the Reductions and Classical Solutions of the Schlesinger Equations](https://arxiv.org/pdf/math/0610327#page=14) · §2, Levelt form (2.10), Definition 2.3, Definition 2.5 and Lemma 2.6
+
+Classical local and global connection conventions for Fuchsian systems, including resonances. Phase V spells out the filtration quotient and the global basis used in each application.

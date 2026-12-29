@@ -177,3 +177,8 @@ statement = '''For a finite-energy state $v$ and a holomorphic disc embedding $f
 term = "Marked spectral Stokes data"
 symbols = ["P5-stokes"]
 statement = '''Fix a spectral coordinate, ordered exponential factors, reference sector, paths and local frames or their explicit equivalences. Continue counterclockwise at infinity with $Y_{j+1}=Y_j S_{j+1}$. For a polynomial exponential with trivial formal monodromy the ordered product is the inverse of counterclockwise continuation of the first frame.'''
+
+[P5-regularData]
+term = "Marked regular singular data"
+symbols = ["P5-filtration"]
+statement = '''Record the actual residue exponents with their integer shifts, right monodromy on a prescribed positive loop, and decreasing invariant flags in its generalized eigenspaces. Use the fixed local parameter and chosen paths to express all flags in common solution coordinates.'''

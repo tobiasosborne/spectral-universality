@@ -767,3 +767,12 @@ scope = "Derivation of Krajnik (4.40) from the folded spin vertex for every fini
 uses = ["P7-REM", "P7-FR"]
 inputs = ["P7-wall", "P7-KRF", "P7-KRS"]
 file = "proofs/phase-07/static.md"
+
+[P5-LEVELT]
+label = "Resonant flags"
+question = "Which finite data specify the extension of a local regular singular frame?"
+status = "proposed"
+scope = "Any complex rank. Residue exponents with actual shifts, right monodromy and invariant flags classify modulo holomorphic invertible left germs. Connection gauge and the rank-two scalar-monodromy exception are explicit."
+uses = []
+inputs = ["P5-regularData", "P5-DM"]
+file = "proofs/phase-05/levelt.md"
