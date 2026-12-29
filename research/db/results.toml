@@ -119,3 +119,12 @@ scope = "Pure-wall XXZ crossover. The parity-weighted second moment is the first
 uses = []
 inputs = ["charge", "KR", "BC"]
 file = "programme.md#a-test-beyond-free-particles"
+
+[P2-S]
+label = "Sparse skew inversion"
+question = "Does one mixed real quadrature per torus recover the complete oriented circle spectrum?"
+status = "proposed"
+scope = '''Exact normalized samples at heights tending to infinity sublinearly in index, with nonzero twists tending subexponentially to zero. Recovers both vacuum shifts, signed joint multiplicities and the absolute trace in the specified frame.'''
+uses = []
+inputs = ["P2-trace", "P2-sample", "circle", "P2-FK"]
+file = "proofs/phase-02/sparse.md"

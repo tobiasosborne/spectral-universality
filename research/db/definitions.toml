@@ -37,3 +37,13 @@ statement = '''Set $D_N(z)=\det(I+z\Omega_N)$ and $\mathcal F_N=D_N'/D_N$. Use $
 term = "Charged moment"
 symbols = ["charged"]
 statement = '''For a number-conserving density matrix $\rho_A$ on a right tail with number operator $N_A$, use $Z_n(\zeta)=\operatorname{Tr}(\rho_A^n\zeta^{N_A})$ with no division by the purity. For the XXZ proposal fix $\kappa>0$ and send $t\to\infty$ with anisotropy $\kappa(2t)^{-1/6}$ at cut $\lfloor4t+s(2t)^{1/3}\rfloor$.'''
+
+[P2-trace]
+term = "Oriented circle trace"
+symbols = ["P2-weights", "P2-spin", "dimension", "multiplicity", "P2-joint", "P2-offsets", "torus", "P2-base"]
+statement = '''Take a finite or countable multiset of nonnegative weight pairs, with $g_0\ge1$ copies of $(0,0)$ and $\sum_\alpha g_\alpha e^{-2\pi y\Delta_\alpha}<\infty$ at every $y>0$. Group by $\Delta_\alpha=h+\bar h$ and $s=h-\bar h$, so $g_\alpha=\sum_s g_{\alpha,s}$. Use $Z(x+iy)=\sum_{\alpha,s}g_{\alpha,s}e^{-2\pi y(\Delta_\alpha-\kappa)}e^{2\pi i x(s-\lambda)}$ for real $x$, $y>0$. The ordinary bosonic specialization has integral spins, $g_0=1$, $\kappa=c/12$, $\lambda=0$. Other shifts and real spins require marked real twists in a fixed frame. This trace class alone imposes no sewing or modular law.'''
+
+[P2-sample]
+term = "Normalized marked torus sample"
+symbols = ["arcs", "copies", "overlap", "torus", "P2-base"]
+statement = '''At index $m\ge1$ with specified real twist $x$ and height $y>0$, the datum is $Z(x+iy)/Z_\square^m$. A vacuum realization requires $\lim_{N\to\infty}W/W_4^m$ equal to this value for the specified word on $n=4m$ copies at fixed positive arc fractions, with orientation and multiplier fixed. Each limit precedes all variation of the word.'''

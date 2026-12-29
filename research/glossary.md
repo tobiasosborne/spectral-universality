@@ -27,6 +27,11 @@ and [sources](db/sources.toml). See [claims and dependencies](dag.md).
 | `dimension` | $\Delta_\alpha$ | Distinct total scaling dimension, including descendants |
 | `multiplicity` | $g_\alpha$ | Finite positive integer multiplicity at a distinct dimension |
 | `charged` | $Z_n(\zeta)$ | Charged moment with complex fugacity $\zeta$, distinct from the torus partition function |
+| `P2-weights` | $h,\bar h$ | Nonnegative eigenvalues of the two chiral zero modes on a circle state |
+| `P2-spin` | $s$ | Signed conformal spin $h-\bar h$, integral for the bosonic scalar trace |
+| `P2-joint` | $g_{\alpha,s}$ | Number of states at dimension $\Delta_\alpha$ and signed spin $s$, including descendants |
+| `P2-offsets` | $\kappa,\lambda$ | Real vacuum shifts in energy and momentum, respectively $(c_L+c_R)/24$ and $(c_L-c_R)/24$ in the conformal cylinder convention |
+| `P2-base` | $Z_\square$ | Positive square trace $Z(i)$ in the same cylinder normalization as the measured tori |
 
 ## edge
 
@@ -75,6 +80,18 @@ Set $D_N(z)=\det(I+z\Omega_N)$ and $\mathcal F_N=D_N'/D_N$. Use $D$ and $\mathca
 **Charged moment** · $Z_n(\zeta)$
 
 For a number-conserving density matrix $\rho_A$ on a right tail with number operator $N_A$, use $Z_n(\zeta)=\operatorname{Tr}(\rho_A^n\zeta^{N_A})$ with no division by the purity. For the XXZ proposal fix $\kappa>0$ and send $t\to\infty$ with anisotropy $\kappa(2t)^{-1/6}$ at cut $\lfloor4t+s(2t)^{1/3}\rfloor$.
+
+## P2-trace
+
+**Oriented circle trace** · $h,\bar h$, $s$, $\Delta_\alpha$, $g_\alpha$, $g_{\alpha,s}$, $\kappa,\lambda$, $Z(\tau)$, $Z_\square$
+
+Take a finite or countable multiset of nonnegative weight pairs, with $g_0\ge1$ copies of $(0,0)$ and $\sum_\alpha g_\alpha e^{-2\pi y\Delta_\alpha}<\infty$ at every $y>0$. Group by $\Delta_\alpha=h+\bar h$ and $s=h-\bar h$, so $g_\alpha=\sum_s g_{\alpha,s}$. Use $Z(x+iy)=\sum_{\alpha,s}g_{\alpha,s}e^{-2\pi y(\Delta_\alpha-\kappa)}e^{2\pi i x(s-\lambda)}$ for real $x$, $y>0$. The ordinary bosonic specialization has integral spins, $g_0=1$, $\kappa=c/12$, $\lambda=0$. Other shifts and real spins require marked real twists in a fixed frame. This trace class alone imposes no sewing or modular law.
+
+## P2-sample
+
+**Normalized marked torus sample** · $A,B,C$, $n$, $W$, $Z(\tau)$, $Z_\square$
+
+At index $m\ge1$ with specified real twist $x$ and height $y>0$, the datum is $Z(x+iy)/Z_\square^m$. A vacuum realization requires $\lim_{N\to\infty}W/W_4^m$ equal to this value for the specified word on $n=4m$ copies at fixed positive arc fractions, with orientation and multiplier fixed. Each limit precedes all variation of the word.
 
 ## ER
 
@@ -147,3 +164,9 @@ Preprint. The counting limit for $|\zeta|\le1$ at filling one gives weight $e^{-
 [Bonsignori and Calabrese, symmetry-resolved entanglement](https://arxiv.org/pdf/2009.08508#page=7) · equation (2.19)
 
 Factorization of charged moments for a Gaussian state. This hypothesis needs a separate test for an interacting chain.
+
+## P2-FK
+
+[Friedan and Keller, constraints on 2d CFT partition functions](https://arxiv.org/pdf/1307.6562#page=3) · §1, equations (1.1)–(1.3) and following discussion
+
+Oriented torus trace and modular conventions at equal central charges. A vacuum overlap realizing the trace is extra input.

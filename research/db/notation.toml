@@ -78,3 +78,23 @@ type = 'Finite positive integer multiplicity at a distinct dimension'
 [charged]
 symbol = 'Z_n(\zeta)'
 type = 'Charged moment with complex fugacity $\zeta$, distinct from the torus partition function'
+
+[P2-weights]
+symbol = 'h,\bar h'
+type = 'Nonnegative eigenvalues of the two chiral zero modes on a circle state'
+
+[P2-spin]
+symbol = 's'
+type = 'Signed conformal spin $h-\bar h$, integral for the bosonic scalar trace'
+
+[P2-joint]
+symbol = 'g_{\alpha,s}'
+type = 'Number of states at dimension $\Delta_\alpha$ and signed spin $s$, including descendants'
+
+[P2-offsets]
+symbol = '\kappa,\lambda'
+type = 'Real vacuum shifts in energy and momentum, respectively $(c_L+c_R)/24$ and $(c_L-c_R)/24$ in the conformal cylinder convention'
+
+[P2-base]
+symbol = 'Z_\square'
+type = 'Positive square trace $Z(i)$ in the same cylinder normalization as the measured tori'

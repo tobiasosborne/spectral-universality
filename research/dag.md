@@ -99,6 +99,14 @@ Pure-wall XXZ crossover. The parity-weighted second moment is the first proposed
 
 [charge](glossary.md#charge) · [KR](glossary.md#kr) · [BC](glossary.md#bc)
 
+## P2-S
+
+**Proposed** · [Does one mixed real quadrature per torus recover the complete oriented circle spectrum?](proofs/phase-02/sparse.md)
+
+Exact normalized samples at heights tending to infinity sublinearly in index, with nonzero twists tending subexponentially to zero. Recovers both vacuum shifts, signed joint multiplicities and the absolute trace in the specified frame.
+
+[P2-trace](glossary.md#p2-trace) · [P2-sample](glossary.md#p2-sample) · [circle](glossary.md#circle) · [P2-FK](glossary.md#p2-fk)
+
 ## T1
 
 **Open** · [Do all the thermal moment limits hold for a specified critical family?](2026-12-29/replicas.tex)
