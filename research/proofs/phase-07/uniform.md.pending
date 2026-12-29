@@ -1,0 +1,55 @@
+# P7-UNIF · One charged approximation from the free chain to fixed XXZ interaction
+
+**Standing.** UNFINISHED AND UNREVIEWED. Intended strengthening of [P7-X1](xxz.md). No
+positive lower bound on anisotropy, filling or the distance to
+either crossover endpoint is required. The result controls the
+sum of absolute errors of charge coefficients, simultaneously for
+all positive integer replica orders.
+
+**Inputs.** Use the [P7-wall](../../glossary.md#p7-wall) initial
+state and thermodynamic convention of [P7-REM](removal.md). For
+arbitrary fixed $D,S<\infty$ take
+$$
+ 0\le d=2\Delta\le D,\qquad 0\le\nu\le1,\qquad |s|\le S,\qquad
+ \ell=(2t)^{1/3}\to\infty,\qquad x=\lfloor4t+s\ell\rfloor .
+$$
+Each parameter can vary with $t$. Put
+$$
+ u=1/\ell,\quad \rho=d\ell,\quad \lambda=d^2\ell,\quad
+ w_\lambda(r)=1_{r\ge0}\big(\nu(1-\nu)+\nu^2e^{-\lambda r}\big),
+ \qquad \mu_0=\nu(1-\nu)+\frac{\nu^2}{1+\lambda}.
+$$
+Write $K=L_{w_\lambda(r)dr,s}$ as in
+[P5-weight](../../glossary.md#p5-weight), allowing $\lambda=0$.
+Use the ordered embedding, $\rho_t^c$ and $B_t^c$ of
+[P7-PAIR](connected.md) for all these parameters, and the same
+notation with $F$ for the free XX bonds started from site
+probabilities
+$\ell\int_{j/\ell}^{(j+1)/\ell} w_\lambda(r)\,dr$ on $-1-j$.
+These are **cell averages**. At fixed crossover strength one
+can also use the left endpoint as in P7-X1. Import the exact
+[P7-STAT](static.md), [P7-SECT](rare-sectors.md) ⟨1⟩1 for the
+contours, [P7-UB](uniform-saddle.md), [P7-SAD](saddle.md),
+[P7-TRUNC](triangular.md), [P7-EDGE](edge.md), P7-X1 and the
+Airy isometry in [P5-POS](../phase-05/airy-positive.md).
+
+**Target output, unproved.** Uniformly in the displayed parameter sets,
+$$
+\begin{aligned}
+ \|\rho_t^c-R(B_t^c)\|_1&\le C u\mu_0^2,&
+ \|\rho_t^c-R(K)\|_1&\le C\sqrt u\,\mu_0,\\
+ \|(\rho_t^F)^c-R(K)\|_1&\le C u\mu_0 .
+\end{aligned}
+\tag{1}
+$$
+In the last bound $C$ may depend on $D$, allowing $\lambda$ as
+large as $D^2\ell$. For **both** walls
+$$
+ \sup_{n\ge1}\ \sum_{q\ge0}
+ \left|[\zeta^q]\big(Z_n(\zeta)-\det[(I-K)^n+\zeta K^n]\big)\right|
+ \le C u .
+ \tag{2}
+$$
+At fixed positive anisotropy the earlier left-endpoint free
+preparation can fail (2), as conjectured for the unwritten step ⟨1⟩6. The determinant convention is the unnormalized one of
+[charge](../../glossary.md#charge).

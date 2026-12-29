@@ -1,0 +1,37 @@
+Phase VII stopped at the owner's directive. Unfinished and unreviewed.
+The last research commit was 0c51d514ee0feda16e7a95490531bf55a8916ee1,
+P7-UB. INTERFACE.md maps the proposed modules. No review or promotion
+was performed. The physical answer proposed for the original crossover
+is P7-X1, with P7-PAR, P7-RARE, P7-SECT and P7-RPAR for separate regimes.
+
+Only unfinished draft on disk
+uniform.md.pending contains the statement and dependencies of the intended
+P7-UNIF extension. No proof steps or database entry were written. The
+last edit changed the free preparation to cell averages because the
+left-endpoint approximation may lose relative accuracy at fixed positive
+anisotropy, especially for increasing replica order. The asserted failure
+and estimates remain unproved.
+
+Scratch at interruption, all unverified
+The missing argument would need the mu_0^k refinement of P7-UB, including
+the outer arcs and the cutoff error of P7-TRUNC. In the draft variables
+the one-pair candidate expansion on the two vertical lines, c=a+b, was
+nu(1-nu)/c + nu^2/(c+lambda) - i d nu^2(a-b)/(c+lambda)^2.
+The intended error after integration was O(u mu_0). The skew term and
+its transpose cancellation would need to be controlled on the different
+vertical lines. The intended large-n argument used a gap of order mu_0
+in the independent state norm, Cauchy estimates on a trace-norm ball of
+radius proportional to mu_0, and a contraction into the sequence of
+charge traces. This was not completed. A finer interaction scale
+rho=2 Delta ell was noticed in the order-two quotient in P7-RPAR (2).
+No secondary crossover coefficient was established.
+
+Earlier scratch checks, not premises
+Local commutator and two fusion identities were checked by temporary
+symbolic substitutions. The small-scale scattering coefficient was
+compared at orders 2 through 5. Direct numerical integration of the
+pulse in its diagonal frame at (T,g)=(2,.53),(3,1.1),(8,.7) agreed
+with the raw first column at about 1e-12 to 5e-12, with floating point
+warnings during integration. No separate diagnostic was registered.
+Primary sources were read in memory, with locators in the source table.
+No other unfinished local files or unsaved proof text known.
