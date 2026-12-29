@@ -160,6 +160,10 @@ flowchart LR
   P5-PII --> P5-FN
   P5-SECTOR --> P5-FN
   P5-LEVELT --> P5-FN
+  P5-CUBIC["P5-CUBIC · Cubic oscillator fibre<br/>proposed"]
+  P5-PII --> P5-CUBIC
+  P5-POLAR --> P5-CUBIC
+  P5-SECTOR --> P5-CUBIC
   P5-SHARE["P5-SHARE · Pole sharing<br/>proposed"]
   P5-PII --> P5-SHARE
   P5-PIV --> P5-SHARE
@@ -1001,6 +1005,14 @@ Terminating real-algebraic decision and recovery algorithms. Optimal determinist
 Meromorphic solutions for arbitrary parameter at a regular base time. Six Stokes matrices, parameter, and a regular singular filtration modulo simultaneous sign. The Riccati family at one half shows why a line can be indispensable.
 
 [P5-PII](#p5-pii) · [P5-SECTOR](#p5-sector) · [P5-LEVELT](#p5-levelt) · [P5-painleveData](glossary.md#p5-painlevedata) · [P5-sectorData](glossary.md#p5-sectordata) · [P5-regularData](glossary.md#p5-regulardata) · [P5-LW](glossary.md#p5-lw)
+
+## P5-CUBIC
+
+**Proposed** · [How do all other Painlevé I poles fix one cubic oscillator and its spectral frame?](proofs/phase-05/cubic.md)
+
+Sixth inverse-power sum and explicit ramified normalization for the classical cubic oscillator correspondence. Equality of marked jumps gives the exact graph over the full deformation pole set.
+
+[P5-PII](#p5-pii) · [P5-POLAR](#p5-polar) · [P5-SECTOR](#p5-sector) · [P5-polarData](glossary.md#p5-polardata) · [P5-painleveData](glossary.md#p5-painlevedata) · [P5-sectorData](glossary.md#p5-sectordata) · [P5-MAS](glossary.md#p5-mas) · [P5-HZ](glossary.md#p5-hz) · [P5-SHIM](glossary.md#p5-shim)
 
 ## P5-SHARE
 

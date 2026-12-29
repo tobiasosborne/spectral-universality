@@ -693,3 +693,9 @@ Prior Jimbo–Miwa pole reduction and Laurent convention. The radial quartic and
 [cft-anyons, Annular controls, failed joins](https://github.com/tobiasosborne/cft-anyons/blob/6765e25b8c30acb3d1fc5a60ea1613c561e79c64/research/reconstruction/annular-controls.md#L49-L102) · Revision 6765e25, §2, PR44.2
 
 Comparison only. A Morita transport construction with a penalty and longer-ring comparison. P6-SPIN works directly at the same size on the regular height space.
+
+## P5-MAS
+
+[Masoero, Painlevé I, Coverings of the Sphere and Belyi Functions](https://arxiv.org/pdf/1207.4361#page=7) · §3, (3.1)–(3.3), Lemma 1 and Theorems 1–3
+
+Classical pole correspondence and Stokes data of the cubic oscillator in the convention with time term $-z$. Phase V derives an explicitly lifted frame in the $+z$ convention.
