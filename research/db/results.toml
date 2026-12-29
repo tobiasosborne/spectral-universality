@@ -1955,3 +1955,12 @@ scope = "A fourth-order system with algebraic tests at one point, constructive r
 uses = ["P5-SCH"]
 inputs = ["P5-schlesinger", "P5-regularData", "P5-KS"]
 file = "proofs/phase-05/rank-two.md"
+
+[P7-UB]
+label = "Cauchy cancellation"
+question = "Can the polarized saddle estimate remain uniform when the individual scattering factors degenerate?"
+status = "proposed"
+scope = '''All nonnegative $2\Delta\ell$ and Bernoulli fillings. Complementary Cauchy minors, Gaussian bounds and a two-scale analytic estimate give a summable $O(\ell^{-1})$ amplitude error and superalgebraic truncation tail.'''
+uses = ["P7-STAT", "P7-SAD", "P7-EDGE", "P7-SECT"]
+inputs = ["P7-wall", "P7-KRS"]
+file = "proofs/phase-07/uniform-saddle.md"

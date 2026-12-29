@@ -524,6 +524,11 @@ flowchart LR
   P7-TRUNC --> P7-RPAR
   P7-EDGE --> P7-RPAR
   P7-X --> P7-RPAR
+  P7-UB["P7-UB · Cauchy cancellation<br/>proposed"]
+  P7-STAT --> P7-UB
+  P7-SAD --> P7-UB
+  P7-EDGE --> P7-UB
+  P7-SECT --> P7-UB
   P5-GFUN["P5-GFUN · Uniform gap phase<br/>proposed"]
   P5-RH --> P5-GFUN
   P5-HIER --> P5-GFUN
@@ -2166,6 +2171,14 @@ The mixed germ is supplied by the spin calculation. All integer charged limits a
 The pure XXZ wall at bounded positive anisotropy with $4\Delta^2\ell\to\infty$ has discrepancy $-2\det M_2/((4\Delta^2)^3\ell^4)$ to relative error $O((4\Delta^2\ell)^{-1})$. The interaction factor is retained before taking any tail bound.
 
 [P7-SECT](#p7-sect) · [P7-STAT](#p7-stat) · [P7-SAD](#p7-sad) · [P7-TRUNC](#p7-trunc) · [P7-EDGE](#p7-edge) · [P7-X](#p7-x) · [P7-wall](glossary.md#p7-wall) · [P7-KRR](glossary.md#p7-krr) · [charge](glossary.md#charge)
+
+## P7-UB
+
+**Proposed** · [Can the polarized saddle estimate remain uniform when the individual scattering factors degenerate?](proofs/phase-07/uniform-saddle.md)
+
+All nonnegative $2\Delta\ell$ and Bernoulli fillings. Complementary Cauchy minors, Gaussian bounds and a two-scale analytic estimate give a summable $O(\ell^{-1})$ amplitude error and superalgebraic truncation tail.
+
+[P7-STAT](#p7-stat) · [P7-SAD](#p7-sad) · [P7-EDGE](#p7-edge) · [P7-SECT](#p7-sect) · [P7-wall](glossary.md#p7-wall) · [P7-KRS](glossary.md#p7-krs)
 
 ## P5-GFUN
 

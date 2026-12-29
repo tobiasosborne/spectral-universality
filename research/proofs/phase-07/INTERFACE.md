@@ -72,6 +72,10 @@ positive anisotropy in a bounded interval.
 [P7-RPAR](rare-parity.md) proves a signed parity discrepancy with
 relative error uniform even as the interaction factor tends to zero
 on that side of the crossover.
+[P7-UB](uniform-saddle.md) removes the singular normalization of
+the scattering factors near $\Delta\ell=O(1)$ by Cauchy minors.
+The estimates apply without prescribing a positive lower bound
+on $\Delta^2\ell$.
 For VI the local version of transfer will require positivity with arbitrary
 spectators and support-preserving adjoints. A trace prediction alone
 requires only a positive realization of the measured state.
