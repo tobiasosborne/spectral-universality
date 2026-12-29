@@ -184,3 +184,9 @@ title = "Astashkevich, structure of Verma modules over Virasoro and Neveu–Schw
 url = "https://arxiv.org/pdf/hep-th/9511032#page=2"
 locator = "§§2.1–2.2, PDF pp. 2–5, basis and contravariant form"
 scope = '''The ordered negative-mode basis of the induced module and the highest-coefficient pairing. Negate both the source modes and its central generator to match the ascending-weight convention. No determinant or submodule classification imported.'''
+
+[P7-KRS]
+title = "Krajnik, determinant of the static reservoir correlation"
+url = "https://arxiv.org/pdf/2612.05902#page=43"
+locator = "§4, (4.13)–(4.14), (4.23), (4.26) and (4.40), also Appendix D (D.9)–(D.16)"
+scope = "Preprint. Exact rational identity for finite-order mixed bra and ket products of the extended generating functions near the origin. The moving contour analysis of the preprint treats fixed-order counting coefficients."

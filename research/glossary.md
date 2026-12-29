@@ -60,6 +60,7 @@ and [sources](db/sources.toml). See [claims and dependencies](dag.md).
 | `P4-energy` | $E,d_E$ | Cylinder eigenvalue and its finite integer multiplicity before identification with a CFT energy |
 | `P4-filter` | $P_E$ | Cylinder insertion projecting a single oriented seam onto energy $E$ in a closed contraction |
 | `P2-generators` | $L_j,\bar L_j$ | Two commuting families of Virasoro generators on the algebraic finite-energy space, indexed by all integers |
+| `P7-length` | $\ell_t$ | XXZ front length $(2t)^{1/3}$ in lattice units |
 
 ## edge
 
@@ -228,6 +229,12 @@ Finite lists of typed input and output circles admit all like-type output-to-inp
 **Unitary Virasoro pair on the graded domain** · $L_j,\bar L_j$, $h,\bar h$, $g_{\alpha,s}$
 
 On the algebraic sum of the finite joint weight spaces require $[L_j,L_k]=(j-k)L_{j+k}+c_L(j^3-j)\delta_{j+k,0}I/12$ and $L_j^*=L_{-j}$ as a pairing identity there. Require the barred relations with $c_R$ and all cross commutators zero. The zero modes act by $h,\bar h$ respectively. A simultaneous primary is a joint weight vector killed by every strictly positive mode of both families.
+
+## P7-front
+
+**Weakly interacting front** · $H_\Delta$, $\ell_t$, $L_{\mu,s}$, $\mu_{\rm Ai}$
+
+For the XXZ wall take $\ell=\ell_t$, $h=\ell^{-1/2}$, $\kappa>0$, $\Delta=\kappa h$ and cut $x=\lfloor4t+s\ell\rfloor$. On the translated continuous half-line put $K=L_{\mu,s}$ with $d\mu(r)=1_{r\ge0}[\nu(1-\nu)+\nu^2e^{-4\kappa^2 r}]\,dr$. The real variable $s$ here denotes the cut coordinate.
 
 ## ER
 
@@ -414,3 +421,9 @@ Spectral resolution of a bounded self-adjoint operator, including the scalar mea
 [Astashkevich, structure of Verma modules over Virasoro and Neveu–Schwarz algebras](https://arxiv.org/pdf/hep-th/9511032#page=2) · §§2.1–2.2, PDF pp. 2–5, basis and contravariant form
 
 The ordered negative-mode basis of the induced module and the highest-coefficient pairing. Negate both the source modes and its central generator to match the ascending-weight convention. No determinant or submodule classification imported.
+
+## P7-KRS
+
+[Krajnik, determinant of the static reservoir correlation](https://arxiv.org/pdf/2612.05902#page=43) · §4, (4.13)–(4.14), (4.23), (4.26) and (4.40), also Appendix D (D.9)–(D.16)
+
+Preprint. Exact rational identity for finite-order mixed bra and ket products of the extended generating functions near the origin. The moving contour analysis of the preprint treats fixed-order counting coefficients.

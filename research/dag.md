@@ -77,6 +77,9 @@ flowchart LR
   P3-LIFT --> P3-HECKE
   P5-TILT["P5-TILT · Airy trace inverse<br/>proposed"]
   P5-AENT --> P5-TILT
+  P7-SAD["P7-SAD · Polarized edge saddle<br/>proposed"]
+  P7-REM --> P7-SAD
+  P5-AENT --> P7-SAD
   P4-MW["P4-MW · Functorial application<br/>proposed"]
   P4-CLOSED --> P4-MW
   P4-RP --> P4-MW
@@ -457,6 +460,14 @@ All positive indices and weight-zero scalar functions, exact flags, cyclic inver
 One exponential tilt, exact Fourier reconstruction, complex and positive range tests, and a finite-frequency bound from whole-line weighted error. Coupling divisors suffice on an accumulating set of cuts.
 
 [P5-AENT](#p5-aent) · [P5-weight](glossary.md#p5-weight) · [P5-FRED](glossary.md#p5-fred)
+
+## P7-SAD
+
+**Proposed** · [Can the XXZ double saddle be controlled in trace norm at growing order?](proofs/phase-07/saddle.md)
+
+From the static mixed determinant, uniform on compact crossover and cut sets, all fillings. Bounds through logarithmic order with factorial denominators, and one-body convergence with error of order $\ell^{-1/2}$.
+
+[P7-REM](#p7-rem) · [P5-AENT](#p5-aent) · [P7-wall](glossary.md#p7-wall) · [P7-front](glossary.md#p7-front) · [P5-weight](glossary.md#p5-weight) · [P7-KRS](glossary.md#p7-krs) · [KR](glossary.md#kr)
 
 ## P4-MW
 

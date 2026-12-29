@@ -425,3 +425,12 @@ scope = '''An exact recursive necessary and sufficient test for the existence of
 uses = ["P2-S"]
 inputs = ["P2-trace", "P2-modes", "P2-Ast"]
 file = "proofs/phase-02/virasoro.md"
+
+[P7-SAD]
+label = "Polarized edge saddle"
+question = "Can the XXZ double saddle be controlled in trace norm at growing order?"
+status = "proposed"
+scope = '''From the static mixed determinant, uniform on compact crossover and cut sets, all fillings. Bounds through logarithmic order with factorial denominators, and one-body convergence with error of order $\ell^{-1/2}$.'''
+uses = ["P7-REM", "P5-AENT"]
+inputs = ["P7-wall", "P7-front", "P5-weight", "P7-KRS", "KR"]
+file = "proofs/phase-07/saddle.md"

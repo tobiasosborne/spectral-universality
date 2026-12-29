@@ -210,3 +210,7 @@ type = 'Cylinder insertion projecting a single oriented seam onto energy $E$ in 
 [P2-generators]
 symbol = 'L_j,\bar L_j'
 type = 'Two commuting families of Virasoro generators on the algebraic finite-energy space, indexed by all integers'
+
+[P7-length]
+symbol = '\ell_t'
+type = 'XXZ front length $(2t)^{1/3}$ in lattice units'
