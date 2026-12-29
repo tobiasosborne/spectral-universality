@@ -33,6 +33,7 @@ and [sources](db/sources.toml). See [claims and dependencies](dag.md).
 | `P2-offsets` | $\kappa,\lambda$ | Real vacuum shifts in energy and momentum, respectively $(c_L+c_R)/24$ and $(c_L-c_R)/24$ in the conformal cylinder convention |
 | `P2-base` | $Z_\square$ | Positive square trace $Z(i)$ in the same cylinder normalization as the measured tori |
 | `P3-monodromy` | $a,b,c$ | Ordered relative permutations on bra labels at $AB,BC,CA$ respectively |
+| `P5-tau` | $\mathcal T$ | Nonzero meromorphic tau section in given local frames, or its scalar in a specified global frame |
 
 ## edge
 
@@ -99,6 +100,12 @@ At index $m\ge1$ with specified real twist $x$ and height $y>0$, the datum is $Z
 **Oriented replica cover** · $A,B,C$, $n$, $\sigma_A,\sigma_B,\sigma_C$, $a,b,c$
 
 Put the ket above the real line, the bra below, with $A=(-\infty,0)$, $B=(0,1)$, $C=(1,\infty)$. Positive loops from the bra give $a=\sigma_A^{-1}\sigma_B$, $b=\sigma_B^{-1}\sigma_C$, $c=\sigma_C^{-1}\sigma_A$ at $0,1,\infty$. The ordered passport is the list of their three cycle partitions, including fixed points. Keep the map to this sphere unless a quotient is specified.
+
+## P5-section
+
+**Calibrated tau section** · $\mathcal T$
+
+Specify the line, frames, scalar transition ratios, analytic continuation paths and normalization. The Cartier divisor remembers local zeros and poles with orders modulo holomorphic units. A scalar connection ratio compares limits after division by specified asymptotic models on two marked ends.
 
 ## ER
 
@@ -183,3 +190,15 @@ Oriented torus trace and modular conventions at equal central charges. A vacuum 
 [Lewin, Nam and Rougerie, Remarks on the quantum de Finetti theorem for bosonic systems](https://arxiv.org/pdf/1310.2200#page=5) · §2, Theorem 2.1, equations (2.5)–(2.6)
 
 A density supported on finite-dimensional symmetric powers yields one coherent-state law approximating its fixed-order reductions in trace norm. Dimension enters the error.
+
+## P5-MALG
+
+[Bertola, The Malgrange Form and Fredholm Determinants](https://arxiv.org/pdf/1703.00046#page=3) · §1 after (1.4), §2 opening and §3.1.2
+
+Line-bundle interpretation and dependence on local factorizations for the stated analytic jump problems. Context for normalization.
+
+## P5-FRED
+
+[Bornemann, On the Numerical Evaluation of Fredholm Determinants](https://arxiv.org/pdf/0804.2543#page=10) · §§2–4, especially (3.1)–(3.5) and (4.1)
+
+Trace ideals, eigenvalue and exterior power formulas, log series, finite-rank approximation and continuity for ordinary trace-class determinants.

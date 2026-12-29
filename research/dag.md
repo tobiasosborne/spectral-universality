@@ -123,6 +123,14 @@ All degrees, arbitrary cycle partitions, labelled or disconnected variants, refl
 
 [replica](glossary.md#replica) · [P3-relative](glossary.md#p3-relative) · [SV](glossary.md#sv)
 
+## P5-DIV
+
+**Proposed** · [Which data turn a divisor into a normalized scalar and its connection ratios?](proofs/phase-05/divisor.md)
+
+Units for sections in fixed frames. Polynomial exponential ambiguity under an entire growth bound, exact log-jet and ray criteria in any finite dimension, and marked scalar connection ratios when end models hold.
+
+[P5-section](glossary.md#p5-section) · [P5-MALG](glossary.md#p5-malg) · [P5-FRED](glossary.md#p5-fred)
+
 ## T1
 
 **Open** · [Do all the thermal moment limits hold for a specified critical family?](2026-12-29/replicas.tex)

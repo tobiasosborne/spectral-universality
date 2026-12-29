@@ -102,3 +102,7 @@ type = 'Positive square trace $Z(i)$ in the same cylinder normalization as the m
 [P3-monodromy]
 symbol = 'a,b,c'
 type = 'Ordered relative permutations on bra labels at $AB,BC,CA$ respectively'
+
+[P5-tau]
+symbol = '\mathcal T'
+type = 'Nonzero meromorphic tau section in given local frames, or its scalar in a specified global frame'

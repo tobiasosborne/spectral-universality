@@ -52,3 +52,8 @@ statement = '''At index $m\ge1$ with specified real twist $x$ and height $y>0$, 
 term = "Oriented replica cover"
 symbols = ["arcs", "copies", "permutations", "P3-monodromy"]
 statement = '''Put the ket above the real line, the bra below, with $A=(-\infty,0)$, $B=(0,1)$, $C=(1,\infty)$. Positive loops from the bra give $a=\sigma_A^{-1}\sigma_B$, $b=\sigma_B^{-1}\sigma_C$, $c=\sigma_C^{-1}\sigma_A$ at $0,1,\infty$. The ordered passport is the list of their three cycle partitions, including fixed points. Keep the map to this sphere unless a quotient is specified.'''
+
+[P5-section]
+term = "Calibrated tau section"
+symbols = ["P5-tau"]
+statement = '''Specify the line, frames, scalar transition ratios, analytic continuation paths and normalization. The Cartier divisor remembers local zeros and poles with orders modulo holomorphic units. A scalar connection ratio compares limits after division by specified asymptotic models on two marked ends.'''

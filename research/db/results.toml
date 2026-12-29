@@ -146,3 +146,12 @@ scope = '''All degrees, arbitrary cycle partitions, labelled or disconnected var
 uses = []
 inputs = ["replica","P3-relative","SV"]
 file = "proofs/phase-03/triples.md"
+
+[P5-DIV]
+label = "Divisor calibration"
+question = "Which data turn a divisor into a normalized scalar and its connection ratios?"
+status = "proposed"
+scope = "Units for sections in fixed frames. Polynomial exponential ambiguity under an entire growth bound, exact log-jet and ray criteria in any finite dimension, and marked scalar connection ratios when end models hold."
+uses = []
+inputs = ["P5-section", "P5-MALG", "P5-FRED"]
+file = "proofs/phase-05/divisor.md"
