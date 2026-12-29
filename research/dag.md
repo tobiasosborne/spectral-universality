@@ -29,6 +29,7 @@ flowchart LR
   P6-FIVE["P6-FIVE · Five pure blocks<br/>proposed"]
   P5-SECTOR["P5-SECTOR · Canonical sectors<br/>proposed"]
   P5-LEVELT["P5-LEVELT · Resonant flags<br/>proposed"]
+  P6-PATH["P6-PATH · Fusion path cut<br/>proposed"]
   P2-R["P2-R · Sparse positive moments<br/>proposed"]
   R1 --> P2-R
   P8-RAW["P8-RAW · Shot and size costs<br/>proposed"]
@@ -89,6 +90,8 @@ flowchart LR
   P6-GAP["P6-GAP · Gapped spin obstruction<br/>proposed"]
   P6-FIVE --> P6-GAP
   R1 --> P6-GAP
+  P6-SPIN["P6-SPIN · Fixed spin penalty<br/>proposed"]
+  P6-PATH --> P6-SPIN
   P2-A["P2-A · Rational twist kernel<br/>proposed"]
   P2-R --> P2-A
   P2-M["P2-M · Replica continuation<br/>proposed"]
@@ -762,6 +765,14 @@ For infinite pole sets, exact inverse up to a two-member Riccati fibre with iden
 Bounded finite-range spin rings with unique ground line and uniform gap, or the five-block entropy and clustering hypotheses. Every raw limit splits into three pair tables. The fixed rectangular ratios tend to one.
 
 [P6-FIVE](#p6-five) · [R1](#r1) · [replica](glossary.md#replica) · [rectangle](glossary.md#rectangle) · [operator](glossary.md#operator) · [moments](glossary.md#moments) · [P6-HAST](glossary.md#p6-hast) · [P6-NS](glossary.md#p6-ns)
+
+## P6-SPIN
+
+**Proposed** · [Can unconstrained spins implement a regular fusion path ring with a fixed local penalty?](proofs/phase-06/spin.md)
+
+Every unitary fusion category, generating site with vacancy and fixed endpoint-preserving Hermitian interaction. Exact legal sector, gap per mismatch, heat comparison and interval compression at the same size.
+
+[P6-PATH](#p6-path) · [P6-paths](glossary.md#p6-paths) · [P6-PR44](glossary.md#p6-pr44)
 
 ## P2-A
 

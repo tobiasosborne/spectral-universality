@@ -992,3 +992,12 @@ scope = '''For every genus at least two and total degree, explicit two-generator
 uses = ["P3-TRANSFER"]
 inputs = ["P3-sums"]
 file = "proofs/phase-03/flags.md"
+
+[P6-SPIN]
+label = "Fixed spin penalty"
+question = "Can unconstrained spins implement a regular fusion path ring with a fixed local penalty?"
+status = "proposed"
+scope = "Every unitary fusion category, generating site with vacancy and fixed endpoint-preserving Hermitian interaction. Exact legal sector, gap per mismatch, heat comparison and interval compression at the same size."
+uses = ["P6-PATH"]
+inputs = ["P6-paths", "P6-PR44"]
+file = "proofs/phase-06/spin.md"

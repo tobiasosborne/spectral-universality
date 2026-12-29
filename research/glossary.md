@@ -678,3 +678,9 @@ Global meromorphic continuation in the plane for equations I, II and IV. Other e
 [Bertola, Chavez-Heredia and Grava, Exactly solvable anharmonic oscillator, degenerate orthogonal polynomials and Painlevé II](https://arxiv.org/pdf/2203.16889#page=8) · §2, (2.1)–(2.10), Proposition 2.1 and §2.1 (2.15)–(2.17)
 
 Prior Jimbo–Miwa pole reduction and Laurent convention. The radial quartic and marked line in Phase V use a different Lax system and are derived there.
+
+## P6-PR44
+
+[cft-anyons, Annular controls, failed joins](https://github.com/tobiasosborne/cft-anyons/blob/6765e25b8c30acb3d1fc5a60ea1613c561e79c64/research/reconstruction/annular-controls.md#L49-L102) · Revision 6765e25, §2, PR44.2
+
+Comparison only. A Morita transport construction with a penalty and longer-ring comparison. P6-SPIN works directly at the same size on the regular height space.

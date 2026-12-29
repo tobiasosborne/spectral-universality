@@ -177,3 +177,11 @@ is the exact spin density of any arc in the neutral embedding (17).
 Its scaled version intertwines the full left action (23). These are
 finite identities. The pinned annulus and closed-path texts supply
 conventions only.
+
+* [P6-SPIN](spin.md) realizes any fixed endpoint-preserving regular
+  height interaction in an ordinary spin ring by one fixed mismatch
+  penalty. It proves exact ground preservation, a per-defect gap,
+  the same-size heat estimate (24) and equality of compressed local
+  unit balls. Its sole import is P6-PATH. This is the closed regular
+  path space, with its own energy subtraction. It does not impose
+  the joint puncture tests of PR1.
