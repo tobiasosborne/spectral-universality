@@ -243,3 +243,12 @@ nontrivial neutral word vacuum. An enlarged circle and a separately
 measured restriction may be consistent. Formula (44) also gives an
 obstruction without a chiral decomposition if both vacuum traces
 are claimed scalar modular.
+
+**Trial selection.** [P4-SELECT](selection.md) additionally imports
+P1-REFINE and P1-PLANE. At a fixed trial coefficient their open tests
+supply the scalar compatibility needed by P1-RP. Only downstream does
+P4-CHARGE force the trial to equal (20). One may screen with raw
+sequential limits first, then test the candidate. Their existence,
+the Weyl scheme, and all open estimates remain explicit. Replacing
+positive divisors preserves closed limits by sphere comparisons, with
+no assertion about stability of an open factorization gauge.

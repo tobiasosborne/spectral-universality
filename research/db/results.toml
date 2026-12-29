@@ -1559,3 +1559,12 @@ scope = '''All compact oriented genera. Explicit uniform bounds with linear genu
 uses = ["P3-PEAK","P3-NET","P3-TORUS"]
 inputs = ["P4-frame","P4-UNIF","P3-distance"]
 file = "proofs/phase-03/intrinsic.md"
+
+[P4-SELECT]
+label = "Trial selection"
+question = "Can the open planar tests and the raw determination of the Weyl coefficient be used acyclically?"
+status = "proposed"
+scope = "P1-REFINE and P1-PLANE at a fixed trial suffice. The raw candidate is a downstream necessity or independent screening value. Positive inverse-pair replacement is proved for closed limits only."
+uses = ["P1-REFINE", "P1-PLANE", "P1-RP", "P1-CAL", "P4-SPIN", "P4-CHARGE"]
+inputs = ["P4-frame", "replica"]
+file = "proofs/phase-04/selection.md"

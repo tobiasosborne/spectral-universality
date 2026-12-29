@@ -543,6 +543,13 @@ flowchart LR
   P3-LIFT --> P3-ACTION
   P3-PRODUCT --> P3-ACTION
   P3-JOINT --> P3-ACTION
+  P4-SELECT["P4-SELECT · Trial selection<br/>proposed"]
+  P1-REFINE --> P4-SELECT
+  P1-PLANE --> P4-SELECT
+  P1-RP --> P4-SELECT
+  P1-CAL --> P4-SELECT
+  P4-SPIN --> P4-SELECT
+  P4-CHARGE --> P4-SELECT
   P4-VIR["P4-VIR · Virasoro pair<br/>proposed"]
   P4-CIRCLE --> P4-VIR
   P4-FIELD --> P4-VIR
@@ -1924,6 +1931,14 @@ Allen–Eberly to Landau–Zener in matched real-ray frames. Three regular singu
 Exact criteria for finite, local-factor and calibrated universal probes. Galois conjugation preserves algebraic towers but, outside identity and complex conjugation, fails even continuity on a nonconstant amplitude. Explicit eight-copy strict inequality under positive central charge and modular inversion.
 
 [P3-TRIPLE](#p3-triple) · [P3-LIFT](#p3-lift) · [P3-PRODUCT](#p3-product) · [P3-JOINT](#p3-joint) · [replica](glossary.md#replica) · [P4-frame](glossary.md#p4-frame) · [SV](glossary.md#sv) · [circle](glossary.md#circle)
+
+## P4-SELECT
+
+**Proposed** · [Can the open planar tests and the raw determination of the Weyl coefficient be used acyclically?](proofs/phase-04/selection.md)
+
+P1-REFINE and P1-PLANE at a fixed trial suffice. The raw candidate is a downstream necessity or independent screening value. Positive inverse-pair replacement is proved for closed limits only.
+
+[P1-REFINE](#p1-refine) · [P1-PLANE](#p1-plane) · [P1-RP](#p1-rp) · [P1-CAL](#p1-cal) · [P4-SPIN](#p4-spin) · [P4-CHARGE](#p4-charge) · [P4-frame](glossary.md#p4-frame) · [replica](glossary.md#replica)
 
 ## P4-VIR
 
