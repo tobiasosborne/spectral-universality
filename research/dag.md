@@ -345,6 +345,12 @@ flowchart LR
   P7-TRUNC --> P7-PAR
   P7-X --> P7-PAR
   P5-AENT --> P7-PAR
+  P5-HIER["P5-HIER · Hierarchy inverse<br/>proposed"]
+  P5-HANKEL --> P5-HIER
+  P5-RH --> P5-HIER
+  P5-GAUGE --> P5-HIER
+  P5-SECTOR --> P5-HIER
+  P5-CROSS --> P5-HIER
   P8-CIRCLE["P8-CIRCLE · Finite circle experiment<br/>proposed"]
   P8-SPIN --> P8-CIRCLE
   P8-COUNT --> P8-CIRCLE
@@ -1531,6 +1537,14 @@ Conditional T1 for every fixed order. Common microscopic cycle tests of lengths 
 From the static germ (4.40), an explicit absolutely convergent coefficient at order $\ell^{-1}$ and $O(\ell^{-3/2})$ remainder. Strict negative sign if every limiting occupation lies below one half.
 
 [P7-PAIR](#p7-pair) · [P7-EDGE](#p7-edge) · [P7-TRUNC](#p7-trunc) · [P7-X](#p7-x) · [P5-AENT](#p5-aent) · [P7-front](glossary.md#p7-front) · [P7-KRS](glossary.md#p7-krs) · [charge](glossary.md#charge)
+
+## P5-HIER
+
+**Proposed** · [Does one higher Airy cut divisor determine the hierarchy order, times and Stokes data?](proofs/phase-05/hierarchy.md)
+
+Any complex deformation times and nonzero thinning parameter in the fixed phase normalization. Recovers all finite data up to square-root sign. Direct Lenard recursion, square orders bounded by the hierarchy index squared and a real spectral count.
+
+[P5-HANKEL](#p5-hankel) · [P5-RH](#p5-rh) · [P5-GAUGE](#p5-gauge) · [P5-SECTOR](#p5-sector) · [P5-CROSS](#p5-cross) · [P5-higher](glossary.md#p5-higher) · [P5-CCG](glossary.md#p5-ccg) · [P5-sectorData](glossary.md#p5-sectordata)
 
 ## P8-CIRCLE
 

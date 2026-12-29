@@ -96,6 +96,7 @@ and [sources](db/sources.toml). See [claims and dependencies](dag.md).
 | `P7-relative` | $D_\epsilon$ | Matrix one-form of the difference of the rescaled and limiting auxiliary connections expressed in the limiting horizontal frame |
 | `P6-puncture` | $K_p(W)$ | Puncture space for a central object $p$ and a finite word $W$ |
 | `P4-smeared` | $\Phi(v,f)$ | Cylinder field smeared in both time and angle, for a finite-energy state and a smooth compactly supported test function |
+| `P5-phase` | $P_{2n+1}$ | Odd higher Airy spectral polynomial of fixed leading normalization and vanishing linear term |
 
 ## edge
 
@@ -408,6 +409,12 @@ For a simple central object $p$ let $K_p(W)=\operatorname{Hom}(F_0p,W)$ with the
 **Geometric cylinder smearing** · $\Phi(v,f)$, $Y(u,z)v$, $D$, $S$, $J$
 
 Use the embedding $\xi\mapsto \exp(\tau+i\theta+\xi)$, continue each finite-grade entry to $\tau=it$, integrate linearly against $f(t,\theta)\,dt\,d\theta/(2\pi)$ and take the closure from the finite-energy core when forming a closed operator. The state involution for the adjoint on that core is $e^{i\pi S}J$.
+
+## P5-higher
+
+**Higher Airy hierarchy convention** · $P_{2n+1}$, $H_{f,s}$, $h(b+ik)$
+
+For $n\ge1$, $\delta=(-1)^{n+1}$ and $\tau_n=1$, take $P_{2n+1}(\lambda)=\delta\sum_{j=1}^n\tau_j\lambda^{2j+1}/(2j+1)$, $h=\kappa\exp(P_{2n+1})$ and $\rho=\kappa^2$. The hierarchy coordinate is $\delta s$ for cut $s$.
 
 ## ER
 

@@ -1388,3 +1388,12 @@ scope = "Four arcs from the five-block neutral state. Faithful marginal slices g
 uses = ["P6-PATH", "P6-FIVE", "P6-CUT", "P6-FIBER"]
 inputs = ["P6-paths", "P6-functor"]
 file = "proofs/phase-06/align.md"
+
+[P5-HIER]
+label = "Hierarchy inverse"
+question = "Does one higher Airy cut divisor determine the hierarchy order, times and Stokes data?"
+status = "proposed"
+scope = "Any complex deformation times and nonzero thinning parameter in the fixed phase normalization. Recovers all finite data up to square-root sign. Direct Lenard recursion, square orders bounded by the hierarchy index squared and a real spectral count."
+uses = ["P5-HANKEL", "P5-RH", "P5-GAUGE", "P5-SECTOR", "P5-CROSS"]
+inputs = ["P5-higher", "P5-CCG", "P5-sectorData"]
+file = "proofs/phase-05/hierarchy.md"

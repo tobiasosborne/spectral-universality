@@ -257,3 +257,8 @@ statement = '''For a simple central object $p$ let $K_p(W)=\operatorname{Hom}(F_
 term = "Geometric cylinder smearing"
 symbols = ["P4-smeared", "P4-product", "P4-shift", "P4-momentum", "P4-reflection"]
 statement = '''Use the embedding $\xi\mapsto \exp(\tau+i\theta+\xi)$, continue each finite-grade entry to $\tau=it$, integrate linearly against $f(t,\theta)\,dt\,d\theta/(2\pi)$ and take the closure from the finite-energy core when forming a closed operator. The state involution for the adjoint on that core is $e^{i\pi S}J$.'''
+
+[P5-higher]
+term = "Higher Airy hierarchy convention"
+symbols = ["P5-phase", "P5-hankelOperator", "P5-jump"]
+statement = '''For $n\ge1$, $\delta=(-1)^{n+1}$ and $\tau_n=1$, take $P_{2n+1}(\lambda)=\delta\sum_{j=1}^n\tau_j\lambda^{2j+1}/(2j+1)$, $h=\kappa\exp(P_{2n+1})$ and $\rho=\kappa^2$. The hierarchy coordinate is $\delta s$ for cut $s$.'''

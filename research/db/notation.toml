@@ -354,3 +354,7 @@ type = 'Puncture space for a central object $p$ and a finite word $W$'
 [P4-smeared]
 symbol = '\Phi(v,f)'
 type = 'Cylinder field smeared in both time and angle, for a finite-energy state and a smooth compactly supported test function'
+
+[P5-phase]
+symbol = 'P_{2n+1}'
+type = 'Odd higher Airy spectral polynomial of fixed leading normalization and vanishing linear term'
