@@ -538,3 +538,15 @@ Approximate a function holomorphic near a compact set of a Riemann surface unifo
 [Borwein and Erdélyi, the full Müntz theorem in C[0,1] and L1[0,1]](https://people.tamu.edu/~terdelyi/papers-online/Fullmuntz.pdf#page=6) · Theorems 2.1–2.2 and §4, PDF p. 6, proof of Theorem 2.2
 
 Classical density and Hilbert-space approximation for powers. The integer-exponent weighted variant and analytic uniqueness criterion are derived directly.
+
+## P6-HAST
+
+[Hastings, An Area Law for One Dimensional Quantum Systems](https://arxiv.org/pdf/0705.2024#page=1) · Theorem on pp. 1–2, (2)–(4)
+
+Uniform prefix entropy bound for finite-dimensional nearest-neighbour chains with uniformly bounded interaction and a unique uniformly gapped ground state. P6-GAP folds each ring before applying the chain result.
+
+## P6-NS
+
+[Nachtergaele and Sims, Lieb–Robinson Bounds and the Exponential Clustering Theorem](https://arxiv.org/pdf/math-ph/0506030#page=5) · §§3.1–3.2 and Lemma 1
+
+Method of iterated commutators and a Gaussian gap filter. The interval-uniform estimate needed for rings in P6-GAP is derived there directly.

@@ -686,3 +686,12 @@ scope = "Standard Euclidean collars in the smooth scalar Weyl class. Recover the
 uses = ["P4-CLOSED", "P4-RP", "P4-SEW"]
 inputs = ["P4-frame", "P4-radial", "P4-representation"]
 file = "proofs/phase-04/circle.md"
+
+[P6-GAP]
+label = "Gapped spin obstruction"
+question = "Can uniformly gapped spin vacua realize a nontrivial thermal table?"
+status = "proposed"
+scope = "Bounded finite-range spin rings with unique ground line and uniform gap, or the five-block entropy and clustering hypotheses. Every raw limit splits into three pair tables. The fixed rectangular ratios tend to one."
+uses = ["P6-FIVE", "R1"]
+inputs = ["replica", "rectangle", "operator", "moments", "P6-HAST", "P6-NS"]
+file = "proofs/phase-06/gap.md"

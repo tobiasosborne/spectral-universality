@@ -26,6 +26,7 @@ flowchart LR
   P4-HEAT["P4-HEAT · Integral heat spectrum<br/>proposed"]
   P4-ORBIT["P4-ORBIT · Tensor realization<br/>proposed"]
   P5-POLAR["P5-POLAR · Polar interpolation<br/>proposed"]
+  P6-FIVE["P6-FIVE · Five pure blocks<br/>proposed"]
   P2-R["P2-R · Sparse positive moments<br/>proposed"]
   R1 --> P2-R
   P8-RAW["P8-RAW · Shot and size costs<br/>proposed"]
@@ -79,6 +80,9 @@ flowchart LR
   P5-PIV["P5-PIV · Painlevé IV fibres<br/>proposed"]
   P5-POLAR --> P5-PIV
   P5-DIV --> P5-PIV
+  P6-GAP["P6-GAP · Gapped spin obstruction<br/>proposed"]
+  P6-FIVE --> P6-GAP
+  R1 --> P6-GAP
   P2-A["P2-A · Rational twist kernel<br/>proposed"]
   P2-R --> P2-A
   P2-M["P2-M · Replica continuation<br/>proposed"]
@@ -568,6 +572,14 @@ Full complex pole sets, including rational and empty cases. Explicit meromorphic
 For infinite pole sets, exact inverse up to a two-member Riccati fibre with identical normalized Hamiltonian scalar. Parameters and residue signs are recovered off that locus. Finite pole sets admit explicit rational enumeration.
 
 [P5-POLAR](#p5-polar) · [P5-DIV](#p5-div) · [P5-polarData](glossary.md#p5-polardata) · [P5-painleveData](glossary.md#p5-painlevedata) · [P5-STEIN](glossary.md#p5-stein)
+
+## P6-GAP
+
+**Proposed** · [Can uniformly gapped spin vacua realize a nontrivial thermal table?](proofs/phase-06/gap.md)
+
+Bounded finite-range spin rings with unique ground line and uniform gap, or the five-block entropy and clustering hypotheses. Every raw limit splits into three pair tables. The fixed rectangular ratios tend to one.
+
+[P6-FIVE](#p6-five) · [R1](#r1) · [replica](glossary.md#replica) · [rectangle](glossary.md#rectangle) · [operator](glossary.md#operator) · [moments](glossary.md#moments) · [P6-HAST](glossary.md#p6-hast) · [P6-NS](glossary.md#p6-ns)
 
 ## P2-A
 

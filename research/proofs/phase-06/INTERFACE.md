@@ -126,3 +126,19 @@ collared data will use these as explicit hypotheses.
   infinite-dimensional supports with finite entropies and uses the
   faithful equality theorem for strong subadditivity after a reversible
   linear regularization. It has no premise about a field theory.
+
+* [P6-GAP](gap.md) gives an obstruction for I and VIII. On bounded
+  finite-range spin rings with a unique, uniformly gapped ground line,
+  every limiting table has the pair form (10). All fixed rectangular
+  ratios tend to one. With uniqueness and a nontrivial limiting purity,
+  the unscaled gaps must tend to zero. The same ratio obstruction holds
+  for a five-block entropy bound plus (9). The convergence is qualitative.
+* **I and IV** · A common-seam Gram limit supplies positivity on its
+  tested labels. For the joint test VI additionally needs all mixed
+  trace closures for each vertex tagged by $K_x$, with independent
+  positive collars $s,t$ on its two sides, and signed grade projections
+  with a simple vacuum. The intended vertex is
+  $T_x(s,t)=e^{-s H}X_x e^{-t H}$ where $\|X_x\|\le1$. The tests will
+  decide this assertion from closed numbers. The scalar extension and
+  continuity hypotheses remain separate. No density of local preparers
+  or propagation law follows from positivity on the common seam.
