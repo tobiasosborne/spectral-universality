@@ -911,3 +911,12 @@ scope = "Any trial passing the fixed-word tests has the coefficient determined b
 uses = ["P4-SPIN", "P3-TORUS", "P3-LIFT", "P4-CIRCLE", "P4-MOBIUS", "P2-R", "R1"]
 inputs = ["P4-frame", "P3-periods", "rectangle", "P2-trace"]
 file = "proofs/phase-04/coefficient.md"
+
+[P5-LOC]
+label = "Divisor range tests"
+question = "Can one test an entire candidate Painlevé divisor using Laurent sums at its sites alone?"
+status = "proposed"
+scope = "Necessary and sufficient finite jet tests at every site of an infinite separated set for I, II and IV. In II no sign list, parameter or prior square-root test is required. Each coefficient still uses a full convergent sum."
+uses = ["P5-POLAR", "P5-PII", "P5-PIV"]
+inputs = ["P5-polarData", "P5-painleveData"]
+file = "proofs/phase-05/local-tests.md"

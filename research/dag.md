@@ -151,6 +151,10 @@ flowchart LR
   P5-PII --> P5-SHARE
   P5-PIV --> P5-SHARE
   P5-DIV --> P5-SHARE
+  P5-LOC["P5-LOC · Divisor range tests<br/>proposed"]
+  P5-POLAR --> P5-LOC
+  P5-PII --> P5-LOC
+  P5-PIV --> P5-LOC
   P2-Q["P2-Q · Two twists per height<br/>proposed"]
   P2-A --> P2-Q
   P2-R --> P2-Q
@@ -897,6 +901,14 @@ Meromorphic solutions for arbitrary parameter at a regular base time. Six Stokes
 Integrated count inequalities from contact orders in I, II and IV with possibly different parameters. For an infinite union, a vanishing fraction of exact site errors is removable in the uniqueness sense.
 
 [P5-PII](#p5-pii) · [P5-PIV](#p5-piv) · [P5-DIV](#p5-div) · [P5-polarData](glossary.md#p5-polardata) · [P5-STEIN](glossary.md#p5-stein)
+
+## P5-LOC
+
+**Proposed** · [Can one test an entire candidate Painlevé divisor using Laurent sums at its sites alone?](proofs/phase-05/local-tests.md)
+
+Necessary and sufficient finite jet tests at every site of an infinite separated set for I, II and IV. In II no sign list, parameter or prior square-root test is required. Each coefficient still uses a full convergent sum.
+
+[P5-POLAR](#p5-polar) · [P5-PII](#p5-pii) · [P5-PIV](#p5-piv) · [P5-polarData](glossary.md#p5-polardata) · [P5-painleveData](glossary.md#p5-painlevedata)
 
 ## P2-Q
 
