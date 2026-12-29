@@ -988,3 +988,9 @@ Connected étale algebras, the two right-module tensor orders, and the canonical
 [Davydov, Bogomolov multiplier, double class-preserving automorphisms and modular invariants](https://arxiv.org/pdf/1312.7466#page=10) · §3.1 and §4.1
 
 Context for cocycles invisible on commuting pairs and the distinction between an underlying object and a labelled multiplication. The specific finite group and commutator calculation in P4-BLIND are given directly.
+
+## P3-Elliptic
+
+[Mustaţă and Horawa, Math 731 Hodge Theory](https://people.maths.ox.ac.uk/horawa/math_731_Hodge.pdf#page=55) · Theorem 5.20
+
+The smooth image of a self-adjoint elliptic differential operator on a compact oriented manifold without boundary is the orthogonal complement of its kernel. Applied to the scalar Poisson equation and a bundle Laplacian.

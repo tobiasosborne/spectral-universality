@@ -102,3 +102,4 @@ result imports. Consult the proof for the other hypotheses.
 | [P3-THICK](intrinsic.md) | P3-PEAK, P3-NET, P3-TORUS | IV, VIII · The universal copy cost in genus at least two is at most $10^{1780}(g-1)/(s\tanh r)^2$ from intrinsic short scale $s$ and distance $r$. Geodesic lengths change by at most factors $e^{\pm 2r}$. Use P3-NET for practical certificates |
 | [P3-LOW](lower.md) | P3-TRIPLE | VIII · Any replica approximation costs at least $e^{-2r}\mathscr L/4$, with additive reciprocal lengths of pinched curves and ordered vertex marks included |
 | [P3-BOUNDED](bounded.md) | P3-LOW | VIII · A smooth auxiliary representative with bounded local charts and separated marks has area at most a universal multiple of the sum of short-cylinder costs |
+| [P3-CORRECT](correction.md) | P3-BOUNDED | VIII · A linear holomorphic correction on an auxiliary positive bundle with sup error independent of area and genus |

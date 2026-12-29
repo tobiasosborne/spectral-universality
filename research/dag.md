@@ -247,6 +247,8 @@ flowchart LR
   P1-BLOCK["P1-BLOCK · Open strip truncation<br/>proposed"]
   P1-FRAME --> P1-BLOCK
   P1-HOLES --> P1-BLOCK
+  P3-CORRECT["P3-CORRECT · Uniform correction<br/>proposed"]
+  P3-BOUNDED --> P3-CORRECT
   P7-EDGE["P7-EDGE · XXZ charged moments<br/>proposed"]
   P7-X --> P7-EDGE
   P7-REM --> P7-EDGE
@@ -1568,6 +1570,14 @@ Conditional T0 for every fixed oriented word including mixed branching. Ordinary
 Ordinary open and closed boundary sewing and local compact-family norm estimates. Fixed finite grid, vanishing physical radius. Superpolynomial vector accuracy at polylogarithmic qubit cost per interval.
 
 [P1-FRAME](#p1-frame) · [P1-HOLES](#p1-holes) · [circle](glossary.md#circle) · [P1-exterior](glossary.md#p1-exterior) · [P1-BR2](glossary.md#p1-br2)
+
+## P3-CORRECT
+
+**Proposed** · [Can one correct local holomorphic peaks without losing a global area factor?](proofs/phase-03/correction.md)
+
+An explicit sup-norm right inverse on line-bundle-valued (0,1)-forms on the uniformly charted surface. No bound on a numerical elliptic solver.
+
+[P3-BOUNDED](#p3-bounded) · [P3-Elliptic](glossary.md#p3-elliptic) · [P3-size](glossary.md#p3-size)
 
 ## P7-EDGE
 

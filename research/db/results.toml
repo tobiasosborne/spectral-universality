@@ -1757,3 +1757,12 @@ scope = "Finite-group examples. Equal dimensions can give inequivalent module ca
 uses = []
 inputs = ["P4-mixed", "P4-DMNO", "P4-DAV"]
 file = "proofs/phase-04/blind.md"
+
+[P3-CORRECT]
+label = "Uniform correction"
+question = "Can one correct local holomorphic peaks without losing a global area factor?"
+status = "proposed"
+scope = '''An explicit sup-norm right inverse on line-bundle-valued (0,1)-forms on the uniformly charted surface. No bound on a numerical elliptic solver.'''
+uses = ["P3-BOUNDED"]
+inputs = ["P3-Elliptic","P3-size"]
+file = "proofs/phase-03/correction.md"

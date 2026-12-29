@@ -514,3 +514,9 @@ title = "Davydov, Bogomolov multiplier, double class-preserving automorphisms an
 url = "https://arxiv.org/pdf/1312.7466#page=10"
 locator = "§3.1 and §4.1"
 scope = '''Context for cocycles invisible on commuting pairs and the distinction between an underlying object and a labelled multiplication. The specific finite group and commutator calculation in P4-BLIND are given directly.'''
+
+[P3-Elliptic]
+title = "Mustaţă and Horawa, Math 731 Hodge Theory"
+url = "https://people.maths.ox.ac.uk/horawa/math_731_Hodge.pdf#page=55"
+locator = "Theorem 5.20"
+scope = '''The smooth image of a self-adjoint elliptic differential operator on a compact oriented manifold without boundary is the orthogonal complement of its kernel. Applied to the scalar Poisson equation and a bundle Laplacian.'''
