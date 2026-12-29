@@ -262,3 +262,8 @@ statement = '''Use the embedding $\xi\mapsto \exp(\tau+i\theta+\xi)$, continue e
 term = "Higher Airy hierarchy convention"
 symbols = ["P5-phase", "P5-hankelOperator", "P5-jump"]
 statement = '''For $n\ge1$, $\delta=(-1)^{n+1}$ and $\tau_n=1$, take $P_{2n+1}(\lambda)=\delta\sum_{j=1}^n\tau_j\lambda^{2j+1}/(2j+1)$, $h=\kappa\exp(P_{2n+1})$ and $\rho=\kappa^2$. The hierarchy coordinate is $\delta s$ for cut $s$.'''
+
+[P4-local]
+term = "Geometric graph net"
+symbols = ["P4-smeared", "P4-graphAlgebra", "P4-unit", "P4-shift", "P4-momentum"]
+statement = '''On the real-time cylinder take all finite-energy state labels and smooth spacetime smears, closing from the indicated core. The graph algebras form the smallest isotonic assignment affiliating those closures. Locality requires commutation of the graph entries at spacelike separation as tested in P4-GRAPH (41).'''
