@@ -744,3 +744,9 @@ Complete smooth connected complex curves are determined up to isomorphism by the
 [Bothner, A Riemann–Hilbert approach to Fredholm determinants of Hankel composition operators](https://arxiv.org/pdf/2205.15007#page=5) · §2.1, (10)–(16), Lemma 2.2 and §3
 
 Forward second logarithmic derivative identity for additive Hankel compositions under the regularity and domination assumptions there. Phase V rederives the symmetric version in its own class.
+
+## P2-CL
+
+[Chang and Lin, on exotic consistent anomalies in 1+1 dimensions](https://arxiv.org/pdf/2009.07273#page=10) · §2.2, equations (2.30)–(2.36), Lesson 2.1
+
+Flat-torus constant modular multipliers and the quantization distinction for positive square trace. No construction of an anomalous spin-chain sewing or general frame is assumed.

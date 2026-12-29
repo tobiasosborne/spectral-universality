@@ -1190,3 +1190,12 @@ scope = "Sharp asymptotic total-degree, noise and sign shot costs for a linear c
 uses = ["P8-SEW","P8-LOW","P8-RAW","P8-CIRCLE","P8-SEP"]
 inputs = ["P8-box","P4-diagrams"]
 file = "proofs/phase-08/sew-lower.md"
+
+[P2-E]
+label = "Vacuum and frame"
+question = "Which cylinder origins and chiral charges survive unknown energy, momentum and index factors?"
+status = "proposed"
+scope = '''Absolute discrete shifted spectra on a marked sparse path. Exact nuisance translations and their removal by a scalar turn. Separates integral-spin modular phases from lifted chiral charge recovery.'''
+uses = ["P2-S", "P3-TORUS"]
+inputs = ["P2-trace", "P2-CL", "P3-periods"]
+file = "proofs/phase-02/frames.md"

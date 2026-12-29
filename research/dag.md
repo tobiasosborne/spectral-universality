@@ -121,6 +121,9 @@ flowchart LR
   P2-T["P2-T · Positive finite rows<br/>proposed"]
   R1 --> P2-T
   P3-TORUS --> P2-T
+  P2-E["P2-E · Vacuum and frame<br/>proposed"]
+  P2-S --> P2-E
+  P3-TORUS --> P2-E
   P3-HECKE["P3-HECKE · Torus transfer<br/>proposed"]
   P3-TORUS --> P3-HECKE
   P3-LIFT --> P3-HECKE
@@ -960,6 +963,14 @@ Translation-invariant pure qubits match arbitrary thermal power sums at every fi
 All normalized pure finite spin states, every marked square lift. A positive row commutes with the cyclic shift, giving exact Fourier-sector power sums, a signed closure and a universal absolute bound on the normalized scalar.
 
 [R1](#r1) · [P3-TORUS](#p3-torus) · [replica](glossary.md#replica) · [P3-periods](glossary.md#p3-periods) · [P2-row](glossary.md#p2-row) · [operator](glossary.md#operator)
+
+## P2-E
+
+**Proposed** · [Which cylinder origins and chiral charges survive unknown energy, momentum and index factors?](proofs/phase-02/frames.md)
+
+Absolute discrete shifted spectra on a marked sparse path. Exact nuisance translations and their removal by a scalar turn. Separates integral-spin modular phases from lifted chiral charge recovery.
+
+[P2-S](#p2-s) · [P3-TORUS](#p3-torus) · [P2-trace](glossary.md#p2-trace) · [P2-CL](glossary.md#p2-cl) · [P3-periods](glossary.md#p3-periods)
 
 ## P3-HECKE
 

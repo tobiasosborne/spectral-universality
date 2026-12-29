@@ -370,3 +370,9 @@ title = "Bothner, A Riemann–Hilbert approach to Fredholm determinants of Hanke
 url = "https://arxiv.org/pdf/2205.15007#page=5"
 locator = "§2.1, (10)–(16), Lemma 2.2 and §3"
 scope = "Forward second logarithmic derivative identity for additive Hankel compositions under the regularity and domination assumptions there. Phase V rederives the symmetric version in its own class."
+
+[P2-CL]
+title = "Chang and Lin, on exotic consistent anomalies in 1+1 dimensions"
+url = "https://arxiv.org/pdf/2009.07273#page=10"
+locator = "§2.2, equations (2.30)–(2.36), Lesson 2.1"
+scope = '''Flat-torus constant modular multipliers and the quantization distinction for positive square trace. No construction of an anomalous spin-chain sewing or general frame is assumed.'''
