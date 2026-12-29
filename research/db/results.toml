@@ -1919,3 +1919,12 @@ scope = "Arbitrary complex rank on the trivial bundle. Monodromy with actual exp
 uses = ["P5-LEVELT"]
 inputs = ["P5-schlesinger", "P5-regularData", "P5-DM", "P5-KS"]
 file = "proofs/phase-05/schlesinger.md"
+
+[P1-PROGRAM]
+label = "Cycle powers and data"
+question = "Can a finite instruction set prepare sparse spins and adjust all raw cycle powers independently of their lift ratios?"
+status = "proposed"
+scope = "Sublogarithmically many payload qubits and subpolynomial inverse accuracy. A separate pair track gives a prescribed multiple of the conformal cycle law at every fixed order and macroscopic cut."
+uses = ["P1-CLOCK"]
+inputs = ["replica","P1-exterior"]
+file = "proofs/phase-01/program.md"

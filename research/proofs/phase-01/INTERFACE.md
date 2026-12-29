@@ -254,3 +254,9 @@ sector projections, metric response and trace law.
   vector is accurate to $2^{1-b}$ times a clock supported up to
   product factors on the last $b$ sites. The proof also gives
   exponentially many near-zero eigenvalues. No imported result IDs.
+
+- [P1-PROGRAM](program.md) imports P1-CLOCK. A fixed alphabet
+  prepares sparse quantum data and a separate product of pairs
+  matching a prescribed log slope times $k-1/k$ simultaneously
+  at every fixed cycle length $k$, uniformly across macroscopic
+  cut positions. The physical arrangement of the program varies.

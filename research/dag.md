@@ -34,6 +34,7 @@ flowchart LR
   P4-PROJECTION["P4-PROJECTION · Subnet projection<br/>proposed"]
   P3-PEAK["P3-PEAK · Uniform pencils<br/>proposed"]
   P6-SCALAR["P6-SCALAR · Commutant tests<br/>proposed"]
+  P1-CLOCK["P1-CLOCK · Programmed ground state<br/>proposed"]
   P2-R["P2-R · Sparse positive moments<br/>proposed"]
   R1 --> P2-R
   P8-RAW["P8-RAW · Shot and size costs<br/>proposed"]
@@ -111,6 +112,8 @@ flowchart LR
   P4-PROJECTION --> P4-HEIGHT
   P6-CHIRAL["P6-CHIRAL · Chiral scalar test<br/>proposed"]
   P6-SCALAR --> P6-CHIRAL
+  P1-PROGRAM["P1-PROGRAM · Cycle powers and data<br/>proposed"]
+  P1-CLOCK --> P1-PROGRAM
   P2-A["P2-A · Rational twist kernel<br/>proposed"]
   P2-R --> P2-A
   P2-M["P2-M · Replica continuation<br/>proposed"]
@@ -1319,6 +1322,14 @@ Coherent path projection, total preparations with mixed Gram limits, an idempote
 Necessary and sufficient branch test with integer rotations, local diffeomorphism covariance, split and optional strong additivity. Neither a sector-completeness criterion by itself nor an identification of a full modular trace.
 
 [P6-SCALAR](#p6-scalar) · [P6-chiraldata](glossary.md#p6-chiraldata) · [P6-MTW](glossary.md#p6-mtw)
+
+## P1-PROGRAM
+
+**Proposed** · [Can a finite instruction set prepare sparse spins and adjust all raw cycle powers independently of their lift ratios?](proofs/phase-01/program.md)
+
+Sublogarithmically many payload qubits and subpolynomial inverse accuracy. A separate pair track gives a prescribed multiple of the conformal cycle law at every fixed order and macroscopic cut.
+
+[P1-CLOCK](#p1-clock) · [replica](glossary.md#replica) · [P1-exterior](glossary.md#p1-exterior)
 
 ## P2-A
 
