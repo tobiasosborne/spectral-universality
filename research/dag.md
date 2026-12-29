@@ -107,6 +107,14 @@ Exact normalized samples at heights tending to infinity sublinearly in index, wi
 
 [P2-trace](glossary.md#p2-trace) · [P2-sample](glossary.md#p2-sample) · [circle](glossary.md#circle) · [P2-FK](glossary.md#p2-fk)
 
+## P6-ARC
+
+**Proposed** · [Which full permutation tables come from a single pure state?](proofs/phase-06/arc.md)
+
+Fixed finite block dimensions. Positive type, diagonal normalization, disjoint multiplication and three alternating averages are necessary and sufficient. No spatial locality or regulator limit.
+
+[replica](glossary.md#replica) · [P6-DF](glossary.md#p6-df)
+
 ## T1
 
 **Open** · [Do all the thermal moment limits hold for a specified critical family?](2026-12-29/replicas.tex)

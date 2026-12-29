@@ -45,3 +45,20 @@ The [neighbouring programme](../../neighbours.md) supplies context. L94
 starts with a net, PR1 is conditional, PR0 and UR0 are open. Realizing a
 particular table, or testing all finite truncations for a specified class,
 does not establish feasibility for every category.
+
+## Current results and outstanding interfaces
+
+* [P6-ARC](arc.md) gives a proposed exact raw-table test. The only external
+  estimate is finite bosonic de Finetti. For each arc of dimension $d$
+  one extra alternating average at $d+1$ suffices. Pointwise limits can
+  escape all vector states. The proof does not identify a local interaction.
+* **IV and V** · In the absence of the full closed sewing axioms, send
+  mixed words of compactly localized bounded insertions, their reflected
+  adjoints and independent positive cylinder lengths. Use
+  $\exp[-t(L_0+\bar L_0)]$, $t>0$, after removing the Casimir factor.
+  We need products on the same Hilbert space, with $t\downarrow0$ limits
+  tested from positive times, and the space rotation convention
+  $\exp[i\theta(L_0-\bar L_0)]$. Supply continuation paths for any
+  nontrivial local system. Pure closed values will have a separate
+  extension test. No value of a metric amplitude is interpreted as a
+  matrix element without specifying the gluing map.
