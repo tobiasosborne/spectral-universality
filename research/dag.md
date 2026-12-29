@@ -204,6 +204,11 @@ flowchart LR
   P3-NET --> P3-SPHERE
   P3-TRIPLE --> P3-SPHERE
   P4-EULER --> P3-SPHERE
+  P1-REFINE["P1-REFINE · One open substitution<br/>proposed"]
+  P1-LOCAL --> P1-REFINE
+  P3-TRIPLE --> P1-REFINE
+  P3-TORUS --> P1-REFINE
+  P3-NET --> P1-REFINE
   P2-H["P2-H · Unique qubit parents<br/>proposed"]
   P2-K --> P2-H
   P2-P["P2-P · Compatible heat spectra<br/>proposed"]
@@ -1318,6 +1323,14 @@ Simultaneous smooth approximation of any finite library with fixed smaller stand
 A planar patch replacement gives a sphere of the forced degree n+g for every common mesh in range. One ratio or three fixed low-degree spheres suffice under the local factor model with known metric conversion.
 
 [P3-NET](#p3-net) · [P3-TRIPLE](#p3-triple) · [P4-EULER](#p4-euler) · [replica](glossary.md#replica) · [P4-frame](glossary.md#p4-frame)
+
+## P1-REFINE
+
+**Proposed** · [Can microscopic tests on one patch imply subdivision invariance for all fixed words?](proofs/phase-01/refine.md)
+
+Positive cycle scales with a numerical Weyl convention. A nine-face open tensor, its norm and local mixed end comparisons suffice for every fixed iterate of odd square subdivision. No continuum Hilbert theory assumed.
+
+[P1-LOCAL](#p1-local) · [P3-TRIPLE](#p3-triple) · [P3-TORUS](#p3-torus) · [P3-NET](#p3-net) · [replica](glossary.md#replica) · [P1-cycle](glossary.md#p1-cycle) · [P4-frame](glossary.md#p4-frame) · [P3-relative](glossary.md#p3-relative)
 
 ## P2-H
 

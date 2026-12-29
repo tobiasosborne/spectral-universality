@@ -1469,3 +1469,12 @@ scope = "Exact Gram-matrix minimax error, matching single-mesh degree at a nonal
 uses = ["P8-NET","P8-DEG"]
 inputs = ["P4-frame","P4-representation"]
 file = "proofs/phase-08/mesh.md"
+
+[P1-REFINE]
+label = "One open substitution"
+question = "Can microscopic tests on one patch imply subdivision invariance for all fixed words?"
+status = "proposed"
+scope = "Positive cycle scales with a numerical Weyl convention. A nine-face open tensor, its norm and local mixed end comparisons suffice for every fixed iterate of odd square subdivision. No continuum Hilbert theory assumed."
+uses = ["P1-LOCAL","P3-TRIPLE","P3-TORUS","P3-NET"]
+inputs = ["replica","P1-cycle","P4-frame","P3-relative"]
+file = "proofs/phase-01/refine.md"

@@ -191,3 +191,12 @@ No local observable, defect or extra boundary space is inferred.
   bound controls the high-index tail. Relative convergence through
   order $M_N$ requires and, for simple thermal top weight $p$,
   is implied by $M_N|\log(\|\Omega_N\|/p)|\to0$.
+
+## Toward a spin-only continuity criterion
+
+- [P1-REFINE](refine.md) imports P1-LOCAL, P3-TRIPLE, P3-TORUS
+  and P3-NET. It compares one open nine-face substitution locally,
+  including the numerical Weyl changes and one sphere norm. This
+  suffices for arbitrary **fixed** levels of subdivision without
+  assuming a continuum assignment or closed comparisons at positive
+  genus. It still needs control on planar patches as the mesh shrinks.
