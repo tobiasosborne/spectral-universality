@@ -162,3 +162,8 @@ statement = '''Record each finite pole site once in the fixed complex coordinate
 term = "Painlevé pole and Hamiltonian convention"
 symbols = ["P5-poles", "P5-hamiltonians", "P5-tau"]
 statement = '''Use the scalar equations (I), (II), (IV) of P5-STEIN, with $+z$ in I and $+\alpha$ in II. The scalar log derivative is $H=-W$ for the corresponding first integral in (1) of that source. Thus $-H'$ is $y$, $q^2$ or $w^2+2zw$ respectively. Normalize the resulting entire scalar to one at a specified regular basepoint.'''
+
+[P4-radial]
+term = "Geometric circle and cap convention"
+symbols = ["P4-space", "hamiltonian", "P4-shift", "P4-momentum", "P4-reflection", "P4-unit"]
+statement = '''Use $e^{t+ix}$ with period $2\pi$ in $x$, a cylinder output at spatial coordinate $x-\theta$ and trace modulus $(\theta+it)/(2\pi)$. Turning an end reverses its angular parameter. Pair two inputs by $\langle Jv,w\rangle$. A smooth radial disc flat in logarithmic coordinates near its boundary fixes the unit cap vector $\Omega$. Denote the shifted energy by $D=H+c/12$.'''

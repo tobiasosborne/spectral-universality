@@ -66,6 +66,10 @@ and [sources](db/sources.toml). See [claims and dependencies](dag.md).
 | `P4-space` | $\mathcal H_b$ | Reconstructed separable Hilbert space of a connected boundary type $b$ with its chosen positive cylinder lengths |
 | `P5-poles` | $\mathcal P$ | Locally finite set of distinct complex pole sites in a fixed deformation coordinate |
 | `P5-hamiltonians` | $H_{\rm I},H_{\rm II},H_{\rm IV}$ | Scalar logarithmic derivatives in the indicated Painlevé coordinates, distinguished from the cylinder Hamiltonian |
+| `P4-shift` | $D$ | Dimensionless generator $H+c/12$ on the geometric circle, before testing positivity and vacuum simplicity |
+| `P4-momentum` | $S$ | Signed generator of spatial rotations $e^{i\theta S}$ on the geometric circle |
+| `P4-reflection` | $J$ | Antiunitary involution obtained by bending a positive-length cylinder, preserving energy and spin |
+| `P4-unit` | $\Omega$ | Unit vector in the direction of a smooth outgoing circular cap, distinct from the finite matrix $\Omega_N$ |
 
 ## edge
 
@@ -264,6 +268,12 @@ Record each finite pole site once in the fixed complex coordinate. Residues, hig
 **Painlevé pole and Hamiltonian convention** · $\mathcal P$, $H_{\rm I},H_{\rm II},H_{\rm IV}$, $\mathcal T$
 
 Use the scalar equations (I), (II), (IV) of P5-STEIN, with $+z$ in I and $+\alpha$ in II. The scalar log derivative is $H=-W$ for the corresponding first integral in (1) of that source. Thus $-H'$ is $y$, $q^2$ or $w^2+2zw$ respectively. Normalize the resulting entire scalar to one at a specified regular basepoint.
+
+## P4-radial
+
+**Geometric circle and cap convention** · $\mathcal H_b$, $H$, $D$, $S$, $J$, $\Omega$
+
+Use $e^{t+ix}$ with period $2\pi$ in $x$, a cylinder output at spatial coordinate $x-\theta$ and trace modulus $(\theta+it)/(2\pi)$. Turning an end reverses its angular parameter. Pair two inputs by $\langle Jv,w\rangle$. A smooth radial disc flat in logarithmic coordinates near its boundary fixes the unit cap vector $\Omega$. Denote the shifted energy by $D=H+c/12$.
 
 ## ER
 

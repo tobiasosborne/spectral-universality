@@ -115,3 +115,12 @@ equivalence, independently of MW. Equation (6) controls entries and
 therefore trace norms. It applies also to *supplied* extra bosonic
 boundary types and vertices when their complete mixed table satisfies
 the same tests.
+
+[P4-CIRCLE](circle.md) applies P4-CLOSED, P4-RP and P4-SEW to oriented
+metrics. For II and VI the trace modulus is $(\theta+it)/(2\pi)$,
+the rotation $e^{i\theta S}$, $D=H+c/12$, the chosen unit cap state
+$\Omega$ and $J$ the antiunitary preserving $D,S$. The bilinear pairing
+for VII is $\langle Jv,w\rangle$. Simplicity remains a scalar test.
+VI owns P6-COLLAR and P6-NET, including bounded removal of collars on
+marked local contractions, grade preparation and spectator causality.
+IV supplies identification and transport after those tests.

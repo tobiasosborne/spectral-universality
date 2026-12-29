@@ -234,3 +234,19 @@ type = 'Locally finite set of distinct complex pole sites in a fixed deformation
 [P5-hamiltonians]
 symbol = 'H_{\rm I},H_{\rm II},H_{\rm IV}'
 type = 'Scalar logarithmic derivatives in the indicated Painlevé coordinates, distinguished from the cylinder Hamiltonian'
+
+[P4-shift]
+symbol = 'D'
+type = 'Dimensionless generator $H+c/12$ on the geometric circle, before testing positivity and vacuum simplicity'
+
+[P4-momentum]
+symbol = 'S'
+type = 'Signed generator of spatial rotations $e^{i\theta S}$ on the geometric circle'
+
+[P4-reflection]
+symbol = 'J'
+type = 'Antiunitary involution obtained by bending a positive-length cylinder, preserving energy and spin'
+
+[P4-unit]
+symbol = '\Omega'
+type = 'Unit vector in the direction of a smooth outgoing circular cap, distinct from the finite matrix $\Omega_N$'

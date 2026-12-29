@@ -161,6 +161,10 @@ flowchart LR
   P8-WIND --> P8-SEP
   P8-LOW --> P8-SEP
   P8-COST --> P8-SEP
+  P4-CIRCLE["P4-CIRCLE · Rotations and cap<br/>proposed"]
+  P4-CLOSED --> P4-CIRCLE
+  P4-RP --> P4-CIRCLE
+  P4-SEW --> P4-CIRCLE
   P7-PAIR["P7-PAIR · XXZ pair correction<br/>proposed"]
   P7-EDGE --> P7-PAIR
   P7-TRUNC --> P7-PAIR
@@ -764,6 +768,14 @@ One known nonzero coupling determines any complex spectral measure with one fini
 Exact integer multiplicities, rational root-group means and sharp fixed-gap moment and preparation laws in the rectangular model. The gap prior excludes arbitrarily small splitting.
 
 [P8-COUNT](#p8-count) · [P8-WIND](#p8-wind) · [P8-LOW](#p8-low) · [P8-COST](#p8-cost) · [P8-box](glossary.md#p8-box) · [circle](glossary.md#circle)
+
+## P4-CIRCLE
+
+**Proposed** · [Do the closed scalars determine signed spin, conjugation and a vacuum-energy state?](proofs/phase-04/circle.md)
+
+Standard Euclidean collars in the smooth scalar Weyl class. Recover the antiunitary pairing, rotations and a unit cap eigenvector of energy $-c/12$ without assuming a simple vacuum.
+
+[P4-CLOSED](#p4-closed) · [P4-RP](#p4-rp) · [P4-SEW](#p4-sew) · [P4-frame](glossary.md#p4-frame) · [P4-radial](glossary.md#p4-radial) · [P4-representation](glossary.md#p4-representation)
 
 ## P7-PAIR
 

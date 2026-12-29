@@ -677,3 +677,12 @@ scope = "Exact integer multiplicities, rational root-group means and sharp fixed
 uses = ["P8-COUNT","P8-WIND","P8-LOW","P8-COST"]
 inputs = ["P8-box","circle"]
 file = "proofs/phase-08/separated.md"
+
+[P4-CIRCLE]
+label = "Rotations and cap"
+question = "Do the closed scalars determine signed spin, conjugation and a vacuum-energy state?"
+status = "proposed"
+scope = "Standard Euclidean collars in the smooth scalar Weyl class. Recover the antiunitary pairing, rotations and a unit cap eigenvector of energy $-c/12$ without assuming a simple vacuum."
+uses = ["P4-CLOSED", "P4-RP", "P4-SEW"]
+inputs = ["P4-frame", "P4-radial", "P4-representation"]
+file = "proofs/phase-04/circle.md"
