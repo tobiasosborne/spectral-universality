@@ -1271,3 +1271,12 @@ scope = "Necessary and sufficient even rational log derivative, global meromorph
 uses = ["P5-RH"]
 inputs = ["P5-twoLines", "P5-sectorData"]
 file = "proofs/phase-05/rational-gauge.md"
+
+[P3-PRODUCT]
+label = "Closed products"
+question = "Which identities of calibrated products and ratios hold on all compact-boson probes?"
+status = "proposed"
+scope = '''Under the displayed bosonic formula, products of distinct multisets up to total genus H are independent at rank at least 2H. Exact formal criterion for monomial ratios, including nontrivial connected unramified projections.'''
+uses = ["P3-BOSON"]
+inputs = ["P3-RR","P3-Torelli","P2-Nar"]
+file = "proofs/phase-03/products.md"

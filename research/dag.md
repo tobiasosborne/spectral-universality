@@ -396,6 +396,8 @@ flowchart LR
   P7-CP["P7-CP · Boundary channels<br/>proposed"]
   P7-CALC --> P7-CP
   P6-COLLAR --> P7-CP
+  P3-PRODUCT["P3-PRODUCT · Closed products<br/>proposed"]
+  P3-BOSON --> P3-PRODUCT
   P7-RARE["P7-RARE · Exponential parity signal<br/>proposed"]
   P7-X1 --> P7-RARE
   P7-PAR --> P7-RARE
@@ -1520,6 +1522,14 @@ Finite-energy core of the sphere-normalized construction. Translation and specia
 Normal unital completely positive maps on marked type I spaces. Exact scalar kernel tests, composition, multiplicative domain, support, unitary equivalence and the normalized limit criterion for trace inputs.
 
 [P7-CALC](#p7-calc) · [P6-COLLAR](#p6-collar) · [P7-marked](glossary.md#p7-marked) · [P4-collared](glossary.md#p4-collared)
+
+## P3-PRODUCT
+
+**Proposed** · [Which identities of calibrated products and ratios hold on all compact-boson probes?](proofs/phase-03/products.md)
+
+Under the displayed bosonic formula, products of distinct multisets up to total genus H are independent at rank at least 2H. Exact formal criterion for monomial ratios, including nontrivial connected unramified projections.
+
+[P3-BOSON](#p3-boson) · [P3-RR](glossary.md#p3-rr) · [P3-Torelli](glossary.md#p3-torelli) · [P2-Nar](glossary.md#p2-nar)
 
 ## P7-RARE
 
