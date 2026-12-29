@@ -189,6 +189,10 @@ flowchart LR
   P7-EDGE --> P7-PAIR
   P7-TRUNC --> P7-PAIR
   P7-SAD --> P7-PAIR
+  P8-POST["P8-POST · Local cluster certificate<br/>proposed"]
+  P8-WIND --> P8-POST
+  P8-COUNT --> P8-POST
+  P8-SEP --> P8-POST
   P4-FIELD["P4-FIELD · State insertions<br/>proposed"]
   P4-CIRCLE --> P4-FIELD
   P4-SEW --> P4-FIELD
@@ -847,6 +851,14 @@ Positive common cycle factors and the local smooth Weyl conversion, finite compa
 Pure-wall crossover from the mixed static identity. A trace-class differential correction of order $\ell^{-1}$ and an $O(\ell^{-3/2})$ trace-norm remainder, uniform on compact cut and positive crossover sets.
 
 [P7-EDGE](#p7-edge) · [P7-TRUNC](#p7-trunc) · [P7-SAD](#p7-sad) · [P7-front](glossary.md#p7-front) · [P7-KRS](glossary.md#p7-krs)
+
+## P8-POST
+
+**Proposed** · [Can a noisy cluster be checked without a global separation assumption?](proofs/phase-08/posterior.md)
+
+Exact integer count and prescribed accuracy of the mean on a certified window. Rational code and a one-sided variance test for distinct weights.
+
+[P8-WIND](#p8-wind) · [P8-COUNT](#p8-count) · [P8-SEP](#p8-sep) · [P8-box](glossary.md#p8-box)
 
 ## P4-FIELD
 

@@ -115,3 +115,15 @@ reservations until registered. No independent review is claimed.
   excluded tail allows unknown degeneracies with the sharp $r=1$
   rates. Step 7 includes the dimension convention. Power sums and
   grouped roots suffice without resolving numerical splits.
+
+* [P8-POST](posterior.md) uses P8-WIND, P8-COUNT and P8-SEP to
+  certify the count and mean in an individual window. The rational
+  test can succeed without assuming a global gap. Try
+
+  ```sh
+  echo '{"moments":[1,"3/8","5/32"],"errors":[0,0,"1/10000000000"],"centre":"13/50","half_width":"1/16","tolerance":"1/10000","rank_cap":3}' |
+    python3 -B research/proofs/phase-08/cluster.py
+  python3 -B research/proofs/phase-08/test_cluster.py
+  ```
+
+  Here the count is two, with no assumption that the two weights agree.

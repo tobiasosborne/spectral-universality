@@ -740,3 +740,12 @@ scope = "Positive common cycle factors and the local smooth Weyl conversion, fin
 uses = ["P1-CAL","P3-TRIPLE","P3-NET","P3-COLLAR","P4-CLOSED","P4-RP"]
 inputs = ["replica","P1-exterior","P4-frame","P4-positive","P4-collared"]
 file = "proofs/phase-01/positivity.md"
+
+[P8-POST]
+label = "Local cluster certificate"
+question = "Can a noisy cluster be checked without a global separation assumption?"
+status = "proposed"
+scope = "Exact integer count and prescribed accuracy of the mean on a certified window. Rational code and a one-sided variance test for distinct weights."
+uses = ["P8-WIND","P8-COUNT","P8-SEP"]
+inputs = ["P8-box"]
+file = "proofs/phase-08/posterior.md"
