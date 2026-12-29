@@ -78,6 +78,8 @@ flowchart LR
   P8-COUNT --> P8-LOW
   P4-PROJECT["P4-PROJECT · Energy contractions<br/>proposed"]
   P4-HEAT --> P4-PROJECT
+  P8-ORBIT["P8-ORBIT · Stable tensor orbits<br/>proposed"]
+  P4-ORBIT --> P8-ORBIT
   P5-PII["P5-PII · Painlevé pole inverse<br/>proposed"]
   P5-POLAR --> P5-PII
   P5-DIV --> P5-PII
@@ -700,6 +702,14 @@ Matching asymptotic replica order and noise threshold, including the first logar
 Arbitrary typed collared scalar data. Recover all projected matchings by finite positive-length filters or independent long-neck limits. Absolute tails retain the exposed collar lengths.
 
 [P4-HEAT](#p4-heat) · [P4-collared](glossary.md#p4-collared) · [P4-cycles](glossary.md#p4-cycles)
+
+## P8-ORBIT
+
+**Proposed** · [How many noisy complete contractions suffice for simultaneous basis-independent tensor recovery?](proofs/phase-08/orbit.md)
+
+Uniform separation by explicit finite degree and precision, including a rational search and bit bounds. The single unitary gauge applies to all vertices at once. No freeness or generic-rank hypothesis.
+
+[P4-ORBIT](#p4-orbit) · [P4-diagrams](glossary.md#p4-diagrams) · [P4-SW](glossary.md#p4-sw) · [P8-orbitBall](glossary.md#p8-orbitball)
 
 ## P5-PII
 

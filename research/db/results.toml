@@ -929,3 +929,12 @@ scope = '''Physical pure wall. With $s=d^2$ and $1\ll d\le\ell^{1/48}$, the lead
 uses = ["P7-X1", "P7-PAR", "P7-PAIR", "P7-EDGE", "P7-SAD", "P7-TRUNC"]
 inputs = ["P7-Ai", "P7-front", "charge"]
 file = "proofs/phase-07/rare.md"
+
+[P8-ORBIT]
+label = "Stable tensor orbits"
+question = "How many noisy complete contractions suffice for simultaneous basis-independent tensor recovery?"
+status = "proposed"
+scope = "Uniform separation by explicit finite degree and precision, including a rational search and bit bounds. The single unitary gauge applies to all vertices at once. No freeness or generic-rank hypothesis."
+uses = ["P4-ORBIT"]
+inputs = ["P4-diagrams","P4-SW","P8-orbitBall"]
+file = "proofs/phase-08/orbit.md"

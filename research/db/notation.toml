@@ -274,3 +274,7 @@ type = 'Normalized Airy Fredholm determinant in wave space and time for a lower-
 [P7-kdvU]
 symbol = 'U_\sigma'
 type = 'Meromorphic KdV potential with linear background $x/(2\tau)$ and positive wave time $\tau$'
+
+[P8-orbitMetric]
+symbol = '\operatorname{dist}_K'
+type = 'Minimum Euclidean distance after a single simultaneous graded unitary change of bases on two finite tensor families with the same labelled ports'

@@ -76,6 +76,7 @@ and [sources](db/sources.toml). See [claims and dependencies](dag.md).
 | `P4-product` | $Y(u,z)v$ | Geometric two-state product on a punctured coordinate disc, in the product of energy spaces with strictly separated outer sewings |
 | `P7-kdvQ` | $Q_\sigma$ | Normalized Airy Fredholm determinant in wave space and time for a lower-bounded spectral measure |
 | `P7-kdvU` | $U_\sigma$ | Meromorphic KdV potential with linear background $x/(2\tau)$ and positive wave time $\tau$ |
+| `P8-orbitMetric` | $\operatorname{dist}_K$ | Minimum Euclidean distance after a single simultaneous graded unitary change of bases on two finite tensor families with the same labelled ports |
 
 ## edge
 
@@ -310,6 +311,12 @@ For finite-energy states insert $u$ at $z$ and $v$ at zero in translation charts
 **Normalized Airy wave** · $Q_\sigma$, $U_\sigma$, $\mathcal D_\mu(s,a)$
 
 For a lower-bounded complex measure $\sigma$ of finite exponentially tilted variation use $s=-x\tau^{-1/3}$ and $\mu_\tau=\tau^{2/3}(r\mapsto\tau^{2/3}r)_*\sigma$. Set $Q_\sigma(x,\tau)=\mathcal D_{\mu_\tau}(s,-1)$ with left-end value one and $U_\sigma=x/(2\tau)+\partial_x^2\log Q_\sigma$. The time $\tau>0$ is independent of spin-chain time.
+
+## P8-orbitBall
+
+**Graded tensor orbit ball** · $T_v$, $K_{\rm bas}$, $\operatorname{dist}_K$
+
+Take a finite labelled family $X=(T_v)_v$ with fixed finite positive integer colour dimensions and ordered vector or dual ports. The squared norm is the sum of the squared Hilbert–Schmidt norms. Require $\|X\|\le1$ after any stated common scaling. For the product $K$ of unitary basis groups, $\operatorname{dist}_K(X,Y)=\min_{k\in K}\|kX-Y\|$ uses the same $k$ at every occurrence of each colour.
 
 ## ER
 

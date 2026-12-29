@@ -147,3 +147,10 @@ reservations until registered. No independent review is claimed.
   preparation upper bounds under P8-COST rates. This uses P3-HECKE
   for the calibration, P8-SPIN and the counting and cost results.
   Primary counts invoke P2-N only when its extra tests pass.
+
+* [P8-ORBIT](orbit.md) uses P4-ORBIT and gives IV and VI a uniform
+  noisy orbit theorem for **one** common unitary gauge. Degree (1),
+  precision $\sigma/4$ and list size (4) are explicit. Include each
+  required vertex block and all their mixed closed contractions.
+  No lower bound on singular values or restriction on stabilizers
+  is used.

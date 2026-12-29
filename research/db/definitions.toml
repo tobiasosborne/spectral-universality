@@ -192,3 +192,8 @@ statement = '''For finite-energy states insert $u$ at $z$ and $v$ at zero in tra
 term = "Normalized Airy wave"
 symbols = ["P7-kdvQ", "P7-kdvU", "P5-det"]
 statement = '''For a lower-bounded complex measure $\sigma$ of finite exponentially tilted variation use $s=-x\tau^{-1/3}$ and $\mu_\tau=\tau^{2/3}(r\mapsto\tau^{2/3}r)_*\sigma$. Set $Q_\sigma(x,\tau)=\mathcal D_{\mu_\tau}(s,-1)$ with left-end value one and $U_\sigma=x/(2\tau)+\partial_x^2\log Q_\sigma$. The time $\tau>0$ is independent of spin-chain time.'''
+
+[P8-orbitBall]
+term = "Graded tensor orbit ball"
+symbols = ["P4-tensor","P4-basis","P8-orbitMetric"]
+statement = '''Take a finite labelled family $X=(T_v)_v$ with fixed finite positive integer colour dimensions and ordered vector or dual ports. The squared norm is the sum of the squared Hilbert–Schmidt norms. Require $\|X\|\le1$ after any stated common scaling. For the product $K$ of unitary basis groups, $\operatorname{dist}_K(X,Y)=\min_{k\in K}\|kX-Y\|$ uses the same $k$ at every occurrence of each colour.'''
