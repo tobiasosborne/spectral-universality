@@ -48,6 +48,8 @@ flowchart LR
   S1 --> S2
   U1["U1 · Reconstruction<br/>open"]
   B1 --> U1
+  P5-TILT["P5-TILT · Airy trace inverse<br/>proposed"]
+  P5-AENT --> P5-TILT
 ```
 
 ## A1
@@ -289,3 +291,11 @@ Pass from exact limits to certified resolution at fixed dimension cutoff with sp
 Reconstruction up to equivalence in the specified bosonic class. Establish the axioms for the recovered family of amplitudes.
 
 [B1](#b1) · [circle](glossary.md#circle) · [MW](glossary.md#mw)
+
+## P5-TILT
+
+**Proposed** · [Which traces or coupling divisors recover the continuous Airy spectral measure?](proofs/phase-05/airy-transform.md)
+
+One exponential tilt, exact Fourier reconstruction, complex and positive range tests, and a finite-frequency bound from whole-line weighted error. Coupling divisors suffice on an accumulating set of cuts.
+
+[P5-AENT](#p5-aent) · [P5-weight](glossary.md#p5-weight) · [P5-FRED](glossary.md#p5-fred)

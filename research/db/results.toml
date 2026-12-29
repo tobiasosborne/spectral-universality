@@ -263,3 +263,12 @@ scope = "Smooth scalar Weyl law and continuous closed data. Arbitrarily many bou
 uses = ["P4-CLOSED"]
 inputs = ["P4-frame", "P4-positive", "MW"]
 file = "proofs/phase-04/positivity.md"
+
+[P5-TILT]
+label = "Airy trace inverse"
+question = "Which traces or coupling divisors recover the continuous Airy spectral measure?"
+status = "proposed"
+scope = "One exponential tilt, exact Fourier reconstruction, complex and positive range tests, and a finite-frequency bound from whole-line weighted error. Coupling divisors suffice on an accumulating set of cuts."
+uses = ["P5-AENT"]
+inputs = ["P5-weight", "P5-FRED"]
+file = "proofs/phase-05/airy-transform.md"
