@@ -40,6 +40,9 @@ and [sources](db/sources.toml). See [claims and dependencies](dag.md).
 | `P1-end` | $J_{p,\ell}$ | Scaled operator on the $\ell$th tensor power of an auxiliary Hilbert space at the junction $p$ |
 | `P1-scale` | $L_w$ | Positive product of local normalizations for the word $w$, using the common microscopic cutoff |
 | `P3-lattice` | $L$ | Full finite-index sublattice of a specified oriented period lattice |
+| `P5-spectralMeasure` | $\mu_{\rm Ai}$ | Locally finite complex spectral measure on the real shift line, with finite exponentially tilted variation |
+| `P5-operator` | $L_{\mu,s}$ | Trace-class bilinear weighted Airy kernel in translated half-line coordinates |
+| `P5-det` | $\mathcal D_\mu(s,a)$ | Ordinary determinant with cut $s$ and coupling $a$, both complex after continuation |
 
 ## edge
 
@@ -136,6 +139,12 @@ At the ordered junction $p$ let $E_p$ map an auxiliary leg into the two adjacent
 **Marked sublattice word** · $L$, $n$, $\sigma_A,\sigma_B,\sigma_C$
 
 In the square case write $L=\langle d,b+ai\rangle\le\mathbb Z[i]$, $a,d>0$ integral and $b\in\mathbb Z$ in the period notation. With $n=4ad$ use labels $(u,k)\in(\mathbb Z[i]/L)\times\mathbb Z/4$ and arc images $(u,k),(u,k+1),(u+i^k,k+2)$ in order. Retain the period basis in the stated order for the twist $(b+ai)/d$.
+
+## P5-weight
+
+**Weighted Airy spectral problem** · $\mu_{\rm Ai}$, $L_{\mu,s}$, $\mathcal D_\mu(s,a)$, $K_s$
+
+Write $\mu=\mu_{\rm Ai}$. Assume $\int e^{-br}\,d|\mu|(r)<\infty$ for some $b>0$. Use $L_{\mu,s}(u,v)=\int\operatorname{Ai}(s+u+r)\operatorname{Ai}(s+v+r)\,d\mu(r)$ on $L^2(\mathbb R_+)$ and $\mathcal D_\mu(s,a)=\det(I-aL_{\mu,s})$. Lebesgue measure on $[0,\infty)$ recovers the translated Airy compression. The counting convention is $a=1-\zeta$.
 
 ## ER
 
@@ -262,3 +271,9 @@ Context for tensor products with a distinguished three-factor vector and spheric
 [Hellerman, a universal inequality for CFT and quantum gravity](https://arxiv.org/pdf/0902.2790#page=10) · §2.2, PDF pp. 10–11, odd derivatives at the fixed point, and equation (2.6)
 
 The scalar modular turn fixes the square and forces the first logarithmic-temperature derivative of the partition function to vanish. No primary-gap estimate is used.
+
+## P5-AICON
+
+[NIST DLMF, Airy integral representations](https://dlmf.nist.gov/9.5.E4) · §9.5(ii), (9.5.4)
+
+Oriented cubic contour integral for the entire Airy function. The vertical-line deformation, bounds and transform identities are derived in Phase V.

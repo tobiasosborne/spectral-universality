@@ -130,3 +130,15 @@ type = 'Positive product of local normalizations for the word $w$, using the com
 [P3-lattice]
 symbol = 'L'
 type = 'Full finite-index sublattice of a specified oriented period lattice'
+
+[P5-spectralMeasure]
+symbol = '\mu_{\rm Ai}'
+type = 'Locally finite complex spectral measure on the real shift line, with finite exponentially tilted variation'
+
+[P5-operator]
+symbol = 'L_{\mu,s}'
+type = 'Trace-class bilinear weighted Airy kernel in translated half-line coordinates'
+
+[P5-det]
+symbol = '\mathcal D_\mu(s,a)'
+type = 'Ordinary determinant with cut $s$ and coupling $a$, both complex after continuation'

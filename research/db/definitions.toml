@@ -77,3 +77,8 @@ statement = '''At the ordered junction $p$ let $E_p$ map an auxiliary leg into t
 term = "Marked sublattice word"
 symbols = ["P3-lattice", "copies", "permutations"]
 statement = '''In the square case write $L=\langle d,b+ai\rangle\le\mathbb Z[i]$, $a,d>0$ integral and $b\in\mathbb Z$ in the period notation. With $n=4ad$ use labels $(u,k)\in(\mathbb Z[i]/L)\times\mathbb Z/4$ and arc images $(u,k),(u,k+1),(u+i^k,k+2)$ in order. Retain the period basis in the stated order for the twist $(b+ai)/d$.'''
+
+[P5-weight]
+term = "Weighted Airy spectral problem"
+symbols = ["P5-spectralMeasure", "P5-operator", "P5-det", "airy"]
+statement = '''Write $\mu=\mu_{\rm Ai}$. Assume $\int e^{-br}\,d|\mu|(r)<\infty$ for some $b>0$. Use $L_{\mu,s}(u,v)=\int\operatorname{Ai}(s+u+r)\operatorname{Ai}(s+v+r)\,d\mu(r)$ on $L^2(\mathbb R_+)$ and $\mathcal D_\mu(s,a)=\det(I-aL_{\mu,s})$. Lebesgue measure on $[0,\infty)$ recovers the translated Airy compression. The counting convention is $a=1-\zeta$.'''

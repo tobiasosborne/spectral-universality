@@ -227,3 +227,12 @@ scope = '''Classifies all fixed-order subsequential power-sum data of positive t
 uses = ["R1"]
 inputs = ["operator", "P2-trace", "circle", "P2-Hell"]
 file = "proofs/phase-02/rectangles.md"
+
+[P5-AENT]
+label = "Airy growth"
+question = "Does one complex cut divisor determine a weighted Airy determinant?"
+status = "proposed"
+scope = "Any complex spectral measure with one finite exponential tilt. Entire order at most five in the cut and at most three for support bounded below. Normalization by the right tail, separately from the product in the coupling."
+uses = ["P5-DIV"]
+inputs = ["P5-weight", "P5-AICON", "P5-FRED", "edge"]
+file = "proofs/phase-05/airy-growth.md"

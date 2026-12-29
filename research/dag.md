@@ -14,6 +14,7 @@ flowchart LR
   P2-S["P2-S · Sparse skew inversion<br/>proposed"]
   P6-ARC["P6-ARC · Pure replica table<br/>proposed"]
   P3-TRIPLE["P3-TRIPLE · Replica covers<br/>proposed"]
+  P5-DIV["P5-DIV · Divisor calibration<br/>proposed"]
   P2-R["P2-R · Sparse positive moments<br/>proposed"]
   R1 --> P2-R
   T1["T1 · Thermal moments<br/>open"]
@@ -33,6 +34,8 @@ flowchart LR
   P3-TRIPLE --> P3-TORUS
   P4-EULER["P4-EULER · Euler ambiguity<br/>proposed"]
   P3-TRIPLE --> P4-EULER
+  P5-AENT["P5-AENT · Airy growth<br/>proposed"]
+  P5-DIV --> P5-AENT
   S2["S2 · Finite precision<br/>open"]
   T1 --> S2
   S1 --> S2
@@ -231,6 +234,14 @@ All Euclidean triples, including the converse, marked periods, sublattice rotati
 Fixed connected words with known metric conversion and common nonzero cycle factors. Laurent calibration, zero-safe targets and an exact positive Euler ambiguity of the functor.
 
 [P3-TRIPLE](#p3-triple) · [replica](glossary.md#replica) · [P4-frame](glossary.md#p4-frame)
+
+## P5-AENT
+
+**Proposed** · [Does one complex cut divisor determine a weighted Airy determinant?](proofs/phase-05/airy-growth.md)
+
+Any complex spectral measure with one finite exponential tilt. Entire order at most five in the cut and at most three for support bounded below. Normalization by the right tail, separately from the product in the coupling.
+
+[P5-DIV](#p5-div) · [P5-weight](glossary.md#p5-weight) · [P5-AICON](glossary.md#p5-aicon) · [P5-FRED](glossary.md#p5-fred) · [edge](glossary.md#edge)
 
 ## S2
 

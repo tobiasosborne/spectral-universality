@@ -124,3 +124,9 @@ title = "Hellerman, a universal inequality for CFT and quantum gravity"
 url = "https://arxiv.org/pdf/0902.2790#page=10"
 locator = "§2.2, PDF pp. 10–11, odd derivatives at the fixed point, and equation (2.6)"
 scope = '''The scalar modular turn fixes the square and forces the first logarithmic-temperature derivative of the partition function to vanish. No primary-gap estimate is used.'''
+
+[P5-AICON]
+title = "NIST DLMF, Airy integral representations"
+url = "https://dlmf.nist.gov/9.5.E4"
+locator = "§9.5(ii), (9.5.4)"
+scope = "Oriented cubic contour integral for the entire Airy function. The vertical-line deformation, bounds and transform identities are derived in Phase V."
