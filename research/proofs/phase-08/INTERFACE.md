@@ -201,3 +201,11 @@ reservations until registered. No independent review is claimed.
   geometric certificate and its existence. The calculation does
   not need an unmeasured higher-genus norm or an assumed modulus
   on moduli space.
+
+* [P8-CAL](calibration.md) links P1-CAL, P1-THERM, P3-SPHERE
+  and P8-RAW to the grid and exterior witness. For II, P2-T gives
+  the finite skew bound one. P2-U can recognize the limiting
+  ordinary trace with its separate tests. P2-K and P2-H exclude
+  inferring the rotated square just from rectangles and finite-size
+  uniqueness, using size-dependent interactions of growing range.
+  They do not settle fixed finite-range interactions.

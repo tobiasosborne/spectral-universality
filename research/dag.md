@@ -469,6 +469,18 @@ flowchart LR
   P8-RAW --> P8-SEWLOW
   P8-CIRCLE --> P8-SEWLOW
   P8-SEP --> P8-SEWLOW
+  P8-CAL["P8-CAL · Finite frame costs<br/>proposed"]
+  P1-CAL --> P8-CAL
+  P8-NET --> P8-CAL
+  P8-NORM --> P8-CAL
+  P3-SPHERE --> P8-CAL
+  R1 --> P8-CAL
+  P8-RAW --> P8-CAL
+  P1-THERM --> P8-CAL
+  P2-T --> P8-CAL
+  P2-U --> P8-CAL
+  P2-H --> P8-CAL
+  P2-K --> P8-CAL
   P4-CHARGE["P4-CHARGE · Unique Weyl coefficient<br/>proposed"]
   P4-SPIN --> P4-CHARGE
   P3-TORUS --> P4-CHARGE
@@ -1732,6 +1744,14 @@ The continuum scale equation is KdV in similarity coordinates. At any calibrated
 Sharp asymptotic total-degree, noise and sign shot costs for a linear closed-diagram oracle. Hard pairs remain small after fixed collar shortening. The high-temperature heat bound gives a sharp leading constant in the stated spectral classes.
 
 [P8-SEW](#p8-sew) · [P8-LOW](#p8-low) · [P8-RAW](#p8-raw) · [P8-CIRCLE](#p8-circle) · [P8-SEP](#p8-sep) · [P8-box](glossary.md#p8-box) · [P4-diagrams](glossary.md#p4-diagrams)
+
+## P8-CAL
+
+**Proposed** · [Can raw replica signs certify the calibrated surface values without knowing their sizes?](proofs/phase-08/calibration.md)
+
+Explicit inverse-pair and matching-sphere budgets, posterior error at unknown amplitude, dimension-only divisor floors and conditional links to microscopic torus rates.
+
+[P1-CAL](#p1-cal) · [P8-NET](#p8-net) · [P8-NORM](#p8-norm) · [P3-SPHERE](#p3-sphere) · [R1](#r1) · [P8-RAW](#p8-raw) · [P1-THERM](#p1-therm) · [P2-T](#p2-t) · [P2-U](#p2-u) · [P2-H](#p2-h) · [P2-K](#p2-k) · [P4-frame](glossary.md#p4-frame) · [P2-row](glossary.md#p2-row) · [P2-width](glossary.md#p2-width) · [P8-readout](glossary.md#p8-readout) · [replica](glossary.md#replica)
 
 ## P4-CHARGE
 

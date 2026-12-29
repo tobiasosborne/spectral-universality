@@ -1433,3 +1433,12 @@ scope = '''Unbounded heights per width with an explicit divisor and conjugation 
 uses = ["P2-T", "P2-A", "P2-P", "P2-U"]
 inputs = ["P2-row", "P2-width"]
 file = "proofs/phase-02/menu.md"
+
+[P8-CAL]
+label = "Finite frame costs"
+question = "Can raw replica signs certify the calibrated surface values without knowing their sizes?"
+status = "proposed"
+scope = "Explicit inverse-pair and matching-sphere budgets, posterior error at unknown amplitude, dimension-only divisor floors and conditional links to microscopic torus rates."
+uses = ["P1-CAL","P8-NET","P8-NORM","P3-SPHERE","R1","P8-RAW","P1-THERM","P2-T","P2-U","P2-H","P2-K"]
+inputs = ["P4-frame","P2-row","P2-width","P8-readout","replica"]
+file = "proofs/phase-08/calibration.md"
