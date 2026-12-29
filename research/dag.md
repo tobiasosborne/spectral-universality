@@ -102,6 +102,9 @@ flowchart LR
   P3-NET["P3-NET · Marked approximation<br/>proposed"]
   P3-TRIPLE --> P3-NET
   P3-TORUS --> P3-NET
+  P2-D["P2-D · Rotated heat determinants<br/>proposed"]
+  P2-R --> P2-D
+  P3-TORUS --> P2-D
   P3-HECKE["P3-HECKE · Torus transfer<br/>proposed"]
   P3-TORUS --> P3-HECKE
   P3-LIFT --> P3-HECKE
@@ -648,6 +651,14 @@ Explicit rounding and matching worst order of the minimum index in every height 
 Every genus, ordered points and germs. A simple degree g+1 pencil with radius certificate gives inverse-square accuracy cost, smooth metric control and a single passport with cycle lengths 1, 2 and 4 for each common mesh.
 
 [P3-TRIPLE](#p3-triple) · [P3-TORUS](#p3-torus) · [P3-distance](glossary.md#p3-distance) · [P3-RR](glossary.md#p3-rr) · [P3-LAT](glossary.md#p3-lat) · [SV](glossary.md#sv) · [BR](glossary.md#br)
+
+## P2-D
+
+**Proposed** · [Can complex determinant zeros recover both the absolute scale and signed spin classes?](proofs/phase-02/determinants.md)
+
+At one denominator d greater than one, exact power sums with twist k/d and height k give the absolute scale and spin classes modulo d. Also classifies the positive determinant limit when mass escapes.
+
+[P2-R](#p2-r) · [P3-TORUS](#p3-torus) · [pole](glossary.md#pole) · [P2-trace](glossary.md#p2-trace) · [P2-sample](glossary.md#p2-sample) · [P5-FRED](glossary.md#p5-fred) · [P3-periods](glossary.md#p3-periods)
 
 ## P3-HECKE
 

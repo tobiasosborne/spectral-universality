@@ -704,3 +704,12 @@ scope = '''A planar patch replacement gives a sphere of the forced degree n+g fo
 uses = ["P3-NET","P3-TRIPLE","P4-EULER"]
 inputs = ["replica","P4-frame"]
 file = "proofs/phase-03/sphere.md"
+
+[P2-D]
+label = "Rotated heat determinants"
+question = "Can complex determinant zeros recover both the absolute scale and signed spin classes?"
+status = "proposed"
+scope = '''At one denominator d greater than one, exact power sums with twist k/d and height k give the absolute scale and spin classes modulo d. Also classifies the positive determinant limit when mass escapes.'''
+uses = ["P2-R", "P3-TORUS"]
+inputs = ["pole", "P2-trace", "P2-sample", "P5-FRED", "P3-periods"]
+file = "proofs/phase-02/determinants.md"

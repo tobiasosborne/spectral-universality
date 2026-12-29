@@ -68,9 +68,16 @@ Only linked results are offered as proposed arguments. The other IDs are reserve
   tail. A positive measured lower bound $M_m^-$ gives
   $B(1)\le(M_m^-)^{-1/(m-1)}$. Neither $Z_\square$ nor $c$ is needed
   for this spin step.
-* Further modules will distinguish finite data, lost phases, symmetry
-  labels and vacuum conventions, and compare positive moments with
-  determinant inversion.
+* **[P2-O](orientation.md)** · Independent conjugations leave one
+  global reflection. Magnitudes give a reflected convolution. Compact
+  bosons distinguish these data even at equal central charges.
+* **[P2-M](continuation.md)** · Arbitrarily sparse integral orders
+  distinguish thermal lists. General measures and bounded analytic
+  interpolation instead need a divergent reciprocal sum.
+* **[P2-D](determinants.md)** · For V, the positive determinant acquires
+  a zero-free exponential if mass escapes. A complex determinant from
+  $a=dk,b=k$ at fixed $d>1$ gives the absolute scale and signed spin
+  classes modulo $d$ from zeros with their orders.
 
 No open physical step is used as a proved premise. Background and inherited
 conventions are in [S1](../spectrum.md), [R1](../replicas.md),
