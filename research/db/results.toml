@@ -1199,3 +1199,12 @@ scope = '''Absolute discrete shifted spectra on a marked sparse path. Exact nuis
 uses = ["P2-S", "P3-TORUS"]
 inputs = ["P2-trace", "P2-CL", "P3-periods"]
 file = "proofs/phase-02/frames.md"
+
+[P4-SPAN]
+label = "Invariant preparations"
+question = "Does the reconstructed symmetry group explain exactly the states accessible to unmarked pieces?"
+status = "proposed"
+scope = "Compact stabilizer of the complete collared representation. Invariant-span equality for arbitrary fixed input and output lists, and generation of all finite-dimensional group types by grades and duals."
+uses = ["P4-SEW", "P4-PROJECT", "P4-ORBIT", "P4-CIRCLE"]
+inputs = ["P4-diagrams", "P4-representation"]
+file = "proofs/phase-04/symmetry.md"

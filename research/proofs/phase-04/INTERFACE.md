@@ -190,3 +190,10 @@ A choice of block subspace is extra.
 by (33), using P4-VIR, P4-WARD, P4-OPE, P4-MOBIUS and P4-CIRCLE.
 The statement is on the core and with enclosing radial damping. It
 does not by itself assign smeared bounded generators to arcs.
+
+[P4-SPAN](symmetry.md) uses P4-SEW, P4-PROJECT and P4-ORBIT
+(and P4-CIRCLE for conjugate grades). The intrinsic compact stabilizer
+is recovered, and actual unmarked pieces span exactly its simultaneous
+invariants. One additional insertion against unmarked pieces sees
+only its invariant projection. These symmetry types must be kept
+distinct from localized sectors of a specified net.

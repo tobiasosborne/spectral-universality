@@ -293,6 +293,11 @@ flowchart LR
   P4-CIRCLE --> P6-COLLAR
   P6-NET --> P6-COLLAR
   P6-CONE --> P6-COLLAR
+  P4-SPAN["P4-SPAN · Invariant preparations<br/>proposed"]
+  P4-SEW --> P4-SPAN
+  P4-PROJECT --> P4-SPAN
+  P4-ORBIT --> P4-SPAN
+  P4-CIRCLE --> P4-SPAN
   P6-GAPPED["P6-GAPPED · Gapped realization<br/>proposed"]
   P6-FIBER --> P6-GAPPED
   P6-PATH --> P6-GAPPED
@@ -1323,6 +1328,14 @@ Any finite list of finite-energy states in disjoint chart germs on a compact sur
 Conditional on the sewing and signed-circle implications for a common enlarged table. Closed tests for bounded collar removal, local preparation and causal exchange in a disk. Marked positivity by itself is insufficient.
 
 [P4-SEW](#p4-sew) · [P4-CIRCLE](#p4-circle) · [P6-NET](#p6-net) · [P6-CONE](#p6-cone) · [P4-collared](glossary.md#p4-collared) · [P6-cylinder](glossary.md#p6-cylinder) · [P2-trace](glossary.md#p2-trace)
+
+## P4-SPAN
+
+**Proposed** · [Does the reconstructed symmetry group explain exactly the states accessible to unmarked pieces?](proofs/phase-04/symmetry.md)
+
+Compact stabilizer of the complete collared representation. Invariant-span equality for arbitrary fixed input and output lists, and generation of all finite-dimensional group types by grades and duals.
+
+[P4-SEW](#p4-sew) · [P4-PROJECT](#p4-project) · [P4-ORBIT](#p4-orbit) · [P4-CIRCLE](#p4-circle) · [P4-diagrams](glossary.md#p4-diagrams) · [P4-representation](glossary.md#p4-representation)
 
 ## P6-GAPPED
 
