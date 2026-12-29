@@ -1127,3 +1127,12 @@ scope = "Several independent seams, possible self-gluing, additive complex error
 uses = ["P4-SEW","P4-CIRCLE","P8-CIRCLE","P8-COUNT","P8-SEP","P8-LOW"]
 inputs = ["P4-representation","P4-radial","circle","P8-box","P4-diagrams"]
 file = "proofs/phase-08/sew.md"
+
+[P2-U]
+label = "Torus-only recognition"
+question = "Which scalar tests are necessary and sufficient for an ordinary oriented circle trace?"
+status = "proposed"
+scope = '''On square lifts from pure spin states, width consistency and sector spectral radii recognize the entire joint spectrum, charge shift and vacuum multiplicity. A one-sequence modular test and the Virasoro test are separate. No all-genus or physical identification asserted.'''
+uses = ["P2-P", "P2-V"]
+inputs = ["P2-trace", "P2-row", "P2-width", "P2-modes"]
+file = "proofs/phase-02/circle.md"

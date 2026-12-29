@@ -250,6 +250,9 @@ flowchart LR
   P3-TRIPLE --> P3-GRAPH
   P3-NET --> P3-GRAPH
   P3-SPHERE --> P3-GRAPH
+  P2-U["P2-U · Torus-only recognition<br/>proposed"]
+  P2-P --> P2-U
+  P2-V --> P2-U
   P3-FLAG["P3-FLAG · Marked flag freedom<br/>proposed"]
   P3-TRANSFER --> P3-FLAG
   P1-LIFT["P1-LIFT · Unramified normalization<br/>proposed"]
@@ -1205,6 +1208,14 @@ Positive common cycle factors and the local smooth Weyl conversion, finite compa
 Finite edge data with vertex gauge, inversion, simple face branching and explicit sphere slits. Includes standard-library constructors. A specified target requires its actual transports.
 
 [P3-TRIPLE](#p3-triple) · [P3-NET](#p3-net) · [P3-SPHERE](#p3-sphere) · [P3-relative](glossary.md#p3-relative)
+
+## P2-U
+
+**Proposed** · [Which scalar tests are necessary and sufficient for an ordinary oriented circle trace?](proofs/phase-02/circle.md)
+
+On square lifts from pure spin states, width consistency and sector spectral radii recognize the entire joint spectrum, charge shift and vacuum multiplicity. A one-sequence modular test and the Virasoro test are separate. No all-genus or physical identification asserted.
+
+[P2-P](#p2-p) · [P2-V](#p2-v) · [P2-trace](glossary.md#p2-trace) · [P2-row](glossary.md#p2-row) · [P2-width](glossary.md#p2-width) · [P2-modes](glossary.md#p2-modes)
 
 ## P3-FLAG
 

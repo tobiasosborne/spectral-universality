@@ -37,6 +37,14 @@ Only linked results are offered as proposed arguments. The other IDs are reserve
   give $|W_N(L)|\le W_4^{ad}$ for all sizes and all states. Equation
   (6) gives actual nonnegative power sums in the twist Fourier sectors.
   This strengthens the finite skew raw bound to one without a heat input.
+* **[P2-P](tower.md)** and **[P2-U](circle.md)** · For IV and VI, the
+  square-lift ratios themselves admit necessary and sufficient spectral
+  recognition tests. Fixed-height limits at sparse heights per width,
+  positive scale and integer dilations give a discrete heat list and
+  compatible residues. Sector radii test nonnegative chiral weights.
+  One sequence of rational turns tests full modular invariance. No
+  higher genus, preassigned trace, or continuum Hilbert space is needed
+  on this route. This is spectral recognition only.
 * **[P2-K](qubits.md)** and **[P2-H](parents.md)** · All macroscopic
   cuts and rectangular limits can coexist with a strictly wrong rotated
   square even for unique translation-invariant qubit ground states at
