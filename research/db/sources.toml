@@ -352,3 +352,9 @@ title = "Masoero, Painlevé I, Coverings of the Sphere and Belyi Functions"
 url = "https://arxiv.org/pdf/1207.4361#page=7"
 locator = "§3, (3.1)–(3.3), Lemma 1 and Theorems 1–3"
 scope = '''Classical pole correspondence and Stokes data of the cubic oscillator in the convention with time term $-z$. Phase V derives an explicitly lifted frame in the $+z$ convention.'''
+
+[P6-EJ]
+title = "Evans and Jones, An operator algebraic approach to fusion category symmetry on the lattice"
+url = "https://arxiv.org/pdf/2507.05185#page=35"
+locator = "§5, Definition 5.8 and Corollary 5.15"
+scope = "Context for categorical gaplessness of a pure symmetric state via its associated algebra. No assertion identifying that notion with a uniform finite-ring spectral gap is used."

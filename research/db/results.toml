@@ -1082,3 +1082,12 @@ scope = '''From pure spin data with sparse height limits, a positive scale and i
 uses = ["P2-T", "P2-R"]
 inputs = ["P2-row", "P2-width", "replica"]
 file = "proofs/phase-02/tower.md"
+
+[P6-FIBER]
+label = "Fiber obstruction"
+question = "Does a unique uniformly gapped neutral ground on regular height rings force a fiber functor?"
+status = "proposed"
+scope = "Every unitary fusion category. A pair limit with coherent spectator transport constructs a unitary fiber functor. In particular a category without one forces loss of the unscaled gap for unique neutral closed-path ground lines at a fixed interaction."
+uses = ["P6-CUT", "P6-PATH", "P6-SPIN", "P6-GAP"]
+inputs = ["P6-paths", "P6-functor", "P6-EJ"]
+file = "proofs/phase-06/fiber.md"

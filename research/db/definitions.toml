@@ -217,3 +217,8 @@ statement = '''For $L=\langle d,b+ai\rangle$, $a,d\ge1$ integral and $b\in\mathb
 term = "Width consistency of square lifts"
 symbols = ["P2-overlaps", "P2-transfer", "P2-cyclic", "P2-residues", "P4-energy"]
 statement = '''Take fixed-word limits $R(d,a,b)$ of the normalized rows, initially at an unbounded set of heights $a\ge2$ per width for all twists modulo $d$. Complete the higher moments as in P2-P. Require $R(2,2,0)>0$, put $B=R(2,2,0)^{-1/3}$ and require $B^{ad}R(d,a,b)$ unchanged under $(d,a,b)\mapsto(ld,la,lb)$ for positive integers $l$. Only integer dilations are imposed.'''
+
+[P6-functor]
+term = "Unitary fiber functor"
+symbols = ["P6-category"]
+statement = '''A faithful complex-linear star functor from $\mathcal C$ to finite-dimensional Hilbert spaces, with unitary tensor and unit isomorphisms satisfying the associativity and unit diagrams. No braiding is required.'''

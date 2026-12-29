@@ -353,6 +353,12 @@ For $L=\langle d,b+ai\rangle$, $a,d\ge1$ integral and $b\in\mathbb Z$, take $R_N
 
 Take fixed-word limits $R(d,a,b)$ of the normalized rows, initially at an unbounded set of heights $a\ge2$ per width for all twists modulo $d$. Complete the higher moments as in P2-P. Require $R(2,2,0)>0$, put $B=R(2,2,0)^{-1/3}$ and require $B^{ad}R(d,a,b)$ unchanged under $(d,a,b)\mapsto(ld,la,lb)$ for positive integers $l$. Only integer dilations are imposed.
 
+## P6-functor
+
+**Unitary fiber functor** · $\mathcal C$
+
+A faithful complex-linear star functor from $\mathcal C$ to finite-dimensional Hilbert spaces, with unitary tensor and unit isomorphisms satisfying the associativity and unit diagrams. No braiding is required.
+
 ## ER
 
 [Eisler and Rácz, propagating quantum front](https://arxiv.org/pdf/1211.2321#page=2) · p. 2, equations (10)–(12)
@@ -706,3 +712,9 @@ Comparison only. A Morita transport construction with a penalty and longer-ring 
 [Masoero, Painlevé I, Coverings of the Sphere and Belyi Functions](https://arxiv.org/pdf/1207.4361#page=7) · §3, (3.1)–(3.3), Lemma 1 and Theorems 1–3
 
 Classical pole correspondence and Stokes data of the cubic oscillator in the convention with time term $-z$. Phase V derives an explicitly lifted frame in the $+z$ convention.
+
+## P6-EJ
+
+[Evans and Jones, An operator algebraic approach to fusion category symmetry on the lattice](https://arxiv.org/pdf/2507.05185#page=35) · §5, Definition 5.8 and Corollary 5.15
+
+Context for categorical gaplessness of a pure symmetric state via its associated algebra. No assertion identifying that notion with a uniform finite-ring spectral gap is used.

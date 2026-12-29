@@ -231,6 +231,11 @@ flowchart LR
   P5-PII --> P5-QUART
   P5-SECTOR --> P5-QUART
   P5-LEVELT --> P5-QUART
+  P6-FIBER["P6-FIBER · Fiber obstruction<br/>proposed"]
+  P6-CUT --> P6-FIBER
+  P6-PATH --> P6-FIBER
+  P6-SPIN --> P6-FIBER
+  P6-GAP --> P6-FIBER
   P1-RP["P1-RP · Spin reflection positivity<br/>proposed"]
   P1-CAL --> P1-RP
   P3-TRIPLE --> P1-RP
@@ -1144,6 +1149,14 @@ Standard Euclidean collars in the smooth scalar Weyl class. Recover the antiunit
 Exact graph over all pole sites of the solution. A fourth-power sum gives the accessory constant. The Flaschka–Newell reduction tracks the full sector normalization and local resonance line for arbitrary complex parameter.
 
 [P5-FN](#p5-fn) · [P5-PII](#p5-pii) · [P5-SECTOR](#p5-sector) · [P5-LEVELT](#p5-levelt) · [P5-polarData](glossary.md#p5-polardata) · [P5-painleveData](glossary.md#p5-painlevedata) · [P5-sectorData](glossary.md#p5-sectordata) · [P5-regularData](glossary.md#p5-regulardata) · [P5-SHIM](glossary.md#p5-shim) · [P5-BCG](glossary.md#p5-bcg)
+
+## P6-FIBER
+
+**Proposed** · [Does a unique uniformly gapped neutral ground on regular height rings force a fiber functor?](proofs/phase-06/fiber.md)
+
+Every unitary fusion category. A pair limit with coherent spectator transport constructs a unitary fiber functor. In particular a category without one forces loss of the unscaled gap for unique neutral closed-path ground lines at a fixed interaction.
+
+[P6-CUT](#p6-cut) · [P6-PATH](#p6-path) · [P6-SPIN](#p6-spin) · [P6-GAP](#p6-gap) · [P6-paths](glossary.md#p6-paths) · [P6-functor](glossary.md#p6-functor) · [P6-EJ](glossary.md#p6-ej)
 
 ## P1-RP
 

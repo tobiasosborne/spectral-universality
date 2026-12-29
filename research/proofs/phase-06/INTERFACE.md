@@ -191,3 +191,11 @@ conventions only.
   The left spectator actions of P6-PATH survive on the limiting supports
   as **unitary** maps. Inserting the intermediate pair gives (25), with
   the full tensor coherence. No limiting local dynamics is assumed.
+
+* [P6-FIBER](fiber.md) uses (25) to build a unitary fiber functor.
+  The proof factors a unitary with one output algebra independent of
+  the opposite input and checks the tensorator, including associativity.
+  By P6-SPIN, P6-GAP and P6-CUT this excludes a unique uniformly
+  gapped neutral ground on the **whole closed height ring** whenever
+  the category lacks a fiber functor. The physical gap is unscaled.
+  This is compatible with PR0 and does not resolve its critical estimates.
