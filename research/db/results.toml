@@ -1298,3 +1298,12 @@ scope = "Expected subnets with common cyclic neutral subspace and local separati
 uses = []
 inputs = ["P4-expected", "P4-radial", "P4-SPEC"]
 file = "proofs/phase-04/projection.md"
+
+[P8-NET]
+label = "Calibrated surface interpolation"
+question = "Can one certify smooth closed amplitudes with log-squared replica degree at fixed geometry?"
+status = "proposed"
+scope = "Tensor interpolation of the exact Hilbert kernel for displaced simple branch points, with all grid words in one passport. Requires a geometric degree certificate, exterior norm, frame data and finite readout errors."
+uses = ["P3-NET","P4-CIRCLE","P4-ANNULUS"]
+inputs = ["P4-representation","P4-frame","P4-radial","P3-relative"]
+file = "proofs/phase-08/interpolation.md"

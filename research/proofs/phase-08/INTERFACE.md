@@ -184,3 +184,12 @@ reservations until registered. No independent review is claimed.
   $\sum p_j^t\le U e^{A_0/t}$ is $4A_0$ in (5) of P8-CIRCLE
   for the stated spectral classes. These lower bounds impose
   the heat inequality, without requiring the modular equation.
+
+* [P8-NET](interpolation.md) uses P3-NET, P4-CIRCLE and
+  P4-ANNULUS. To III and IV, calibrated amplitudes on **one**
+  fixed passport suffice for a target closed surface at degree
+  $O(1+\log^2(1/\epsilon))$ at fixed geometry and exterior norm.
+  The explicit displacement kernel (3) and interpolation budget
+  (2) replace an assumed modulus of continuity on this route.
+  The number of grid values still depends on the number of simple
+  ramification points. No sewing hypothesis is inferred by this test.

@@ -308,6 +308,10 @@ flowchart LR
   P4-PROJECT --> P4-SPAN
   P4-ORBIT --> P4-SPAN
   P4-CIRCLE --> P4-SPAN
+  P8-NET["P8-NET · Calibrated surface interpolation<br/>proposed"]
+  P3-NET --> P8-NET
+  P4-CIRCLE --> P8-NET
+  P4-ANNULUS --> P8-NET
   P6-GAPPED["P6-GAPPED · Gapped realization<br/>proposed"]
   P6-FIBER --> P6-GAPPED
   P6-PATH --> P6-GAPPED
@@ -1422,6 +1426,14 @@ Conditional on the sewing and signed-circle implications for a common enlarged t
 Compact stabilizer of the complete collared representation. Invariant-span equality for arbitrary fixed input and output lists, and generation of all finite-dimensional group types by grades and duals.
 
 [P4-SEW](#p4-sew) · [P4-PROJECT](#p4-project) · [P4-ORBIT](#p4-orbit) · [P4-CIRCLE](#p4-circle) · [P4-diagrams](glossary.md#p4-diagrams) · [P4-representation](glossary.md#p4-representation)
+
+## P8-NET
+
+**Proposed** · [Can one certify smooth closed amplitudes with log-squared replica degree at fixed geometry?](proofs/phase-08/interpolation.md)
+
+Tensor interpolation of the exact Hilbert kernel for displaced simple branch points, with all grid words in one passport. Requires a geometric degree certificate, exterior norm, frame data and finite readout errors.
+
+[P3-NET](#p3-net) · [P4-CIRCLE](#p4-circle) · [P4-ANNULUS](#p4-annulus) · [P4-representation](glossary.md#p4-representation) · [P4-frame](glossary.md#p4-frame) · [P4-radial](glossary.md#p4-radial) · [P3-relative](glossary.md#p3-relative)
 
 ## P6-GAPPED
 
