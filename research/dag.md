@@ -826,6 +826,14 @@ Expected subnets with common cyclic neutral subspace and local separation. Coher
 
 [P4-expected](glossary.md#p4-expected) · [P4-radial](glossary.md#p4-radial) · [P4-SPEC](glossary.md#p4-spec)
 
+## P3-PEAK
+
+**Proposed** · [Can one choose a meromorphic function with uniform local derivative tests?](proofs/phase-03/peaks.md)
+
+Closed hyperbolic surfaces with injectivity radius and marked-point separation lower bounds. Explicit disc series and finite local tests give simultaneous value, derivative and simple critical point control in every genus.
+
+[P3-RR](glossary.md#p3-rr) · [P4-UNIF](glossary.md#p4-unif) · [P3-MT](glossary.md#p3-mt)
+
 ## P2-R
 
 **Proposed** · [What do arbitrary unbounded subsets of the rectangular orders determine?](proofs/phase-02/rectangles.md)

@@ -1505,3 +1505,12 @@ scope = "Spatial equivalence on a fixed oriented patch transports intrinsic repr
 uses = ["P4-GRAPH", "P6-COLLAR", "P4-PROJECTION"]
 inputs = ["P4-localized", "P4-KLM"]
 file = "proofs/phase-04/sectors.md"
+
+[P3-PEAK]
+label = "Uniform pencils"
+question = "Can one choose a meromorphic function with uniform local derivative tests?"
+status = "proposed"
+scope = '''Closed hyperbolic surfaces with injectivity radius and marked-point separation lower bounds. Explicit disc series and finite local tests give simultaneous value, derivative and simple critical point control in every genus.'''
+uses = []
+inputs = ["P3-RR","P4-UNIF","P3-MT"]
+file = "proofs/phase-03/peaks.md"

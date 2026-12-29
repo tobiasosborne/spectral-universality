@@ -861,3 +861,9 @@ Pinned definitions of the joint puncture tests, common subtraction, frequency co
 [Kawahigashi, Longo and Müger, Multi-interval subfactors and modularity of representations in CFT](https://arxiv.org/pdf/math/9903104v2#page=24) · Theorem 33, Corollaries 37 and 39, PDF pp. 24–27
 
 Complete rationality with modular PCT in the line setting gives the index sum, braiding conclusion and sector decomposition of that paper. These assumptions are not consequences of positive cylinder traces alone.
+
+## P3-MT
+
+[Moser and Tardos, A constructive proof of the general Lovász local lemma](https://arxiv.org/pdf/0903.0544#page=3) · Theorem 1.2
+
+Finite independent variables and failed tests with the dependency graph of overlapping variables. Gives existence and an expected resampling count under the local product inequalities.
