@@ -404,6 +404,11 @@ flowchart LR
   P4-MOBIUS --> P4-JET
   P4-OPE --> P4-JET
   P4-FIELD --> P4-JET
+  P7-FUSE["P7-FUSE · Marked fusion residues<br/>proposed"]
+  P7-CALC --> P7-FUSE
+  P7-CP --> P7-FUSE
+  P4-SEW --> P7-FUSE
+  P4-OPE --> P7-FUSE
   P4-VIR["P4-VIR · Virasoro pair<br/>proposed"]
   P4-CIRCLE --> P4-VIR
   P4-FIELD --> P4-VIR
@@ -1480,6 +1485,14 @@ Any trial passing the fixed-word tests has the coefficient determined by (20). H
 Centred holomorphic embeddings on the finite-energy core. Derive finite-jet representations, the two nonnegative mode algebras and translation brackets, with adjoints. Mixed large indices are separate.
 
 [P4-MOBIUS](#p4-mobius) · [P4-OPE](#p4-ope) · [P4-FIELD](#p4-field) · [P4-radial](glossary.md#p4-radial) · [P2-modes](glossary.md#p2-modes)
+
+## P7-FUSE
+
+**Proposed** · [How do collar residues transfer individual fusion coefficients and boundary changes?](proofs/phase-07/fusion.md)
+
+Separated marked seams with positive fixed collars. Commuting residues, one generic ray, and explicit information loss at coincident energies. Finite changes of block basis require a joint span and marked paths.
+
+[P7-CALC](#p7-calc) · [P7-CP](#p7-cp) · [P4-SEW](#p4-sew) · [P4-OPE](#p4-ope) · [P7-marked](glossary.md#p7-marked) · [P4-collared](glossary.md#p4-collared)
 
 ## P4-VIR
 

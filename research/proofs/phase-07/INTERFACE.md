@@ -85,6 +85,9 @@ P4-SEW, P4-CIRCLE, P4-FIELD, P5-DIV and P6-COLLAR conditionally.
 [P7-CP](channels.md) characterizes normal unital boundary channels in
 these bases from an additional polarized table, with a precise test
 for multiplicative transfer, composition and normalized limits.
+[P7-FUSE](fusion.md) resolves graded sewing and physical product
+coefficients by iterated residues, adding P4-OPE and stating the
+extra tests for finite associators.
 
 Other IDs are reservations until registered. Work fixes the probe before removing
 the regulator unless a simultaneous limit is stated. The split between

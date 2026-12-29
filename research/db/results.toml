@@ -1208,3 +1208,12 @@ scope = "Compact stabilizer of the complete collared representation. Invariant-s
 uses = ["P4-SEW", "P4-PROJECT", "P4-ORBIT", "P4-CIRCLE"]
 inputs = ["P4-diagrams", "P4-representation"]
 file = "proofs/phase-04/symmetry.md"
+
+[P7-FUSE]
+label = "Marked fusion residues"
+question = "How do collar residues transfer individual fusion coefficients and boundary changes?"
+status = "proposed"
+scope = "Separated marked seams with positive fixed collars. Commuting residues, one generic ray, and explicit information loss at coincident energies. Finite changes of block basis require a joint span and marked paths."
+uses = ["P7-CALC", "P7-CP", "P4-SEW", "P4-OPE"]
+inputs = ["P7-marked", "P4-collared"]
+file = "proofs/phase-07/fusion.md"
