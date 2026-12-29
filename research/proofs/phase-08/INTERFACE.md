@@ -231,3 +231,10 @@ reservations until registered. No independent review is claimed.
   Virasoro actions in the same basis. The two-point blocks fix the
   local chart actions by triangular elimination. The special
   inverse germ yields both $L_1$ and $L_2$ in (3).
+
+* [P8-RATIO](quotient.md) uses P8-TILE and the positive or
+  phase-controlled P1 factor models. A square, the rotated
+  square and a single reflected double normalize every matching
+  to P8-SEW values for a unit-norm tensor. This cancels the
+  fixed local metric replacement without computing its value
+  on every genus. See (3) for the readout and bias errors.

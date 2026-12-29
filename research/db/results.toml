@@ -1766,3 +1766,12 @@ scope = '''An explicit sup-norm right inverse on line-bundle-valued (0,1)-forms 
 uses = ["P3-BOUNDED"]
 inputs = ["P3-Elliptic","P3-size"]
 file = "proofs/phase-03/correction.md"
+
+[P8-RATIO]
+label = "Product normalization"
+question = "Which auxiliary observations cancel all local factors on four-point replica diagrams?"
+status = "proposed"
+scope = "A square, its index-two calibration and one reflected double for all positive-length graphs at a fixed mesh. Additive errors include odd vertex counts, complex zeros and local phase witnesses."
+uses = ["P8-TILE","P8-CHART","P8-SEW","P8-CAL","P1-FRAME","P1-SEW","P1-CAL","P4-SEW"]
+inputs = ["P4-frame","P4-representation","P1-cycle","P8-squareDiagram"]
+file = "proofs/phase-08/quotient.md"

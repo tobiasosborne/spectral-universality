@@ -670,6 +670,15 @@ flowchart LR
   P2-L --> P2-Z
   P2-R --> P2-Z
   P2-F --> P2-Z
+  P8-RATIO["P8-RATIO · Product normalization<br/>proposed"]
+  P8-TILE --> P8-RATIO
+  P8-CHART --> P8-RATIO
+  P8-SEW --> P8-RATIO
+  P8-CAL --> P8-RATIO
+  P1-FRAME --> P8-RATIO
+  P1-SEW --> P8-RATIO
+  P1-CAL --> P8-RATIO
+  P4-SEW --> P8-RATIO
   P4-WEAK["P4-WEAK · Weak locality<br/>proposed"]
   P4-SMEAR --> P4-WEAK
   P4-WARD --> P4-WEAK
@@ -2234,6 +2243,14 @@ A crossed reflected sphere expansion bounds the growth of each fixed input colum
 A known turn matrix with common normalization yields a corrected derivative formula. Even-momentum projection of the compact boson gives a strict failure of scalar calibration. No identification of a particular neutral net.
 
 [P2-Y](#p2-y) · [P2-L](#p2-l) · [P2-R](#p2-r) · [P2-F](#p2-f) · [P2-trace](glossary.md#p2-trace) · [P2-Orb](glossary.md#p2-orb) · [P2-Nar](glossary.md#p2-nar)
+
+## P8-RATIO
+
+**Proposed** · [Which auxiliary observations cancel all local factors on four-point replica diagrams?](proofs/phase-08/quotient.md)
+
+A square, its index-two calibration and one reflected double for all positive-length graphs at a fixed mesh. Additive errors include odd vertex counts, complex zeros and local phase witnesses.
+
+[P8-TILE](#p8-tile) · [P8-CHART](#p8-chart) · [P8-SEW](#p8-sew) · [P8-CAL](#p8-cal) · [P1-FRAME](#p1-frame) · [P1-SEW](#p1-sew) · [P1-CAL](#p1-cal) · [P4-SEW](#p4-sew) · [P4-frame](glossary.md#p4-frame) · [P4-representation](glossary.md#p4-representation) · [P1-cycle](glossary.md#p1-cycle) · [P8-squareDiagram](glossary.md#p8-squarediagram)
 
 ## P4-WEAK
 
