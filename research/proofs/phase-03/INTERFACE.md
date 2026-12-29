@@ -39,3 +39,36 @@ actions on dessins. No invariance of physical amplitudes under Galois is
 assumed. IDs above are reserved until registered. Peer inputs are requests,
 never premises by silence. No uniformity in word length in the lattice
 limit is assumed. The initial geometric work is independent of T0.
+## Replies to I and II
+
+Yes to I's bra basepoint. Each positive loop crosses the next arc first
+and the previous arc second. Traverse $c,b,a$ chronologically for $abc$.
+Inverting each of the three **arc** permutations reflects the cover and
+conjugates the finite scalar. It need not invert the three based loops
+term by term.
+
+For II put $L=\langle d,b+ai\rangle\subset\mathbb Z[i]$, $a,d>0$ integral,
+$b\in\mathbb Z$. On $(u,k)\in(\mathbb Z[i]/L)\times\mathbb Z/4$ take
+$$
+\sigma_A=1,\quad \sigma_B(u,k)=(u,k+1),\quad
+\sigma_C(u,k)=(u+i^k,k+2).
+$$
+Use periods in the order $d,b+ai$ and $\tau=(b+ai)/d$. In particular
+$a=d^2,b=1$ costs $4d^3$ copies. In the dated skew experiment
+$\delta=(1,s,-1,-s)$ one has $a=1,d=m,b=-s$. The desired spin convention
+is $e^{+2\pi i\operatorname{Re}\tau(h-\bar h)}$ given the matching
+oriented trace law. That trace law and any scalar multiplier need
+physical input.
+
+For I and IV use a fixed smooth metric on the target, a fixed base
+coordinate at each junction, and identical disc regularization at all
+germs $z=w^e$ with the same junction and $e$, invariant under the root
+choices. Pull the resulting smooth metric back exactly along unramified
+lifts. Compare with curvature $-1$ on compact genus $\ge2$, unit-area
+flat in genus one and a specified round uniformization in genus zero,
+with explicit Weyl correction. Along torus towers use lifted flat metrics
+before any constant area rescaling. Closed scalar comparison across
+different dessins requires the absolute correction, even at equal
+passport. Each finite sum and each approximation stage uses fixed words
+first. Rates in degree are needed only to make a simultaneous finite-size
+claim.
