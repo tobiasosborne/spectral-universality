@@ -1442,3 +1442,12 @@ scope = "Explicit inverse-pair and matching-sphere budgets, posterior error at u
 uses = ["P1-CAL","P8-NET","P8-NORM","P3-SPHERE","R1","P8-RAW","P1-THERM","P2-T","P2-U","P2-H","P2-K"]
 inputs = ["P4-frame","P2-row","P2-width","P8-readout","replica"]
 file = "proofs/phase-08/calibration.md"
+
+[P6-NORMAL]
+label = "Four-block form"
+question = "What does the aligned fiber functor see on the same neutral vacuum?"
+status = "proposed"
+scope = "For a five-block neutral sequence, one common fiber functor on a subsequence gives a spin state converging after independent block embeddings to an explicit four-site tensor times ancillary pairs."
+uses = ["P6-ALIGN", "P6-PATH", "P6-CUT", "P6-FIBER", "P6-GAPPED"]
+inputs = ["P6-paths", "P6-functor"]
+file = "proofs/phase-06/normal.md"

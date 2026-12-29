@@ -394,6 +394,12 @@ flowchart LR
   P6-SECT["P6-SECT · Two spin readings<br/>proposed"]
   P6-PATH --> P6-SECT
   P6-GAPPED --> P6-SECT
+  P6-NORMAL["P6-NORMAL · Four-block form<br/>proposed"]
+  P6-ALIGN --> P6-NORMAL
+  P6-PATH --> P6-NORMAL
+  P6-CUT --> P6-NORMAL
+  P6-FIBER --> P6-NORMAL
+  P6-GAPPED --> P6-NORMAL
   P3-BOSON["P3-BOSON · Bosonic separation<br/>proposed"]
   P3-TRANSFER --> P3-BOSON
   P3-FREE --> P3-BOSON
@@ -1632,6 +1638,14 @@ Faithful symmetric monoidal evaluation modulo separating mixed tests. Projective
 At every finite size the regular closed path reading and every fiber functor spin reading preserve a unique unit ground and at least the joint gap. Source representation and bend comparison proved directly.
 
 [P6-PATH](#p6-path) · [P6-GAPPED](#p6-gapped) · [P6-paths](glossary.md#p6-paths) · [P6-joint](glossary.md#p6-joint) · [P6-functor](glossary.md#p6-functor) · [P6-ANN](glossary.md#p6-ann) · [P6-L3](glossary.md#p6-l3)
+
+## P6-NORMAL
+
+**Proposed** · [What does the aligned fiber functor see on the same neutral vacuum?](proofs/phase-06/normal.md)
+
+For a five-block neutral sequence, one common fiber functor on a subsequence gives a spin state converging after independent block embeddings to an explicit four-site tensor times ancillary pairs.
+
+[P6-ALIGN](#p6-align) · [P6-PATH](#p6-path) · [P6-CUT](#p6-cut) · [P6-FIBER](#p6-fiber) · [P6-GAPPED](#p6-gapped) · [P6-paths](glossary.md#p6-paths) · [P6-functor](glossary.md#p6-functor)
 
 ## P3-BOSON
 

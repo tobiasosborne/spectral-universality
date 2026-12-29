@@ -221,3 +221,10 @@ conventions only.
   the two-arc factorization by a faithful slice argument, without
   imposing a monodromy condition at the remaining seam. Inputs are
   P6-PATH, P6-FIVE, P6-CUT and P6-FIBER.
+
+* [P6-NORMAL](normal.md) identifies the spin reading of the same
+  limiting state, for the functor chosen by P6-ALIGN. The four arc
+  embeddings act independently. The limiting tensor in (34) contains
+  a fixed four-site factor dictated by the category and four ancillary
+  pairs. This uses the inverse recouplings of P6-CUT and P6-PATH, the
+  tensor law of P6-FIBER and the special site of P6-GAPPED.
