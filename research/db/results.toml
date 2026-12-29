@@ -1100,3 +1100,12 @@ scope = "Faithful symmetric monoidal evaluation modulo separating mixed tests. P
 uses = ["P3-LIFT", "P3-COLLAR", "P4-SEW", "P4-CIRCLE", "P4-FIELD", "P5-DIV", "P6-COLLAR"]
 inputs = ["P7-marked", "P4-frame", "P4-collared", "replica"]
 file = "proofs/phase-07/calculus.md"
+
+[P4-WARD]
+label = "Ward identities"
+question = "Do the geometric modes satisfy the primary and descendant field identities?"
+status = "proposed"
+scope = "Derivative rules, all mode commutators and bilinear inversion on finite external states. Joint real analyticity in separated translation charts from normally convergent expansions."
+uses = ["P4-FIELD", "P4-OPE", "P4-MOBIUS", "P4-JET", "P4-VIR"]
+inputs = ["P4-expansion", "P2-modes"]
+file = "proofs/phase-04/ward.md"

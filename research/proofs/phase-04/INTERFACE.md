@@ -179,3 +179,9 @@ $c_L=c_R=c$ on the algebraic core, in the same basis as the product
 tensors. In particular II can use P2-V without assuming an additional
 unrelated action. Equation (28) exhibits the central multiplier and
 its domain.
+
+[P4-WARD](ward.md) connects the chart generators with all field
+products, including negative modes by the bilinear inversion rule.
+See (29)–(32). Separated amplitudes are real analytic in translation
+charts. V may complexify locally in the two independent coordinates.
+A choice of block subspace is extra.

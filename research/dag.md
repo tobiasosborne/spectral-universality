@@ -372,6 +372,12 @@ flowchart LR
   P4-MOBIUS --> P4-VIR
   P4-JET --> P4-VIR
   P4-ANNULUS --> P4-VIR
+  P4-WARD["P4-WARD · Ward identities<br/>proposed"]
+  P4-FIELD --> P4-WARD
+  P4-OPE --> P4-WARD
+  P4-MOBIUS --> P4-WARD
+  P4-JET --> P4-WARD
+  P4-VIR --> P4-WARD
 ```
 
 ## A1
@@ -1357,3 +1363,11 @@ Centred holomorphic embeddings on the finite-energy core. Derive finite-jet repr
 Smooth conformal sewing and finite-energy geometric states. A two-sided deformed-disc identity gives the opposite-mode brackets and the commuting pair with charges equal to the Weyl coefficient.
 
 [P4-CIRCLE](#p4-circle) · [P4-FIELD](#p4-field) · [P4-OPE](#p4-ope) · [P4-MOBIUS](#p4-mobius) · [P4-JET](#p4-jet) · [P4-ANNULUS](#p4-annulus) · [P4-radial](glossary.md#p4-radial) · [P4-expansion](glossary.md#p4-expansion) · [P2-modes](glossary.md#p2-modes)
+
+## P4-WARD
+
+**Proposed** · [Do the geometric modes satisfy the primary and descendant field identities?](proofs/phase-04/ward.md)
+
+Derivative rules, all mode commutators and bilinear inversion on finite external states. Joint real analyticity in separated translation charts from normally convergent expansions.
+
+[P4-FIELD](#p4-field) · [P4-OPE](#p4-ope) · [P4-MOBIUS](#p4-mobius) · [P4-JET](#p4-jet) · [P4-VIR](#p4-vir) · [P4-expansion](glossary.md#p4-expansion) · [P2-modes](glossary.md#p2-modes)
