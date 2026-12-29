@@ -902,3 +902,12 @@ scope = "Lower-bounded complex spectral measures of finite exponentially tilted 
 uses = ["P5-AENT"]
 inputs = ["P7-wave", "P5-weight", "P5-CCR"]
 file = "proofs/phase-07/kdv.md"
+
+[P4-CHARGE]
+label = "Unique Weyl coefficient"
+question = "Can the raw spin ratios fix the only possible smooth Weyl coefficient?"
+status = "proposed"
+scope = "Any trial passing the fixed-word tests has the coefficient determined by (20). Heat and signed positive light spectrum are derived. Includes a vacuum multiplicity test and the zero-coefficient case."
+uses = ["P4-SPIN", "P3-TORUS", "P3-LIFT", "P4-CIRCLE", "P4-MOBIUS", "P2-R", "R1"]
+inputs = ["P4-frame", "P3-periods", "rectangle", "P2-trace"]
+file = "proofs/phase-04/coefficient.md"

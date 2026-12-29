@@ -155,3 +155,9 @@ from P4-OPE, P4-FIELD and P4-CIRCLE with no positive-energy assumption.
 For VI use grades $(\delta,s)$, $H=D-c/12$, with $g_0=1$ tested by
 the large-time formula after QED. No localized bounded contraction
 or spectator exchange test is inferred.
+
+[P4-CHARGE](coefficient.md) applies P4-SPIN, P3-TORUS, P3-LIFT,
+P4-CIRCLE, P4-MOBIUS and P2-R. Equation (20) fixes the only possible
+trial $c$ and tests vacuum simplicity from raw square lifts. This
+removes $c$ as independent information while retaining all consistency
+and continuity requirements. The Euler scale remains invisible.

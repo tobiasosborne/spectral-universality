@@ -280,6 +280,14 @@ flowchart LR
   P4-CIRCLE --> P4-MOBIUS
   P4-FIELD --> P4-MOBIUS
   P4-OPE --> P4-MOBIUS
+  P4-CHARGE["P4-CHARGE · Unique Weyl coefficient<br/>proposed"]
+  P4-SPIN --> P4-CHARGE
+  P3-TORUS --> P4-CHARGE
+  P3-LIFT --> P4-CHARGE
+  P4-CIRCLE --> P4-CHARGE
+  P4-MOBIUS --> P4-CHARGE
+  P2-R --> P4-CHARGE
+  R1 --> P4-CHARGE
 ```
 
 ## A1
@@ -1089,3 +1097,11 @@ The mixed germ is supplied by the spin calculation. All integer charged limits a
 Finite-energy core of the sphere-normalized construction. Translation and special conformal germ matrices, two commuting global conformal Lie algebras, positive light energies and a separate simple-vacuum test.
 
 [P4-CIRCLE](#p4-circle) · [P4-FIELD](#p4-field) · [P4-OPE](#p4-ope) · [P4-radial](glossary.md#p4-radial) · [P4-expansion](glossary.md#p4-expansion) · [P2-trace](glossary.md#p2-trace)
+
+## P4-CHARGE
+
+**Proposed** · [Can the raw spin ratios fix the only possible smooth Weyl coefficient?](proofs/phase-04/coefficient.md)
+
+Any trial passing the fixed-word tests has the coefficient determined by (20). Heat and signed positive light spectrum are derived. Includes a vacuum multiplicity test and the zero-coefficient case.
+
+[P4-SPIN](#p4-spin) · [P3-TORUS](#p3-torus) · [P3-LIFT](#p3-lift) · [P4-CIRCLE](#p4-circle) · [P4-MOBIUS](#p4-mobius) · [P2-R](#p2-r) · [R1](#r1) · [P4-frame](glossary.md#p4-frame) · [P3-periods](glossary.md#p3-periods) · [rectangle](glossary.md#rectangle) · [P2-trace](glossary.md#p2-trace)
