@@ -93,3 +93,4 @@ result imports. Consult the proof for the other hypotheses.
 | [P3-TRANSFER](transfer.md) | P3-LIFT, P3-NET, P3-HECKE | VII · All-genus connected flags (4), symmetric and wreath transforms (5)–(6), Euler factor, noncommutation even on the unit scalar and the degree cost of lifting |
 | [P3-FLAG](flags.md) | P3-TRANSFER | VII · Two explicit permutations per ordered factorization give a determinant-one flag matrix over every base of genus at least two |
 | [P3-FREE](free.md) | P3-TRANSFER, P3-FLAG, P3-NET | VII · The connected operators freely generate on continuous unmarked conformal scalars. At each bounded degree the tests work on an open dense set containing replica bases |
+| [P3-BOSON](boson.md) | P3-TRANSFER, P3-FREE | II, IV, VII · Joint Gram and signed winding coefficients separate oriented source curves. A single rank at least twice the maximum genus detects all linear transfer relations, including replica-normalized ones, under the displayed formula |

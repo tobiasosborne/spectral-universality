@@ -1136,3 +1136,12 @@ scope = '''On square lifts from pure spin states, width consistency and sector s
 uses = ["P2-P", "P2-V"]
 inputs = ["P2-trace", "P2-row", "P2-width", "P2-modes"]
 file = "proofs/phase-02/circle.md"
+
+[P3-BOSON]
+label = "Bosonic separation"
+question = "Do fixed-rank compact-boson probes detect the ordered transfers?"
+status = "proposed"
+scope = '''Under the explicit momentum-winding formula, complex linear independence on any finite set of oriented curves up to genus H at any target rank at least 2H. Includes normalized transfer words on the separating bases. No ensemble average.'''
+uses = ["P3-TRANSFER","P3-FREE"]
+inputs = ["P4-frame","P2-Nar","P3-Torelli","P3-RR","P3-sums"]
+file = "proofs/phase-03/boson.md"

@@ -725,3 +725,9 @@ Classical pole correspondence and Stokes data of the cubic oscillator in the con
 [Evans and Jones, An operator algebraic approach to fusion category symmetry on the lattice](https://arxiv.org/pdf/2507.05185#page=35) · §5, Definition 5.8 and Corollary 5.15
 
 Context for categorical gaplessness of a pure symmetric state via its associated algebra. No assertion identifying that notion with a uniform finite-ring spectral gap is used.
+
+## P3-Torelli
+
+[Milne, Jacobian Varieties](https://jmilne.org/math/xnotes/JVs.pdf#page=38) · §12, Theorem 12.1(a), with the complex analytic formulation in P3-RR §12, Theorems 12.16–19
+
+Complete smooth connected complex curves are determined up to isomorphism by their principally polarized Jacobians. Both the positive form and the signed alternating form enter the use here.

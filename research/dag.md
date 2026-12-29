@@ -335,6 +335,9 @@ flowchart LR
   P4-FIELD --> P7-CALC
   P5-DIV --> P7-CALC
   P6-COLLAR --> P7-CALC
+  P3-BOSON["P3-BOSON · Bosonic separation<br/>proposed"]
+  P3-TRANSFER --> P3-BOSON
+  P3-FREE --> P3-BOSON
   P7-X1["P7-X1 · XXZ physical transfer<br/>proposed"]
   P7-STAT --> P7-X1
   P7-REM --> P7-X1
@@ -1336,6 +1339,14 @@ Finite-energy fields, oriented charts, any genus and separated sewings. Full thr
 Faithful symmetric monoidal evaluation modulo separating mixed tests. Projective norm and calibrated limit domains. Conditional prediction from compatible closed and local data under the III, IV, V and VI hypotheses.
 
 [P3-LIFT](#p3-lift) · [P3-COLLAR](#p3-collar) · [P4-SEW](#p4-sew) · [P4-CIRCLE](#p4-circle) · [P4-FIELD](#p4-field) · [P5-DIV](#p5-div) · [P6-COLLAR](#p6-collar) · [P7-marked](glossary.md#p7-marked) · [P4-frame](glossary.md#p4-frame) · [P4-collared](glossary.md#p4-collared) · [replica](glossary.md#replica)
+
+## P3-BOSON
+
+**Proposed** · [Do fixed-rank compact-boson probes detect the ordered transfers?](proofs/phase-03/boson.md)
+
+Under the explicit momentum-winding formula, complex linear independence on any finite set of oriented curves up to genus H at any target rank at least 2H. Includes normalized transfer words on the separating bases. No ensemble average.
+
+[P3-TRANSFER](#p3-transfer) · [P3-FREE](#p3-free) · [P4-frame](glossary.md#p4-frame) · [P2-Nar](glossary.md#p2-nar) · [P3-Torelli](glossary.md#p3-torelli) · [P3-RR](glossary.md#p3-rr) · [P3-sums](glossary.md#p3-sums)
 
 ## P7-X1
 

@@ -358,3 +358,9 @@ title = "Evans and Jones, An operator algebraic approach to fusion category symm
 url = "https://arxiv.org/pdf/2507.05185#page=35"
 locator = "§5, Definition 5.8 and Corollary 5.15"
 scope = "Context for categorical gaplessness of a pure symmetric state via its associated algebra. No assertion identifying that notion with a uniform finite-ring spectral gap is used."
+
+[P3-Torelli]
+title = "Milne, Jacobian Varieties"
+url = "https://jmilne.org/math/xnotes/JVs.pdf#page=38"
+locator = "§12, Theorem 12.1(a), with the complex analytic formulation in P3-RR §12, Theorems 12.16–19"
+scope = '''Complete smooth connected complex curves are determined up to isomorphism by their principally polarized Jacobians. Both the positive form and the signed alternating form enter the use here.'''
