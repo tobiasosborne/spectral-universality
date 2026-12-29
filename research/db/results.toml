@@ -137,3 +137,12 @@ scope = "Fixed finite block dimensions. Positive type, diagonal normalization, d
 uses = []
 inputs = ["replica", "P6-DF"]
 file = "proofs/phase-06/arc.md"
+
+[P3-TRIPLE]
+label = "Replica covers"
+question = "Which oriented covers and multiplicities do three-arc words specify?"
+status = "proposed"
+scope = '''All degrees, arbitrary cycle partitions, labelled or disconnected variants, reflection and deck weights. Linear independence of distinct classes at fixed degree for complex tensors when every arc dimension is at least that degree.'''
+uses = []
+inputs = ["replica","P3-relative","SV"]
+file = "proofs/phase-03/triples.md"

@@ -32,6 +32,7 @@ and [sources](db/sources.toml). See [claims and dependencies](dag.md).
 | `P2-joint` | $g_{\alpha,s}$ | Number of states at dimension $\Delta_\alpha$ and signed spin $s$, including descendants |
 | `P2-offsets` | $\kappa,\lambda$ | Real vacuum shifts in energy and momentum, respectively $(c_L+c_R)/24$ and $(c_L-c_R)/24$ in the conformal cylinder convention |
 | `P2-base` | $Z_\square$ | Positive square trace $Z(i)$ in the same cylinder normalization as the measured tori |
+| `P3-monodromy` | $a,b,c$ | Ordered relative permutations on bra labels at $AB,BC,CA$ respectively |
 
 ## edge
 
@@ -92,6 +93,12 @@ Take a finite or countable multiset of nonnegative weight pairs, with $g_0\ge1$ 
 **Normalized marked torus sample** · $A,B,C$, $n$, $W$, $Z(\tau)$, $Z_\square$
 
 At index $m\ge1$ with specified real twist $x$ and height $y>0$, the datum is $Z(x+iy)/Z_\square^m$. A vacuum realization requires $\lim_{N\to\infty}W/W_4^m$ equal to this value for the specified word on $n=4m$ copies at fixed positive arc fractions, with orientation and multiplier fixed. Each limit precedes all variation of the word.
+
+## P3-relative
+
+**Oriented replica cover** · $A,B,C$, $n$, $\sigma_A,\sigma_B,\sigma_C$, $a,b,c$
+
+Put the ket above the real line, the bra below, with $A=(-\infty,0)$, $B=(0,1)$, $C=(1,\infty)$. Positive loops from the bra give $a=\sigma_A^{-1}\sigma_B$, $b=\sigma_B^{-1}\sigma_C$, $c=\sigma_C^{-1}\sigma_A$ at $0,1,\infty$. The ordered passport is the list of their three cycle partitions, including fixed points. Keep the map to this sphere unless a quotient is specified.
 
 ## ER
 

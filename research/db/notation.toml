@@ -98,3 +98,7 @@ type = 'Real vacuum shifts in energy and momentum, respectively $(c_L+c_R)/24$ a
 [P2-base]
 symbol = 'Z_\square'
 type = 'Positive square trace $Z(i)$ in the same cylinder normalization as the measured tori'
+
+[P3-monodromy]
+symbol = 'a,b,c'
+type = 'Ordered relative permutations on bra labels at $AB,BC,CA$ respectively'

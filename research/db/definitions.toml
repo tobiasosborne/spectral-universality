@@ -47,3 +47,8 @@ statement = '''Take a finite or countable multiset of nonnegative weight pairs, 
 term = "Normalized marked torus sample"
 symbols = ["arcs", "copies", "overlap", "torus", "P2-base"]
 statement = '''At index $m\ge1$ with specified real twist $x$ and height $y>0$, the datum is $Z(x+iy)/Z_\square^m$. A vacuum realization requires $\lim_{N\to\infty}W/W_4^m$ equal to this value for the specified word on $n=4m$ copies at fixed positive arc fractions, with orientation and multiplier fixed. Each limit precedes all variation of the word.'''
+
+[P3-relative]
+term = "Oriented replica cover"
+symbols = ["arcs", "copies", "permutations", "P3-monodromy"]
+statement = '''Put the ket above the real line, the bra below, with $A=(-\infty,0)$, $B=(0,1)$, $C=(1,\infty)$. Positive loops from the bra give $a=\sigma_A^{-1}\sigma_B$, $b=\sigma_B^{-1}\sigma_C$, $c=\sigma_C^{-1}\sigma_A$ at $0,1,\infty$. The ordered passport is the list of their three cycle partitions, including fixed points. Keep the map to this sphere unless a quotient is specified.'''

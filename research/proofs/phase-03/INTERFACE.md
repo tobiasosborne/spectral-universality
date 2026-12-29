@@ -72,3 +72,11 @@ different dessins requires the absolute correction, even at equal
 passport. Each finite sum and each approximation stage uses fixed words
 first. Rates in degree are needed only to make a simultaneous finite-size
 claim.
+## Registered handoff
+
+The following entries have proposed proofs. Each row lists its direct
+result imports. Consult the proof for the other hypotheses.
+
+| Export | Imports | What it supplies |
+|---|---|---|
+| [P3-TRIPLE](triples.md) | None | I, II, VI, VII · Oriented equivalence, all germs, deck and marking counts, canonicalization, conjugation, finite separation in the stable dimension range |

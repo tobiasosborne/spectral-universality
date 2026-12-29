@@ -115,6 +115,14 @@ Fixed finite block dimensions. Positive type, diagonal normalization, disjoint m
 
 [replica](glossary.md#replica) · [P6-DF](glossary.md#p6-df)
 
+## P3-TRIPLE
+
+**Proposed** · [Which oriented covers and multiplicities do three-arc words specify?](proofs/phase-03/triples.md)
+
+All degrees, arbitrary cycle partitions, labelled or disconnected variants, reflection and deck weights. Linear independence of distinct classes at fixed degree for complex tensors when every arc dimension is at least that degree.
+
+[replica](glossary.md#replica) · [P3-relative](glossary.md#p3-relative) · [SV](glossary.md#sv)
+
 ## T1
 
 **Open** · [Do all the thermal moment limits hold for a specified critical family?](2026-12-29/replicas.tex)
