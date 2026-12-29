@@ -39,6 +39,7 @@ and [sources](db/sources.toml). See [claims and dependencies](dag.md).
 | `P7-state` | $R(K)$ | Gauge-invariant fermionic independent occupation density operator with one-particle covariance $K$ |
 | `P1-end` | $J_{p,\ell}$ | Scaled operator on the $\ell$th tensor power of an auxiliary Hilbert space at the junction $p$ |
 | `P1-scale` | $L_w$ | Positive product of local normalizations for the word $w$, using the common microscopic cutoff |
+| `P3-lattice` | $L$ | Full finite-index sublattice of a specified oriented period lattice |
 
 ## edge
 
@@ -129,6 +130,12 @@ For a positive trace-class contraction $K$ take the density operator diagonal in
 **Junction cycle test** · $J_{p,\ell}$, $L_w$, $\sigma_A,\sigma_B,\sigma_C$, $W$
 
 At the ordered junction $p$ let $E_p$ map an auxiliary leg into the two adjacent ends of the previous and next arcs. For each cycle of length $\ell$ of $\sigma_{\rm prev}^{-1}\sigma_{\rm next}$ use $J_{p,\ell}=(E_p^{\otimes\ell})^*P_\ell E_p^{\otimes\ell}/\lambda_{p,\ell}$, with positive $\lambda$ and next-arc output $t$ reading input $t+1$ cyclically. The product over junctions and cycles of $\lambda_{p,\ell}/\lambda_{p,1}^{\ell}$ is $L_w$.
+
+## P3-periods
+
+**Marked sublattice word** · $L$, $n$, $\sigma_A,\sigma_B,\sigma_C$
+
+In the square case write $L=\langle d,b+ai\rangle\le\mathbb Z[i]$, $a,d>0$ integral and $b\in\mathbb Z$ in the period notation. With $n=4ad$ use labels $(u,k)\in(\mathbb Z[i]/L)\times\mathbb Z/4$ and arc images $(u,k),(u,k+1),(u+i^k,k+2)$ in order. Retain the period basis in the stated order for the twist $(b+ai)/d$.
 
 ## ER
 

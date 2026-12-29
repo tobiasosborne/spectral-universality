@@ -13,6 +13,7 @@ flowchart LR
   S1["S1 · Conditional inversion<br/>proposed"]
   P2-S["P2-S · Sparse skew inversion<br/>proposed"]
   P6-ARC["P6-ARC · Pure replica table<br/>proposed"]
+  P3-TRIPLE["P3-TRIPLE · Replica covers<br/>proposed"]
   T1["T1 · Thermal moments<br/>open"]
   R1 --> T1
   G1 --> T1
@@ -26,6 +27,8 @@ flowchart LR
   P2-S --> P2-C
   P6-SEP["P6-SEP · Separable replica state<br/>proposed"]
   P6-ARC --> P6-SEP
+  P3-TORUS["P3-TORUS · Torus words<br/>proposed"]
+  P3-TRIPLE --> P3-TORUS
   S2["S2 · Finite precision<br/>open"]
   T1 --> S2
   S1 --> S2
@@ -200,6 +203,14 @@ One explicitly chosen cyclic skew word per large allowed index, plus the four-co
 Positive type with diagonal normalization and disjoint multiplication. Vanishing binomial tails on any two one-arc cycle sequences are necessary and sufficient. Includes simultaneous finite-rank approximations.
 
 [P6-ARC](#p6-arc) · [replica](glossary.md#replica) · [P6-OK](glossary.md#p6-ok) · [P6-NER](glossary.md#p6-ner)
+
+## P3-TORUS
+
+**Proposed** · [Which uniform genus-one words occur with each marked sublattice?](proofs/phase-03/torus.md)
+
+All Euclidean triples, including the converse, marked periods, sublattice rotations, deck weights over both bases and unmarked source equivalence. No lattice limit.
+
+[P3-TRIPLE](#p3-triple) · [P3-periods](glossary.md#p3-periods) · [P3-relative](glossary.md#p3-relative) · [rectangle](glossary.md#rectangle)
 
 ## S2
 

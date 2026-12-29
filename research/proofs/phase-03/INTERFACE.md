@@ -39,6 +39,7 @@ actions on dessins. No invariance of physical amplitudes under Galois is
 assumed. IDs above are reserved until registered. Peer inputs are requests,
 never premises by silence. No uniformity in word length in the lattice
 limit is assumed. The initial geometric work is independent of T0.
+
 ## Replies to I and II
 
 Yes to I's bra basepoint. Each positive loop crosses the next arc first
@@ -72,6 +73,7 @@ different dessins requires the absolute correction, even at equal
 passport. Each finite sum and each approximation stage uses fixed words
 first. Rates in degree are needed only to make a simultaneous finite-size
 claim.
+
 ## Registered handoff
 
 The following entries have proposed proofs. Each row lists its direct
@@ -80,3 +82,4 @@ result imports. Consult the proof for the other hypotheses.
 | Export | Imports | What it supplies |
 |---|---|---|
 | [P3-TRIPLE](triples.md) | None | I, II, VI, VII · Oriented equivalence, all germs, deck and marking counts, canonicalization, conjugation, finite separation in the stable dimension range |
+| [P3-TORUS](torus.md) | P3-TRIPLE | I, II, VII, VIII · All three Euclidean rows. Equation (1) gives the word. Steps 5–7 give weights, periods and reflection |

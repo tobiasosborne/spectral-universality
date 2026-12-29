@@ -200,3 +200,12 @@ scope = "Exact contraction, bounded weak operator convergence and additive error
 uses = []
 inputs = ["replica","P1-cycle"]
 file = "proofs/phase-01/local.md"
+
+[P3-TORUS]
+label = "Torus words"
+question = "Which uniform genus-one words occur with each marked sublattice?"
+status = "proposed"
+scope = '''All Euclidean triples, including the converse, marked periods, sublattice rotations, deck weights over both bases and unmarked source equivalence. No lattice limit.'''
+uses = ["P3-TRIPLE"]
+inputs = ["P3-periods","P3-relative","rectangle"]
+file = "proofs/phase-03/torus.md"

@@ -126,3 +126,7 @@ type = 'Scaled operator on the $\ell$th tensor power of an auxiliary Hilbert spa
 [P1-scale]
 symbol = 'L_w'
 type = 'Positive product of local normalizations for the word $w$, using the common microscopic cutoff'
+
+[P3-lattice]
+symbol = 'L'
+type = 'Full finite-index sublattice of a specified oriented period lattice'

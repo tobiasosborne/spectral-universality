@@ -72,3 +72,8 @@ statement = '''For a positive trace-class contraction $K$ take the density opera
 term = "Junction cycle test"
 symbols = ["P1-end", "P1-scale", "permutations", "overlap"]
 statement = '''At the ordered junction $p$ let $E_p$ map an auxiliary leg into the two adjacent ends of the previous and next arcs. For each cycle of length $\ell$ of $\sigma_{\rm prev}^{-1}\sigma_{\rm next}$ use $J_{p,\ell}=(E_p^{\otimes\ell})^*P_\ell E_p^{\otimes\ell}/\lambda_{p,\ell}$, with positive $\lambda$ and next-arc output $t$ reading input $t+1$ cyclically. The product over junctions and cycles of $\lambda_{p,\ell}/\lambda_{p,1}^{\ell}$ is $L_w$.'''
+
+[P3-periods]
+term = "Marked sublattice word"
+symbols = ["P3-lattice", "copies", "permutations"]
+statement = '''In the square case write $L=\langle d,b+ai\rangle\le\mathbb Z[i]$, $a,d>0$ integral and $b\in\mathbb Z$ in the period notation. With $n=4ad$ use labels $(u,k)\in(\mathbb Z[i]/L)\times\mathbb Z/4$ and arc images $(u,k),(u,k+1),(u+i^k,k+2)$ in order. Retain the period basis in the stated order for the twist $(b+ai)/d$.'''
