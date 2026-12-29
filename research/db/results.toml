@@ -641,3 +641,12 @@ scope = "Positive two- and three-junction sphere contractions under a scalar fac
 uses = ["P3-TRIPLE"]
 inputs = ["replica","P1-exterior","P4-frame"]
 file = "proofs/phase-01/calibrate.md"
+
+[P3-COLLAR]
+label = "Common real seams"
+question = "Can every matched double use compatible replica seams?"
+status = "proposed"
+scope = '''Simultaneous smooth approximation of any finite library with fixed smaller standard collars, all parameter matchings, reflections and self-gluings. Common seam graph of any prescribed positive winding and cycles of length 1, 2, 4. Geometry only.'''
+uses = ["P3-TRIPLE","P3-TORUS","P3-NET"]
+inputs = ["P4-positive","P4-collared","P3-Runge","P3-RR"]
+file = "proofs/phase-03/collar.md"

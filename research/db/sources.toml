@@ -250,3 +250,9 @@ title = "Hayden, Jozsa, Petz and Winter, Structure of states which satisfy stron
 url = "https://arxiv.org/pdf/quant-ph/0304007#page=4"
 locator = "Theorem 6 and §VII"
 scope = "Finite-dimensional middle-system equality theorem, for comparison. An arbitrary infinite-dimensional middle factor needs a further argument."
+
+[P3-Runge]
+title = "Fornæss, Forstnerič and Wold, Holomorphic approximation"
+url = "https://users.fmf.uni-lj.si/forstneric/papers/2020Approximation.pdf#page=10"
+locator = "§2, Theorem 4, PDF p. 10, citing Royden (1967), Theorem 10 for compact surfaces"
+scope = '''Approximate a function holomorphic near a compact set of a Riemann surface uniformly there by meromorphic functions on the surface, allowing poles off the set. Used on a finite union of annuli in a compact double.'''

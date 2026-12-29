@@ -129,6 +129,10 @@ flowchart LR
   P2-O["P2-O · Orientation and phase<br/>proposed"]
   P2-S --> P2-O
   P2-F --> P2-O
+  P3-COLLAR["P3-COLLAR · Common real seams<br/>proposed"]
+  P3-TRIPLE --> P3-COLLAR
+  P3-TORUS --> P3-COLLAR
+  P3-NET --> P3-COLLAR
   P1-SEW["P1-SEW · Microscopic sewing<br/>proposed"]
   P1-LOCAL --> P1-SEW
   P1-RADIAL --> P1-SEW
@@ -693,6 +697,14 @@ Two torus words per height and a finite list of separated total levels with encl
 Exact sparse-sample invariants are global reflection, folded counts at zero momentum shift, and reflected convolution respectively. Compact-boson products show strict loss even with all rectangular data.
 
 [P2-S](#p2-s) · [P2-F](#p2-f) · [P2-trace](glossary.md#p2-trace) · [P2-sample](glossary.md#p2-sample) · [P2-Nar](glossary.md#p2-nar) · [replica](glossary.md#replica)
+
+## P3-COLLAR
+
+**Proposed** · [Can every matched double use compatible replica seams?](proofs/phase-03/collar.md)
+
+Simultaneous smooth approximation of any finite library with fixed smaller standard collars, all parameter matchings, reflections and self-gluings. Common seam graph of any prescribed positive winding and cycles of length 1, 2, 4. Geometry only.
+
+[P3-TRIPLE](#p3-triple) · [P3-TORUS](#p3-torus) · [P3-NET](#p3-net) · [P4-positive](glossary.md#p4-positive) · [P4-collared](glossary.md#p4-collared) · [P3-Runge](glossary.md#p3-runge) · [P3-RR](glossary.md#p3-rr)
 
 ## P1-SEW
 
