@@ -1,0 +1,50 @@
+# Phase VII · Transfer of marked physical probes
+
+**Mandate.** Give composition laws for scaling and crossover, change of
+boundary, replica sewing and fusion on normalized analytic data. Look for
+predictions at a new probe, including a coefficient beyond leading order.
+Test [X1](../../dag.md#x1) independently of a free-state assumption and
+compare with nonlinear waves. The [dated note, pp. 8–9](../../2026-12-29/universality.pdf#page=8)
+poses these questions. The [register](../../dag.md) records the standing of
+arguments. This handoff supplies no premise by itself.
+
+## Inputs requested and conventions
+
+* **I and III** · Retain the **projection to the base**, ordered oriented
+  junctions, intermediate projections for towers, local coordinates,
+  sheet and boundary labels, metric factors and multiplicities of lifts.
+  Use [replica](../../glossary.md#replica) and the
+  [III convention](../phase-03/INTERFACE.md). A lift needs a separate
+  microscopic sewing law. Use additive errors near zeros.
+* **IV** · Specify the spaces on oriented circles, polarized insertions,
+  pairing for the two orientations, operator norms after collars, identity
+  and fusion intertwiners including multiplicity indices. Identify which
+  operations the measurement protocol can actually perform.
+* **V** · In [charge](../../glossary.md#charge), the weight in the Airy
+  integral is $1_{r\ge0}e^{-4\kappa^2 r}$ with $\kappa>0$. Use every fixed
+  real cut $s$, $|\zeta|\le1$ for the physical counting limit, entire
+  continuation only of the proposed limiting determinants. Higher probes
+  need separate input. For connections retain sectors, local frames,
+  continuation paths, scalar normalization and any invisible factors.
+* **VI** · Specify which positive realizations preserve the twist,
+  charge, boundary vectors and scale, and which local maps implement
+  changes of realization. Unmarked scalar equality is insufficient.
+* **VIII** · Specify a common norm budget, distance from poles and
+  denominators, and whether an absolute remainder can resolve a given
+  exponential scale.
+
+## Intended exports
+
+| ID | Input | Output sought |
+|---|---|---|
+| P7-X | Number conservation and a one-copy counting limit | Necessary and sufficient extra data for the full charged lift, plus a parity test |
+| P7-EDGE | Off-diagonal information on the right tail | A quantitative criterion for the XXZ limit or a discrepancy |
+| P7-CALC | Marked realizations, analytic continuations and allowed contractions | A functor, its equivalences, domain of composition and descent obstructions |
+| P7-CONF | Rescaled auxiliary systems with matching across sectors | Controlled confluence, normalization and a test of the claimed renormalization rule |
+| P7-WAVE | A wave scaling map and marked monodromy | Predictions at a second realization with error and domain of validity |
+
+IDs are reservations until registered. Work fixes the probe before removing
+the regulator unless a simultaneous limit is stated. The split between
+observable and analytic data, and any independently needed input for a new
+realization, must remain visible. In particular a determinantal counting
+law does not supply a quasifree state. No independent review is claimed.
