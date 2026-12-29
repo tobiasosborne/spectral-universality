@@ -939,3 +939,9 @@ Uniformization, annulus modulus, quasiconformal distortion and the collar models
 [LMFDB, Belyi map orbit 6T16-6_6_3.1.1.1-a](https://www.lmfdb.org/Belyi/6T16/6/6/3.1.1.1/a/) · Curve, planar model, and Map, scalar multiple of the second coordinate
 
 Source of the degree-six example. With the square of the displayed cubic generator, normalization of the planar quadratic gives the cubic used in P2-I. The ramification and lack of mirror symmetry are checked independently of the listed embeddings.
+
+## P5-AIMATCH
+
+[NIST DLMF, Airy connection and asymptotic formulas](https://dlmf.nist.gov/9.7#ii) · §9.7(ii), (9.7.5)–(9.7.6), coefficients (9.7.2), and §9.2(v) (9.2.12)
+
+Airy and derivative sector expansions away from the negative axis, and the linear identity for the three rotated solutions. Used in the local endpoint matrix.

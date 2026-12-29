@@ -515,6 +515,8 @@ flowchart LR
   P7-KDV --> P7-FLOW
   P5-AENT --> P7-FLOW
   P5-AIRY --> P7-FLOW
+  P5-MATCH["P5-MATCH · Airy endpoint correction<br/>proposed"]
+  P5-GFUN --> P5-MATCH
   P8-SEWLOW["P8-SEWLOW · Sharp seam costs<br/>proposed"]
   P8-SEW --> P8-SEWLOW
   P8-LOW --> P8-SEWLOW
@@ -1940,6 +1942,14 @@ Physical pure wall. With $s=d^2$ and $1\ll d\le\ell^{1/48}$, the leading term is
 The continuum scale equation is KdV in similarity coordinates. At any calibrated nonzero coupling the wave poles recover the profile via P5-AIRY. A second construction fixes the endpoint hierarchy by exponential one-body boundary data.
 
 [P7-X1](#p7-x1) · [P7-KDV](#p7-kdv) · [P5-AENT](#p5-aent) · [P5-AIRY](#p5-airy) · [P7-wave](glossary.md#p7-wave) · [P7-front](glossary.md#p7-front) · [P5-weight](glossary.md#p5-weight) · [BE](glossary.md#be)
+
+## P5-MATCH
+
+**Proposed** · [Which matrix coefficient survives the two endpoint matchings in a higher gap?](proofs/phase-05/gap-matching.md)
+
+Explicit Airy matrices, contour orientation, small-norm estimates and the first diagonal residue with a uniform quadratic remainder, also through loss of highest degree. Includes a boundary estimate at the centre for the signed determinants.
+
+[P5-GFUN](#p5-gfun) · [P5-gap](glossary.md#p5-gap) · [P5-AIMATCH](glossary.md#p5-aimatch)
 
 ## P8-SEWLOW
 

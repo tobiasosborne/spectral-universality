@@ -1631,3 +1631,12 @@ scope = '''Among all ordered finite words the first possible nonreal contraction
 uses = ["P3-TRIPLE", "P3-BOSON"]
 inputs = ["replica", "P4-frame", "P3-RR", "P2-LMF", "P2-Nar"]
 file = "proofs/phase-02/first-orientation.md"
+
+[P5-MATCH]
+label = "Airy endpoint correction"
+question = "Which matrix coefficient survives the two endpoint matchings in a higher gap?"
+status = "proposed"
+scope = "Explicit Airy matrices, contour orientation, small-norm estimates and the first diagonal residue with a uniform quadratic remainder, also through loss of highest degree. Includes a boundary estimate at the centre for the signed determinants."
+uses = ["P5-GFUN"]
+inputs = ["P5-gap", "P5-AIMATCH"]
+file = "proofs/phase-05/gap-matching.md"
