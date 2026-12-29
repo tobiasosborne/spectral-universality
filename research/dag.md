@@ -178,6 +178,13 @@ flowchart LR
   P4-CLOSED --> P4-CIRCLE
   P4-RP --> P4-CIRCLE
   P4-SEW --> P4-CIRCLE
+  P1-RP["P1-RP · Spin reflection positivity<br/>proposed"]
+  P1-CAL --> P1-RP
+  P3-TRIPLE --> P1-RP
+  P3-NET --> P1-RP
+  P3-COLLAR --> P1-RP
+  P4-CLOSED --> P1-RP
+  P4-RP --> P1-RP
   P7-PAIR["P7-PAIR · XXZ pair correction<br/>proposed"]
   P7-EDGE --> P7-PAIR
   P7-TRUNC --> P7-PAIR
@@ -824,6 +831,14 @@ Exact integer multiplicities, rational root-group means and sharp fixed-gap mome
 Standard Euclidean collars in the smooth scalar Weyl class. Recover the antiunitary pairing, rotations and a unit cap eigenvector of energy $-c/12$ without assuming a simple vacuum.
 
 [P4-CLOSED](#p4-closed) · [P4-RP](#p4-rp) · [P4-SEW](#p4-sew) · [P4-frame](glossary.md#p4-frame) · [P4-radial](glossary.md#p4-radial) · [P4-representation](glossary.md#p4-representation)
+
+## P1-RP
+
+**Proposed** · [Does calibrated spin convergence give positivity for every matched collared diagram?](proofs/phase-01/positivity.md)
+
+Positive common cycle factors and the local smooth Weyl conversion, finite compatible closed limits and smooth Cauchy tests at lengths 1, 2, 4. Simultaneous seam approximation gives all neutral reflection tests without assuming continuum Hilbert sewing.
+
+[P1-CAL](#p1-cal) · [P3-TRIPLE](#p3-triple) · [P3-NET](#p3-net) · [P3-COLLAR](#p3-collar) · [P4-CLOSED](#p4-closed) · [P4-RP](#p4-rp) · [replica](glossary.md#replica) · [P1-exterior](glossary.md#p1-exterior) · [P4-frame](glossary.md#p4-frame) · [P4-positive](glossary.md#p4-positive) · [P4-collared](glossary.md#p4-collared)
 
 ## P7-PAIR
 

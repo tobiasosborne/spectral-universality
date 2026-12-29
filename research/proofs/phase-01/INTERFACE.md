@@ -100,7 +100,10 @@ normalization is needed to restore another convention.
 Closed Hilbert sewing in P1-SEW applies to the specified pieces.
 It does not derive [P4-RP](../phase-04/positivity.md) for all
 arbitrarily matched fillings from the permutation Gram test alone.
-A separate route using simultaneous conformal approximations with
-common seams is under construction in P1-RP with Phase III.
+**[P1-RP](positivity.md)** derives all neutral collared Gram tests
+using P3-COLLAR and positive cycle calibration on lengths 1, 2, 4.
+It needs finite compatible limits and smooth continuity as in
+P4-CLOSED. Its proof assumes no continuum Hilbert structure and
+imports P1-CAL, P3-TRIPLE, P3-NET, P3-COLLAR, P4-CLOSED and P4-RP.
 [P4-SEW](../phase-04/sewing.md) owns the downstream implication.
 No local observable, defect or extra boundary space is inferred.

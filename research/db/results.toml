@@ -731,3 +731,12 @@ scope = "Any finite list of finite-energy states in disjoint chart germs on a co
 uses = ["P4-CIRCLE", "P4-SEW"]
 inputs = ["P4-frame", "P4-radial", "P4-insertion"]
 file = "proofs/phase-04/fields.md"
+
+[P1-RP]
+label = "Spin reflection positivity"
+question = "Does calibrated spin convergence give positivity for every matched collared diagram?"
+status = "proposed"
+scope = "Positive common cycle factors and the local smooth Weyl conversion, finite compatible closed limits and smooth Cauchy tests at lengths 1, 2, 4. Simultaneous seam approximation gives all neutral reflection tests without assuming continuum Hilbert sewing."
+uses = ["P1-CAL","P3-TRIPLE","P3-NET","P3-COLLAR","P4-CLOSED","P4-RP"]
+inputs = ["replica","P1-exterior","P4-frame","P4-positive","P4-collared"]
+file = "proofs/phase-01/positivity.md"
