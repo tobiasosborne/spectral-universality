@@ -249,6 +249,10 @@ flowchart LR
   P6-PATH --> P6-FIBER
   P6-SPIN --> P6-FIBER
   P6-GAP --> P6-FIBER
+  P2-G["P2-G · Unknown twist factors<br/>proposed"]
+  P2-S --> P2-G
+  P2-O --> P2-G
+  P2-R --> P2-G
   P1-RP["P1-RP · Spin reflection positivity<br/>proposed"]
   P1-CAL --> P1-RP
   P3-TRIPLE --> P1-RP
@@ -1298,6 +1302,14 @@ Exact graph over all pole sites of the solution. A fourth-power sum gives the ac
 Every unitary fusion category. A pair limit with coherent spectator transport constructs a unitary fiber functor. In particular a category without one forces loss of the unscaled gap for unique neutral closed-path ground lines at a fixed interaction.
 
 [P6-CUT](#p6-cut) · [P6-PATH](#p6-path) · [P6-SPIN](#p6-spin) · [P6-GAP](#p6-gap) · [P6-paths](glossary.md#p6-paths) · [P6-functor](glossary.md#p6-functor) · [P6-EJ](glossary.md#p6-ej)
+
+## P2-G
+
+**Proposed** · [Does a common but unknown complex twist multiplier destroy the spectral inverse?](proofs/phase-02/multipliers.md)
+
+One sparse path works for analytic nonzero multipliers. Two heights at the same twist work for arbitrary shared factors. A smooth phase flat at zero can hide the orientation of a compact-boson spectrum.
+
+[P2-S](#p2-s) · [P2-O](#p2-o) · [P2-R](#p2-r) · [P2-trace](glossary.md#p2-trace) · [P3-periods](glossary.md#p3-periods)
 
 ## P1-RP
 

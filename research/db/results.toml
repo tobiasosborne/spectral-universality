@@ -1280,3 +1280,12 @@ scope = '''Under the displayed bosonic formula, products of distinct multisets u
 uses = ["P3-BOSON"]
 inputs = ["P3-RR","P3-Torelli","P2-Nar"]
 file = "proofs/phase-03/products.md"
+
+[P2-G]
+label = "Unknown twist factors"
+question = "Does a common but unknown complex twist multiplier destroy the spectral inverse?"
+status = "proposed"
+scope = '''One sparse path works for analytic nonzero multipliers. Two heights at the same twist work for arbitrary shared factors. A smooth phase flat at zero can hide the orientation of a compact-boson spectrum.'''
+uses = ["P2-S", "P2-O", "P2-R"]
+inputs = ["P2-trace", "P3-periods"]
+file = "proofs/phase-02/multipliers.md"
