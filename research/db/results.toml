@@ -1550,3 +1550,12 @@ scope = "One local substitution plus bounded, tight, locally Cauchy tensors on d
 uses = ["P1-REFINE","P3-TRIPLE"]
 inputs = ["replica","P1-cycle","P4-frame","P3-relative"]
 file = "proofs/phase-01/planar.md"
+
+[P3-THICK]
+label = "Intrinsic degree"
+question = "Can one bound copies from genus, injectivity radius, mark separation and tolerance?"
+status = "proposed"
+scope = '''All compact oriented genera. Explicit uniform bounds with linear genus growth and inverse squares of the short scale and tanh of the distance tolerance, a common bounded-length passport in higher genus, and all geodesic length ratios controlled.'''
+uses = ["P3-PEAK","P3-NET","P3-TORUS"]
+inputs = ["P4-frame","P4-UNIF","P3-distance"]
+file = "proofs/phase-03/intrinsic.md"

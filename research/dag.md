@@ -32,6 +32,7 @@ flowchart LR
   P6-PATH["P6-PATH · Fusion path cut<br/>proposed"]
   P4-ANNULUS["P4-ANNULUS · Spherical sewing anomaly<br/>proposed"]
   P4-PROJECTION["P4-PROJECTION · Subnet projection<br/>proposed"]
+  P3-PEAK["P3-PEAK · Uniform pencils<br/>proposed"]
   P2-R["P2-R · Sparse positive moments<br/>proposed"]
   R1 --> P2-R
   P8-RAW["P8-RAW · Shot and size costs<br/>proposed"]
@@ -210,6 +211,10 @@ flowchart LR
   P3-TRIPLE --> P1-REFINE
   P3-TORUS --> P1-REFINE
   P3-NET --> P1-REFINE
+  P3-THICK["P3-THICK · Intrinsic degree<br/>proposed"]
+  P3-PEAK --> P3-THICK
+  P3-NET --> P3-THICK
+  P3-TORUS --> P3-THICK
   P2-H["P2-H · Unique qubit parents<br/>proposed"]
   P2-K --> P2-H
   P2-P["P2-P · Compatible heat spectra<br/>proposed"]
@@ -1367,6 +1372,14 @@ A planar patch replacement gives a sphere of the forced degree n+g for every com
 Positive cycle scales with a numerical Weyl convention. A nine-face open tensor, its norm and local mixed end comparisons suffice for every fixed iterate of odd square subdivision. No continuum Hilbert theory assumed.
 
 [P1-LOCAL](#p1-local) · [P3-TRIPLE](#p3-triple) · [P3-TORUS](#p3-torus) · [P3-NET](#p3-net) · [replica](glossary.md#replica) · [P1-cycle](glossary.md#p1-cycle) · [P4-frame](glossary.md#p4-frame) · [P3-relative](glossary.md#p3-relative)
+
+## P3-THICK
+
+**Proposed** · [Can one bound copies from genus, injectivity radius, mark separation and tolerance?](proofs/phase-03/intrinsic.md)
+
+All compact oriented genera. Explicit uniform bounds with linear genus growth and inverse squares of the short scale and tanh of the distance tolerance, a common bounded-length passport in higher genus, and all geodesic length ratios controlled.
+
+[P3-PEAK](#p3-peak) · [P3-NET](#p3-net) · [P3-TORUS](#p3-torus) · [P4-frame](glossary.md#p4-frame) · [P4-UNIF](glossary.md#p4-unif) · [P3-distance](glossary.md#p3-distance)
 
 ## P2-H
 
