@@ -1928,3 +1928,12 @@ scope = "Sublogarithmically many payload qubits and subpolynomial inverse accura
 uses = ["P1-CLOCK"]
 inputs = ["replica","P1-exterior"]
 file = "proofs/phase-01/program.md"
+
+[P4-NECK]
+label = "Near-tangent cylinders"
+question = "Can the doubles of two near-tangent sewing families be controlled with sublinear inverse-gap cost?"
+status = "proposed"
+scope = "Two round holes in a round disc, or one round hole between flat cylinder ends. Explicit standard necks, compact cut remainders and an O(inverse square root of the gap) Weyl bound."
+uses = []
+inputs = ["P4-frame"]
+file = "proofs/phase-04/necks.md"

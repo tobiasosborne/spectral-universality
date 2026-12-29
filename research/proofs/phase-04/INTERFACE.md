@@ -299,3 +299,9 @@ on common subsequences. Keep L94's supplied-net hypotheses separate
 from PR1's fixed-interaction joint tests. The direct application also
 requires the enlarged vacuum, the unit projection, the D4 product
 identification and the restricted class of seams in PR9.
+
+[P4-NECK](necks.md) supplies a purely geometric bound for the
+specific two near-tangent families used in the operator estimates.
+By doubling and an explicit logarithmic chart, cylinder lengths
+and conversion exponents cost at most $C/\sqrt\epsilon$. No scalar
+estimate near arbitrary degenerations is assumed.

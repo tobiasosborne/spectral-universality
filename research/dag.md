@@ -1043,6 +1043,14 @@ A fixed finite alphabet of one-site and nearest-neighbour projectors, with size-
 
 [P1-AGIK](glossary.md#p1-agik) · [P1-CLN](glossary.md#p1-cln)
 
+## P4-NECK
+
+**Proposed** · [Can the doubles of two near-tangent sewing families be controlled with sublinear inverse-gap cost?](proofs/phase-04/necks.md)
+
+Two round holes in a round disc, or one round hole between flat cylinder ends. Explicit standard necks, compact cut remainders and an O(inverse square root of the gap) Weyl bound.
+
+[P4-frame](glossary.md#p4-frame)
+
 ## P2-R
 
 **Proposed** · [What do arbitrary unbounded subsets of the rectangular orders determine?](proofs/phase-02/rectangles.md)
