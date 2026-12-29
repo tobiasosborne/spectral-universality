@@ -515,3 +515,12 @@ scope = "One known nonzero coupling determines any complex spectral measure with
 uses = ["P5-AENT", "P5-GL", "P5-TILT", "P5-POS", "P5-SPARSE"]
 inputs = ["P5-weight", "KR", "charge"]
 file = "proofs/phase-05/airy-inverse.md"
+
+[P1-SEW]
+label = "Microscopic sewing"
+question = "Do single-copy and one-end microscopic tests imply the twist amplitudes on arbitrary covers?"
+status = "proposed"
+scope = "Conditional T0 for every fixed oriented word including mixed branching. Ordinary interval and circle sewing, quantitative vector and cycle comparisons, regular holes and normalized errors (1). No specified Hamiltonian is assumed to pass."
+uses = ["P1-LOCAL","P1-RADIAL","P1-FRAME","P1-HOLES","P3-TRIPLE"]
+inputs = ["replica","P3-relative","P1-cycle","P1-exterior","P4-frame","P1-BR2"]
+file = "proofs/phase-01/sewing.md"

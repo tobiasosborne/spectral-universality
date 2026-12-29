@@ -100,6 +100,12 @@ flowchart LR
   P6-EXT["P6-EXT · Partial realization<br/>proposed"]
   P6-NET --> P6-EXT
   P6-CONE --> P6-EXT
+  P1-SEW["P1-SEW · Microscopic sewing<br/>proposed"]
+  P1-LOCAL --> P1-SEW
+  P1-RADIAL --> P1-SEW
+  P1-FRAME --> P1-SEW
+  P1-HOLES --> P1-SEW
+  P3-TRIPLE --> P1-SEW
   P7-EDGE["P7-EDGE · XXZ charged moments<br/>proposed"]
   P7-X --> P7-EDGE
   P7-REM --> P7-EDGE
@@ -560,6 +566,14 @@ Conditional on McNamara–Wang v1, calibrated values and the full reflection tes
 Countable polynomial and positive-collar observations at a fixed signed spectrum. A finite polynomial hierarchy is exact with grade preparation bounds. Without bounds use an infinite branch, with no claimed decision rate.
 
 [P6-NET](#p6-net) · [P6-CONE](#p6-cone) · [P6-cylinder](glossary.md#p6-cylinder) · [P2-trace](glossary.md#p2-trace)
+
+## P1-SEW
+
+**Proposed** · [Do single-copy and one-end microscopic tests imply the twist amplitudes on arbitrary covers?](proofs/phase-01/sewing.md)
+
+Conditional T0 for every fixed oriented word including mixed branching. Ordinary interval and circle sewing, quantitative vector and cycle comparisons, regular holes and normalized errors (1). No specified Hamiltonian is assumed to pass.
+
+[P1-LOCAL](#p1-local) · [P1-RADIAL](#p1-radial) · [P1-FRAME](#p1-frame) · [P1-HOLES](#p1-holes) · [P3-TRIPLE](#p3-triple) · [replica](glossary.md#replica) · [P3-relative](glossary.md#p3-relative) · [P1-cycle](glossary.md#p1-cycle) · [P1-exterior](glossary.md#p1-exterior) · [P4-frame](glossary.md#p4-frame) · [P1-BR2](glossary.md#p1-br2)
 
 ## P7-EDGE
 

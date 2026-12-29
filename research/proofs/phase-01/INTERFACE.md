@@ -72,3 +72,11 @@ a finite list will use a common lower bound for the four-sheet denominator.
   states, including additional regular holes and zero amplitudes,
   under P1-FRAME. It separates a power per cycle from an additive
   normalized error and keeps the exterior norm visible.
+
+- **[P1-SEW](sewing.md)** gives the conditional T0 criterion, equation
+  (1), from P1-LOCAL, P1-FRAME, P1-HOLES and P3-TRIPLE. P1-RADIAL
+  supplies an optional route to local tests and explicit powers.
+  The data required are a one-copy cut tensor and one mixed cyclic
+  operator per junction and length. An ordinary continuum boundary
+  and interval sewing are extra assumptions. No verification for a
+  fixed microscopic interaction is claimed.
