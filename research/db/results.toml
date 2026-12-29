@@ -1055,3 +1055,12 @@ scope = "Three-point chord law, sharp collision exponent at overlapping supports
 uses = ["P1-FRAME","P1-SEW","P3-TRIPLE","R1"]
 inputs = ["replica","operator","P1-exterior","P4-frame","JI"]
 file = "proofs/phase-01/collisions.md"
+
+[P3-FREE]
+label = "Free transfer algebra"
+question = "Do the connected transfers stay free after forgetting all projections?"
+status = "proposed"
+scope = '''At each genus at least two and finite degree bound, an open dense set of bases including replica bases separates all ordered transfer words as functionals on continuous oriented conformal scalars. No physical span assumption.'''
+uses = ["P3-TRANSFER","P3-FLAG","P3-NET"]
+inputs = ["P3-sums","P3-RR","P4-UNIF"]
+file = "proofs/phase-03/free.md"

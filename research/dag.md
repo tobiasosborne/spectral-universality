@@ -269,6 +269,10 @@ flowchart LR
   P4-CIRCLE --> P6-COLLAR
   P6-NET --> P6-COLLAR
   P6-CONE --> P6-COLLAR
+  P3-FREE["P3-FREE · Free transfer algebra<br/>proposed"]
+  P3-TRANSFER --> P3-FREE
+  P3-FLAG --> P3-FREE
+  P3-NET --> P3-FREE
   P1-THERM["P1-THERM · Thermal sewing<br/>proposed"]
   P1-SEW --> P1-THERM
   P1-LIFT --> P1-THERM
@@ -1197,6 +1201,14 @@ Any finite list of finite-energy states in disjoint chart germs on a compact sur
 Conditional on the sewing and signed-circle implications for a common enlarged table. Closed tests for bounded collar removal, local preparation and causal exchange in a disk. Marked positivity by itself is insufficient.
 
 [P4-SEW](#p4-sew) · [P4-CIRCLE](#p4-circle) · [P6-NET](#p6-net) · [P6-CONE](#p6-cone) · [P4-collared](glossary.md#p4-collared) · [P6-cylinder](glossary.md#p6-cylinder) · [P2-trace](glossary.md#p2-trace)
+
+## P3-FREE
+
+**Proposed** · [Do the connected transfers stay free after forgetting all projections?](proofs/phase-03/free.md)
+
+At each genus at least two and finite degree bound, an open dense set of bases including replica bases separates all ordered transfer words as functionals on continuous oriented conformal scalars. No physical span assumption.
+
+[P3-TRANSFER](#p3-transfer) · [P3-FLAG](#p3-flag) · [P3-NET](#p3-net) · [P3-sums](glossary.md#p3-sums) · [P3-RR](glossary.md#p3-rr) · [P4-UNIF](glossary.md#p4-unif)
 
 ## P1-THERM
 
