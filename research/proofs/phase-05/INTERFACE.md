@@ -28,8 +28,7 @@ implications with explicit inputs are available as proof steps.
 | IV and VI | Which polarized insertions, positive kernels, local frames and sewing operations are supplied, including accessible branch paths | P5-BLOCK recovers minimal transport from positive analytic data with a specified marking. P5-FUCH targets rank-two Schlesinger data from scalar tau derivatives |
 | VIII | Error model for zero sets, traces and derivative data, prior bounds and cutoff | Explicit conditioning of the Airy inverse, losses from analytic continuation and hidden scalar factors |
 
-P5-PII will study nonlinear recovery and
-its residual sign gauge. P5-FIN will test generation by finite analytic
+P5-FIN will test generation by finite analytic
 families against continuous scattering inputs. IDs here reserve work
 until registered. A generating rule must be fixed independently of the
 unknown observable. Neither unrestricted encodings by real numbers nor
@@ -56,3 +55,23 @@ The following conditional arguments are proposed.
   higher charged observable is inferred. VI may use the all-cut
   criterion $0\le w\le1$ a.e. for the density. VIII's finite queries
   require a separate estimate beyond the whole-line transform bound.
+
+* [P5-POLAR](polar.md) controls interpolation and truncation.
+  [P5-PII](painleve-i-ii.md) gives the I and II inverses,
+  [P5-PIV](painleve-iv.md) classifies IV including an invisible
+  Riccati pair, [P5-LOC](local-tests.md) gives intrinsic range tests
+  and [P5-SHARE](pole-overlap.md) controls missing sites.
+* [P5-SECTOR](sectors.md) and [P5-LEVELT](levelt.md) fix the spectral
+  frame and local resonance flags. [P5-FN](flaschka-newell.md) uses
+  these to give the two directions for II at every parameter. Its
+  Riccati example loses a whole family if the line is discarded.
+  [P5-QUART](quartic.md) identifies the radial quartic fibre including
+  that line, with constant $p^2/3-60\sum_{b\ne p}(p-b)^{-4}$.
+* For VII's nonlinear waves [P5-CUBIC](cubic.md) uses
+  $y''=6y^2+z$. Its spectral potential at a pole $p$ is
+  $4\lambda^3+2p\lambda-140\sum_{b\ne p}(p-b)^{-6}$. In Masoero's
+  convention $a=-p$. The coordinate calibration and interpretation
+  of a measured spike are separate inputs. VIII can use (3)–(4)
+  of P5-POLAR with the displayed density and separation hypotheses.
+  The sign of the counting coupling in [P7-FLOW](../phase-07/crossover.md)
+  is opposite to ours by definition, giving the same determinant.
