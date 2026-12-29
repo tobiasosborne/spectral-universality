@@ -78,6 +78,9 @@ flowchart LR
   P2-V --> P2-N
   P3-TNET["P3-TNET · Torus degree<br/>proposed"]
   P3-TORUS --> P3-TNET
+  P3-NET["P3-NET · Marked approximation<br/>proposed"]
+  P3-TRIPLE --> P3-NET
+  P3-TORUS --> P3-NET
   P3-HECKE["P3-HECKE · Torus transfer<br/>proposed"]
   P3-TORUS --> P3-HECKE
   P3-LIFT --> P3-HECKE
@@ -486,6 +489,14 @@ Finite sufficient certificate with rank and assignment tests. A unitary Virasoro
 Explicit rounding and matching worst order of the minimum index in every height band from Y to 2Y with Y at least one, in marked or unmarked conformal distance. Lower bound restricted to the square family.
 
 [P3-TORUS](#p3-torus) · [P3-periods](glossary.md#p3-periods) · [P3-distance](glossary.md#p3-distance)
+
+## P3-NET
+
+**Proposed** · [How many replicas approximate an arbitrary marked compact curve?](proofs/phase-03/net.md)
+
+Every genus, ordered points and germs. A simple degree g+1 pencil with radius certificate gives inverse-square accuracy cost, smooth metric control and a single passport with cycle lengths 1, 2 and 4 for each common mesh.
+
+[P3-TRIPLE](#p3-triple) · [P3-TORUS](#p3-torus) · [P3-distance](glossary.md#p3-distance) · [P3-RR](glossary.md#p3-rr) · [P3-LAT](glossary.md#p3-lat) · [SV](glossary.md#sv) · [BR](glossary.md#br)
 
 ## P3-HECKE
 

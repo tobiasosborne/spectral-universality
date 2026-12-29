@@ -453,3 +453,15 @@ Level-two Gram matrix and chiral Fock grade counts. The explicit unitary example
 [Collins and Śniady, Integration with respect to the Haar measure on unitary, orthogonal and symplectic group](https://arxiv.org/pdf/math-ph/0402073#page=3) · §§2.1–2.2, Theorem 2.1 and Proposition 2.2
 
 The commutant of the unitary tensor power is the span of place permutations, in all positive dimensions. Linear independence in small dimensions is not required.
+
+## P3-RR
+
+[Complex Analysis on Riemann Surfaces, Harvard Math 213b](https://math.berkeley.edu/~ianagol/complexriemann.pdf#page=43) · Corollaries 8.9–8.10, Theorem 9.2, §12 and Theorems 12.2, 12.4
+
+Geometric Riemann–Roch and the smooth Abel map to the degree-zero Picard torus of a compact Riemann surface. Used for the auxiliary pencil, with no numerical conditioning assertion.
+
+## P3-LAT
+
+[Milnor, On Lattès maps](https://arxiv.org/pdf/math/0402147#page=11) · §§3–4, Corollary 4.5, Figures 2–4
+
+Cyclic flat torus quotients and their cone orders. The division grid, local deformation bounds and replica passports are proved separately.

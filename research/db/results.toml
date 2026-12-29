@@ -497,3 +497,12 @@ scope = '''From Krajnik (4.40), spin tail convergence after carrier rotation and
 uses = ["P7-X", "P7-REM", "P7-TRUNC", "P7-SAD"]
 inputs = ["P7-wall", "P7-front", "P7-product", "P7-KRS", "charge"]
 file = "proofs/phase-07/edge.md"
+
+[P3-NET]
+label = "Marked approximation"
+question = "How many replicas approximate an arbitrary marked compact curve?"
+status = "proposed"
+scope = '''Every genus, ordered points and germs. A simple degree g+1 pencil with radius certificate gives inverse-square accuracy cost, smooth metric control and a single passport with cycle lengths 1, 2 and 4 for each common mesh.'''
+uses = ["P3-TRIPLE","P3-TORUS"]
+inputs = ["P3-distance","P3-RR","P3-LAT","SV","BR"]
+file = "proofs/phase-03/net.md"
