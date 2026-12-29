@@ -209,6 +209,8 @@ flowchart LR
   P6-PATH --> P6-CUT
   P6-FIVE --> P6-CUT
   P6-GAP --> P6-CUT
+  P5-FUCH["P5-FUCH · Scalar Fuchsian inverse<br/>proposed"]
+  P5-SCH --> P5-FUCH
   P6-INDEX["P6-INDEX · Sector ceiling<br/>proposed"]
   P6-CHIRAL --> P6-INDEX
   P6-SCALAR --> P6-INDEX
@@ -1604,6 +1606,14 @@ Necessary and sufficient finite jet tests at every site of an infinite separated
 Neutral regular paths of any fixed unitary fusion category. A norm pair limit or the five-block conditions yield natural unitary spectator actions and their joint-support identity (25), also for countable Schmidt rank.
 
 [P6-PATH](#p6-path) · [P6-FIVE](#p6-five) · [P6-GAP](#p6-gap) · [P6-paths](glossary.md#p6-paths)
+
+## P5-FUCH
+
+**Proposed** · [Which scalar equations are equivalent to traceless rank-two Schlesinger germs?](proofs/phase-05/rank-two.md)
+
+A fourth-order system with algebraic tests at one point, constructive recovery from mixed jets given exponents, exact triangular loss on reducible tuples and algebraic fibres for unknown diagonal traces.
+
+[P5-SCH](#p5-sch) · [P5-schlesinger](glossary.md#p5-schlesinger) · [P5-regularData](glossary.md#p5-regulardata) · [P5-KS](glossary.md#p5-ks)
 
 ## P6-INDEX
 

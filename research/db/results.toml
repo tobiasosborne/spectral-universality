@@ -1946,3 +1946,12 @@ scope = "Completely rational chiral base with its sectors, complete multiplicity
 uses = ["P6-MARK"]
 inputs = ["P6-chiraldata", "P6-DHR", "P6-BKLR", "P6-QSYS", "P6-BKL", "P6-GUI", "P6-LONGO"]
 file = "proofs/phase-06/qtest.md"
+
+[P5-FUCH]
+label = "Scalar Fuchsian inverse"
+question = "Which scalar equations are equivalent to traceless rank-two Schlesinger germs?"
+status = "proposed"
+scope = "A fourth-order system with algebraic tests at one point, constructive recovery from mixed jets given exponents, exact triangular loss on reducible tuples and algebraic fibres for unknown diagonal traces."
+uses = ["P5-SCH"]
+inputs = ["P5-schlesinger", "P5-regularData", "P5-KS"]
+file = "proofs/phase-05/rank-two.md"
