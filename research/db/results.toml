@@ -506,3 +506,12 @@ scope = '''Every genus, ordered points and germs. A simple degree g+1 pencil wit
 uses = ["P3-TRIPLE","P3-TORUS"]
 inputs = ["P3-distance","P3-RR","P3-LAT","SV","BR"]
 file = "proofs/phase-03/net.md"
+
+[P5-AIRY]
+label = "One-coupling inverse"
+question = "Does one coupling’s cut divisor determine the entire weighted Airy problem?"
+status = "proposed"
+scope = "One known nonzero coupling determines any complex spectral measure with one finite exponential tilt. Includes exact value sets, sparse divisor uncertainty, a sharp error-count power for lower bounded support and real-divisor counterexamples. No interacting charged lift."
+uses = ["P5-AENT", "P5-GL", "P5-TILT", "P5-POS", "P5-SPARSE"]
+inputs = ["P5-weight", "KR", "charge"]
+file = "proofs/phase-05/airy-inverse.md"

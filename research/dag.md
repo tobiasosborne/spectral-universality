@@ -22,6 +22,7 @@ flowchart LR
   P6-CONE["P6-CONE · Causal gap<br/>proposed"]
   P2-J["P2-J · Local spectral coordinates<br/>proposed"]
   P8-COUNT["P8-COUNT · Certified counts<br/>proposed"]
+  P5-GL["P5-GL · Moving endpoint inverse<br/>proposed"]
   P4-HEAT["P4-HEAT · Integral heat spectrum<br/>proposed"]
   P2-R["P2-R · Sparse positive moments<br/>proposed"]
   R1 --> P2-R
@@ -104,6 +105,12 @@ flowchart LR
   P7-REM --> P7-EDGE
   P7-TRUNC --> P7-EDGE
   P7-SAD --> P7-EDGE
+  P5-AIRY["P5-AIRY · One-coupling inverse<br/>proposed"]
+  P5-AENT --> P5-AIRY
+  P5-GL --> P5-AIRY
+  P5-TILT --> P5-AIRY
+  P5-POS --> P5-AIRY
+  P5-SPARSE --> P5-AIRY
 ```
 
 ## A1
@@ -561,3 +568,11 @@ Countable polynomial and positive-collar observations at a fixed signed spectrum
 From Krajnik (4.40), spin tail convergence after carrier rotation and cell embedding. Closed-disc charged error $O(\ell^{-1})$ for all integer orders simultaneously at filling bounded below, including the pure wall. No finite-time Gaussian assumption.
 
 [P7-X](#p7-x) · [P7-REM](#p7-rem) · [P7-TRUNC](#p7-trunc) · [P7-SAD](#p7-sad) · [P7-wall](glossary.md#p7-wall) · [P7-front](glossary.md#p7-front) · [P7-product](glossary.md#p7-product) · [P7-KRS](glossary.md#p7-krs) · [charge](glossary.md#charge)
+
+## P5-AIRY
+
+**Proposed** · [Does one coupling’s cut divisor determine the entire weighted Airy problem?](proofs/phase-05/airy-inverse.md)
+
+One known nonzero coupling determines any complex spectral measure with one finite exponential tilt. Includes exact value sets, sparse divisor uncertainty, a sharp error-count power for lower bounded support and real-divisor counterexamples. No interacting charged lift.
+
+[P5-AENT](#p5-aent) · [P5-GL](#p5-gl) · [P5-TILT](#p5-tilt) · [P5-POS](#p5-pos) · [P5-SPARSE](#p5-sparse) · [P5-weight](glossary.md#p5-weight) · [KR](glossary.md#kr) · [charge](glossary.md#charge)

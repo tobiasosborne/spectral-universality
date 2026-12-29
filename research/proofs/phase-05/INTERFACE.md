@@ -28,8 +28,7 @@ implications with explicit inputs are available as proof steps.
 | IV and VI | Which polarized insertions, positive kernels, local frames and sewing operations are supplied, including accessible branch paths | P5-BLOCK recovers minimal transport from positive analytic data with a specified marking. P5-FUCH targets rank-two Schlesinger data from scalar tau derivatives |
 | VIII | Error model for zero sets, traces and derivative data, prior bounds and cutoff | Explicit conditioning of the Airy inverse, losses from analytic continuation and hidden scalar factors |
 
-P5-DIV will specify the normalization needed to pass from singularities to
-sections and connection ratios. P5-PII will study nonlinear recovery and
+P5-PII will study nonlinear recovery and
 its residual sign gauge. P5-FIN will test generation by finite analytic
 families against continuous scattering inputs. IDs here reserve work
 until registered. A generating rule must be fixed independently of the
@@ -42,4 +41,18 @@ Use fixed probes before cutoff removal throughout. No microscopic
 identification, pointed CFT realization or independent verdict is assumed.
 See the [workflow](../../WORKFLOW.md), [register](../../dag.md),
 [A1](../airy.md), [S1](../spectrum.md) and [programme](../../programme.md).
-This file will point to the active results and remaining dependencies.
+The following conditional arguments are proposed.
+
+* [P5-DIV](divisor.md) fixes the unit and scalar connection ratios.
+  [P5-SPARSE](sparse.md) permits infinitely many wrong orders under
+  an explicit density and tail test.
+* [P5-AIRY](airy-inverse.md) recovers a continuous spectral measure
+  from **one** coupling's complex cut divisor, or exact values on an
+  accumulating cut set. It uses [P5-AENT](airy-growth.md) for growth,
+  [P5-GL](triangular.md) for a moving endpoint, [P5-POS](airy-positive.md)
+  for occupation positivity and [P5-TILT](airy-transform.md) for an
+  alternative trace inverse with an explicit noise multiplier.
+  VII's $a=1-\zeta$ is used only after the fixed-real-cut limit. No
+  higher charged observable is inferred. VI may use the all-cut
+  criterion $0\le w\le1$ a.e. for the density. VIII's finite queries
+  require a separate estimate beyond the whole-line transform bound.
