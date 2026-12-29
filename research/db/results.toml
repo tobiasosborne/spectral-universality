@@ -596,3 +596,12 @@ scope = '''From the static germ (4.40), an explicit absolutely convergent coeffi
 uses = ["P7-PAIR", "P7-EDGE", "P7-TRUNC", "P7-X", "P5-AENT"]
 inputs = ["P7-front", "P7-KRS", "charge"]
 file = "proofs/phase-07/parity.md"
+
+[P2-O]
+label = "Orientation and phase"
+question = "Do independently forgotten orientations, real parts or magnitudes have the same ambiguity?"
+status = "proposed"
+scope = '''Exact sparse-sample invariants are global reflection, folded counts at zero momentum shift, and reflected convolution respectively. Compact-boson products show strict loss even with all rectangular data.'''
+uses = ["P2-S", "P2-F"]
+inputs = ["P2-trace", "P2-sample", "P2-Nar", "replica"]
+file = "proofs/phase-02/orientation.md"

@@ -113,6 +113,9 @@ flowchart LR
   P2-A --> P2-Q
   P2-R --> P2-Q
   P3-TORUS --> P2-Q
+  P2-O["P2-O · Orientation and phase<br/>proposed"]
+  P2-S --> P2-O
+  P2-F --> P2-O
   P1-SEW["P1-SEW · Microscopic sewing<br/>proposed"]
   P1-LOCAL --> P1-SEW
   P1-RADIAL --> P1-SEW
@@ -637,6 +640,14 @@ Independent construction for any set of bosonic boundary types, all ordered glui
 Two torus words per height and a finite list of separated total levels with enclosures. Explicit additive error, thermal tail, angular separation and copy bounds. No growing-order lattice estimate.
 
 [P2-A](#p2-a) · [P2-R](#p2-r) · [P3-TORUS](#p3-torus) · [P2-trace](glossary.md#p2-trace) · [P2-sample](glossary.md#p2-sample) · [P3-periods](glossary.md#p3-periods)
+
+## P2-O
+
+**Proposed** · [Do independently forgotten orientations, real parts or magnitudes have the same ambiguity?](proofs/phase-02/orientation.md)
+
+Exact sparse-sample invariants are global reflection, folded counts at zero momentum shift, and reflected convolution respectively. Compact-boson products show strict loss even with all rectangular data.
+
+[P2-S](#p2-s) · [P2-F](#p2-f) · [P2-trace](glossary.md#p2-trace) · [P2-sample](glossary.md#p2-sample) · [P2-Nar](glossary.md#p2-nar) · [replica](glossary.md#replica)
 
 ## P1-SEW
 
