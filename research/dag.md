@@ -20,6 +20,7 @@ flowchart LR
   P7-REM["P7-REM · Polarized removals<br/>proposed"]
   P6-CONE["P6-CONE · Causal gap<br/>proposed"]
   P2-J["P2-J · Local spectral coordinates<br/>proposed"]
+  P8-COUNT["P8-COUNT · Certified counts<br/>proposed"]
   P4-HEAT["P4-HEAT · Integral heat spectrum<br/>proposed"]
   P2-R["P2-R · Sparse positive moments<br/>proposed"]
   R1 --> P2-R
@@ -60,6 +61,8 @@ flowchart LR
   P7-REM --> P7-TRUNC
   P6-NET["P6-NET · Vacuum net<br/>proposed"]
   P6-CONE --> P6-NET
+  P8-WIND["P8-WIND · Rational counting<br/>proposed"]
+  P8-COUNT --> P8-WIND
   P4-PROJECT["P4-PROJECT · Energy contractions<br/>proposed"]
   P4-HEAT --> P4-PROJECT
   S2["S2 · Finite precision<br/>open"]
@@ -409,6 +412,14 @@ Pair cancellation of diagonal lists controls the omitted charges. Exterior-power
 Necessary and sufficient for generated cylinder nets with locally spanning grade projections, simple vacuum, discrete signed spectrum and finite heats. Constructs the mixed products, locality, local cyclicity and irreducibility. Conformal symmetry is separate.
 
 [P6-CONE](#p6-cone) · [P2-trace](glossary.md#p2-trace) · [P6-cylinder](glossary.md#p6-cylinder)
+
+## P8-WIND
+
+**Proposed** · [Can a threshold be certified without floating point root isolation?](proofs/phase-08/wind.md)
+
+Exact half-plane variant of the determinant test, rational Hermite forms, polynomial bit bound per cut and a standard-library checker.
+
+[P8-COUNT](#p8-count) · [P8-box](glossary.md#p8-box) · [P8-HER](glossary.md#p8-her)
 
 ## P4-PROJECT
 

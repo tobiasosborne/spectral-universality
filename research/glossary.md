@@ -427,3 +427,9 @@ The ordered negative-mode basis of the induced module and the highest-coefficien
 [Krajnik, determinant of the static reservoir correlation](https://arxiv.org/pdf/2612.05902#page=43) · §4, (4.13)–(4.14), (4.23), (4.26) and (4.40), also Appendix D (D.9)–(D.16)
 
 Preprint. Exact rational identity for finite-order mixed bra and ket products of the extended generating functions near the origin. The moving contour analysis of the preprint treats fixed-order counting coefficients.
+
+## P8-HER
+
+[Lombardi, Perrucci and Roy, An elementary recursive bound for effective Positivstellensatz and Hilbert 17-th problem](https://arxiv.org/pdf/1404.2338#page=55) · §5.1, Definition 5.1.2 and Theorem 5.1.3, proof pp. 58–59
+
+Over an ordered field with real closure, the signature of the univariate Hermite form for monic P and multiplier Q sums the signs of Q on distinct real roots of P.

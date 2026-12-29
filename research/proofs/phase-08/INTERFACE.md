@@ -79,3 +79,16 @@ reservations until registered. No independent review is claimed.
   $r=\lceil2/a\rceil$ permits arbitrary clusters. Only the distinct
   multiplicity conclusion needs a gap separating different weights.
   Each passing cut is valid without the uniform sufficient condition.
+
+* [P8-WIND](wind.md) uses P8-COUNT for a rational half-plane test.
+  From the project root try
+
+  ```sh
+  echo '{"moments":[1,"5/8"],"errors":[0,"1/1000"],"threshold":"1/2","rank_cap":2}' |
+    python3 -B research/proofs/phase-08/certify.py
+  python3 -B research/proofs/phase-08/test_certify.py
+  ```
+
+  The first example certifies one weight above $1/2$ **given**
+  rank at most two and feasibility of the stated box. Omit the rank
+  parameter to allow an unrestricted tail. A null count is inconclusive.

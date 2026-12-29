@@ -452,3 +452,12 @@ scope = "Independent Hilbert boundary states with nonzero vacuum projection, fix
 uses = ["P1-FRAME"]
 inputs = ["circle","P1-exterior","P1-BR2"]
 file = "proofs/phase-01/holes.md"
+
+[P8-WIND]
+label = "Rational counting"
+question = "Can a threshold be certified without floating point root isolation?"
+status = "proposed"
+scope = "Exact half-plane variant of the determinant test, rational Hermite forms, polynomial bit bound per cut and a standard-library checker."
+uses = ["P8-COUNT"]
+inputs = ["P8-box","P8-HER"]
+file = "proofs/phase-08/wind.md"
