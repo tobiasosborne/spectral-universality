@@ -227,3 +227,8 @@ statement = '''A faithful complex-linear star functor from $\mathcal C$ to finit
 term = "Marked analytic probe"
 symbols = ["P7-ports", "P5-tau"]
 statement = '''A physical tensor on a maximal real-analytic totally real slice with projective-norm continuation in fixed charts along marked paths, allowing scalar denominators. Keep all port types, scalar frames, normalization, labels, adjoints, and prescribed end models. Use simultaneous unitary changes per type on the whole collection.'''
+
+[P5-hankelData]
+term = "Additive Hankel square determinant"
+symbols = ["P5-hankelOperator"]
+statement = '''Use kernel $f(s+x+y)$, with $|f(z+t)|\le C\exp(C(1+|z|)^p-ct)$ for all complex $z$, real $t\ge0$ and some $p\ge1$, $c,C>0$. The ordinary determinant is $\det(I-H_{f,s}^2)$ with a bilinear square. Its two signed factors are $\det(I\pm H_{f,s})$.'''

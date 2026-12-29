@@ -326,3 +326,7 @@ type = 'Compatible residues in the profinite integers, labelling the character o
 [P7-ports]
 symbol = 'V_{\partial}'
 type = 'Completed projective tensor product of input duals and output spaces at the ordered boundary, with its scalar line'
+
+[P5-hankelOperator]
+symbol = 'H_{f,s}'
+type = 'Additive Hankel operator on the positive half-line with entire scalar profile and cut $s$'

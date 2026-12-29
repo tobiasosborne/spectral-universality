@@ -1154,3 +1154,12 @@ scope = "Matrix elements at separated points and radially damped products. Vacuu
 uses = ["P4-CIRCLE", "P4-MOBIUS", "P4-OPE", "P4-VIR", "P4-WARD"]
 inputs = ["P4-expansion", "P2-modes"]
 file = "proofs/phase-04/stress.md"
+
+[P5-HANKEL]
+label = "Hankel square inverse"
+question = "Does a single cut divisor recover a general scalar additive Hankel profile?"
+status = "proposed"
+scope = "Entire profiles with controlled translation growth and right decay. Exact inverse up to a global sign, square zero orders and triangular factor orders, a range test and a contraction estimate on a signed right tail."
+uses = ["P5-DIV", "P5-SPARSE"]
+inputs = ["P5-hankelData", "P5-FRED", "P5-BOTH"]
+file = "proofs/phase-05/hankel.md"

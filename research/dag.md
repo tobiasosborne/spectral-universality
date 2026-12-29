@@ -135,6 +135,9 @@ flowchart LR
   P5-AENT --> P5-POS
   P7-KDV["P7-KDV · KdV spectral additions<br/>proposed"]
   P5-AENT --> P7-KDV
+  P5-HANKEL["P5-HANKEL · Hankel square inverse<br/>proposed"]
+  P5-DIV --> P5-HANKEL
+  P5-SPARSE --> P5-HANKEL
   P4-MW["P4-MW · Functorial application<br/>proposed"]
   P4-CLOSED --> P4-MW
   P4-RP --> P4-MW
@@ -993,6 +996,14 @@ Full-line bounded realization exactly for bounded densities. Positivity and cont
 Lower-bounded complex spectral measures of finite exponentially tilted variation. KdV and both linear wave equations by rank-one dressing, commutation, coincident marks, quadrature and meromorphic continuation.
 
 [P5-AENT](#p5-aent) · [P7-wave](glossary.md#p7-wave) · [P5-weight](glossary.md#p5-weight) · [P5-CCR](glossary.md#p5-ccr)
+
+## P5-HANKEL
+
+**Proposed** · [Does a single cut divisor recover a general scalar additive Hankel profile?](proofs/phase-05/hankel.md)
+
+Entire profiles with controlled translation growth and right decay. Exact inverse up to a global sign, square zero orders and triangular factor orders, a range test and a contraction estimate on a signed right tail.
+
+[P5-DIV](#p5-div) · [P5-SPARSE](#p5-sparse) · [P5-hankelData](glossary.md#p5-hankeldata) · [P5-FRED](glossary.md#p5-fred) · [P5-BOTH](glossary.md#p5-both)
 
 ## P4-MW
 

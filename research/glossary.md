@@ -89,6 +89,7 @@ and [sources](db/sources.toml). See [claims and dependencies](dag.md).
 | `P2-overlaps` | $R_N(d,a,b)$ | Finite complex overlap for the marked square lift, divided by $W_4^{ad}$ |
 | `P2-residues` | $\nu=(\nu_d)_{d\ge1}$ | Compatible residues in the profinite integers, labelling the character of rational twists at every width |
 | `P7-ports` | $V_{\partial}$ | Completed projective tensor product of input duals and output spaces at the ordered boundary, with its scalar line |
+| `P5-hankelOperator` | $H_{f,s}$ | Additive Hankel operator on the positive half-line with entire scalar profile and cut $s$ |
 
 ## edge
 
@@ -365,6 +366,12 @@ A faithful complex-linear star functor from $\mathcal C$ to finite-dimensional H
 **Marked analytic probe** · $V_{\partial}$, $\mathcal T$
 
 A physical tensor on a maximal real-analytic totally real slice with projective-norm continuation in fixed charts along marked paths, allowing scalar denominators. Keep all port types, scalar frames, normalization, labels, adjoints, and prescribed end models. Use simultaneous unitary changes per type on the whole collection.
+
+## P5-hankelData
+
+**Additive Hankel square determinant** · $H_{f,s}$
+
+Use kernel $f(s+x+y)$, with $|f(z+t)|\le C\exp(C(1+|z|)^p-ct)$ for all complex $z$, real $t\ge0$ and some $p\ge1$, $c,C>0$. The ordinary determinant is $\det(I-H_{f,s}^2)$ with a bilinear square. Its two signed factors are $\det(I\pm H_{f,s})$.
 
 ## ER
 
@@ -731,3 +738,9 @@ Context for categorical gaplessness of a pure symmetric state via its associated
 [Milne, Jacobian Varieties](https://jmilne.org/math/xnotes/JVs.pdf#page=38) · §12, Theorem 12.1(a), with the complex analytic formulation in P3-RR §12, Theorems 12.16–19
 
 Complete smooth connected complex curves are determined up to isomorphism by their principally polarized Jacobians. Both the positive form and the signed alternating form enter the use here.
+
+## P5-BOTH
+
+[Bothner, A Riemann–Hilbert approach to Fredholm determinants of Hankel composition operators](https://arxiv.org/pdf/2205.15007#page=5) · §2.1, (10)–(16), Lemma 2.2 and §3
+
+Forward second logarithmic derivative identity for additive Hankel compositions under the regularity and domination assumptions there. Phase V rederives the symmetric version in its own class.

@@ -364,3 +364,9 @@ title = "Milne, Jacobian Varieties"
 url = "https://jmilne.org/math/xnotes/JVs.pdf#page=38"
 locator = "§12, Theorem 12.1(a), with the complex analytic formulation in P3-RR §12, Theorems 12.16–19"
 scope = '''Complete smooth connected complex curves are determined up to isomorphism by their principally polarized Jacobians. Both the positive form and the signed alternating form enter the use here.'''
+
+[P5-BOTH]
+title = "Bothner, A Riemann–Hilbert approach to Fredholm determinants of Hankel composition operators"
+url = "https://arxiv.org/pdf/2205.15007#page=5"
+locator = "§2.1, (10)–(16), Lemma 2.2 and §3"
+scope = "Forward second logarithmic derivative identity for additive Hankel compositions under the regularity and domination assumptions there. Phase V rederives the symmetric version in its own class."
