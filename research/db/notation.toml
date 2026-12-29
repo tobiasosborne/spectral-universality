@@ -254,3 +254,7 @@ type = 'Unit vector in the direction of a smooth outgoing circular cap, distinct
 [P4-correlator]
 symbol = 'A_{X,h}'
 type = 'Multilinear amplitude of separated geometric insertions on an oriented smooth metric surface, with holomorphic local embeddings'
+
+[P5-stokes]
+symbol = 'S_j'
+type = 'Constant right transition between two ordered canonically normalized spectral frames'

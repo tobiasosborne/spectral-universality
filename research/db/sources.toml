@@ -280,3 +280,9 @@ title = "Krajnik, freezing and fusion of spatial transfer columns"
 url = "https://arxiv.org/pdf/2612.05902#page=30"
 locator = "§§4.1–4.4, (4.1)–(4.42), and Appendix C (C.1)–(C.12)"
 scope = "Preprint. Shifted column commutativity, freezing, exchange and residue argument for the Bernoulli reservoir. Re-derived in P7-FR and P7-STAT as input to the polarized expansion."
+
+[P5-LW]
+title = "Liechty and Wang, Two Lax systems for the Painlevé II equation, and two related kernels in random matrix theory"
+url = "https://arxiv.org/pdf/1601.01603#page=3"
+locator = "§1.1, (1.5)–(1.12), Figure 1"
+scope = "Homogeneous Flaschka–Newell system, its cubic exponential and right jump convention. Phase V derives the additional residue term and the inverse argument separately."

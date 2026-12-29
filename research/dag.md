@@ -404,6 +404,14 @@ Pure vector on five separable blocks with finite single-block entropies. After g
 
 [replica](glossary.md#replica) · [P6-JP](glossary.md#p6-jp) · [P6-HJPW](glossary.md#p6-hjpw)
 
+## P5-SECTOR
+
+**Proposed** · [How do normalized spectral sectors determine a rank-two connection?](proofs/phase-05/sectors.md)
+
+Traceless rational systems with ordered semisimple leading term and polynomial exponent without a logarithm. Convergent Volterra construction, marked unipotent Stokes factors, parameter bounds and inverse uniqueness with local frame classes.
+
+[P5-sectorData](glossary.md#p5-sectordata) · [P5-LW](glossary.md#p5-lw)
+
 ## P2-R
 
 **Proposed** · [What do arbitrary unbounded subsets of the rectangular orders determine?](proofs/phase-02/rectangles.md)

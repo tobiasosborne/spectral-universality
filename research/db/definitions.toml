@@ -172,3 +172,8 @@ statement = '''Use $e^{t+ix}$ with period $2\pi$ in $x$, a cylinder output at sp
 term = "Geometric state insertion"
 symbols = ["P4-correlator", "P4-unit", "P4-shift", "P4-weyl"]
 statement = '''For a finite-energy state $v$ and a holomorphic disc embedding $f$ centred at its insertion, remove a small coordinate disc of radius $r$. Contract $r^{-D}v$ at the logarithmic input collar, multiply by the norm of the chosen radial cap and remove the Weyl factor of the metric filled with that cap. Use a single filled metric for the full list as in P4-FIELD (9).'''
+
+[P5-sectorData]
+term = "Marked spectral Stokes data"
+symbols = ["P5-stokes"]
+statement = '''Fix a spectral coordinate, ordered exponential factors, reference sector, paths and local frames or their explicit equivalences. Continue counterclockwise at infinity with $Y_{j+1}=Y_j S_{j+1}$. For a polynomial exponential with trivial formal monodromy the ordered product is the inverse of counterclockwise continuation of the first frame.'''

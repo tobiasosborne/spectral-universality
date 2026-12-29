@@ -749,3 +749,12 @@ scope = "Exact integer count and prescribed accuracy of the mean on a certified 
 uses = ["P8-WIND","P8-COUNT","P8-SEP"]
 inputs = ["P8-box"]
 file = "proofs/phase-08/posterior.md"
+
+[P5-SECTOR]
+label = "Canonical sectors"
+question = "How do normalized spectral sectors determine a rank-two connection?"
+status = "proposed"
+scope = "Traceless rational systems with ordered semisimple leading term and polynomial exponent without a logarithm. Convergent Volterra construction, marked unipotent Stokes factors, parameter bounds and inverse uniqueness with local frame classes."
+uses = []
+inputs = ["P5-sectorData", "P5-LW"]
+file = "proofs/phase-05/sectors.md"

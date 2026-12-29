@@ -71,6 +71,7 @@ and [sources](db/sources.toml). See [claims and dependencies](dag.md).
 | `P4-reflection` | $J$ | Antiunitary involution obtained by bending a positive-length cylinder, preserving energy and spin |
 | `P4-unit` | $\Omega$ | Unit vector in the direction of a smooth outgoing circular cap, distinct from the finite matrix $\Omega_N$ |
 | `P4-correlator` | $A_{X,h}$ | Multilinear amplitude of separated geometric insertions on an oriented smooth metric surface, with holomorphic local embeddings |
+| `P5-stokes` | $S_j$ | Constant right transition between two ordered canonically normalized spectral frames |
 
 ## edge
 
@@ -281,6 +282,12 @@ Use $e^{t+ix}$ with period $2\pi$ in $x$, a cylinder output at spatial coordinat
 **Geometric state insertion** · $A_{X,h}$, $\Omega$, $D$, $L_h(u)$
 
 For a finite-energy state $v$ and a holomorphic disc embedding $f$ centred at its insertion, remove a small coordinate disc of radius $r$. Contract $r^{-D}v$ at the logarithmic input collar, multiply by the norm of the chosen radial cap and remove the Weyl factor of the metric filled with that cap. Use a single filled metric for the full list as in P4-FIELD (9).
+
+## P5-sectorData
+
+**Marked spectral Stokes data** · $S_j$
+
+Fix a spectral coordinate, ordered exponential factors, reference sector, paths and local frames or their explicit equivalences. Continue counterclockwise at infinity with $Y_{j+1}=Y_j S_{j+1}$. For a polynomial exponential with trivial formal monodromy the ordered product is the inverse of counterclockwise continuation of the first frame.
 
 ## ER
 
@@ -563,3 +570,9 @@ Method of iterated commutators and a Gaussian gap filter. The interval-uniform e
 [Krajnik, freezing and fusion of spatial transfer columns](https://arxiv.org/pdf/2612.05902#page=30) · §§4.1–4.4, (4.1)–(4.42), and Appendix C (C.1)–(C.12)
 
 Preprint. Shifted column commutativity, freezing, exchange and residue argument for the Bernoulli reservoir. Re-derived in P7-FR and P7-STAT as input to the polarized expansion.
+
+## P5-LW
+
+[Liechty and Wang, Two Lax systems for the Painlevé II equation, and two related kernels in random matrix theory](https://arxiv.org/pdf/1601.01603#page=3) · §1.1, (1.5)–(1.12), Figure 1
+
+Homogeneous Flaschka–Newell system, its cubic exponential and right jump convention. Phase V derives the additional residue term and the inverse argument separately.
