@@ -16,7 +16,7 @@ programme, including if the Julia project is archived?
   [the archived reference, lines 304–330](https://github.com/tobiasosborne/PadeTaylor.jl/blob/ffedde8f996d8430919433f3ea76c388114153cb/references/markdown/FW2014_second_PII_exploration_FoCM14/FW2014_second_PII_exploration_FoCM14.md#L304-L330).
   The package distinguishes point data from that connection problem in
   [the constructor, lines 17–29](https://github.com/tobiasosborne/PadeTaylor.jl/blob/ffedde8f996d8430919433f3ea76c388114153cb/src/PainleveNamed.jl#L17-L29) and [ADR-0008, lines 44–49](https://github.com/tobiasosborne/PadeTaylor.jl/blob/ffedde8f996d8430919433f3ea76c388114153cb/docs/adr/0008-named-transcendent-constructors.md#L44-L49).
-- [the archived Chebfun implementation, lines 104–134](https://github.com/tobiasosborne/PadeTaylor.jl/blob/ffedde8f996d8430919433f3ea76c388114153cb/external/chebfun/padeapprox.m#L104-L134) computes and trims Padé
+- [Chebfun’s reference implementation, lines 104–134](https://github.com/chebfun/chebfun/blob/7574c77680d7e82b79626300bf255498271a72df/padeapprox.m#L104-L134) computes and trims Padé
   coefficients. The new comparison estimates pole locations independently
   of this algorithm.
 - `research/2026-12-29/sources.tex:6–22` lists the determinant, replica,

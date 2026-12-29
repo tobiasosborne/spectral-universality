@@ -59,5 +59,4 @@ The first command regenerates the human-readable DAG and glossary and
 updates the numerical data embedded in the offline figures. The second
 also verifies the frozen ZIP and the individual files. Use the
 [reproduction guide](2026-12-29/README.md) in a separate extracted copy
-to rerun the experiments. These checks validate the research record. No numerical threshold promotes
-a proof.
+to rerun the experiments. No numerical threshold promotes a proof.
