@@ -443,3 +443,12 @@ scope = "Countable polynomial and positive-collar observations at a fixed signed
 uses = ["P6-NET", "P6-CONE"]
 inputs = ["P6-cylinder", "P2-trace"]
 file = "proofs/phase-06/completion.md"
+
+[P1-HOLES]
+label = "Collar errors"
+question = "How do finite collars and extra regular holes affect vacuum amplitudes?"
+status = "proposed"
+scope = "Independent Hilbert boundary states with nonzero vacuum projection, fixed or quantified moving data. Normalized error (1) retains functional norms, gap, degree and all cycle lengths."
+uses = ["P1-FRAME"]
+inputs = ["circle","P1-exterior","P1-BR2"]
+file = "proofs/phase-01/holes.md"

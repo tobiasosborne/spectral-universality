@@ -75,6 +75,8 @@ flowchart LR
   P3-HECKE["P3-HECKE · Torus transfer<br/>proposed"]
   P3-TORUS --> P3-HECKE
   P3-LIFT --> P3-HECKE
+  P1-HOLES["P1-HOLES · Collar errors<br/>proposed"]
+  P1-FRAME --> P1-HOLES
   P5-TILT["P5-TILT · Airy trace inverse<br/>proposed"]
   P5-AENT --> P5-TILT
   P7-SAD["P7-SAD · Polarized edge saddle<br/>proposed"]
@@ -455,6 +457,14 @@ Explicit rounding and matching worst order of the minimum index in every height 
 All positive indices and weight-zero scalar functions, exact flags, cyclic inversion and repeated sublattices. Fixed-word sewing gives the normalized H1 implication, square calibration, homothety predictions and spin filters.
 
 [P3-TORUS](#p3-torus) · [P3-LIFT](#p3-lift) · [P3-periods](glossary.md#p3-periods) · [P4-frame](glossary.md#p4-frame) · [P2-trace](glossary.md#p2-trace) · [circle](glossary.md#circle) · [HK](glossary.md#hk)
+
+## P1-HOLES
+
+**Proposed** · [How do finite collars and extra regular holes affect vacuum amplitudes?](proofs/phase-01/holes.md)
+
+Independent Hilbert boundary states with nonzero vacuum projection, fixed or quantified moving data. Normalized error (1) retains functional norms, gap, degree and all cycle lengths.
+
+[P1-FRAME](#p1-frame) · [circle](glossary.md#circle) · [P1-exterior](glossary.md#p1-exterior) · [P1-BR2](glossary.md#p1-br2)
 
 ## P5-TILT
 

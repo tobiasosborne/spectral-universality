@@ -67,3 +67,8 @@ a finite list will use a common lower bound for the four-sheet denominator.
   converge even when the accumulated scalar drifts. A positive diagonal
   entry detects the overall phase. The exponent in (4) requires the
   stated growth rates as separate layer tests.
+
+- [P1-HOLES](holes.md) controls vacuum projection of ordinary collar
+  states, including additional regular holes and zero amplitudes,
+  under P1-FRAME. It separates a power per cycle from an additive
+  normalized error and keeps the exterior norm visible.
