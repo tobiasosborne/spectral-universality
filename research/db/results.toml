@@ -182,3 +182,12 @@ scope = "Trace-norm alignment modulo charge-preserving isometries. Counting even
 uses = []
 inputs = ["charge", "P7-product", "P7-Ai", "KR", "BC"]
 file = "proofs/phase-07/sector-lift.md"
+
+[P6-SEP]
+label = "Separable replica state"
+question = "Which dimension-free permutation tables have a single Hilbert tensor vector?"
+status = "proposed"
+scope = "Positive type with diagonal normalization and disjoint multiplication. Vanishing binomial tails on any two one-arc cycle sequences are necessary and sufficient. Includes simultaneous finite-rank approximations."
+uses = ["P6-ARC"]
+inputs = ["replica", "P6-OK", "P6-NER"]
+file = "proofs/phase-06/separable.md"

@@ -12,6 +12,7 @@ flowchart LR
   T0["T0 · Twist normalization<br/>open"]
   S1["S1 · Conditional inversion<br/>proposed"]
   P2-S["P2-S · Sparse skew inversion<br/>proposed"]
+  P6-ARC["P6-ARC · Pure replica table<br/>proposed"]
   T1["T1 · Thermal moments<br/>open"]
   R1 --> T1
   G1 --> T1
@@ -23,6 +24,8 @@ flowchart LR
   T0 --> B1
   P2-C["P2-C · Any unbounded orders<br/>proposed"]
   P2-S --> P2-C
+  P6-SEP["P6-SEP · Separable replica state<br/>proposed"]
+  P6-ARC --> P6-SEP
   S2["S2 · Finite precision<br/>open"]
   T1 --> S2
   S1 --> S2
@@ -181,6 +184,14 @@ Use all transitive permutation triples, a common metric convention and continuit
 One explicitly chosen cyclic skew word per large allowed index, plus the four-copy reference. Requires the oriented ratio law and a scalar turn, or samples supplied in the specified basis.
 
 [P2-S](#p2-s) · [P2-trace](glossary.md#p2-trace) · [P2-sample](glossary.md#p2-sample) · [rectangle](glossary.md#rectangle) · [replica](glossary.md#replica)
+
+## P6-SEP
+
+**Proposed** · [Which dimension-free permutation tables have a single Hilbert tensor vector?](proofs/phase-06/separable.md)
+
+Positive type with diagonal normalization and disjoint multiplication. Vanishing binomial tails on any two one-arc cycle sequences are necessary and sufficient. Includes simultaneous finite-rank approximations.
+
+[P6-ARC](#p6-arc) · [replica](glossary.md#replica) · [P6-OK](glossary.md#p6-ok) · [P6-NER](glossary.md#p6-ner)
 
 ## S2
 

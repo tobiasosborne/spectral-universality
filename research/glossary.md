@@ -229,3 +229,15 @@ Compact uniformization, with a constant rescaling to fix Gaussian curvature on t
 [NIST DLMF, Airy functions](https://dlmf.nist.gov/9.7#E5) · §9.5 (9.5.1), (9.5.4) and §9.7 (9.7.5)–(9.7.6)
 
 Oscillatory and contour representations and positive-axis asymptotics of the Airy function and its derivative.
+
+## P6-OK
+
+[Okounkov, On the representations of the infinite symmetric group](https://arxiv.org/pdf/math/9803037#page=13) · §1.1, pp. 13–14 and §§2.1–2.3, Theorems 1–2, Lemma 2
+
+Weak limits of transpositions, spectral cycle formula and integer atom weights for a single symmetric group. Method adapted explicitly in P6-SEP.
+
+## P6-NER
+
+[Neretin, Infinite tri-symmetric group, multiplication of double cosets, and checker topological field theories](https://arxiv.org/pdf/0909.4739#page=9) · §§4.1–4.2, formula (4.1)
+
+Context for tensor products with a distinguished three-factor vector and spherical functions. No completeness or local field theory inference imported.

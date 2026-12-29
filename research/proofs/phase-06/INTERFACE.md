@@ -62,3 +62,16 @@ does not establish feasibility for every category.
   nontrivial local system. Pure closed values will have a separate
   extension test. No value of a metric amplitude is interpreted as a
   matrix element without specifying the gluing map.
+
+* [P6-SEP](separable.md) removes finite block bounds. The alternating tests
+  are replaced by vanishing binomial tails for the single-cycle entries
+  of **two** arcs. The finite approximants have error at most $2n\eta$,
+  with $\eta$ a sum of two spectral tails. The conclusion concerns
+  separable tensor products and raw scalars. No positivity assertion
+  about a ratio of overlaps is implied.
+* **VII** · For a vector realization transfer all three leg labels by
+  specified isometries. These intertwine the permutation actions. Preserve
+  distinguished vectors, charges, time generators and local actions
+  separately if present. For nets the intended stronger map will act on
+  polarized words with spectator insertions. Equality of scalar traces
+  is insufficient for this map.
