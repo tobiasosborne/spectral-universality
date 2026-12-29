@@ -143,6 +143,10 @@ flowchart LR
   P3-TRIPLE --> P3-COLLAR
   P3-TORUS --> P3-COLLAR
   P3-NET --> P3-COLLAR
+  P3-SPHERE["P3-SPHERE · Sphere comparison<br/>proposed"]
+  P3-NET --> P3-SPHERE
+  P3-TRIPLE --> P3-SPHERE
+  P4-EULER --> P3-SPHERE
   P1-SEW["P1-SEW · Microscopic sewing<br/>proposed"]
   P1-LOCAL --> P1-SEW
   P1-RADIAL --> P1-SEW
@@ -748,6 +752,14 @@ Exact sparse-sample invariants are global reflection, folded counts at zero mome
 Simultaneous smooth approximation of any finite library with fixed smaller standard collars, all parameter matchings, reflections and self-gluings. Common seam graph of any prescribed positive winding and cycles of length 1, 2, 4. Geometry only.
 
 [P3-TRIPLE](#p3-triple) · [P3-TORUS](#p3-torus) · [P3-NET](#p3-net) · [P4-positive](glossary.md#p4-positive) · [P4-collared](glossary.md#p4-collared) · [P3-Runge](glossary.md#p3-runge) · [P3-RR](glossary.md#p3-rr)
+
+## P3-SPHERE
+
+**Proposed** · [Can one connected sphere cancel every cycle factor of an approximation passport?](proofs/phase-03/sphere.md)
+
+A planar patch replacement gives a sphere of the forced degree n+g for every common mesh in range. One ratio or three fixed low-degree spheres suffice under the local factor model with known metric conversion.
+
+[P3-NET](#p3-net) · [P3-TRIPLE](#p3-triple) · [P4-EULER](#p4-euler) · [replica](glossary.md#replica) · [P4-frame](glossary.md#p4-frame)
 
 ## P1-SEW
 

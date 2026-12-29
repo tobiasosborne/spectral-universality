@@ -88,3 +88,4 @@ result imports. Consult the proof for the other hypotheses.
 | [P3-TNET](torus-cost.md) | P3-TORUS | VIII · The square-lift worst index in a height band is of order $Y+1/(Yr^2)$ at distance $r$ |
 | [P3-NET](net.md) | P3-TRIPLE, P3-TORUS | I, IV, VIII · All genera and marked points. Formula (1) costs $n=dM^2$ in a radius certificate. Formula (2) uses only lengths 1, 2 and 4. Formula (3) gives smooth metric convergence |
 | [P3-COLLAR](collar.md) | P3-TRIPLE, P3-TORUS, P3-NET | I, IV, VI · Full standard collared matchings, including mixed doubles and self-gluing, exact smaller collars at every stage. Equation (1) allows even winding. The scalar law, continuity, Gram-compatible factors and decorations are additional |
+| [P3-SPHERE](sphere.md) | P3-NET, P3-TRIPLE, P4-EULER | I, IV, VIII · One connected sphere of degree $n+g$ cancels all local factors across a common passport. Three fixed spheres of degrees 4, 8, 8 also suffice. Both require the metric correction |

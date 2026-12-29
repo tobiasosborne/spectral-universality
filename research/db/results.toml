@@ -695,3 +695,12 @@ scope = "Bounded finite-range spin rings with unique ground line and uniform gap
 uses = ["P6-FIVE", "R1"]
 inputs = ["replica", "rectangle", "operator", "moments", "P6-HAST", "P6-NS"]
 file = "proofs/phase-06/gap.md"
+
+[P3-SPHERE]
+label = "Sphere comparison"
+question = "Can one connected sphere cancel every cycle factor of an approximation passport?"
+status = "proposed"
+scope = '''A planar patch replacement gives a sphere of the forced degree n+g for every common mesh in range. One ratio or three fixed low-degree spheres suffice under the local factor model with known metric conversion.'''
+uses = ["P3-NET","P3-TRIPLE","P4-EULER"]
+inputs = ["replica","P4-frame"]
+file = "proofs/phase-03/sphere.md"
