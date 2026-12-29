@@ -867,6 +867,14 @@ Closed hyperbolic surfaces with injectivity radius and marked-point separation l
 
 [P3-RR](glossary.md#p3-rr) · [P4-UNIF](glossary.md#p4-unif) · [P3-MT](glossary.md#p3-mt)
 
+## P6-SCALAR
+
+**Proposed** · [Can countable scalar tests certify a whole commutant and operator identities?](proofs/phase-06/scalar.md)
+
+Separable matrix indices with norm caps. Products, strong approximations, generated algebras and commutants reduce to finite polynomial tests along a common profile. No global decision bound.
+
+[P6-cylinder](glossary.md#p6-cylinder)
+
 ## P2-R
 
 **Proposed** · [What do arbitrary unbounded subsets of the rectangular orders determine?](proofs/phase-02/rectangles.md)

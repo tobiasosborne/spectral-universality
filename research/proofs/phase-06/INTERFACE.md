@@ -246,3 +246,12 @@ circle with a PR1 neutral word vacuum. The height theory is one candidate
 for a full circle, still requiring a common realization. Any restriction
 must specify its generating labels and take their cyclic vacuum subspace.
 Phase IV owns the separate conditional index obstruction.
+
+## Countable tests for chiral data
+
+[P6-SCALAR](scalar.md) reduces bounded products, strong limits, generated
+von Neumann algebras and commutant equalities to a branch of finite
+scalar tests. Formula (38) tests a universal linear bound without
+choosing in advance a complete commutant. This is inference from
+finite feasibility at a common discrete profile. It does not give a
+finite termination guarantee over all profiles.

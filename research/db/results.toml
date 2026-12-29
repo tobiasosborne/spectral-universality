@@ -1595,3 +1595,12 @@ scope = "Specified finite neutral endomorphism category, irreducible inclusion, 
 uses = ["P4-ORBIT"]
 inputs = ["P4-localized", "P4-mixed", "P4-PR8"]
 file = "proofs/phase-04/channels.md"
+
+[P6-SCALAR]
+label = "Commutant tests"
+question = "Can countable scalar tests certify a whole commutant and operator identities?"
+status = "proposed"
+scope = "Separable matrix indices with norm caps. Products, strong approximations, generated algebras and commutants reduce to finite polynomial tests along a common profile. No global decision bound."
+uses = []
+inputs = ["P6-cylinder"]
+file = "proofs/phase-06/scalar.md"
