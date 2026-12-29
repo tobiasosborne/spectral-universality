@@ -494,6 +494,10 @@ flowchart LR
   P6-CUT --> P6-NORMAL
   P6-FIBER --> P6-NORMAL
   P6-GAPPED --> P6-NORMAL
+  P6-ORIENT["P6-ORIENT · Oriented chiral extension<br/>proposed"]
+  P6-MARK --> P6-ORIENT
+  P6-QTEST --> P6-ORIENT
+  P6-CHIRAL --> P6-ORIENT
   P3-BOSON["P3-BOSON · Bosonic separation<br/>proposed"]
   P3-TRANSFER --> P3-BOSON
   P3-FREE --> P3-BOSON
@@ -2184,6 +2188,14 @@ At every finite size the regular closed path reading and every fiber functor spi
 For a five-block neutral sequence, one common fiber functor on a subsequence gives a spin state converging after independent block embeddings to an explicit four-site tensor times ancillary pairs.
 
 [P6-ALIGN](#p6-align) · [P6-PATH](#p6-path) · [P6-CUT](#p6-cut) · [P6-FIBER](#p6-fiber) · [P6-GAPPED](#p6-gapped) · [P6-paths](glossary.md#p6-paths) · [P6-functor](glossary.md#p6-functor)
+
+## P6-ORIENT
+
+**Proposed** · [Does a chiral center realization give the specified ordered holomorphic extension and conversely?](proofs/phase-06/orientation.md)
+
+Arbitrary unitary fusion category, nontrivial separable chiral nets. Explicit right-adjoint Frobenius structure and charged product formula on a realizing branch. Holomorphic finite-index inclusion with the specified right modules implies the center target. Feasibility for every category remains open.
+
+[P6-MARK](#p6-mark) · [P6-QTEST](#p6-qtest) · [P6-CHIRAL](#p6-chiral) · [P6-chiraldata](glossary.md#p6-chiraldata) · [P6-paths](glossary.md#p6-paths) · [P6-UR0](glossary.md#p6-ur0) · [P4-DMNO](glossary.md#p4-dmno) · [P6-MANIN](glossary.md#p6-manin) · [P6-REUT](glossary.md#p6-reut) · [P6-QSYS](glossary.md#p6-qsys) · [P6-LONGO](glossary.md#p6-longo) · [P4-KLM](glossary.md#p4-klm)
 
 ## P3-BOSON
 

@@ -2009,3 +2009,12 @@ scope = "Repeated squaring of normalized punctured cylinders, two near-tangent d
 uses = ["P4-CLOSED", "P4-SEW", "P4-CIRCLE", "P4-FIELD", "P4-OPE", "P4-MOBIUS", "P4-PROJECT", "P4-SMEAR", "P4-JET", "P4-NECK"]
 inputs = ["P4-radial", "P4-testfield", "P4-expansion"]
 file = "proofs/phase-04/energy.md"
+
+[P6-ORIENT]
+label = "Oriented chiral extension"
+question = "Does a chiral center realization give the specified ordered holomorphic extension and conversely?"
+status = "proposed"
+scope = "Arbitrary unitary fusion category, nontrivial separable chiral nets. Explicit right-adjoint Frobenius structure and charged product formula on a realizing branch. Holomorphic finite-index inclusion with the specified right modules implies the center target. Feasibility for every category remains open."
+uses = ["P6-MARK", "P6-QTEST", "P6-CHIRAL"]
+inputs = ["P6-chiraldata", "P6-paths", "P6-UR0", "P4-DMNO", "P6-MANIN", "P6-REUT", "P6-QSYS", "P6-LONGO", "P4-KLM"]
+file = "proofs/phase-06/orientation.md"

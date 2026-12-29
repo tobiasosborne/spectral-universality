@@ -287,3 +287,12 @@ finite termination guarantee over all profiles.
   equations in categorical isometry bases. Step ⟨1⟩5 proves the
   algebraic marking stays isomorphic. The ordered inclusion recovers
   its index and the extension's two-interval index.
+
+* [P6-ORIENT](orientation.md) compares the chiral center target and
+  the irreducible holomorphic extension target in the stated separable
+  class. The right adjoint of the central forgetful functor produces
+  the special dagger Frobenius multiplication and the physical ordered
+  coefficients (50a). The minus right-module tensor order agrees with
+  IV. This uses P6-MARK, P6-QTEST and the indicated published category
+  and index results. It does not import unproved directions from
+  cft-anyons or identify a full modular trace with a chiral character.

@@ -616,3 +616,15 @@ title = "Antonakoudis, Isometric disks are holomorphic"
 url = "https://arxiv.org/pdf/1510.07335#page=4"
 locator = "PDF pp. 3–4, Teichmüller space and Teichmüller metric"
 scope = '''Finite-type marking and orbifold conventions, Bers coordinates, cotangent pairing with integrable quadratic differentials and the Teichmüller–Kobayashi metric. Used as classical background.'''
+
+[P6-MANIN]
+title = "Davydov, Müger, Nikshych and Ostrik, Lagrangian algebras and fusion categories"
+url = "https://arxiv.org/pdf/1009.2117#page=16"
+locator = "§4, Corollary 4.1 and Proposition 4.4, with (16)"
+scope = "Correspondence between fusion categories and nondegenerate braided categories marked by a Lagrangian algebra, using right modules with minus tensor order."
+
+[P6-REUT]
+title = "Reutter, Uniqueness of unitary structure for unitarizable fusion categories"
+url = "https://arxiv.org/pdf/1906.09710#page=2"
+locator = "Theorem 5"
+scope = "A braided monoidal equivalence between unitary braided fusion categories can be made unitary."

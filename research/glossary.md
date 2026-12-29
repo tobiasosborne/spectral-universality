@@ -1105,3 +1105,15 @@ The general setup for hyperbolic Riemann surfaces, including finite type. The Be
 [Antonakoudis, Isometric disks are holomorphic](https://arxiv.org/pdf/1510.07335#page=4) · PDF pp. 3–4, Teichmüller space and Teichmüller metric
 
 Finite-type marking and orbifold conventions, Bers coordinates, cotangent pairing with integrable quadratic differentials and the Teichmüller–Kobayashi metric. Used as classical background.
+
+## P6-MANIN
+
+[Davydov, Müger, Nikshych and Ostrik, Lagrangian algebras and fusion categories](https://arxiv.org/pdf/1009.2117#page=16) · §4, Corollary 4.1 and Proposition 4.4, with (16)
+
+Correspondence between fusion categories and nondegenerate braided categories marked by a Lagrangian algebra, using right modules with minus tensor order.
+
+## P6-REUT
+
+[Reutter, Uniqueness of unitary structure for unitarizable fusion categories](https://arxiv.org/pdf/1906.09710#page=2) · Theorem 5
+
+A braided monoidal equivalence between unitary braided fusion categories can be made unitary.
