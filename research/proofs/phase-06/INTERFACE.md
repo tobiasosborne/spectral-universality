@@ -100,3 +100,29 @@ does not establish feasibility for every category.
   block one needs the determinant floor, the bandwidth error (6) and
   the two earlier-time heat bounds of ⟨1⟩2. There is no uniform precision
   conclusion without such input.
+
+## Interface with IV after the collared construction
+
+The following are typed comparisons with **proposed** implications,
+not imports into P6-ARC, P6-SEP, P6-NET or P6-EXT.
+
+| Input | What it would supply | Extra test in VI |
+|---|---|---|
+| [P4-EULER](../phase-04/euler.md), equation (1) | Sphere-normalized oriented values after a common cycle model and a known change of metric | Raw Gram positivity precedes calibration. Undo all entrywise factors for P6-ARC, and supply the absolute Euler scale for unnormalized caps. |
+| [P4-CLOSED](../phase-04/closed.md) and [P4-RP](../phase-04/positivity.md) | Smooth finite continuous scalar with positive matrices for all simultaneous cuts and their disjoint lists | No assumption that the fixed-replica Gram test supplies these matrices. Positive time and twists in (5) of P6-EXT must have marked insertions and one common time scale. |
+| [P4-SEW](../phase-04/sewing.md) | A Hilbert space per circle, trace-class collared tensors, energies and all contractions up to simultaneous graded change of bases | Check a simple vacuum, signed spatial rotations, bounded removal of collars on a labelled local family, grade preparation and P6-CONE with spectators. A one-circle operator has no intrinsic interval tag from this construction alone. |
+
+Conversely, cylinder data passing P6-NET supply strong real-time dynamics,
+ordinary mixed products and Hilbert positivity, without assigning a
+partition function to every higher-genus metric. For a common realization
+test the **same** graded matrix entries and all closed contractions,
+including the changes of frame. An extension result for labelled
+collared data will use these as explicit hypotheses.
+
+## Microscopic constraints
+
+* [P6-FIVE](five.md) deduces an independent-pair decomposition from six
+  separated marginal products on five pure blocks. It addresses
+  infinite-dimensional supports with finite entropies and uses the
+  faithful equality theorem for strong subadditivity after a reversible
+  linear regularization. It has no premise about a field theory.

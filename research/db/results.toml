@@ -578,3 +578,12 @@ scope = "A convergent principal-part expansion with a bounded polynomial remaind
 uses = []
 inputs = ["P5-polarData", "P5-STEIN", "P5-HZ"]
 file = "proofs/phase-05/polar.md"
+
+[P6-FIVE]
+label = "Five pure blocks"
+question = "Do six separated product reductions force three independent entangled pairs?"
+status = "proposed"
+scope = "Pure vector on five separable blocks with finite single-block entropies. After grouping the last three blocks, the state splits up to arc isometries. Includes a counterexample to the four-block shortcut."
+uses = []
+inputs = ["replica", "P6-JP", "P6-HJPW"]
+file = "proofs/phase-06/five.md"

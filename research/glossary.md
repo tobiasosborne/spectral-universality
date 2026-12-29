@@ -497,3 +497,15 @@ For transcendental solutions of I, II and IV the exterior pole discs have respec
 [Hone, Ragnisco and Zullo, Properties of the series solution for Painlevé I](https://arxiv.org/pdf/1210.6822#page=8) · Equations (16), (23) and discussion immediately after (23)
 
 Prior Painlevé I partial fractions and pole sums in shifted coordinates. The contour estimate and inverse applications here are derived separately.
+
+## P6-JP
+
+[Jenčová and Petz, Sufficiency in quantum statistical inference](https://arxiv.org/pdf/math-ph/0412093#page=24) · §6, Theorem 8, pp. 24–25, equation (29)
+
+Equality in strong subadditivity for faithful normal states on Hilbert tensor products with finite entropies gives a countable block decomposition of the middle factor.
+
+## P6-HJPW
+
+[Hayden, Jozsa, Petz and Winter, Structure of states which satisfy strong subadditivity of quantum entropy with equality](https://arxiv.org/pdf/quant-ph/0304007#page=4) · Theorem 6 and §VII
+
+Finite-dimensional middle-system equality theorem, for comparison. An arbitrary infinite-dimensional middle factor needs a further argument.

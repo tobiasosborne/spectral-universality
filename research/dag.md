@@ -328,6 +328,14 @@ A convergent principal-part expansion with a bounded polynomial remainder, local
 
 [P5-polarData](glossary.md#p5-polardata) · [P5-STEIN](glossary.md#p5-stein) · [P5-HZ](glossary.md#p5-hz)
 
+## P6-FIVE
+
+**Proposed** · [Do six separated product reductions force three independent entangled pairs?](proofs/phase-06/five.md)
+
+Pure vector on five separable blocks with finite single-block entropies. After grouping the last three blocks, the state splits up to arc isometries. Includes a counterexample to the four-block shortcut.
+
+[replica](glossary.md#replica) · [P6-JP](glossary.md#p6-jp) · [P6-HJPW](glossary.md#p6-hjpw)
+
 ## P2-R
 
 **Proposed** · [What do arbitrary unbounded subsets of the rectangular orders determine?](proofs/phase-02/rectangles.md)
