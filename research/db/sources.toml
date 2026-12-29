@@ -562,3 +562,15 @@ title = "cft-anyons, Can the physical line defects themselves carry the input fu
 url = "https://github.com/tobiasosborne/cft-anyons/blob/6765e25b8c30acb3d1fc5a60ea1613c561e79c64/research/reconstruction/seams.md#L128-L214"
 locator = "Revision 6765e25, §§3–4, S-C and S-D"
 scope = '''Composition of one-sided endomorphisms in the indicated dual-seam convention and a relative classification with prescribed restrictions to the word net. Requires the common extension and puncture inputs.'''
+
+[P1-AGIK]
+title = "Aharonov, Gottesman, Irani and Kempe, the power of quantum systems on a line"
+url = "https://arxiv.org/pdf/0705.4077#page=7"
+locator = "§§2–4, particularly PDF pp. 7–8 and 14–16"
+scope = "History-state propagation and detection of illegal configurations in one dimension. Context for the separate finite sweep construction."
+
+[P1-CLN]
+title = "Caha, Landau and Nagaj, the Feynman–Kitaev computer’s clock"
+url = "https://arxiv.org/pdf/1712.07395#page=7"
+locator = "§2.4, equations (18)–(20), and §2.4.2"
+scope = "Geometrically biased history amplitudes and the distinction between a path Hamiltonian and extra input checks. The local rule set and the near-zero trial subspace are proved separately."

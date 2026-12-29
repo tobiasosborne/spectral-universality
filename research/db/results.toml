@@ -1883,3 +1883,12 @@ scope = '''The square family starts at 20 copies for finite words and 24 for sca
 uses = ["P3-TORUS", "P3-TRIPLE", "P3-BOSON", "P2-I"]
 inputs = ["replica", "P3-relative", "P4-frame"]
 file = "proofs/phase-02/uniform.md"
+
+[P1-CLOCK]
+label = "Programmed ground state"
+question = "Can a local Hamiltonian concentrate its unique ground state on a spin computation?"
+status = "proposed"
+scope = "A fixed finite alphabet of one-site and nearest-neighbour projectors, with size- and position-dependent program. Unique frustration-free zero state, terminal error and exponentially many near-zero levels."
+uses = []
+inputs = ["P1-AGIK","P1-CLN"]
+file = "proofs/phase-01/clock.md"

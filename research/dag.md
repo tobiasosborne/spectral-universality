@@ -1018,6 +1018,14 @@ Finite-group examples. Equal dimensions can give inequivalent module categories.
 
 [P4-mixed](glossary.md#p4-mixed) · [P4-DMNO](glossary.md#p4-dmno) · [P4-DAV](glossary.md#p4-dav)
 
+## P1-CLOCK
+
+**Proposed** · [Can a local Hamiltonian concentrate its unique ground state on a spin computation?](proofs/phase-01/clock.md)
+
+A fixed finite alphabet of one-site and nearest-neighbour projectors, with size- and position-dependent program. Unique frustration-free zero state, terminal error and exponentially many near-zero levels.
+
+[P1-AGIK](glossary.md#p1-agik) · [P1-CLN](glossary.md#p1-cln)
+
 ## P2-R
 
 **Proposed** · [What do arbitrary unbounded subsets of the rectangular orders determine?](proofs/phase-02/rectangles.md)

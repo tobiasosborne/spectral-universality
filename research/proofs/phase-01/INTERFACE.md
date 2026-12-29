@@ -246,3 +246,11 @@ sector projections, metric response and trace law.
   as in (2). The additional positive cycle factors are bounded,
   explicit and cancel on lifts. Equation (3) retains the geometric
   modulus, so the grid exponent alone is not claimed on all cuts.
+
+## Bounded-range Hamiltonian construction
+
+- [P1-CLOCK](clock.md) gives a finite library of nearest-neighbour
+  projectors with a unique history ground state. The terminal spin
+  vector is accurate to $2^{1-b}$ times a clock supported up to
+  product factors on the last $b$ sites. The proof also gives
+  exponentially many near-zero eigenvalues. No imported result IDs.
