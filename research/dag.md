@@ -360,6 +360,9 @@ flowchart LR
   P4-CIRCLE --> P4-MOBIUS
   P4-FIELD --> P4-MOBIUS
   P4-OPE --> P4-MOBIUS
+  P7-CP["P7-CP · Boundary channels<br/>proposed"]
+  P7-CALC --> P7-CP
+  P6-COLLAR --> P7-CP
   P7-RARE["P7-RARE · Exponential parity signal<br/>proposed"]
   P7-X1 --> P7-RARE
   P7-PAR --> P7-RARE
@@ -1388,6 +1391,14 @@ Several independent seams, possible self-gluing, additive complex errors and sha
 Finite-energy core of the sphere-normalized construction. Translation and special conformal germ matrices, two commuting global conformal Lie algebras, positive light energies and a separate simple-vacuum test.
 
 [P4-CIRCLE](#p4-circle) · [P4-FIELD](#p4-field) · [P4-OPE](#p4-ope) · [P4-radial](glossary.md#p4-radial) · [P4-expansion](glossary.md#p4-expansion) · [P2-trace](glossary.md#p2-trace)
+
+## P7-CP
+
+**Proposed** · [Which polarized analytic tables describe physical transfers with arbitrary spectators?](proofs/phase-07/channels.md)
+
+Normal unital completely positive maps on marked type I spaces. Exact scalar kernel tests, composition, multiplicative domain, support, unitary equivalence and the normalized limit criterion for trace inputs.
+
+[P7-CALC](#p7-calc) · [P6-COLLAR](#p6-collar) · [P7-marked](glossary.md#p7-marked) · [P4-collared](glossary.md#p4-collared)
 
 ## P7-RARE
 

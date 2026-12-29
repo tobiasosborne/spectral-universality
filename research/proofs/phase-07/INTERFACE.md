@@ -82,6 +82,9 @@ recover the crossover.
 [P7-CALC](calculus.md) defines the marked protocol functor, shared
 gauges, limit certificates and obstructions, using P3-LIFT, P3-COLLAR,
 P4-SEW, P4-CIRCLE, P4-FIELD, P5-DIV and P6-COLLAR conditionally.
+[P7-CP](channels.md) characterizes normal unital boundary channels in
+these bases from an additional polarized table, with a precise test
+for multiplicative transfer, composition and normalized limits.
 
 Other IDs are reservations until registered. Work fixes the probe before removing
 the regulator unless a simultaneous limit is stated. The split between

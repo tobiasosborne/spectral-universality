@@ -1163,3 +1163,12 @@ scope = "Entire profiles with controlled translation growth and right decay. Exa
 uses = ["P5-DIV", "P5-SPARSE"]
 inputs = ["P5-hankelData", "P5-FRED", "P5-BOTH"]
 file = "proofs/phase-05/hankel.md"
+
+[P7-CP]
+label = "Boundary channels"
+question = "Which polarized analytic tables describe physical transfers with arbitrary spectators?"
+status = "proposed"
+scope = "Normal unital completely positive maps on marked type I spaces. Exact scalar kernel tests, composition, multiplicative domain, support, unitary equivalence and the normalized limit criterion for trace inputs."
+uses = ["P7-CALC", "P6-COLLAR"]
+inputs = ["P7-marked", "P4-collared"]
+file = "proofs/phase-07/channels.md"
