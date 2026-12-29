@@ -272,3 +272,8 @@ statement = '''On the real-time cylinder take all finite-energy state labels and
 term = "Oriented local charge data"
 symbols = ["P4-quasi", "P4-subnet"]
 statement = '''Use locally normal representations equivalent to the vacuum on the exterior of each selected region, or transportable localized endomorphisms under the requisite duality hypotheses. Choose the side of exchange before computing the braiding. For defects retain a represented inclusion, cut, restriction class and order of one-sided composition.'''
+
+[P5-gap]
+term = "Unit-amplitude higher Airy gap"
+symbols = ["P5-gapPolynomial", "P5-hankelOperator", "P5-jump"]
+statement = '''Use $s=-x$, $x>0$, $h(\lambda)=\exp(\sum_{j=1}^n(-1)^{j+1}t_j\lambda^{2j+1}/(2j+1))$ with highest nonzero real coefficient $t_j>0$. Put $Q_{\mathbf t}(v)=\sum_{j=1}^n{2j\choose j}t_j v^j$, $Q_{\mathbf t}(y)=x$ on the large positive branch and $T=x\sqrt y$. For the monic hierarchy $t_j=(-1)^{n-j}\tau_j$.'''

@@ -1568,3 +1568,12 @@ scope = "P1-REFINE and P1-PLANE at a fixed trial suffice. The raw candidate is a
 uses = ["P1-REFINE", "P1-PLANE", "P1-RP", "P1-CAL", "P4-SPIN", "P4-CHARGE"]
 inputs = ["P4-frame", "replica"]
 file = "proofs/phase-04/selection.md"
+
+[P5-GFUN]
+label = "Uniform gap phase"
+question = "Can the large-gap deformation be uniform across a drop in spectral degree?"
+status = "proposed"
+scope = "Unit-amplitude higher Airy phases. Explicit scalar phase, contour orientations, two endpoint coordinates and uniform decay for the full nonnegative coefficient simplex, also compact lower real deformations at fixed leading degree."
+uses = ["P5-RH", "P5-HIER"]
+inputs = ["P5-gap", "P5-twoLines", "P5-CCG"]
+file = "proofs/phase-05/gap-phase.md"
