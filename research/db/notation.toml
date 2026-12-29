@@ -106,3 +106,11 @@ type = 'Ordered relative permutations on bra labels at $AB,BC,CA$ respectively'
 [P5-tau]
 symbol = '\mathcal T'
 type = 'Nonzero meromorphic tau section in given local frames, or its scalar in a specified global frame'
+
+[P4-scalar]
+symbol = '\mathcal Z'
+type = 'Complex amplitude of a compact oriented closed smooth metric surface, with one on the empty surface'
+
+[P4-weyl]
+symbol = 'L_h(u)'
+type = 'Real logarithmic Weyl multiplier for a smooth surface metric $h$ and a real smooth exponent $u$'

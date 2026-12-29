@@ -58,3 +58,12 @@ invariants, the action of unitary basis changes, and reconstruction under
 transport of all markings. Uniqueness up to that action does not select
 an intertwiner, an error rate or a microscopic Hamiltonian. I and III
 are upstream requests. There is no dependency on an open result as fact.
+
+## Live handoff
+
+[P4-CLOSED](closed.md) gives the scalar extension test and fixes the
+order of limits. It uses [P3-relative](../../glossary.md#p3-relative)
+and the geometric background SV and BR. A continuous scalar alone fails
+to imply reflection positivity even at the one-state torus trace. The
+next input is the full family of Gram matrices of fillings with matching
+static germs, including disconnected seams.

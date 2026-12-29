@@ -155,3 +155,12 @@ scope = "Units for sections in fixed frames. Polynomial exponential ambiguity un
 uses = []
 inputs = ["P5-section", "P5-MALG", "P5-FRED"]
 file = "proofs/phase-05/divisor.md"
+
+[P4-CLOSED]
+label = "Closed amplitudes"
+question = "Which calibrated three-cut data extend to all smooth closed metrics?"
+status = "proposed"
+scope = "Oriented Belyi values at fixed words, Euler and smooth Weyl convention, consistency and Cauchy tests. Full reflection positivity remains separate."
+uses = []
+inputs = ["replica", "P3-relative", "P4-frame", "SV", "BR", "P4-UNIF"]
+file = "proofs/phase-04/closed.md"

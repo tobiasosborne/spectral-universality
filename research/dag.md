@@ -131,6 +131,14 @@ Units for sections in fixed frames. Polynomial exponential ambiguity under an en
 
 [P5-section](glossary.md#p5-section) · [P5-MALG](glossary.md#p5-malg) · [P5-FRED](glossary.md#p5-fred)
 
+## P4-CLOSED
+
+**Proposed** · [Which calibrated three-cut data extend to all smooth closed metrics?](proofs/phase-04/closed.md)
+
+Oriented Belyi values at fixed words, Euler and smooth Weyl convention, consistency and Cauchy tests. Full reflection positivity remains separate.
+
+[replica](glossary.md#replica) · [P3-relative](glossary.md#p3-relative) · [P4-frame](glossary.md#p4-frame) · [SV](glossary.md#sv) · [BR](glossary.md#br) · [P4-UNIF](glossary.md#p4-unif)
+
 ## T1
 
 **Open** · [Do all the thermal moment limits hold for a specified critical family?](2026-12-29/replicas.tex)
