@@ -2000,3 +2000,12 @@ scope = '''Explicit terminating search on a compact enlargement at bounded squar
 uses = ["P2-S", "P2-F"]
 inputs = ["P2-trace", "P2-distance"]
 file = "proofs/phase-02/stability.md"
+
+[P4-WINDOW]
+label = "Polynomial field bound"
+question = "Does all-genus positive sewing control a field on the entire input energy window?"
+status = "proposed"
+scope = "Repeated squaring of normalized punctured cylinders, two near-tangent doubles and compact remainders. Uniform polynomial window exponent given by the field dimension, without a prior input-energy estimate."
+uses = ["P4-CLOSED", "P4-SEW", "P4-CIRCLE", "P4-FIELD", "P4-OPE", "P4-MOBIUS", "P4-PROJECT", "P4-SMEAR", "P4-JET", "P4-NECK"]
+inputs = ["P4-radial", "P4-testfield", "P4-expansion"]
+file = "proofs/phase-04/energy.md"

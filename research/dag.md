@@ -35,6 +35,7 @@ flowchart LR
   P3-PEAK["P3-PEAK · Uniform pencils<br/>proposed"]
   P6-SCALAR["P6-SCALAR · Commutant tests<br/>proposed"]
   P1-CLOCK["P1-CLOCK · Programmed ground state<br/>proposed"]
+  P4-NECK["P4-NECK · Near-tangent cylinders<br/>proposed"]
   P2-R["P2-R · Sparse positive moments<br/>proposed"]
   R1 --> P2-R
   P8-RAW["P8-RAW · Shot and size costs<br/>proposed"]
@@ -767,6 +768,17 @@ flowchart LR
   P4-JET --> P4-WEAK
   P4-MOBIUS --> P4-WEAK
   P4-PROJECT --> P4-WEAK
+  P4-WINDOW["P4-WINDOW · Polynomial field bound<br/>proposed"]
+  P4-CLOSED --> P4-WINDOW
+  P4-SEW --> P4-WINDOW
+  P4-CIRCLE --> P4-WINDOW
+  P4-FIELD --> P4-WINDOW
+  P4-OPE --> P4-WINDOW
+  P4-MOBIUS --> P4-WINDOW
+  P4-PROJECT --> P4-WINDOW
+  P4-SMEAR --> P4-WINDOW
+  P4-JET --> P4-WINDOW
+  P4-NECK --> P4-WINDOW
   P8-BLOCK["P8-BLOCK · Uniform growing products<br/>proposed"]
   P1-BLOCK --> P8-BLOCK
   P1-GRID --> P8-BLOCK
@@ -2548,6 +2560,14 @@ A square, its index-two calibration and one reflected double for all positive-le
 Distributional exchange on arbitrary external core states, via a common analytic germ up to the angular distance. Local totality by positive frequencies and triangular translations. No strong commutation claim.
 
 [P4-SMEAR](#p4-smear) · [P4-WARD](#p4-ward) · [P4-OPE](#p4-ope) · [P4-JET](#p4-jet) · [P4-MOBIUS](#p4-mobius) · [P4-PROJECT](#p4-project) · [P4-testfield](glossary.md#p4-testfield) · [P4-radial](glossary.md#p4-radial)
+
+## P4-WINDOW
+
+**Proposed** · [Does all-genus positive sewing control a field on the entire input energy window?](proofs/phase-04/energy.md)
+
+Repeated squaring of normalized punctured cylinders, two near-tangent doubles and compact remainders. Uniform polynomial window exponent given by the field dimension, without a prior input-energy estimate.
+
+[P4-CLOSED](#p4-closed) · [P4-SEW](#p4-sew) · [P4-CIRCLE](#p4-circle) · [P4-FIELD](#p4-field) · [P4-OPE](#p4-ope) · [P4-MOBIUS](#p4-mobius) · [P4-PROJECT](#p4-project) · [P4-SMEAR](#p4-smear) · [P4-JET](#p4-jet) · [P4-NECK](#p4-neck) · [P4-radial](glossary.md#p4-radial) · [P4-testfield](glossary.md#p4-testfield) · [P4-expansion](glossary.md#p4-expansion)
 
 ## P8-BLOCK
 

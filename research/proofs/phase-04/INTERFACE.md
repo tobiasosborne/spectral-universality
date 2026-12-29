@@ -305,3 +305,11 @@ specific two near-tangent families used in the operator estimates.
 By doubling and an explicit logarithmic chart, cylinder lengths
 and conversion exponents cost at most $C/\sqrt\epsilon$. No scalar
 estimate near arbitrary degenerations is assumed.
+
+**Energy improvement.** [P4-WINDOW](energy.md) uses P4-NECK and
+the geometric sewing results. The window bound (57a) is uniform
+over all input and output vectors of energy at most $M$, with
+exponent equal to the homogeneous field dimension. Equations
+(60)–(61) expose the geometric constants and repeated squaring.
+For VI the field exponent is at most linear at dimensions at most
+one. General finite fields have polynomial growth.
