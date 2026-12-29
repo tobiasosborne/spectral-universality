@@ -1010,3 +1010,12 @@ scope = '''All normalized pure finite spin states, every marked square lift. A p
 uses = ["R1", "P3-TORUS"]
 inputs = ["replica", "P3-periods", "P2-row", "operator"]
 file = "proofs/phase-02/rows.md"
+
+[P4-ANNULUS]
+label = "Spherical sewing anomaly"
+question = "What is the exact Weyl factor for opposite mode deformations?"
+status = "proposed"
+scope = "Four smooth spheres, one common logarithmic seam, independent small complex parameters and any fixed positive mode. Explicit uniformizing charts and a Dirichlet calculation including both infinity terms."
+uses = []
+inputs = ["P4-frame"]
+file = "proofs/phase-04/annulus.md"

@@ -167,3 +167,8 @@ in the actual product basis and their adjoints from P4-MOBIUS, P4-OPE
 and P4-FIELD. Every grade cutoff $M$ needs only an integer jet order
 $N>M$. No independent analytic chart hypothesis. Mixed brackets at
 large indices require the sewing anomaly calculation.
+
+[P4-ANNULUS](annulus.md) evaluates the two-sided coordinate-deformation
+multiplier directly from four smooth sphere amplitudes in P4-frame.
+It has no spectral or sewing imports. The normalization is equation
+(23), with a trivial factor at $n=1$.

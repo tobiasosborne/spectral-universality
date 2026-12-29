@@ -553,6 +553,14 @@ Arbitrary unitary fusion category, finite words, neutral vector. Arc density inc
 
 [P6-paths](glossary.md#p6-paths) · [replica](glossary.md#replica) · [P6-ANN](glossary.md#p6-ann) · [P6-L3](glossary.md#p6-l3)
 
+## P4-ANNULUS
+
+**Proposed** · [What is the exact Weyl factor for opposite mode deformations?](proofs/phase-04/annulus.md)
+
+Four smooth spheres, one common logarithmic seam, independent small complex parameters and any fixed positive mode. Explicit uniformizing charts and a Dirichlet calculation including both infinity terms.
+
+[P4-frame](glossary.md#p4-frame)
+
 ## P2-R
 
 **Proposed** · [What do arbitrary unbounded subsets of the rectangular orders determine?](proofs/phase-02/rectangles.md)
