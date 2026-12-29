@@ -1901,3 +1901,12 @@ scope = "A three-cut construction from boundary sewing with fixed widths. Whole-
 uses = ["P1-BLOCK","P1-GRID","P1-HOLES","P1-LIFT","P8-TILE","P8-RATIO","P8-CAL","P3-TORUS"]
 inputs = ["circle","P1-exterior","P1-cycle","P4-representation","P8-squareDiagram","replica"]
 file = "proofs/phase-08/regulator.md"
+
+[P3-ANNULI]
+label = "Disc replacements"
+question = "Can finitely many replica annuli control a small conformal replacement?"
+status = "proposed"
+scope = '''Uniform first Laurent coefficient selection, separation of the next chart scale, stability under simultaneous collared approximation and arbitrary finite repetition. No quantitative bound on the size of the library.'''
+uses = ["P3-COLLAR","P3-NET"]
+inputs = ["P4-UNIF","P3-distance"]
+file = "proofs/phase-03/annuli.md"

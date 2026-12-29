@@ -311,6 +311,9 @@ flowchart LR
   P3-COLLAR --> P1-RP
   P4-CLOSED --> P1-RP
   P4-RP --> P1-RP
+  P3-ANNULI["P3-ANNULI · Disc replacements<br/>proposed"]
+  P3-COLLAR --> P3-ANNULI
+  P3-NET --> P3-ANNULI
   P3-GRAPH["P3-GRAPH · Dessin transports<br/>proposed"]
   P3-TRIPLE --> P3-GRAPH
   P3-NET --> P3-GRAPH
@@ -1786,6 +1789,14 @@ One sparse path works for analytic nonzero multipliers. Two heights at the same 
 Positive common cycle factors and the local smooth Weyl conversion, finite compatible closed limits and smooth Cauchy tests at lengths 1, 2, 4. Simultaneous seam approximation gives all neutral reflection tests without assuming continuum Hilbert sewing.
 
 [P1-CAL](#p1-cal) · [P3-TRIPLE](#p3-triple) · [P3-NET](#p3-net) · [P3-COLLAR](#p3-collar) · [P4-CLOSED](#p4-closed) · [P4-RP](#p4-rp) · [replica](glossary.md#replica) · [P1-exterior](glossary.md#p1-exterior) · [P4-frame](glossary.md#p4-frame) · [P4-positive](glossary.md#p4-positive) · [P4-collared](glossary.md#p4-collared)
+
+## P3-ANNULI
+
+**Proposed** · [Can finitely many replica annuli control a small conformal replacement?](proofs/phase-03/annuli.md)
+
+Uniform first Laurent coefficient selection, separation of the next chart scale, stability under simultaneous collared approximation and arbitrary finite repetition. No quantitative bound on the size of the library.
+
+[P3-COLLAR](#p3-collar) · [P3-NET](#p3-net) · [P4-UNIF](glossary.md#p4-unif) · [P3-distance](glossary.md#p3-distance)
 
 ## P3-GRAPH
 

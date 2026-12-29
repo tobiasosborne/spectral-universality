@@ -104,3 +104,4 @@ result imports. Consult the proof for the other hypotheses.
 | [P3-BOUNDED](bounded.md) | P3-LOW | VIII · A smooth auxiliary representative with bounded local charts and separated marks has area at most a universal multiple of the sum of short-cylinder costs |
 | [P3-CORRECT](correction.md) | P3-BOUNDED | VIII · A linear holomorphic correction on an auxiliary positive bundle with sup error independent of area and genus |
 | [P3-COST](cost.md) | P3-LOW, P3-BOUNDED, P3-CORRECT, P3-PEAK, P3-THICK, P3-NET, P3-GRAPH | IV, VIII · Main intrinsic bound. The least degree lies between $e^{-2r}\mathscr L/4$ and $10^{1828}\mathscr L/\tanh^2r$. Thus additive degeneration cost is sharp at fixed accuracy. Step 6 gives a deterministic certificate search |
+| [P3-ANNULI](annuli.md) | P3-COLLAR, P3-NET | IV, VIII · A fixed finite library controls the leading conformal change of a replaced disc and the next smaller insertion scale |
