@@ -1802,3 +1802,12 @@ scope = '''Two-sided bounds uniform in genus, ordered vertex marks and the entir
 uses = ["P3-LOW","P3-BOUNDED","P3-CORRECT","P3-PEAK","P3-THICK","P3-NET","P3-GRAPH"]
 inputs = ["P3-size","P3-distance"]
 file = "proofs/phase-03/cost.md"
+
+[P6-MARK]
+label = "Marked center test"
+question = "Do scalar transport, fusion and exchange marks realize exactly the desired Drinfeld center?"
+status = "proposed"
+scope = "Arbitrary unitary fusion input. Necessary and sufficient branch criterion for a completely rational chiral realization of its center. Derives full faithfulness and exhaustion. No proof of feasibility for all inputs."
+uses = ["P6-SCALAR", "P6-CHIRAL", "P6-INDEX"]
+inputs = ["P6-chiraldata", "P6-paths", "P6-MUG", "P6-DHR", "P4-KLM", "P6-KLINE", "P6-UR0"]
+file = "proofs/phase-06/marked.md"

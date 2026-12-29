@@ -270,3 +270,11 @@ finite termination guarantee over all profiles.
   homomorphism. It uses P6-CHIRAL and P6-SCALAR with the cited
   conjugate-index and KLM theorems. Charged labels that saturate the
   ceiling leave no hidden irreducible sector.
+
+* [P6-MARK](marked.md) turns the center of **any** input category into
+  a scalar existence test, using P6-CHIRAL, P6-INDEX and P6-SCALAR.
+  Equations (41)–(44) use local transporter unitaries, fusion bases
+  and a chosen direction of exchange. Full faithfulness is derived by
+  closing the double braiding in ⟨1⟩3. Sector completeness then follows
+  by index saturation. The quantified branch is not known to exist for
+  every category. This distinction keeps UR0 open.

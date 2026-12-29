@@ -994,3 +994,27 @@ Context for cocycles invisible on commuting pairs and the distinction between an
 [Mustaţă and Horawa, Math 731 Hodge Theory](https://people.maths.ox.ac.uk/horawa/math_731_Hodge.pdf#page=55) · Theorem 5.20
 
 The smooth image of a self-adjoint elliptic differential operator on a compact oriented manifold without boundary is the orthogonal complement of its kernel. Applied to the scalar Poisson equation and a bundle Laplacian.
+
+## P6-MUG
+
+[Müger, From subfactors to categories and topology II](https://arxiv.org/pdf/math/0111205#page=2) · Theorems 1.2 and 6.4, PDF pp. 2 and 44
+
+The center of a unitary fusion category is modular. Its global dimension is the square of the input global dimension.
+
+## P6-DHR
+
+[Bischoff et al., DHR endomorphisms and braiding](https://arxiv.org/pdf/1407.4793#page=76) · §§5.1.2–5.1.3, equation (5.1.1)
+
+Local transporters, conjugates and the positive exchange convention moving the first charge to the right.
+
+## P6-KLINE
+
+[Kawahigashi, Longo and Müger, line and circle sectors](https://arxiv.org/pdf/math/9903104v2#page=38) · Definition 8, Corollary 40 and Proposition 50
+
+Transportable localized sectors on the line give circle sectors under strong additivity and duality. Positive-energy Möbius covariance in the completely rational conformal setting.
+
+## P6-UR0
+
+[cft-anyons, The realisation conjecture](https://github.com/tobiasosborne/cft-anyons/blob/6765e25b8c30acb3d1fc5a60ea1613c561e79c64/research/realisation/conjecture.md#L5-L17) · Revision 6765e25, §1
+
+Problem statements only. UR0 asks for a completely rational chiral center realization for every unitary fusion input. The action and two-dimensional statements have separate targets.

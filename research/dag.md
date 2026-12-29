@@ -294,6 +294,10 @@ flowchart LR
   P6-PATH --> P6-FIBER
   P6-SPIN --> P6-FIBER
   P6-GAP --> P6-FIBER
+  P6-MARK["P6-MARK · Marked center test<br/>proposed"]
+  P6-SCALAR --> P6-MARK
+  P6-CHIRAL --> P6-MARK
+  P6-INDEX --> P6-MARK
   P2-G["P2-G · Unknown twist factors<br/>proposed"]
   P2-S --> P2-G
   P2-O --> P2-G
@@ -1696,6 +1700,14 @@ One quadrature, two calibrated radii. Fourier inversion, power sums, accessory c
 Every unitary fusion category. A pair limit with coherent spectator transport constructs a unitary fiber functor. In particular a category without one forces loss of the unscaled gap for unique neutral closed-path ground lines at a fixed interaction.
 
 [P6-CUT](#p6-cut) · [P6-PATH](#p6-path) · [P6-SPIN](#p6-spin) · [P6-GAP](#p6-gap) · [P6-paths](glossary.md#p6-paths) · [P6-functor](glossary.md#p6-functor) · [P6-EJ](glossary.md#p6-ej)
+
+## P6-MARK
+
+**Proposed** · [Do scalar transport, fusion and exchange marks realize exactly the desired Drinfeld center?](proofs/phase-06/marked.md)
+
+Arbitrary unitary fusion input. Necessary and sufficient branch criterion for a completely rational chiral realization of its center. Derives full faithfulness and exhaustion. No proof of feasibility for all inputs.
+
+[P6-SCALAR](#p6-scalar) · [P6-CHIRAL](#p6-chiral) · [P6-INDEX](#p6-index) · [P6-chiraldata](glossary.md#p6-chiraldata) · [P6-paths](glossary.md#p6-paths) · [P6-MUG](glossary.md#p6-mug) · [P6-DHR](glossary.md#p6-dhr) · [P4-KLM](glossary.md#p4-klm) · [P6-KLINE](glossary.md#p6-kline) · [P6-UR0](glossary.md#p6-ur0)
 
 ## P2-G
 
