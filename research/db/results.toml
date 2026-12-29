@@ -1712,3 +1712,12 @@ scope = '''Explicit flat cylinder and smooth cusp modifications give uniform loc
 uses = ["P3-LOW"]
 inputs = ["P3-size"]
 file = "proofs/phase-03/bounded.md"
+
+[P1-SLOTS]
+label = "All qubit cuts"
+question = "Can a single fixed-dimensional spin sequence cover every literal macroscopic cut?"
+status = "proposed"
+scope = "Under the ordinary boundary sewing and closed continuity hypotheses of P1-MOVE. Explicit local two-slot isometries, uniform bias on separated triples and all fixed words. No restriction to aligned cuts."
+uses = ["P1-GRID","P1-MOVE","P1-BLOCK","P1-LOCAL","P1-SHAPE","P1-THERM","P1-CAL"]
+inputs = ["replica","P1-cycle","P1-exterior","P4-frame"]
+file = "proofs/phase-01/slots.md"

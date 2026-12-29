@@ -577,6 +577,14 @@ flowchart LR
   P3-LIFT --> P3-ACTION
   P3-PRODUCT --> P3-ACTION
   P3-JOINT --> P3-ACTION
+  P1-SLOTS["P1-SLOTS · All qubit cuts<br/>proposed"]
+  P1-GRID --> P1-SLOTS
+  P1-MOVE --> P1-SLOTS
+  P1-BLOCK --> P1-SLOTS
+  P1-LOCAL --> P1-SLOTS
+  P1-SHAPE --> P1-SLOTS
+  P1-THERM --> P1-SLOTS
+  P1-CAL --> P1-SLOTS
   P7-DIL["P7-DIL · Scale motion of poles<br/>proposed"]
   P7-JUMP --> P7-DIL
   P7-CONF --> P7-DIL
@@ -2085,6 +2093,14 @@ Allen–Eberly to Landau–Zener in matched real-ray frames. Three regular singu
 Exact criteria for finite, local-factor and calibrated universal probes. Galois conjugation preserves algebraic towers but, outside identity and complex conjugation, fails even continuity on a nonconstant amplitude. Explicit eight-copy strict inequality under positive central charge and modular inversion.
 
 [P3-TRIPLE](#p3-triple) · [P3-LIFT](#p3-lift) · [P3-PRODUCT](#p3-product) · [P3-JOINT](#p3-joint) · [replica](glossary.md#replica) · [P4-frame](glossary.md#p4-frame) · [SV](glossary.md#sv) · [circle](glossary.md#circle)
+
+## P1-SLOTS
+
+**Proposed** · [Can a single fixed-dimensional spin sequence cover every literal macroscopic cut?](proofs/phase-01/slots.md)
+
+Under the ordinary boundary sewing and closed continuity hypotheses of P1-MOVE. Explicit local two-slot isometries, uniform bias on separated triples and all fixed words. No restriction to aligned cuts.
+
+[P1-GRID](#p1-grid) · [P1-MOVE](#p1-move) · [P1-BLOCK](#p1-block) · [P1-LOCAL](#p1-local) · [P1-SHAPE](#p1-shape) · [P1-THERM](#p1-therm) · [P1-CAL](#p1-cal) · [replica](glossary.md#replica) · [P1-cycle](glossary.md#p1-cycle) · [P1-exterior](glossary.md#p1-exterior) · [P4-frame](glossary.md#p4-frame)
 
 ## P7-DIL
 

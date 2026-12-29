@@ -237,3 +237,12 @@ sector projections, metric response and trace law.
   coalescence for independently displaced disjoint cycles. It
   imports P1-GRID, P1-BLOCK, P1-FRAME, P1-SHAPE, P3-TRIPLE and
   P3-NET, with continuous smooth closed amplitudes.
+
+- **[P1-SLOTS](slots.md)** strengthens the finite-qubit realization
+  to every literal cut, uniformly over positive macroscopic fractions
+  bounded away from zero. It uses P1-GRID, P1-MOVE, P1-BLOCK,
+  P1-LOCAL, P1-SHAPE, P1-THERM and P1-CAL. Entangled pairs around
+  two possible payload locations suppress partial cuts exactly
+  as in (2). The additional positive cycle factors are bounded,
+  explicit and cancel on lifts. Equation (3) retains the geometric
+  modulus, so the grid exponent alone is not claimed on all cuts.
