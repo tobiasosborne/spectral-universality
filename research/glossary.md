@@ -53,6 +53,7 @@ and [sources](db/sources.toml). See [claims and dependencies](dag.md).
 | `P8-eigenlist` | $p_j$ | Ordered nonincreasing weights with repetitions, padded by zeros, of a positive operator of trace at most one. Index $j=1$ is the largest. |
 | `P8-sums` | $s_k$ | Power sum of order $k\ge1$ of the ordered weights, including repetitions |
 | `P8-radius` | $\epsilon_k$ | Nonnegative absolute error bound on a power sum, including all specified sources of error |
+| `P5-tail` | $R_s(x,y)$ | Resolvent kernel of a trace-class compression to the right of a moving endpoint, in unshifted coordinates |
 
 ## edge
 
@@ -185,6 +186,12 @@ In target coordinates $z_p$ take metric $|dz_p|^2/|z_p|^2$ near the removed disc
 **Spectral box** · $p_j$, $s_k$, $\epsilon_k$, $\omega$, $\Omega_N$
 
 For order $M$ and real observations $y_k$ require $|y_k-s_k|\le\epsilon_k$ for $1\le k\le M$, where $s_k=\sum_j p_j^k$ and $\sum_j p_j\le1$. In the trace-one specialization, including $\omega$ or $\Omega_N$, use $s_1=1$ exactly. A known missing trace at zero in a weak limit must be removed from the first moment before using these power sums.
+
+## P5-moving
+
+**Moving endpoint resolvent** · $R_s(x,y)$
+
+For a scalar complex symmetric kernel $F$ let $F_s$ be its compression to $L^2([s,\infty))$ and $R_s=F_s(I-F_s)^{-1}$ wherever defined. The triangular kernel is $K(x,y)=R_x(x,y)$ for $y\ge x$.
 
 ## ER
 
@@ -347,3 +354,9 @@ Context for finite propagation versus Davies–Gaffney bounds in the self-adjoin
 [Brehm and Runkel, lattice models from CFT on surfaces with holes II](https://arxiv.org/pdf/2410.19938#page=14) · §§3.1–3.3, equations (3.2), (3.11), (3.19) and Appendix B, especially (B.4) and (B.23)
 
 Continuum Weyl, cutting and cylinder conventions, with metric exponent twice ours. Formal sums and examples do not imply the Hilbert estimates, microscopic convergence or physical boundary hypothesis used here.
+
+## P5-CCR
+
+[Cafasso, Claeys and Ruzza, Airy kernel determinant solutions to the KdV equation and integro-differential Painlevé equations](https://arxiv.org/pdf/2010.07723#page=3) · v3, Assumptions 1.1, Theorem 1.3, (1.7)–(1.11) and Corollary 1.4
+
+Forward KdV, wave and integro-differential identities under their hypotheses. Context for the triangular transformation, with separate scaling and sign conventions.

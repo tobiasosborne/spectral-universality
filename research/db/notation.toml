@@ -182,3 +182,7 @@ type = 'Power sum of order $k\ge1$ of the ordered weights, including repetitions
 [P8-radius]
 symbol = '\epsilon_k'
 type = 'Nonnegative absolute error bound on a power sum, including all specified sources of error'
+
+[P5-tail]
+symbol = 'R_s(x,y)'
+type = 'Resolvent kernel of a trace-class compression to the right of a moving endpoint, in unshifted coordinates'

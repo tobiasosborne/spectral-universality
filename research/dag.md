@@ -220,6 +220,14 @@ Uniform enclosures for ordered weights above a floor. Explicit error budget from
 
 [P8-box](glossary.md#p8-box) · [pole](glossary.md#pole) · [circle](glossary.md#circle) · [P5-FRED](glossary.md#p5-fred)
 
+## P5-GL
+
+**Proposed** · [Does one moving endpoint determine a two-variable Schrödinger kernel?](proofs/phase-05/triangular.md)
+
+Complex symmetric, exponentially decaying trace-class kernels satisfying a specified second-order intertwining equation on a sufficiently far right tail. Linear triangular inversion with factorial remainder, full resolvent reconstruction and a transformed wave equation.
+
+[P5-moving](glossary.md#p5-moving) · [P5-FRED](glossary.md#p5-fred) · [P5-CCR](glossary.md#p5-ccr)
+
 ## P2-R
 
 **Proposed** · [What do arbitrary unbounded subsets of the rectangular orders determine?](proofs/phase-02/rectangles.md)

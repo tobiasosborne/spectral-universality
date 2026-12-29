@@ -335,3 +335,12 @@ scope = "Uniform enclosures for ordered weights above a floor. Explicit error bu
 uses = []
 inputs = ["P8-box","pole","circle","P5-FRED"]
 file = "proofs/phase-08/count.md"
+
+[P5-GL]
+label = "Moving endpoint inverse"
+question = "Does one moving endpoint determine a two-variable Schrödinger kernel?"
+status = "proposed"
+scope = "Complex symmetric, exponentially decaying trace-class kernels satisfying a specified second-order intertwining equation on a sufficiently far right tail. Linear triangular inversion with factorial remainder, full resolvent reconstruction and a transformed wave equation."
+uses = []
+inputs = ["P5-moving", "P5-FRED", "P5-CCR"]
+file = "proofs/phase-05/triangular.md"

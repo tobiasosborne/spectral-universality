@@ -160,3 +160,9 @@ title = "Brehm and Runkel, lattice models from CFT on surfaces with holes II"
 url = "https://arxiv.org/pdf/2410.19938#page=14"
 locator = "§§3.1–3.3, equations (3.2), (3.11), (3.19) and Appendix B, especially (B.4) and (B.23)"
 scope = "Continuum Weyl, cutting and cylinder conventions, with metric exponent twice ours. Formal sums and examples do not imply the Hilbert estimates, microscopic convergence or physical boundary hypothesis used here."
+
+[P5-CCR]
+title = "Cafasso, Claeys and Ruzza, Airy kernel determinant solutions to the KdV equation and integro-differential Painlevé equations"
+url = "https://arxiv.org/pdf/2010.07723#page=3"
+locator = "v3, Assumptions 1.1, Theorem 1.3, (1.7)–(1.11) and Corollary 1.4"
+scope = "Forward KdV, wave and integro-differential identities under their hypotheses. Context for the triangular transformation, with separate scaling and sign conventions."

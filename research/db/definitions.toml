@@ -107,3 +107,8 @@ statement = '''In target coordinates $z_p$ take metric $|dz_p|^2/|z_p|^2$ near t
 term = "Spectral box"
 symbols = ["P8-eigenlist", "P8-sums", "P8-radius", "thermal", "density"]
 statement = '''For order $M$ and real observations $y_k$ require $|y_k-s_k|\le\epsilon_k$ for $1\le k\le M$, where $s_k=\sum_j p_j^k$ and $\sum_j p_j\le1$. In the trace-one specialization, including $\omega$ or $\Omega_N$, use $s_1=1$ exactly. A known missing trace at zero in a weak limit must be removed from the first moment before using these power sums.'''
+
+[P5-moving]
+term = "Moving endpoint resolvent"
+symbols = ["P5-tail"]
+statement = '''For a scalar complex symmetric kernel $F$ let $F_s$ be its compression to $L^2([s,\infty))$ and $R_s=F_s(I-F_s)^{-1}$ wherever defined. The triangular kernel is $K(x,y)=R_x(x,y)$ for $y\ge x$.'''
