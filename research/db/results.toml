@@ -1262,3 +1262,12 @@ scope = "A balanced contraction of degree at most four, a local norm bound, an i
 uses = ["P1-CAL","P1-LOCAL","P1-SEW","P1-FRAME","P1-THERM","P2-K","P2-H"]
 inputs = ["replica","rectangle","P1-cycle","P4-frame"]
 file = "proofs/phase-01/witness.md"
+
+[P5-GAUGE]
+label = "Rational gauge criterion"
+question = "Which continuous jumps reduce to constant jumps by a common rational-logarithmic frame?"
+status = "proposed"
+scope = "Necessary and sufficient even rational log derivative, global meromorphic classification, finite scalar datum, local branches and composition. Maximality is relative to the specified rank-two common frame class."
+uses = ["P5-RH"]
+inputs = ["P5-twoLines", "P5-sectorData"]
+file = "proofs/phase-05/rational-gauge.md"

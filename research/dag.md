@@ -278,6 +278,8 @@ flowchart LR
   P7-EDGE --> P7-PAIR
   P7-TRUNC --> P7-PAIR
   P7-SAD --> P7-PAIR
+  P5-GAUGE["P5-GAUGE · Rational gauge criterion<br/>proposed"]
+  P5-RH --> P5-GAUGE
   P8-POST["P8-POST · Local cluster certificate<br/>proposed"]
   P8-WIND --> P8-POST
   P8-COUNT --> P8-POST
@@ -1350,6 +1352,14 @@ Three-point chord law, sharp collision exponent at overlapping supports and fini
 Pure-wall crossover from the mixed static identity. A trace-class differential correction of order $\ell^{-1}$ and an $O(\ell^{-3/2})$ trace-norm remainder, uniform on compact cut and positive crossover sets.
 
 [P7-EDGE](#p7-edge) · [P7-TRUNC](#p7-trunc) · [P7-SAD](#p7-sad) · [P7-front](glossary.md#p7-front) · [P7-KRS](glossary.md#p7-krs)
+
+## P5-GAUGE
+
+**Proposed** · [Which continuous jumps reduce to constant jumps by a common rational-logarithmic frame?](proofs/phase-05/rational-gauge.md)
+
+Necessary and sufficient even rational log derivative, global meromorphic classification, finite scalar datum, local branches and composition. Maximality is relative to the specified rank-two common frame class.
+
+[P5-RH](#p5-rh) · [P5-twoLines](glossary.md#p5-twolines) · [P5-sectorData](glossary.md#p5-sectordata)
 
 ## P8-POST
 
