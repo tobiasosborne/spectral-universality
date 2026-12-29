@@ -1613,3 +1613,12 @@ scope = '''Any degree and ramification. The number of sheets bounds the sum of d
 uses = ["P3-TRIPLE"]
 inputs = ["P3-size","P3-distance","P3-MCM"]
 file = "proofs/phase-03/lower.md"
+
+[P8-TILE]
+label = "Exact four-point covers"
+question = "Can all closed contractions of a single four-point vertex be exact replica covers?"
+status = "proposed"
+scope = "A rational four-holed sphere and its adjoint tile arbitrary directed matchings with integral tube lengths and rational twists. Exact degree, bra-to-ket algorithm and graph-independent local Weyl replacement per simple point."
+uses = ["P3-TORUS","P3-TRIPLE","P4-CIRCLE","P1-FRAME"]
+inputs = ["P8-squareDiagram","P4-radial","P3-relative","P4-frame"]
+file = "proofs/phase-08/tile.md"

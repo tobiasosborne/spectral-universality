@@ -216,3 +216,10 @@ reservations until registered. No independent review is claimed.
   bounds on one nonaligned mesh and on the number of probes for
   uniform prediction on a cap box. These lower bounds are for
   the stated linear model, beyond the realizable CFT subclass.
+
+* [P8-TILE](tile.md) uses P3-TORUS, P3-TRIPLE, P4-CIRCLE and
+  P1-FRAME. For I, III and IV, every closed matching of the
+  indicated four-point piece and adjoint is an **exact** replica
+  cover on $4D^2(4aV+\sum k_e)$ copies, with relative lengths
+  only 2 and 4. Equation (3) gives the common smooth correction.
+  This route avoids approximating long cylinders by dense nets.

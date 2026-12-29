@@ -386,3 +386,7 @@ type = 'Algebra object representing the charged field functor with the measured 
 [P3-shortscale]
 symbol = '\mathscr L(X,P)'
 type = 'Topological complexity plus reciprocal lengths of simultaneous short geodesics on a punctured target'
+
+[P8-vertex]
+symbol = 'F_{\rm sq}'
+type = 'Four-holed sphere with two incoming and two outgoing logarithmic cylindrical ends for the rational function $(z^2-1)/(z^2+1)$'

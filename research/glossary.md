@@ -104,6 +104,7 @@ and [sources](db/sources.toml). See [claims and dependencies](dag.md).
 | `P4-coupons` | $\mathcal F(x)$ | Local charged intertwiner space for a specified neutral endomorphism $x$ in a represented extension |
 | `P4-algebra` | $Q_{\rm ext}$ | Algebra object representing the charged field functor with the measured unit and ordered multiplication |
 | `P3-shortscale` | $\mathscr L(X,P)$ | Topological complexity plus reciprocal lengths of simultaneous short geodesics on a punctured target |
+| `P8-vertex` | $F_{\rm sq}$ | Four-holed sphere with two incoming and two outgoing logarithmic cylindrical ends for the rational function $(z^2-1)/(z^2+1)$ |
 
 ## edge
 
@@ -458,6 +459,12 @@ Use $b\pi(x(a))=\pi(a)b$ for $b\in\mathcal F(x)$ and every neutral $a$. With nor
 **Short geodesic cost** · $\mathscr L(X,P)$, $d_{\rm T}$, $n$
 
 On a compact genus-$g$ curve with $k$ distinct marks $P$, if $2g-2+k>0$, set $\mathscr L=2g-2+k+\sum_{\ell<1/400}1/\ell$ in the complete hyperbolic metric on the complement, each primitive unoriented geodesic once. On an unmarked unit-area flat torus take $1+\operatorname{sys}^{-2}$ and on spheres with at most two marks take one. Marks cost vertices over the replica junctions.
+
+## P8-squareDiagram
+
+**Square-tiled four-point diagram** · $F_{\rm sq}$, $T_v$, $C_t$, $L$, $n$
+
+Restrict $q=(z^2-1)/(z^2+1)$ to $|\log|q||\le2\pi a$ at integer $a\ge1$. Use input holes at $1,-1$ and outputs at $i,-i$, with angle $\arg q$. Match outputs to inputs on copies of this piece and its adjoint by cylinders of lengths $2\pi k_e$ and twists $2\pi b_e/D$ for integral $k_e\ge0,b_e$ and fixed even $D\ge2$. Smooth each simple critical disc by the same profile in its power coordinate.
 
 ## ER
 

@@ -346,6 +346,11 @@ flowchart LR
   P3-NET --> P8-NET
   P4-CIRCLE --> P8-NET
   P4-ANNULUS --> P8-NET
+  P8-TILE["P8-TILE · Exact four-point covers<br/>proposed"]
+  P3-TORUS --> P8-TILE
+  P3-TRIPLE --> P8-TILE
+  P4-CIRCLE --> P8-TILE
+  P1-FRAME --> P8-TILE
   P7-NLS["P7-NLS · Transfer of NLS spikes<br/>proposed"]
   P7-RINGS --> P7-NLS
   P5-CUBIC --> P7-NLS
@@ -1676,6 +1681,14 @@ Compact stabilizer of the complete collared representation. Invariant-span equal
 Tensor interpolation of the exact Hilbert kernel for displaced simple branch points, with all grid words in one passport. Requires a geometric degree certificate, exterior norm, frame data and finite readout errors.
 
 [P3-NET](#p3-net) · [P4-CIRCLE](#p4-circle) · [P4-ANNULUS](#p4-annulus) · [P4-representation](glossary.md#p4-representation) · [P4-frame](glossary.md#p4-frame) · [P4-radial](glossary.md#p4-radial) · [P3-relative](glossary.md#p3-relative)
+
+## P8-TILE
+
+**Proposed** · [Can all closed contractions of a single four-point vertex be exact replica covers?](proofs/phase-08/tile.md)
+
+A rational four-holed sphere and its adjoint tile arbitrary directed matchings with integral tube lengths and rational twists. Exact degree, bra-to-ket algorithm and graph-independent local Weyl replacement per simple point.
+
+[P3-TORUS](#p3-torus) · [P3-TRIPLE](#p3-triple) · [P4-CIRCLE](#p4-circle) · [P1-FRAME](#p1-frame) · [P8-squareDiagram](glossary.md#p8-squarediagram) · [P4-radial](glossary.md#p4-radial) · [P3-relative](glossary.md#p3-relative) · [P4-frame](glossary.md#p4-frame)
 
 ## P7-NLS
 
